@@ -503,7 +503,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:29:24Z",
     "value_since": "2026-10-11T21:41:28Z",
-    "releases_since": 12,
+    "releases_since": 11,
     "releases_since_capped": true,
     "revisions_since": 256,
     "hours_since": {
@@ -583,16 +583,16 @@
     "level": "active",
     "score": 17.6,
     "active_days_7d": 5,
-    "changes_7d": 161,
-    "changes_14d": 244,
-    "housekeeping_7d": 14,
+    "changes_7d": 163,
+    "changes_14d": 246,
+    "housekeeping_7d": 17,
     "last_code_change": {
-      "ts": "2026-11-28T16:50:56Z",
-      "commit": "d95c6a9",
-      "commit_full": "d95c6a91d43a72f2d720435413a44b6c67321652",
-      "subject": "ci,packaging: roll out nightly signing, macOS docs layout, and profile reopen fix (#2709)"
+      "ts": "2026-11-28T21:06:10Z",
+      "commit": "6aa490a",
+      "commit_full": "6aa490aaa5fd8d1cbdc12e6afaa902eedf46880b",
+      "subject": "ci: pin storytold/craft-common-actions to @main universally (#2722)"
     },
-    "last_commit_ts": "2026-11-28T16:50:56Z",
+    "last_commit_ts": "2026-11-28T21:06:10Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       5,
@@ -608,7 +608,7 @@
       2,
       6,
       98,
-      52
+      54
     ],
     "days": [
       {
@@ -1477,26 +1477,42 @@
       },
       {
         "d": "2026-11-28",
-        "code": 52,
-        "other": 2,
+        "code": 54,
+        "other": 5,
         "samples": [
+          {
+            "commit": "6aa490a",
+            "subject": "ci: pin storytold/craft-common-actions to @main universally (#2722)"
+          },
+          {
+            "commit": "0bc5617",
+            "subject": "M8, #2329: page-aligned multi-selection box and single rotation centre (#2711)"
+          },
           {
             "commit": "d95c6a9",
             "subject": "ci,packaging: roll out nightly signing, macOS docs layout, and profile reopen fix (#2709)"
-          },
-          {
-            "commit": "571c0a5",
-            "subject": "Preserve macOS app signatures in shipped DMGs (#590)"
-          },
-          {
-            "commit": "e3acfbc",
-            "subject": "M7: variables export and import as DTCG design tokens (#1687) (#2697)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.18.1-nightly.20261128.46175678174.1.gda542e24d01d",
+      "name": "figcraft Nightly v0.18.1-nightly.20261128.46175678174.1.gda542e24d01d",
+      "ts": "2026-11-28T19:50:00Z",
+      "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261128.46175678174.1.gda542e24d01d",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.18.1",
       "name": "FigCraft v0.18.1",
@@ -1674,23 +1690,6 @@
       "url": "https://github.com/storytold/figcraft/releases/tag/v0.10.0",
       "changes": 4,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.9.0",
-      "name": "FigCraft v0.9.0",
-      "ts": "2026-10-21T18:26:33Z",
-      "url": "https://github.com/storytold/figcraft/releases/tag/v0.9.0",
-      "changes": 16,
-      "new_contributors": 2,
       "platforms": [
         "macOS",
         "Windows",
@@ -9061,5 +9060,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-28T17:51:44+00:00"
+  "updated_at": "2026-11-28T23:02:49+00:00"
 }
