@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "df66e8a",
-  "latest_commit_date": "2026-11-28T15:06:27+07:00",
-  "latest_message": "M6: Uno Platform C# Markup code target (layers and auto layout) (#2364)",
+  "latest_commit": "571c0a5",
+  "latest_commit_date": "2026-11-28T15:52:30+01:00",
+  "latest_message": "Preserve macOS app signatures in shipped DMGs (#590)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -505,7 +505,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 252,
+    "revisions_since": 256,
     "hours_since": {
       "from": [
         273,
@@ -560,39 +560,39 @@
     }
   },
   "roadmap": {
-    "revisions": 304,
-    "revisions_7d": 17,
+    "revisions": 308,
+    "revisions_7d": 21,
     "last_revision": {
-      "ts": "2026-11-28T08:06:27Z",
+      "ts": "2026-11-28T14:52:30Z",
       "kind": "content",
-      "commit": "df66e8a",
-      "commit_full": "df66e8a406beaf05521cc25b64dfa19d05937105",
-      "message": "M6: Uno Platform C# Markup code target (layers and auto layout) (#2364)"
+      "commit": "571c0a5",
+      "commit_full": "571c0a57c0845aaf375851c18c210187f7eb2c6f",
+      "message": "Preserve macOS app signatures in shipped DMGs (#590)"
     },
     "last_update": {
-      "ts": "2026-11-28T08:06:27Z",
+      "ts": "2026-11-28T14:52:30Z",
       "kind": "content",
-      "commit": "df66e8a",
-      "commit_full": "df66e8a406beaf05521cc25b64dfa19d05937105",
-      "message": "M6: Uno Platform C# Markup code target (layers and auto layout) (#2364)"
+      "commit": "571c0a5",
+      "commit_full": "571c0a57c0845aaf375851c18c210187f7eb2c6f",
+      "message": "Preserve macOS app signatures in shipped DMGs (#590)"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.5,
+    "score": 17.6,
     "active_days_7d": 5,
-    "changes_7d": 134,
-    "changes_14d": 217,
-    "housekeeping_7d": 12,
+    "changes_7d": 161,
+    "changes_14d": 244,
+    "housekeeping_7d": 14,
     "last_code_change": {
-      "ts": "2026-11-28T09:32:36Z",
-      "commit": "745fe1a",
-      "commit_full": "745fe1aae763ee3503157f686094063c9448a7d3",
-      "subject": "i18n(sv): translate 51 new strings (#2682)"
+      "ts": "2026-11-28T16:50:56Z",
+      "commit": "d95c6a9",
+      "commit_full": "d95c6a91d43a72f2d720435413a44b6c67321652",
+      "subject": "ci,packaging: roll out nightly signing, macOS docs layout, and profile reopen fix (#2709)"
     },
-    "last_commit_ts": "2026-11-28T09:32:36Z",
+    "last_commit_ts": "2026-11-28T16:50:56Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       5,
@@ -608,7 +608,7 @@
       2,
       6,
       98,
-      25
+      52
     ],
     "days": [
       {
@@ -1477,20 +1477,20 @@
       },
       {
         "d": "2026-11-28",
-        "code": 25,
-        "other": 0,
+        "code": 52,
+        "other": 2,
         "samples": [
           {
-            "commit": "745fe1a",
-            "subject": "i18n(sv): translate 51 new strings (#2682)"
+            "commit": "d95c6a9",
+            "subject": "ci,packaging: roll out nightly signing, macOS docs layout, and profile reopen fix (#2709)"
           },
           {
-            "commit": "b0a4191",
-            "subject": "M3: Cmd/Ctrl+L with nothing selected copies the page's link (#2507) (#2680)"
+            "commit": "571c0a5",
+            "subject": "Preserve macOS app signatures in shipped DMGs (#590)"
           },
           {
-            "commit": "f184f85",
-            "subject": "M8: a downscaled image is filtered, so fine detail doesn't turn into moiré (#2673)"
+            "commit": "e3acfbc",
+            "subject": "M7: variables export and import as DTCG design tokens (#1687) (#2697)"
           }
         ]
       }
@@ -8967,7 +8967,99 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "0485359",
+      "commit_full": "0485359a084fbd5e83276489e1410e2cf08fb5da",
+      "commit_date": "2026-11-28T17:40:26+07:00",
+      "ts": "2026-11-28T10:40:26Z",
+      "message": "M8: an MCP prompt takes an agent through building the selected design in a codebase (#2685)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-19",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "68da473",
+      "commit_full": "68da473fd1f7438c4dbd43b1df7a1f97966d0725",
+      "commit_date": "2026-11-28T21:11:25+07:00",
+      "ts": "2026-11-28T14:11:25Z",
+      "message": "M1: node.create makes a layer with its children in one command (#2185) (#2698)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-19",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e3acfbc",
+      "commit_full": "e3acfbc46321733046c2aea04e2e9aa22a3868b2",
+      "commit_date": "2026-11-28T21:16:55+07:00",
+      "ts": "2026-11-28T14:16:55Z",
+      "message": "M7: variables export and import as DTCG design tokens (#1687) (#2697)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-19",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "571c0a5",
+      "commit_full": "571c0a57c0845aaf375851c18c210187f7eb2c6f",
+      "commit_date": "2026-11-28T15:52:30+01:00",
+      "ts": "2026-11-28T14:52:30Z",
+      "message": "Preserve macOS app signatures in shipped DMGs (#590)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-19",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-11-28T09:33:31+00:00"
+  "updated_at": "2026-11-28T17:51:44+00:00"
 }

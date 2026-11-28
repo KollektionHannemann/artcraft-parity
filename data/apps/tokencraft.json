@@ -36,19 +36,19 @@
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 2.5,
-    "active_days_7d": 1,
-    "changes_7d": 12,
-    "changes_14d": 12,
-    "housekeeping_7d": 3,
+    "level": "active",
+    "score": 14.2,
+    "active_days_7d": 3,
+    "changes_7d": 196,
+    "changes_14d": 196,
+    "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-11-26T15:57:58Z",
-      "commit": "06276c9",
-      "commit_full": "06276c924ad921a3b4b00a27d3a85b4b525b046c",
-      "subject": "Verify the hosted API behind the console proxy"
+      "ts": "2026-11-28T17:52:05Z",
+      "commit": "0790792",
+      "commit_full": "0790792bb91fab44eb3a63aaac950dc526b56083",
+      "subject": "Verify console event downloads and recover archive status reads"
     },
-    "last_commit_ts": "2026-11-26T15:57:58Z",
+    "last_commit_ts": "2026-11-28T17:52:05Z",
     "repo_since": "2026-07-04T17:45:50Z",
     "window": [
       0,
@@ -62,9 +62,9 @@
       0,
       0,
       0,
-      12,
-      0,
-      0
+      68,
+      106,
+      22
     ],
     "days": [
       {
@@ -187,20 +187,58 @@
       },
       {
         "d": "2026-11-26",
-        "code": 12,
+        "code": 68,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "b9b64a6",
+            "subject": "Keep webhook workers responsive during receiver outages"
+          },
+          {
+            "commit": "e875140",
+            "subject": "Honor cold retrieval during archive verification"
+          },
+          {
+            "commit": "39249ca",
+            "subject": "Correlate gateway traces with provider connector logs"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-27",
+        "code": 106,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "5cbc4ce",
+            "subject": "Guide retries when active request capacity is full"
+          },
+          {
+            "commit": "f1adb0d",
+            "subject": "Align the interactive design with gateway behavior"
+          },
+          {
+            "commit": "c4639ca",
+            "subject": "Verify load through the public gateway APIs"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-28",
+        "code": 22,
         "other": 2,
         "samples": [
           {
-            "commit": "06276c9",
-            "subject": "Verify the hosted API behind the console proxy"
+            "commit": "0790792",
+            "subject": "Verify console event downloads and recover archive status reads"
           },
           {
-            "commit": "d30d81e",
-            "subject": "Harden hosted startup and validate the live gateway contract"
+            "commit": "0f06622",
+            "subject": "Recover stalled retained-content reads and restores"
           },
           {
-            "commit": "44bf1c8",
-            "subject": "Patch gateway and frontend dependencies"
+            "commit": "339be6b",
+            "subject": "Use the retention index when claiming content archives"
           }
         ]
       }
@@ -209,5 +247,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-11-28T01:44:59+00:00"
+  "updated_at": "2026-11-28T17:53:02+00:00"
 }
