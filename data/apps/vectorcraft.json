@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "75e639a",
-  "latest_commit_date": "2026-11-28T17:28:46-08:00",
-  "latest_message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)",
+  "latest_commit": "2839022",
+  "latest_commit_date": "2026-11-29T10:23:17-08:00",
+  "latest_message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-11-29",
+        "text": "Offset Objects joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the selected objects are chained one after another in a row or a column with a set gap (negative to overlap them), in stacking order or by position, either way; the first stays in place and the others move only along the row or column, as one undo step (addon.arrange.offset). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
         "date": "2026-11-28",
         "text": "The Three-Point Arc tool joins an arc to the open paths whose ends its ends are placed on, with Join to Open Path Ends (Tool Options, or J while drawing; shape.threePointArc join), and in direction mode snaps the third point to where the arc carries an open path on, the same way or turned back (Snap Where the Arc Continues a Path, on by default). Headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-11",
         "text": "Pattern libraries: Patterns › Optical Effects, a third built-in pattern library, of VectorCraft's own designs, holds eight black wave, moiré and op-art tiles (Sine Bands, Ripple Lines, Interference Rings, Offset Rings, Warped Checks, Pinched Stripes, Chevron Pulse and Radiating Lenses) of 32 to 48 pt, each drawn the same way every time; each tile is one period of its design, and art that reaches past a tile edge continues on the next tile, so the tiles join without a seam (swatch.library.add). Scores and estimates unchanged."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "Window › Swatch Libraries › Gradients › Organic Fades: fifteen soft fades (ten linear, five radial) through three to five unevenly spaced stops with off-center midpoints, mixed with the Perceptual method, that thin out to transparent at the end of a linear one and at the edge of a radial one; they also list in the Swatches panel's library menu, swatch.library.list and the Gradient panel's Presets."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-10-10T18:11:14Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 267,
+    "revisions_since": 268,
     "hours_since": null,
     "areas_since": {
       "up": 3,
@@ -536,39 +536,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 268,
-    "revisions_7d": 9,
+    "revisions": 269,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-11-29T01:28:46Z",
+      "ts": "2026-11-29T18:23:17Z",
       "kind": "content",
-      "commit": "75e639a",
-      "commit_full": "75e639a024dce4787ff69017de22a74800955d27",
-      "message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)"
+      "commit": "2839022",
+      "commit_full": "283902214f044194037e277c84f7ac65eb7ea502",
+      "message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)"
     },
     "last_update": {
-      "ts": "2026-11-29T01:28:46Z",
+      "ts": "2026-11-29T18:23:17Z",
       "kind": "content",
-      "commit": "75e639a",
-      "commit_full": "75e639a024dce4787ff69017de22a74800955d27",
-      "message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)"
+      "commit": "2839022",
+      "commit_full": "283902214f044194037e277c84f7ac65eb7ea502",
+      "message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 34.4,
+    "score": 35.0,
     "active_days_7d": 7,
-    "changes_7d": 900,
-    "changes_14d": 1613,
-    "housekeeping_7d": 24,
+    "changes_7d": 939,
+    "changes_14d": 1652,
+    "housekeeping_7d": 28,
     "last_code_change": {
-      "ts": "2026-11-29T07:02:49Z",
-      "commit": "5f92d89",
-      "commit_full": "5f92d8987f4a65ae7b71c475f64622f5916eb3fd",
-      "subject": "Script check: a script whose only finding is unsure names is scanned once (#10040)"
+      "ts": "2026-11-29T20:53:25Z",
+      "commit": "4e6d3d0",
+      "commit_full": "4e6d3d0f8ec8aec405e2787acc9607df18de182b",
+      "subject": "Global Edit: the canvas shares the kept outlines instead of copying them each frame (#10119)"
     },
-    "last_commit_ts": "2026-11-29T11:43:03Z",
+    "last_commit_ts": "2026-11-29T20:57:37Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       103,
@@ -584,7 +584,7 @@
       198,
       219,
       269,
-      71
+      110
     ],
     "days": [
       {
@@ -1716,20 +1716,20 @@
       },
       {
         "d": "2026-11-29",
-        "code": 71,
-        "other": 4,
+        "code": 110,
+        "other": 8,
         "samples": [
           {
-            "commit": "5f92d89",
-            "subject": "Script check: a script whose only finding is unsure names is scanned once (#10040)"
+            "commit": "4e6d3d0",
+            "subject": "Global Edit: the canvas shares the kept outlines instead of copying them each frame (#10119)"
           },
           {
-            "commit": "81e7545",
-            "subject": "Set Corners: typed values reach the preview (#10045)"
+            "commit": "429d60a",
+            "subject": "Status bar: scrolling the view no longer lays out the zoom and artboard controls again (#10117)"
           },
           {
-            "commit": "67f9dae",
-            "subject": "Web: route each dropped file once (#9932)"
+            "commit": "7d717b6",
+            "subject": "Tools: the controls under the tools scroll with them in a short window (#10103)"
           }
         ]
       }
@@ -8980,7 +8980,33 @@
       "breadth_pct": 88.0,
       "full_prev": 62.0,
       "kind": "content"
+    },
+    {
+      "commit": "2839022",
+      "commit_full": "283902214f044194037e277c84f7ac65eb7ea502",
+      "commit_date": "2026-11-29T10:23:17-08:00",
+      "ts": "2026-11-29T18:23:17Z",
+      "message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 62.0,
+      "full_range": [
+        57.0,
+        67.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 75.0,
+      "breadth_pct": 88.0,
+      "full_prev": 62.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T12:44:30+00:00"
+  "updated_at": "2026-11-29T21:00:48+00:00"
 }

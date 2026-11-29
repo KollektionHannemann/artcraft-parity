@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "e52e791",
-  "latest_commit_date": "2026-11-29T19:44:04+07:00",
-  "latest_message": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)",
+  "latest_commit": "b6c0a6c",
+  "latest_commit_date": "2026-11-30T03:39:05+07:00",
+  "latest_message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -45,39 +45,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 966,
-    "revisions_7d": 111,
+    "revisions": 989,
+    "revisions_7d": 134,
     "last_revision": {
-      "ts": "2026-11-29T12:44:04Z",
+      "ts": "2026-11-29T20:39:05Z",
       "kind": "content",
-      "commit": "e52e791",
-      "commit_full": "e52e79183abfe378114d381f4366f7384f5fcccc",
-      "message": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)"
+      "commit": "b6c0a6c",
+      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
+      "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
     },
     "last_update": {
-      "ts": "2026-11-29T12:44:04Z",
+      "ts": "2026-11-29T20:39:05Z",
       "kind": "content",
-      "commit": "e52e791",
-      "commit_full": "e52e79183abfe378114d381f4366f7384f5fcccc",
-      "message": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)"
+      "commit": "b6c0a6c",
+      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
+      "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 20.1,
+    "score": 20.9,
     "active_days_7d": 7,
-    "changes_7d": 169,
-    "changes_14d": 394,
-    "housekeeping_7d": 11,
+    "changes_7d": 208,
+    "changes_14d": 433,
+    "housekeeping_7d": 13,
     "last_code_change": {
-      "ts": "2026-11-29T12:44:04Z",
-      "commit": "e52e791",
-      "commit_full": "e52e79183abfe378114d381f4366f7384f5fcccc",
-      "subject": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)"
+      "ts": "2026-11-29T20:39:05Z",
+      "commit": "b6c0a6c",
+      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
+      "subject": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
     },
-    "last_commit_ts": "2026-11-29T12:44:04Z",
+    "last_commit_ts": "2026-11-29T20:54:17Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
       33,
@@ -93,7 +93,7 @@
       6,
       8,
       6,
-      49
+      88
     ],
     "days": [
       {
@@ -629,26 +629,42 @@
       },
       {
         "d": "2026-11-29",
-        "code": 49,
-        "other": 2,
+        "code": 88,
+        "other": 4,
         "samples": [
           {
-            "commit": "e52e791",
-            "subject": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)"
+            "commit": "b6c0a6c",
+            "subject": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
           },
           {
-            "commit": "3e008ca",
-            "subject": "Install Ghidra 12.2 and keep a working 12.1.4 beside it (#2261)"
+            "commit": "57feb5c",
+            "subject": "Decode generic requirements on Swift protocol conformances (R3.12) (#2570)"
           },
           {
-            "commit": "c7a56ad",
-            "subject": "Keep the Language menu reachable after adding UI scale (#2522)"
+            "commit": "d18c596",
+            "subject": "Read nested-depth generic parameters in Swift associated-type references (Qy) (R3.12) (#2569)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
+      "name": "craft-anything Nightly v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
+      "ts": "2026-11-29T16:21:46Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.6.1-nightly.20261129.46222435809.1.g4efd3c60411c",
       "name": "craft-anything Nightly v0.6.1-nightly.20261129.46222435809.1.g4efd3c60411c",
@@ -7547,8 +7563,169 @@
       "commit": "e52e791",
       "commit_full": "e52e79183abfe378114d381f4366f7384f5fcccc",
       "message": "Choose the AI that takes a game's files out on the Make screen (R2.9) (#1290)"
+    },
+    {
+      "ts": "2026-11-29T12:50:36Z",
+      "kind": "content",
+      "commit": "c85acea",
+      "commit_full": "c85aceaf6cc1029e1f0158a45fbc17aab131ba5e",
+      "message": "Keep inbox replies consistent during retries and refreshes (R2.9) (#2520)"
+    },
+    {
+      "ts": "2026-11-29T13:16:07Z",
+      "kind": "content",
+      "commit": "d8b04bd",
+      "commit_full": "d8b04bd3519e132da3b281b3ba6f6914bda440c6",
+      "message": "Add ZCode as a coding agent (R2.2) (#2231)"
+    },
+    {
+      "ts": "2026-11-29T14:24:01Z",
+      "kind": "content",
+      "commit": "b6cd12a",
+      "commit_full": "b6cd12aae04918071e6cedb1000d8823d9c2dcea",
+      "message": "Browse saved findings by kind in the workbench and ask about one (#57) (#2533)"
+    },
+    {
+      "ts": "2026-11-29T15:30:43Z",
+      "kind": "content",
+      "commit": "1936fd0",
+      "commit_full": "1936fd083d68eff812afca891f13fa780b8811d1",
+      "message": "Mark OpenRouter's free models and the ones that can't call tools (#2504) (#2536)"
+    },
+    {
+      "ts": "2026-11-29T15:54:30Z",
+      "kind": "content",
+      "commit": "d61efdb",
+      "commit_full": "d61efdb8d82a1939cada71a2058e456b14d1f0fc",
+      "message": "Show each agent's raw stream in the console and from the CLI (#547) (#2532)"
+    },
+    {
+      "ts": "2026-11-29T15:55:58Z",
+      "kind": "content",
+      "commit": "3a06ecb",
+      "commit_full": "3a06ecbda0dde7fa72ccc0ce6d5dd89175d36ac8",
+      "message": "Decode WebAssembly function bodies in the native engine (R3.11, #175) (#2531)"
+    },
+    {
+      "ts": "2026-11-29T16:20:29Z",
+      "kind": "content",
+      "commit": "4e99197",
+      "commit_full": "4e9919796f350918183b7d49ba6963e453a0237c",
+      "message": "Attach videos to a project's messages beside pictures (#1788) (#2534)"
+    },
+    {
+      "ts": "2026-11-29T18:15:09Z",
+      "kind": "content",
+      "commit": "19a5ed4",
+      "commit_full": "19a5ed49623402c2e20051631374835eb7c04982",
+      "message": "Keep auto-mode deletes after a leading cd inside the project (#2492)"
+    },
+    {
+      "ts": "2026-11-29T18:59:49Z",
+      "kind": "content",
+      "commit": "52fca5a",
+      "commit_full": "52fca5a703bc7c3d60b504e8794a3477b0b204fa",
+      "message": "Decode Swift function signature specializations (Tf) (R3.12) (#2548)"
+    },
+    {
+      "ts": "2026-11-29T19:01:07Z",
+      "kind": "content",
+      "commit": "352491b",
+      "commit_full": "352491bf79db484cb4016bf016180a9c8c7bc685",
+      "message": "Decode certificate serial numbers as signed integers (R3.12) (#2551)"
+    },
+    {
+      "ts": "2026-11-29T19:02:15Z",
+      "kind": "content",
+      "commit": "686d620",
+      "commit_full": "686d620d9661cf7eaf30b564c9448babbaf9441e",
+      "message": "Round binary plist date microseconds half to even (R3.12) (#2554)"
+    },
+    {
+      "ts": "2026-11-29T19:03:23Z",
+      "kind": "content",
+      "commit": "eb45934",
+      "commit_full": "eb45934e343fd292932f296ce5f06ddb78ace5cf",
+      "message": "Return Java exception type names as dotted names (R3.12) (#2555)"
+    },
+    {
+      "ts": "2026-11-29T19:04:31Z",
+      "kind": "content",
+      "commit": "626cd42",
+      "commit_full": "626cd42bd2d2c708c6c661b564ff2945a2c7e2fc",
+      "message": "Decode Swift generic specializations that use the TB kind letter (R3.12) (#2549)"
+    },
+    {
+      "ts": "2026-11-29T19:32:17Z",
+      "kind": "content",
+      "commit": "85d5ab8",
+      "commit_full": "85d5ab8a70bb8910f3d7fbf1b504bd05cb3909c8",
+      "message": "Decode DER OBJECT IDENTIFIER arcs above u64 (R3.12) (#2553)"
+    },
+    {
+      "ts": "2026-11-29T19:34:54Z",
+      "kind": "content",
+      "commit": "8f5f5e5",
+      "commit_full": "8f5f5e5c0e59f3d98b20c0a2f44b2acab233a24f",
+      "message": "Resolve CMS signer certificates across issuer Name re-encodings (R3.12) (#2552)"
+    },
+    {
+      "ts": "2026-11-29T20:28:03Z",
+      "kind": "content",
+      "commit": "f1e9578",
+      "commit_full": "f1e9578c34e6c1408167f073cf0ace35342429a4",
+      "message": "Read the Python marshal integer -2**63 as Value::Int (R3.12) (#2557)"
+    },
+    {
+      "ts": "2026-11-29T20:29:10Z",
+      "kind": "content",
+      "commit": "dbcf092",
+      "commit_full": "dbcf092a2be4f5b1b4a77c970cf00a83bce47a03",
+      "message": "Keep declared SquashFS entry sizes when file bytes are not recovered (R3.12) (#2562)"
+    },
+    {
+      "ts": "2026-11-29T20:30:18Z",
+      "kind": "content",
+      "commit": "6da22af",
+      "commit_full": "6da22af9d8fa39186d6d5fad6ce896605e0589e2",
+      "message": "Report ROMFS hard-link entries (type 0) as the target file (R3.12) (#2563)"
+    },
+    {
+      "ts": "2026-11-29T20:31:26Z",
+      "kind": "content",
+      "commit": "441128d",
+      "commit_full": "441128df3df295b10b4a2509311d9d78a0f5a04f",
+      "message": "Resynchronise the JFFS2 node scan past unrecognised bytes (R3.12) (#2564)"
+    },
+    {
+      "ts": "2026-11-29T20:32:33Z",
+      "kind": "content",
+      "commit": "24fd33e",
+      "commit_full": "24fd33e855bda6bed13f404a39cec9d27550df11",
+      "message": "Decode Swift generic specializations with multiple type arguments (R3.12) (#2567)"
+    },
+    {
+      "ts": "2026-11-29T20:34:49Z",
+      "kind": "content",
+      "commit": "d18c596",
+      "commit_full": "d18c59677a3c3d2718e7c61e91e5f8e9059ab011",
+      "message": "Read nested-depth generic parameters in Swift associated-type references (Qy) (R3.12) (#2569)"
+    },
+    {
+      "ts": "2026-11-29T20:35:56Z",
+      "kind": "content",
+      "commit": "57feb5c",
+      "commit_full": "57feb5c99d9013409d4da1eb78c3f54a58468cc1",
+      "message": "Decode generic requirements on Swift protocol conformances (R3.12) (#2570)"
+    },
+    {
+      "ts": "2026-11-29T20:39:05Z",
+      "kind": "content",
+      "commit": "b6c0a6c",
+      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
+      "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
     }
   ],
   "history": [],
-  "updated_at": "2026-11-29T12:45:34+00:00"
+  "updated_at": "2026-11-29T21:01:41+00:00"
 }
