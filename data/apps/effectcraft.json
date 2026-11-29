@@ -347,7 +347,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:09:10Z",
     "value_since": "2026-10-10T18:09:10Z",
-    "releases_since": 11,
+    "releases_since": 10,
     "releases_since_capped": true,
     "revisions_since": 14,
     "hours_since": null,
@@ -378,18 +378,18 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 12.7,
+    "score": 13.7,
     "active_days_7d": 6,
-    "changes_7d": 43,
-    "changes_14d": 175,
-    "housekeeping_7d": 9,
+    "changes_7d": 45,
+    "changes_14d": 177,
+    "housekeeping_7d": 11,
     "last_code_change": {
-      "ts": "2026-11-29T02:25:00Z",
-      "commit": "98ea124",
-      "commit_full": "98ea1248ceee0f15dcfedfe10255aa3e41c997ff",
-      "subject": "packaging(linux): recommend libxkbcommon-x11 so X11 launches don't panic (#4231)"
+      "ts": "2026-11-29T05:07:03Z",
+      "commit": "678ec09",
+      "commit_full": "678ec09a77077c501aa233b8590876b339111215",
+      "subject": "Make premultiplied RGB zero deterministic across platforms (#4257)"
     },
-    "last_commit_ts": "2026-11-29T03:41:27Z",
+    "last_commit_ts": "2026-11-29T06:55:36Z",
     "repo_since": "2026-10-01T16:48:39Z",
     "window": [
       28,
@@ -405,7 +405,7 @@
       17,
       0,
       17,
-      1
+      3
     ],
     "days": [
       {
@@ -1434,9 +1434,17 @@
       },
       {
         "d": "2026-11-29",
-        "code": 1,
-        "other": 1,
+        "code": 3,
+        "other": 3,
         "samples": [
+          {
+            "commit": "678ec09",
+            "subject": "Make premultiplied RGB zero deterministic across platforms (#4257)"
+          },
+          {
+            "commit": "4566084",
+            "subject": "test(media): make cancelled draft-switch regression deterministic (#4255)"
+          },
           {
             "commit": "98ea124",
             "subject": "packaging(linux): recommend libxkbcommon-x11 so X11 launches don't panic (#4231)"
@@ -1446,6 +1454,39 @@
     ]
   },
   "releases": [
+    {
+      "tag": "v0.26.0",
+      "name": "EffectCraft v0.26.0",
+      "ts": "2026-11-29T09:09:26Z",
+      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0",
+      "changes": 473,
+      "new_contributors": 22,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
+    {
+      "tag": "v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee",
+      "name": "effectcraft Nightly v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee",
+      "ts": "2026-11-29T04:09:34Z",
+      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785",
       "name": "effectcraft Nightly v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785",
@@ -1605,40 +1646,6 @@
       "url": "https://github.com/storytold/effectcraft/releases/tag/v0.20.0",
       "changes": 28,
       "new_contributors": 5,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.19.0",
-      "name": "EffectCraft v0.19.0",
-      "ts": "2026-10-31T04:06:11Z",
-      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.19.0",
-      "changes": 257,
-      "new_contributors": 27,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "EffectCraft v0.18.0",
-      "ts": "2026-10-28T17:38:55Z",
-      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.18.0",
-      "changes": 22,
-      "new_contributors": 2,
       "platforms": [
         "macOS",
         "Windows",
@@ -2044,5 +2051,5 @@
       "kind": "editorial"
     }
   ],
-  "updated_at": "2026-11-29T03:51:18+00:00"
+  "updated_at": "2026-11-29T12:44:54+00:00"
 }

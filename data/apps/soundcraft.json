@@ -431,7 +431,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:08:49Z",
     "value_since": "2026-10-10T18:08:49Z",
-    "releases_since": 11,
+    "releases_since": 10,
     "releases_since_capped": true,
     "revisions_since": 33,
     "hours_since": null,
@@ -462,18 +462,18 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.9,
+    "score": 12.9,
     "active_days_7d": 7,
-    "changes_7d": 57,
-    "changes_14d": 79,
-    "housekeeping_7d": 8,
+    "changes_7d": 60,
+    "changes_14d": 82,
+    "housekeeping_7d": 10,
     "last_code_change": {
-      "ts": "2026-11-29T03:05:05Z",
-      "commit": "d42ade0",
-      "commit_full": "d42ade095100ca4abd142b38bcb7e23bb29f5377",
-      "subject": "fix(packaging): resize soundcraft-nightly.png to 256x256 for Flatpak export (#1905)"
+      "ts": "2026-11-29T06:20:29Z",
+      "commit": "896de30",
+      "commit_full": "896de301468894987919ad6a7e0d2ecb98849024",
+      "subject": "chore(sonar): classify apps/soundcraft-web/tests/** as test code (#1913)"
     },
-    "last_commit_ts": "2026-11-29T03:41:10Z",
+    "last_commit_ts": "2026-11-29T06:57:37Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       2,
@@ -489,7 +489,7 @@
       9,
       1,
       38,
-      2
+      5
     ],
     "days": [
       {
@@ -1323,22 +1323,59 @@
       },
       {
         "d": "2026-11-29",
-        "code": 2,
-        "other": 2,
+        "code": 5,
+        "other": 4,
         "samples": [
           {
-            "commit": "d42ade0",
-            "subject": "fix(packaging): resize soundcraft-nightly.png to 256x256 for Flatpak export (#1905)"
+            "commit": "896de30",
+            "subject": "chore(sonar): classify apps/soundcraft-web/tests/** as test code (#1913)"
           },
           {
-            "commit": "025cf1e",
-            "subject": "fix(packaging): exclude embedded nightly icon from staged hicolor tree and re-enable arch (#1904)"
+            "commit": "681f40f",
+            "subject": "fix(web-tests): constrain page-api.mjs site folder root to cwd or tmpdir (#1908)"
+          },
+          {
+            "commit": "a3c7f4e",
+            "subject": "fix(sonar): resolve 7 new-code SonarCloud issues (#1907)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0",
+      "name": "SoundCraft v0.21.0",
+      "ts": "2026-11-29T07:39:09Z",
+      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0",
+      "changes": 120,
+      "new_contributors": 12,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
+    {
+      "tag": "v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
+      "name": "soundcraft Nightly v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
+      "ts": "2026-11-29T06:49:37Z",
+      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.1-nightly.20261128.46170257643.1.g865baa99f193",
       "name": "soundcraft Nightly v0.20.1-nightly.20261128.46170257643.1.g865baa99f193",
@@ -1498,40 +1535,6 @@
       "url": "https://github.com/storytold/soundcraft/releases/tag/v0.14.0",
       "changes": 22,
       "new_contributors": 2,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.13.1",
-      "name": "SoundCraft v0.13.1",
-      "ts": "2026-10-25T13:44:38Z",
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.13.1",
-      "changes": 93,
-      "new_contributors": 18,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.12.1",
-      "name": "SoundCraft v0.12.1",
-      "ts": "2026-10-22T20:30:32Z",
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.12.1",
-      "changes": 12,
-      "new_contributors": 3,
       "platforms": [
         "macOS",
         "Windows",
@@ -2328,5 +2331,5 @@
       "kind": "estimates"
     }
   ],
-  "updated_at": "2026-11-29T03:51:34+00:00"
+  "updated_at": "2026-11-29T12:45:11+00:00"
 }
