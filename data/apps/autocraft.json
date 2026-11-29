@@ -37,21 +37,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 30.9,
+    "score": 30.2,
     "active_days_7d": 7,
-    "changes_7d": 657,
-    "changes_14d": 779,
-    "housekeeping_7d": 4,
+    "changes_7d": 634,
+    "changes_14d": 819,
+    "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-11-28T22:42:13Z",
-      "commit": "9a82516",
-      "commit_full": "9a82516e0a3fa43300c9395992da468062cabc80",
-      "subject": "Postgres schema generation follows the switch-off migration's stamp"
+      "ts": "2026-11-29T02:44:29Z",
+      "commit": "4e09273",
+      "commit_full": "4e092731f592fb58df09268f1c40ee94476e08af",
+      "subject": "Merge branch 'pg-reset' into int-6"
     },
-    "last_commit_ts": "2026-11-28T22:42:13Z",
+    "last_commit_ts": "2026-11-29T02:44:29Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
-      7,
       13,
       4,
       0,
@@ -64,7 +63,8 @@
       201,
       73,
       52,
-      155
+      172,
+      30
     ],
     "days": [
       {
@@ -506,20 +506,39 @@
       },
       {
         "d": "2026-11-28",
-        "code": 155,
+        "code": 172,
         "other": 1,
         "samples": [
           {
-            "commit": "9a82516",
-            "subject": "Postgres schema generation follows the switch-off migration's stamp"
+            "commit": "787714b",
+            "subject": "Merge branch 'live-guards' into int-5"
           },
           {
-            "commit": "4935852",
-            "subject": "Under the PR status comments' daily limit the comments of items a person started or approved go first: a job writes them before the rest, and repos with such a "
+            "commit": "52c3d38",
+            "subject": "Merge branch 'overlap-land' into int-5"
           },
           {
-            "commit": "bc0479a",
-            "subject": "Once, at this release: tracked repos that had no write approval of the release before the switch (apart from Fix red main) are switched off as the migration, wi"
+            "commit": "ff1afcb",
+            "subject": "Merge branch 'conflict-loop' into int-5"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 30,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4e09273",
+            "subject": "Merge branch 'pg-reset' into int-6"
+          },
+          {
+            "commit": "2f6a745",
+            "subject": "Fix the int-6 suite failures of the approved-stops merge: the park or cancel of a merge leg is decided where the workflow's blocker is read, a failed batch's qu"
+          },
+          {
+            "commit": "18b6eab",
+            "subject": "Merge branch 'conflict-infra' into int-6"
           }
         ]
       }
@@ -528,5 +547,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-11-28T23:03:59+00:00"
+  "updated_at": "2026-11-29T03:52:47+00:00"
 }

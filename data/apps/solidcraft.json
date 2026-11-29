@@ -46,7 +46,7 @@
   },
   "roadmap": {
     "revisions": 201,
-    "revisions_7d": 1,
+    "revisions_7d": 0,
     "last_revision": {
       "ts": "2026-11-22T18:27:37Z",
       "kind": "content",
@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 41.9,
+    "score": 38.5,
     "active_days_7d": 7,
-    "changes_7d": 2011,
-    "changes_14d": 3330,
-    "housekeeping_7d": 68,
+    "changes_7d": 1841,
+    "changes_14d": 3207,
+    "housekeeping_7d": 64,
     "last_code_change": {
-      "ts": "2026-11-28T22:30:42Z",
-      "commit": "5517400",
-      "commit_full": "551740084295bbf4a16e5caa835ee7d28767dd82",
-      "subject": "Merge #23693: Sketch fillet: a corner with a construction line at it is rounded, not refused (#23688)"
+      "ts": "2026-11-29T03:00:10Z",
+      "commit": "3127b1d",
+      "commit_full": "3127b1d3666bee6f8b70aa0b656a70c02002e068",
+      "subject": "Merge #23575: Fillet & Chamfer: fix tangent rollover, shallow end-ribs, cusp tracing, and far-origin enclosures"
     },
-    "last_commit_ts": "2026-11-28T22:30:42Z",
+    "last_commit_ts": "2026-11-29T03:00:10Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      156,
       281,
       181,
       177,
@@ -93,7 +92,8 @@
       387,
       253,
       314,
-      283
+      295,
+      21
     ],
     "days": [
       {
@@ -1086,26 +1086,62 @@
       },
       {
         "d": "2026-11-28",
-        "code": 283,
-        "other": 16,
+        "code": 295,
+        "other": 18,
         "samples": [
           {
-            "commit": "5517400",
-            "subject": "Merge #23693: Sketch fillet: a corner with a construction line at it is rounded, not refused (#23688)"
+            "commit": "02ff0aa",
+            "subject": "Merge #22680: Split Face with 3D curves (#22414)"
           },
           {
-            "commit": "fee6059",
-            "subject": "Merge #23369: Configurations: suppress joints per configuration row"
+            "commit": "54a2402",
+            "subject": "Merge #23802: Welds: find the joints between two parts for picking"
           },
           {
-            "commit": "03066a3",
-            "subject": "Merge #19769: Plugins: one export can write several files, as a .zip or into a folder"
+            "commit": "62e9fa0",
+            "subject": "Merge #23792: Fillet: a variable round wider than its face is built by every variable-fillet call, not refused for its room (tangency-labs/solidcore#3326)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 21,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "3127b1d",
+            "subject": "Merge #23575: Fillet & Chamfer: fix tangent rollover, shallow end-ribs, cusp tracing, and far-origin enclosures"
+          },
+          {
+            "commit": "4ae61ce",
+            "subject": "Merge #23817: Groove welds round an axis: the pipe butt weld (#18500)"
+          },
+          {
+            "commit": "c93682b",
+            "subject": "Merge #23585: Import: Open or Insert STEP can save each part and each assembly as linked `.sc` files (#14502)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.52.0",
+      "name": "SolidCraft v0.52.0",
+      "ts": "2026-11-29T03:45:03Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.52.0",
+      "changes": 294,
+      "new_contributors": 11,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.51.2",
       "name": "SolidCraft v0.51.2",
@@ -1283,23 +1319,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.48.1",
       "changes": 2,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.48.0",
-      "name": "SolidCraft v0.48.0",
-      "ts": "2026-11-24T02:13:34Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.48.0",
-      "changes": 283,
-      "new_contributors": 9,
       "platforms": [
         "macOS",
         "Windows",
@@ -2721,5 +2740,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-11-28T23:03:43+00:00"
+  "updated_at": "2026-11-29T03:52:29+00:00"
 }

@@ -1,0 +1,971 @@
+{
+  "id": "stencilcraft",
+  "name": "StencilCraft",
+  "adobe": "Unknown",
+  "category": "Other",
+  "color": "#3f63e8",
+  "added": "2026-11-29",
+  "repo_url": "https://github.com/storytold/stencilcraft",
+  "branch": "main",
+  "kind": "official",
+  "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
+  "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
+  "metric_status": "not_reported",
+  "latest_commit": "62978b2",
+  "latest_commit_date": "2026-11-15T11:22:15-05:00",
+  "latest_message": "Share MCP envelopes and restore SVG and DXF parity (#9)",
+  "parsed": {
+    "stage": "m",
+    "next_stage": null,
+    "target": null,
+    "last_updated": null,
+    "metrics": {
+      "full": null,
+      "mainstream": null,
+      "essentials": null,
+      "ready": null,
+      "breadth": null
+    },
+    "audiences": [],
+    "dimensions": [],
+    "features": [],
+    "upcoming": [],
+    "progress": [
+      {
+        "date": "2026-11-15",
+        "text": "— Agent surface: JSON-RPC envelopes and bounded line reads use craft-jsonrpc;"
+      },
+      {
+        "date": "2026-11-15",
+        "text": "advanced the shared format pin to consume craft-libs #1206 bounded DXF SPLINE paths. Existing full-entity and joined-line assertions remain unchanged; hosted validation pending."
+      },
+      {
+        "date": "2026-11-11",
+        "text": "— M3: no file format is written or parsed by this workspace's own code any more."
+      },
+      {
+        "date": "2026-11-11",
+        "text": "— M3: PDF export is written through craft-libs' shared PDF writer (craft-pdf,"
+      },
+      {
+        "date": "2026-11-11",
+        "text": "— machine protocols moved to craft-libs: crates/machine encodes through"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Ubuntu build guide now calls out the Rust 1.95 minimum, using rustup"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Linux Bluetooth LE discovery and transport plus experimental"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Flatpak manifests grant Bluetooth sockets, network access and"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Make exposes cut/draw, tool, holder, passes and mirror"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Make offers matless sheet dimensions and optional AutoBlade"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: documented Pop-out Cut behavior and unresolved channel"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M4: Delete and Backspace remove selected shapes in Make as"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: USB outcomes and errors are shown at the top of Make"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Make displays the detected USB cutter model without a"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Make describes validation and USB submission separately,"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Make limits mat choices to the selected cutter catalog and"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: Linux cutter access setup generates udev rules for catalogued"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— M3: grant raw USB access in both Flatpak manifests and the"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Shape drawing now paints a live outline while dragging stars,"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Desktop USB submission: discover catalogued cutters, select a device,"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— View aids (M4, gaps 18/36): Zoom to Selection (Ctrl+Alt+0) and the 25–400 %"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Canvas: wheel zoom no longer throws the canvas off screen once the view has"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Weld on cut and cut by layer in the machine job layer: cut --weld /"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— SVG import remainder (M1): CSS Color 4 colours in crates/color (148"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Silhouette Studio colours: line colours (stored as B, G, R, A floats) put"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Cut job settings in the machine job layer, for every protocol: cut order"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Transform power tools reach the desktop: shapes.shear (also a"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Silhouette Studio documents: the reader now reads each object's"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Reconciled the standing gaps list with merged command and desktop"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— DXF export reflects canvas Y coordinates at the board height, preserving"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Desktop text creates editable objects with a font-family picker and point"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Document model and commands add groups, layer ordering, page metadata,"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— Production groundwork: shape operation and contour metadata, reversible"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "— control socket without frames: requests the window does not pick up"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— New Document dialog (M1.3): File › New… (Ctrl/Cmd+N), New from Template…"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— canvas restyled after the reference app's dark look (dark stays the default"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— Silhouette Studio documents: the new crates/studio reads outlines and page"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— Import and trace: import (CLI) / importfile (MCP) read SVG, DXF,"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— live text engine commands (docs/mcp.md › Text): text.add/text.edit"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "— path editing engine commands (docs/mcp.md): break, join, close,"
+      }
+    ]
+  },
+  "parity": {
+    "tracked_since": null,
+    "value_since": null,
+    "releases_since": 0,
+    "releases_since_capped": false,
+    "revisions_since": 0,
+    "hours_since": null,
+    "areas_since": null,
+    "changes": 0,
+    "truncated": false,
+    "last_change": null
+  },
+  "roadmap": {
+    "revisions": 59,
+    "revisions_7d": 0,
+    "last_revision": {
+      "ts": "2026-11-15T16:22:15Z",
+      "kind": "content",
+      "commit": "62978b2",
+      "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
+      "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+    },
+    "last_update": {
+      "ts": "2026-11-15T16:22:15Z",
+      "kind": "content",
+      "commit": "62978b2",
+      "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
+      "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+    },
+    "self_reported": null
+  },
+  "milestone": null,
+  "activity": {
+    "level": "active",
+    "score": 11.7,
+    "active_days_7d": 6,
+    "changes_7d": 116,
+    "changes_14d": 116,
+    "housekeeping_7d": 20,
+    "last_code_change": {
+      "ts": "2026-11-29T03:31:53Z",
+      "commit": "5daa8ca",
+      "commit_full": "5daa8ca994cde4292da927c8ef9743f485c077a6",
+      "subject": "Render mat feed arrow as a continuous mesh (#152)"
+    },
+    "last_commit_ts": "2026-11-29T03:31:53Z",
+    "repo_since": "2026-10-29T14:30:36Z",
+    "window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      54,
+      46,
+      1,
+      4,
+      4
+    ],
+    "days": [
+      {
+        "d": "2026-10-29",
+        "code": 16,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "b30626d",
+            "subject": "Generate platform app icons (png, ico, icns, hicolor) from the SVG"
+          },
+          {
+            "commit": "63596e1",
+            "subject": "Redraw app icon in the Crafting Apps flat-object style"
+          },
+          {
+            "commit": "eac95da",
+            "subject": "Add direct shape selection and canvas transforms"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-30",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "c9f2276",
+            "subject": "Unify canvas theme with suite slate, coral accent and blue selection"
+          },
+          {
+            "commit": "4ac8c8a",
+            "subject": "Add select-all canvas shortcut"
+          },
+          {
+            "commit": "8d9a5d7",
+            "subject": "Match Cricut delete keyboard shortcuts"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-31",
+        "code": 24,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "d314c26",
+            "subject": "M0: route git dependencies through storytold"
+          },
+          {
+            "commit": "84accb5",
+            "subject": "M0: wire shared CI/CD workflows and multi-platform packaging suite"
+          },
+          {
+            "commit": "a3c859f",
+            "subject": "M0: add Flatpak OCI layout export and GHCR publishing helper"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-01",
+        "code": 9,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "3c17d6e",
+            "subject": "M1.3: desktop visual parity pass matching VectorCraft chrome and docks"
+          },
+          {
+            "commit": "75d836b",
+            "subject": "M1.3: restore craft-libs 053c004 pin to fix workspace inheritance"
+          },
+          {
+            "commit": "86d8468",
+            "subject": "M0: convex kerf invariants"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-02",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ec52405",
+            "subject": "M1.3: move canvas navigation to the shared status bar"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-03",
+        "code": 37,
+        "other": 12,
+        "samples": [
+          {
+            "commit": "f06ef52",
+            "subject": "M4: fix delete shortcut with focused controls"
+          },
+          {
+            "commit": "68b5cb0",
+            "subject": "M3: surface cutter results in Make"
+          },
+          {
+            "commit": "f4f6336",
+            "subject": "M3: clarify detected cutter and send status"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-04",
+        "code": 4,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "2fdfdbd",
+            "subject": "M3: connect cutters over Bluetooth LE"
+          },
+          {
+            "commit": "89578fb",
+            "subject": "M3: allow Bluetooth access in Flatpak"
+          },
+          {
+            "commit": "e2c01cc",
+            "subject": "M3: expose cutter action and tool settings"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "3120a6d",
+            "subject": "M3: format the import renderer"
+          },
+          {
+            "commit": "9ebbfc3",
+            "subject": "M3: machine protocols and file formats from craft-libs, pinned at one craft-libs commit"
+          },
+          {
+            "commit": "8d38651",
+            "subject": "M3: allow unwrap in the SVG golden test's helpers"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-12",
+        "code": 1,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "fbc0a7c",
+            "subject": "Pin shared format crates to craft-libs main"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-13",
+        "code": 40,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "37b982b",
+            "subject": "Preserve DXF semantics with shared writer"
+          },
+          {
+            "commit": "a16cadd",
+            "subject": "Integrate Stencil format migration with shared APIs"
+          },
+          {
+            "commit": "9d2a565",
+            "subject": "Fix app test-target imports after codec extraction"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-15",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "62978b2",
+            "subject": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-24",
+        "code": 7,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "1f950b6",
+            "subject": "Add Freehand and Smooth Freehand tools (#20)"
+          },
+          {
+            "commit": "426c385",
+            "subject": "Add an Arc tool that sweeps from a centre and radius (#19)"
+          },
+          {
+            "commit": "08994e5",
+            "subject": "Add Polyline and Curve click-to-place tools (#18)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-25",
+        "code": 54,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "c55527b",
+            "subject": "Page Setup › Smart Snap only within media (#77)"
+          },
+          {
+            "commit": "abe24da",
+            "subject": "All craft-libs crates on main: UI crates ported to main's framework (#76)"
+          },
+          {
+            "commit": "b222257",
+            "subject": "Formats, codecs and protocols from craft-libs main (#75)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-26",
+        "code": 46,
+        "other": 14,
+        "samples": [
+          {
+            "commit": "2de7822",
+            "subject": "Open Silhouette Studio documents in the desktop; import them y-down (upright) (#138)"
+          },
+          {
+            "commit": "da7c98a",
+            "subject": "Send: send to all recognised cutters in turn (#127)"
+          },
+          {
+            "commit": "3c6aa27",
+            "subject": "Send: clip cuts to the cut border, as Silhouette does (#126)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-27",
+        "code": 1,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "ec3718f",
+            "subject": "Page Setup: grid primary and secondary line colours (#140)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-28",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "c4cba26",
+            "subject": "Make grouped toolbar tools accessible by click or hold (#146)"
+          },
+          {
+            "commit": "397995a",
+            "subject": "Use canonical storytold/stencilcraft repository links (#148)"
+          },
+          {
+            "commit": "c6bde39",
+            "subject": "Refresh StencilCraft shared libraries to upstream main (#147)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 4,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "5daa8ca",
+            "subject": "Render mat feed arrow as a continuous mesh (#152)"
+          },
+          {
+            "commit": "2205ebf",
+            "subject": "Select grouped tools on short clicks without showing flyouts (#151)"
+          },
+          {
+            "commit": "3624f05",
+            "subject": "chore(deps): bump the cargo-dependencies group with 3 updates (#150)"
+          }
+        ]
+      }
+    ]
+  },
+  "releases": [],
+  "roadmap_history": [
+    {
+      "ts": "2026-10-29T14:30:36Z",
+      "kind": "content",
+      "commit": "aa3484b",
+      "commit_full": "aa3484b88da345153298c6507b718b9e8d6db9cf",
+      "message": "Scaffold StencilCraft: laser/vinyl cutting prep tool on VectorCraft conventions"
+    },
+    {
+      "ts": "2026-10-29T15:07:59Z",
+      "kind": "content",
+      "commit": "29a9a23",
+      "commit_full": "29a9a23ee0a132d7efd822269d6e0e639c8325e7",
+      "message": "Add machine-control layer: Graphtec/Silhouette encoder, dry-run cut CLI"
+    },
+    {
+      "ts": "2026-10-29T15:49:21Z",
+      "kind": "content",
+      "commit": "61e2a8a",
+      "commit_full": "61e2a8a1c40036057e4a6d465a73bd6155065712",
+      "message": "Parity pass: app icon, ArtCraft-style README, committed examples"
+    },
+    {
+      "ts": "2026-10-29T17:14:13Z",
+      "kind": "content",
+      "commit": "1a52166",
+      "commit_full": "1a52166f2eb1aee53f149f0299a54d30d914f053",
+      "message": "Import common SVG artwork into native documents"
+    },
+    {
+      "ts": "2026-10-29T17:22:46Z",
+      "kind": "content",
+      "commit": "7f597be",
+      "commit_full": "7f597be5247abaffa8fa224e21cfa4f3e527363a",
+      "message": "Expand local SVG use references safely"
+    },
+    {
+      "ts": "2026-10-29T17:49:20Z",
+      "kind": "content",
+      "commit": "cdc9f58",
+      "commit_full": "cdc9f5853e4f0c9e487c102d02a7f765ab386253",
+      "message": "Add CSS selector cascade to SVG import"
+    },
+    {
+      "ts": "2026-10-29T18:53:24Z",
+      "kind": "content",
+      "commit": "7be430a",
+      "commit_full": "7be430a41a8eae2a958d7eff466498aafb94ee1c",
+      "message": "Support local SVG symbol templates through use"
+    },
+    {
+      "ts": "2026-10-29T18:53:24Z",
+      "kind": "content",
+      "commit": "2767a80",
+      "commit_full": "2767a80c13523c1f6a126329fbe70f8c422e7dc7",
+      "message": "Add Silhouette feature checklist and shape transforms"
+    },
+    {
+      "ts": "2026-10-29T19:13:29Z",
+      "kind": "content",
+      "commit": "eac95da",
+      "commit_full": "eac95da8fe1da1a4b0ac64d86af2c7b34068006e",
+      "message": "Add direct shape selection and canvas transforms"
+    },
+    {
+      "ts": "2026-10-30T01:05:30Z",
+      "kind": "content",
+      "commit": "b545d44",
+      "commit_full": "b545d445819f908e2ff429c0ff04775f884b71fe",
+      "message": "Add dockable design workspace and print-cut tools"
+    },
+    {
+      "ts": "2026-10-30T06:39:11Z",
+      "kind": "content",
+      "commit": "8673755",
+      "commit_full": "86737550d43d6884b7f5cd541dba1d4a011b4171",
+      "message": "Advance design and cutting workflow parity"
+    },
+    {
+      "ts": "2026-10-31T01:28:35Z",
+      "kind": "content",
+      "commit": "1a72022",
+      "commit_full": "1a7202224d258e44966e9ad070b0d9e16f86d2d7",
+      "message": "Add canvas Fit/Center shortcuts, kerf preview cache and recent files"
+    },
+    {
+      "ts": "2026-10-31T03:41:29Z",
+      "kind": "content",
+      "commit": "267d78c",
+      "commit_full": "267d78c194c7dc6121d3657766241c0c6e77da54",
+      "message": "M1.3: desktop craft-suite UI overhaul, rulers, and bezier pen tools"
+    },
+    {
+      "ts": "2026-10-31T19:42:37Z",
+      "kind": "content",
+      "commit": "a3c859f",
+      "commit_full": "a3c859fe98b7a57eeec3852d9f157ac6549885fc",
+      "message": "M0: add Flatpak OCI layout export and GHCR publishing helper"
+    },
+    {
+      "ts": "2026-10-31T20:39:44Z",
+      "kind": "content",
+      "commit": "84accb5",
+      "commit_full": "84accb56bb47812ae42c5be4f18c3fac89b25473",
+      "message": "M0: wire shared CI/CD workflows and multi-platform packaging suite"
+    },
+    {
+      "ts": "2026-11-01T15:19:36Z",
+      "kind": "content",
+      "commit": "0d033a0",
+      "commit_full": "0d033a05d96bc1ed9802e391b2f63ec0cd1eb611",
+      "message": "M0: align shared controls with the design-system branch"
+    },
+    {
+      "ts": "2026-11-01T15:25:47Z",
+      "kind": "content",
+      "commit": "b12b423",
+      "commit_full": "b12b4239766b081a9902bdea44eac5afef998fa5",
+      "message": "M0: enable MCP clients to control headless sessions"
+    },
+    {
+      "ts": "2026-11-01T16:07:53Z",
+      "kind": "content",
+      "commit": "157e949",
+      "commit_full": "157e9497b8847ce7faa36390021d63f49ab13700",
+      "message": "M0: clip tiled sheets, honour --tile-prefix and control the open document"
+    },
+    {
+      "ts": "2026-11-01T17:00:03Z",
+      "kind": "content",
+      "commit": "082a99f",
+      "commit_full": "082a99fdd4fad5c0e9cf77605741bfd0ac4e84a8",
+      "message": "M0: G-code cut profiles and DXF operation colours"
+    },
+    {
+      "ts": "2026-11-01T17:02:16Z",
+      "kind": "content",
+      "commit": "86d8468",
+      "commit_full": "86d8468775bc98d0dcde5827b15a54dcf8c15017",
+      "message": "M0: convex kerf invariants"
+    },
+    {
+      "ts": "2026-11-01T19:03:31Z",
+      "kind": "content",
+      "commit": "75d836b",
+      "commit_full": "75d836b969be1aed4e273261d1ae2325b8a79a0e",
+      "message": "M1.3: restore craft-libs 053c004 pin to fix workspace inheritance"
+    },
+    {
+      "ts": "2026-11-01T19:09:31Z",
+      "kind": "content",
+      "commit": "3c17d6e",
+      "commit_full": "3c17d6e1415bd3eeb053d10f4a4a4d12564a2b1d",
+      "message": "M1.3: desktop visual parity pass matching VectorCraft chrome and docks"
+    },
+    {
+      "ts": "2026-11-02T23:18:21Z",
+      "kind": "content",
+      "commit": "ec52405",
+      "commit_full": "ec52405c962416b7fdeb580ac5b613bb47d3d114",
+      "message": "M1.3: move canvas navigation to the shared status bar"
+    },
+    {
+      "ts": "2026-11-03T02:27:57Z",
+      "kind": "content",
+      "commit": "4704df2",
+      "commit_full": "4704df2e3ea9ea99c54ad8d1902184d575ce5e58",
+      "message": "Merge remote-tracking branch 'origin/docs/reference-apps' into merge/main-integration"
+    },
+    {
+      "ts": "2026-11-03T02:46:28Z",
+      "kind": "content",
+      "commit": "978ae06",
+      "commit_full": "978ae068d610486a25ccb4b409ba8b6d2780189f",
+      "message": "Merge feat/path-editing; combine the MCP engine tool lists"
+    },
+    {
+      "ts": "2026-11-03T04:25:50Z",
+      "kind": "content",
+      "commit": "ddc5dd8",
+      "commit_full": "ddc5dd887bfd12fe89c4be5c835a723664d2c45e",
+      "message": "Merge feat/cutters: machine drivers, GPGL/G-code protocols, cut jobs"
+    },
+    {
+      "ts": "2026-11-03T04:33:56Z",
+      "kind": "content",
+      "commit": "fb6cb1a",
+      "commit_full": "fb6cb1a3ff21485217d7a60e10f3c0be4add8f1a",
+      "message": "Merge feat/silhouette-formats: .studio import"
+    },
+    {
+      "ts": "2026-11-03T04:36:58Z",
+      "kind": "content",
+      "commit": "eed3b52",
+      "commit_full": "eed3b52f33e947231828c5ffe036798f369f44b1",
+      "message": "Merge feat/trace-import: import, trace, PDF/raster export"
+    },
+    {
+      "ts": "2026-11-03T05:43:13Z",
+      "kind": "content",
+      "commit": "8d00805",
+      "commit_full": "8d0080524588e1df9110de159db45c5876f3efe1",
+      "message": "M4: integrate editable text and single-line lettering"
+    },
+    {
+      "ts": "2026-11-03T13:01:56Z",
+      "kind": "content",
+      "commit": "ce391e8",
+      "commit_full": "ce391e856888fe868ef4eb449fee9bc39686b366",
+      "message": "M1: integrate document canvas and template commands"
+    },
+    {
+      "ts": "2026-11-03T13:07:32Z",
+      "kind": "content",
+      "commit": "575574b",
+      "commit_full": "575574b79528968273c471389ef2d51021dc6134",
+      "message": "M1: merge document and production workflows"
+    },
+    {
+      "ts": "2026-11-03T13:35:26Z",
+      "kind": "content",
+      "commit": "2498d74",
+      "commit_full": "2498d743f9e836e75fcf4278117e80cd7bce4f7c",
+      "message": "M4: reconcile feature gaps with merged capabilities"
+    },
+    {
+      "ts": "2026-11-03T13:52:29Z",
+      "kind": "content",
+      "commit": "a7db79e",
+      "commit_full": "a7db79e50605e5e5e7f5f67be69a74caf1fca1f5",
+      "message": "M1: DXF export flips Y into model space"
+    },
+    {
+      "ts": "2026-11-03T13:52:35Z",
+      "kind": "content",
+      "commit": "40922ea",
+      "commit_full": "40922ea52ac8c402ae4682eeca7fef6e2b7c8957",
+      "message": "M4: wire live text editing into the desktop UI"
+    },
+    {
+      "ts": "2026-11-03T14:37:22Z",
+      "kind": "content",
+      "commit": "51bf881",
+      "commit_full": "51bf881a850e804a83cf48d4d256dc041b082627",
+      "message": "M1: Silhouette reader reads page-coordinate outlines (open paths, compound, text)"
+    },
+    {
+      "ts": "2026-11-03T14:54:11Z",
+      "kind": "content",
+      "commit": "6d4a816",
+      "commit_full": "6d4a8163880c7caa6d61925e6a0fc474ce51a719",
+      "message": "M1: Silhouette import puts shapes on one layer per line colour"
+    },
+    {
+      "ts": "2026-11-03T15:48:43Z",
+      "kind": "content",
+      "commit": "f06d216",
+      "commit_full": "f06d216fe22650a8cb736f5f0025ce153bdb0d54",
+      "message": "Merge fix/control-without-frames: control timeouts and screenshot render fallback"
+    },
+    {
+      "ts": "2026-11-03T15:55:48Z",
+      "kind": "content",
+      "commit": "8513885",
+      "commit_full": "851388514ed574af45856aeb89b199b57d04bf66",
+      "message": "Merge feat/cut-job-settings: cut order, interior first, closed overcut, mirror on mat"
+    },
+    {
+      "ts": "2026-11-03T16:00:32Z",
+      "kind": "content",
+      "commit": "f0f4de2",
+      "commit_full": "f0f4de2015e6b6345dc7a3ab3130726d166225d3",
+      "message": "Merge feat/transform-tools: shear, flip, transform again/each, key-object align"
+    },
+    {
+      "ts": "2026-11-03T17:17:08Z",
+      "kind": "content",
+      "commit": "a2f7dc3",
+      "commit_full": "a2f7dc3925edc90660392a7cb1eb76b02ea05474",
+      "message": "M4: view aids in the desktop: zoom presets, rotate page, guides, snapping, smart guides, scroll bars"
+    },
+    {
+      "ts": "2026-11-03T17:20:17Z",
+      "kind": "content",
+      "commit": "dd414b0",
+      "commit_full": "dd414b0968e8bc3acd0527de7b7b54f51b94bc1d",
+      "message": "Merge remote-tracking branch 'origin/main' into feat/view-aids"
+    },
+    {
+      "ts": "2026-11-03T22:40:58Z",
+      "kind": "content",
+      "commit": "f7f1040",
+      "commit_full": "f7f1040d2b5f0d0a023a806bec9087e5fa4a559c",
+      "message": "M3: desktop USB cutter discovery and validated submission"
+    },
+    {
+      "ts": "2026-11-03T22:47:09Z",
+      "kind": "content",
+      "commit": "72727a2",
+      "commit_full": "72727a24871fd8ccbe351e702142b2d6ac95551b",
+      "message": "M4: live shape outlines while drawing"
+    },
+    {
+      "ts": "2026-11-03T22:50:38Z",
+      "kind": "content",
+      "commit": "a1f0919",
+      "commit_full": "a1f0919e388ed7344c1a9a87e68c23796b258505",
+      "message": "M3: grant Flatpak raw USB cutter access"
+    },
+    {
+      "ts": "2026-11-03T22:55:36Z",
+      "kind": "content",
+      "commit": "671fd2b",
+      "commit_full": "671fd2bdb6fe3beaf40248de7fb17ac3bb9dedad",
+      "message": "M3: configure Linux cutter USB access"
+    },
+    {
+      "ts": "2026-11-03T22:58:23Z",
+      "kind": "content",
+      "commit": "60e4328",
+      "commit_full": "60e43282c45749e00e5396d707116cd6a1275a9b",
+      "message": "M3: restrict mats to selected cutter"
+    },
+    {
+      "ts": "2026-11-03T23:00:52Z",
+      "kind": "content",
+      "commit": "f4f6336",
+      "commit_full": "f4f6336b1ec0f80ed480228983505a562487e27d",
+      "message": "M3: clarify detected cutter and send status"
+    },
+    {
+      "ts": "2026-11-03T23:04:05Z",
+      "kind": "content",
+      "commit": "68b5cb0",
+      "commit_full": "68b5cb08b8048d8ea66b0e18803369cad8649afd",
+      "message": "M3: surface cutter results in Make"
+    },
+    {
+      "ts": "2026-11-03T23:09:40Z",
+      "kind": "content",
+      "commit": "f06ef52",
+      "commit_full": "f06ef52a75e0398db043507bc03a9204274aa7f2",
+      "message": "M4: fix delete shortcut with focused controls"
+    },
+    {
+      "ts": "2026-11-03T23:19:17Z",
+      "kind": "content",
+      "commit": "71872c4",
+      "commit_full": "71872c48cbecd7666feafca191594e445963c3a7",
+      "message": "M3: document pop-out cutting requirements"
+    },
+    {
+      "ts": "2026-11-04T00:22:59Z",
+      "kind": "content",
+      "commit": "c10c22e",
+      "commit_full": "c10c22e3ad32f6e695ef5af144ec88c684f8c35e",
+      "message": "M3: matless sheet settings and blade depth"
+    },
+    {
+      "ts": "2026-11-04T00:32:49Z",
+      "kind": "content",
+      "commit": "e2c01cc",
+      "commit_full": "e2c01cc987a5df43c832ccc6cc28b2ec3f37011e",
+      "message": "M3: expose cutter action and tool settings"
+    },
+    {
+      "ts": "2026-11-04T00:32:49Z",
+      "kind": "content",
+      "commit": "89578fb",
+      "commit_full": "89578fb8386999a0303d3bc5535df6fc54e46f60",
+      "message": "M3: allow Bluetooth access in Flatpak"
+    },
+    {
+      "ts": "2026-11-04T01:09:12Z",
+      "kind": "content",
+      "commit": "2fdfdbd",
+      "commit_full": "2fdfdbd5cdcc2a47ec7e975cfcc7efa0df908434",
+      "message": "M3: connect cutters over Bluetooth LE"
+    },
+    {
+      "ts": "2026-11-04T01:29:22Z",
+      "kind": "content",
+      "commit": "252da63",
+      "commit_full": "252da63aa68e92570084a397fee9bc77223f3c70",
+      "message": "M3: document Ubuntu build prerequisites"
+    },
+    {
+      "ts": "2026-11-11T07:21:40Z",
+      "kind": "content",
+      "commit": "6f68913",
+      "commit_full": "6f6891366eeaf60c8a027f70299650b648fa2146",
+      "message": "M3: PDF export and Silhouette Studio import through shared craft-libs crates (#5)"
+    },
+    {
+      "ts": "2026-11-11T21:02:44Z",
+      "kind": "content",
+      "commit": "f3b32d3",
+      "commit_full": "f3b32d3f45c04a5ae804e50b62e42b198a507a8b",
+      "message": "M3: SVG writing, CSS colours and the Print Then Cut PDF through craft-libs"
+    },
+    {
+      "ts": "2026-11-11T23:00:19Z",
+      "kind": "content",
+      "commit": "9ebbfc3",
+      "commit_full": "9ebbfc366a4398bc6f40e074db9241f2126005a9",
+      "message": "M3: machine protocols and file formats from craft-libs, pinned at one craft-libs commit"
+    },
+    {
+      "ts": "2026-11-15T16:22:15Z",
+      "kind": "content",
+      "commit": "62978b2",
+      "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
+      "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+    }
+  ],
+  "history": [],
+  "updated_at": "2026-11-29T03:52:53+00:00"
+}

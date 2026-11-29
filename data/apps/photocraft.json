@@ -352,7 +352,7 @@
   "parity": {
     "tracked_since": "2026-10-10T19:09:04Z",
     "value_since": "2026-10-10T19:09:04Z",
-    "releases_since": 10,
+    "releases_since": 9,
     "releases_since_capped": true,
     "revisions_since": 11,
     "hours_since": null,
@@ -382,22 +382,21 @@
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 21.5,
+    "level": "active",
+    "score": 18.9,
     "active_days_7d": 7,
-    "changes_7d": 118,
-    "changes_14d": 335,
-    "housekeeping_7d": 13,
+    "changes_7d": 96,
+    "changes_14d": 261,
+    "housekeeping_7d": 10,
     "last_code_change": {
-      "ts": "2026-11-28T22:54:27Z",
-      "commit": "d3b0403",
-      "commit_full": "d3b040392b6e4076c8965c32bec6aa366abf8b45",
-      "subject": "Merge queue batch #17455: #17421, #17420, #17440, #17441, #17434"
+      "ts": "2026-11-29T03:39:41Z",
+      "commit": "e0b1d8f",
+      "commit_full": "e0b1d8ff5fe959d9befca1c493a4d5f6daf42a8c",
+      "subject": "fix(nightly): enable Linux package_formats (including Flatpak) in signing policy (#17594)"
     },
-    "last_commit_ts": "2026-11-28T22:54:27Z",
+    "last_commit_ts": "2026-11-29T03:39:41Z",
     "repo_since": "2026-09-30T06:12:04Z",
     "window": [
-      77,
       17,
       7,
       34,
@@ -410,7 +409,8 @@
       12,
       20,
       13,
-      12
+      13,
+      2
     ],
     "days": [
       {
@@ -1536,9 +1536,13 @@
       },
       {
         "d": "2026-11-28",
-        "code": 12,
+        "code": 13,
         "other": 2,
         "samples": [
+          {
+            "commit": "81fe7ba",
+            "subject": "packaging(linux): support Nightly distro package naming and Arch handoff (#17512)"
+          },
           {
             "commit": "d3b0403",
             "subject": "Merge queue batch #17455: #17421, #17420, #17440, #17441, #17434"
@@ -1546,16 +1550,43 @@
           {
             "commit": "7f88b8c",
             "subject": "ci: pin storytold/craft-common-actions to @main universally (#17456)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "e0b1d8f",
+            "subject": "fix(nightly): enable Linux package_formats (including Flatpak) in signing policy (#17594)"
           },
           {
-            "commit": "d4f285d",
-            "subject": "Merge queue batch #17437: #17333, #17422"
+            "commit": "7199576",
+            "subject": "Merge queue batch #17481: #13922, #14066, #15396, #14154, #15274, #17335, #17337, #17401, #17427, #17450"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a",
+      "name": "photocraft Nightly v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a",
+      "ts": "2026-11-29T01:43:08Z",
+      "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.24.0-rc.2",
       "name": "PhotoCraft v0.24.0-rc.2",
@@ -1733,23 +1764,6 @@
       "url": "https://github.com/storytold/photocraft/releases/tag/v0.17.0",
       "changes": 145,
       "new_contributors": 19,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.16.0",
-      "name": "PhotoCraft v0.16.0",
-      "ts": "2026-10-25T14:17:53Z",
-      "url": "https://github.com/storytold/photocraft/releases/tag/v0.16.0",
-      "changes": 122,
-      "new_contributors": 24,
       "platforms": [
         "macOS",
         "Windows",
@@ -2040,5 +2054,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-28T23:02:12+00:00"
+  "updated_at": "2026-11-29T03:50:46+00:00"
 }

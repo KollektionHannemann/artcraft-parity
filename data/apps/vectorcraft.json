@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "b9bf253",
-  "latest_commit_date": "2026-11-26T21:31:37-08:00",
-  "latest_message": "Color conversion: index global swatch lookups (#8807)",
+  "latest_commit": "75e639a",
+  "latest_commit_date": "2026-11-28T17:28:46-08:00",
+  "latest_message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-11-28",
+        "text": "The Three-Point Arc tool joins an arc to the open paths whose ends its ends are placed on, with Join to Open Path Ends (Tool Options, or J while drawing; shape.threePointArc join), and in direction mode snaps the third point to where the arc carries an open path on, the same way or turned back (Snap Where the Arc Continues a Path, on by default). Headline numbers unchanged."
+      },
+      {
         "date": "2026-11-22",
         "text": "Add Inscribed Circle joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): the largest live circle inside each selected closed path or compound path, in the area it fills under its fill rule, with the current paint and one undo step (addon.pathtools.inscribedCircle, #6966). A VectorCraft addition: headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-11",
         "text": "Window › Swatch Libraries › Gradients › Organic Fades: fifteen soft fades (ten linear, five radial) through three to five unevenly spaced stops with off-center midpoints, mixed with the Perceptual method, that thin out to transparent at the end of a linear one and at the edge of a radial one; they also list in the Swatches panel's library menu, swatch.library.list and the Gradient panel's Presets."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "Window › Swatch Libraries › Gradients › Holographic: seven foils (opaque linear gradients of six narrow pastel and pearl bands with off-center midpoints) and seven glows (radial gradients from a bright center out to a clear edge), mixed with the Perceptual method; they also list in the Swatches panel's library menu, swatch.library.list and the Gradient panel's Presets."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-10-10T18:11:14Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 266,
+    "revisions_since": 267,
     "hours_since": null,
     "areas_since": {
       "up": 3,
@@ -536,42 +536,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 267,
-    "revisions_7d": 8,
+    "revisions": 268,
+    "revisions_7d": 9,
     "last_revision": {
-      "ts": "2026-11-27T05:31:37Z",
+      "ts": "2026-11-29T01:28:46Z",
       "kind": "content",
-      "commit": "b9bf253",
-      "commit_full": "b9bf25356b816e8e2159c9201be3bec282b2b9a8",
-      "message": "Color conversion: index global swatch lookups (#8807)"
+      "commit": "75e639a",
+      "commit_full": "75e639a024dce4787ff69017de22a74800955d27",
+      "message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)"
     },
     "last_update": {
-      "ts": "2026-11-27T05:31:37Z",
+      "ts": "2026-11-29T01:28:46Z",
       "kind": "content",
-      "commit": "b9bf253",
-      "commit_full": "b9bf25356b816e8e2159c9201be3bec282b2b9a8",
-      "message": "Color conversion: index global swatch lookups (#8807)"
+      "commit": "75e639a",
+      "commit_full": "75e639a024dce4787ff69017de22a74800955d27",
+      "message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 35.0,
+    "score": 33.9,
     "active_days_7d": 7,
-    "changes_7d": 875,
-    "changes_14d": 1755,
-    "housekeeping_7d": 20,
+    "changes_7d": 880,
+    "changes_14d": 1593,
+    "housekeeping_7d": 23,
     "last_code_change": {
-      "ts": "2026-11-28T23:00:27Z",
-      "commit": "e23c4d7",
-      "commit_full": "e23c4d7624c979383c0e181e7bb413f508aa838d",
-      "subject": "New Document: details stay in rows in small windows (#9999)"
+      "ts": "2026-11-29T03:39:31Z",
+      "commit": "4f7fe45",
+      "commit_full": "4f7fe4556eff514a65255b9ec9be81b5fb8fd881",
+      "subject": "Color Wheel: the box and the wheel mark the contrast lines and offer the closest passing color (#9005)"
     },
-    "last_commit_ts": "2026-11-28T23:00:27Z",
+    "last_commit_ts": "2026-11-29T03:42:01Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      214,
       103,
       114,
       219,
@@ -584,7 +583,8 @@
       92,
       198,
       219,
-      268
+      269,
+      51
     ],
     "days": [
       {
@@ -1697,9 +1697,13 @@
       },
       {
         "d": "2026-11-28",
-        "code": 268,
+        "code": 269,
         "other": 6,
         "samples": [
+          {
+            "commit": "9d64389",
+            "subject": "Main: a Document Info row wraps only when its label and value do not fit (#10003)"
+          },
           {
             "commit": "e23c4d7",
             "subject": "New Document: details stay in rows in small windows (#9999)"
@@ -1707,10 +1711,25 @@
           {
             "commit": "10f8411",
             "subject": "Select: deselecting type counts each run before taking it out of the paints (#9994)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 51,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "4f7fe45",
+            "subject": "Color Wheel: the box and the wheel mark the contrast lines and offer the closest passing color (#9005)"
           },
           {
-            "commit": "6ac7416",
-            "subject": "Fix #7257: thin curved strokes draw with half as many outline lines (#9972)"
+            "commit": "a348595",
+            "subject": "Scripts: direct eval inside a method or derived constructor reads super (#10023)"
+          },
+          {
+            "commit": "c6e0514",
+            "subject": "Transparency: the Opacity field shows its label (#10031)"
           }
         ]
       }
@@ -8935,7 +8954,33 @@
       "breadth_pct": 88.0,
       "full_prev": 62.0,
       "kind": "content"
+    },
+    {
+      "commit": "75e639a",
+      "commit_full": "75e639a024dce4787ff69017de22a74800955d27",
+      "commit_date": "2026-11-28T17:28:46-08:00",
+      "ts": "2026-11-29T01:28:46Z",
+      "message": "Three-Point Arc: join arcs to open path ends and snap to carry a path on (#9915)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 62.0,
+      "full_range": [
+        57.0,
+        67.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 75.0,
+      "breadth_pct": 88.0,
+      "full_prev": 62.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-11-28T23:02:21+00:00"
+  "updated_at": "2026-11-29T03:50:55+00:00"
 }

@@ -503,7 +503,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:29:24Z",
     "value_since": "2026-10-11T21:41:28Z",
-    "releases_since": 11,
+    "releases_since": 10,
     "releases_since_capped": true,
     "revisions_since": 256,
     "hours_since": {
@@ -581,21 +581,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 17.6,
+    "score": 17.5,
     "active_days_7d": 5,
-    "changes_7d": 163,
-    "changes_14d": 246,
-    "housekeeping_7d": 17,
+    "changes_7d": 168,
+    "changes_14d": 249,
+    "housekeeping_7d": 19,
     "last_code_change": {
-      "ts": "2026-11-28T21:06:10Z",
-      "commit": "6aa490a",
-      "commit_full": "6aa490aaa5fd8d1cbdc12e6afaa902eedf46880b",
-      "subject": "ci: pin storytold/craft-common-actions to @main universally (#2722)"
+      "ts": "2026-11-29T03:01:28Z",
+      "commit": "3a8a08c",
+      "commit_full": "3a8a08ca748cbbe74aec8b33613353bd3fae0b29",
+      "subject": "fix(packaging): strip staged figcraft-nightly from Arch handoff and re-enable arch (#2727)"
     },
-    "last_commit_ts": "2026-11-28T21:06:10Z",
+    "last_commit_ts": "2026-11-29T03:41:44Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      5,
       3,
       20,
       39,
@@ -608,7 +607,8 @@
       2,
       6,
       98,
-      54
+      54,
+      8
     ],
     "days": [
       {
@@ -1493,10 +1493,45 @@
             "subject": "ci,packaging: roll out nightly signing, macOS docs layout, and profile reopen fix (#2709)"
           }
         ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 8,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "3a8a08c",
+            "subject": "fix(packaging): strip staged figcraft-nightly from Arch handoff and re-enable arch (#2727)"
+          },
+          {
+            "commit": "01f2f34",
+            "subject": "M9: a file joined on a server that keeps it asks for no save (#2719)"
+          },
+          {
+            "commit": "9926d11",
+            "subject": "M9: add fault-injecting collab and server crash/compaction DST suites (#2717)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.18.1-nightly.20261129.46217225370.1.g88c702e296fe",
+      "name": "figcraft Nightly v0.18.1-nightly.20261129.46217225370.1.g88c702e296fe",
+      "ts": "2026-11-29T03:21:43Z",
+      "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261129.46217225370.1.g88c702e296fe",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.18.1-nightly.20261128.46175678174.1.gda542e24d01d",
       "name": "figcraft Nightly v0.18.1-nightly.20261128.46175678174.1.gda542e24d01d",
@@ -1673,23 +1708,6 @@
       "url": "https://github.com/storytold/figcraft/releases/tag/v0.11.2",
       "changes": 118,
       "new_contributors": 12,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.10.0",
-      "name": "FigCraft v0.10.0",
-      "ts": "2026-10-22T20:44:45Z",
-      "url": "https://github.com/storytold/figcraft/releases/tag/v0.10.0",
-      "changes": 4,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -9060,5 +9078,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-28T23:02:49+00:00"
+  "updated_at": "2026-11-29T03:51:26+00:00"
 }
