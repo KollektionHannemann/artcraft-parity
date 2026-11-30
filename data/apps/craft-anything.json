@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "c3825ad",
-  "latest_commit_date": "2026-11-30T04:27:24+07:00",
-  "latest_message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)",
+  "latest_commit": "3ec53e7",
+  "latest_commit_date": "2026-11-30T17:50:39+07:00",
+  "latest_message": "Accept ASAR file sizes written as integral JSON numbers (5.0, 5e0, -0) (R3.12) (#2594)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -41,43 +41,43 @@
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
-    "truncated": false,
+    "truncated": true,
     "last_change": null
   },
   "roadmap": {
-    "revisions": 991,
-    "revisions_7d": 136,
+    "revisions": 1000,
+    "revisions_7d": 153,
     "last_revision": {
-      "ts": "2026-11-29T21:27:24Z",
+      "ts": "2026-11-30T10:50:39Z",
       "kind": "content",
-      "commit": "c3825ad",
-      "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
-      "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
+      "commit": "3ec53e7",
+      "commit_full": "3ec53e74f79323303c056f2c62e38c8fd31fe948",
+      "message": "Accept ASAR file sizes written as integral JSON numbers (5.0, 5e0, -0) (R3.12) (#2594)"
     },
     "last_update": {
-      "ts": "2026-11-29T21:27:24Z",
+      "ts": "2026-11-30T10:50:39Z",
       "kind": "content",
-      "commit": "c3825ad",
-      "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
-      "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
+      "commit": "3ec53e7",
+      "commit_full": "3ec53e74f79323303c056f2c62e38c8fd31fe948",
+      "message": "Accept ASAR file sizes written as integral JSON numbers (5.0, 5e0, -0) (R3.12) (#2594)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 17.9,
+    "level": "buzzing",
+    "score": 21.5,
     "active_days_7d": 7,
-    "changes_7d": 209,
-    "changes_14d": 404,
+    "changes_7d": 231,
+    "changes_14d": 426,
     "housekeeping_7d": 12,
     "last_code_change": {
-      "ts": "2026-11-30T01:45:39Z",
-      "commit": "a69c3ed",
-      "commit_full": "a69c3ed75d6c1ead94035f7a2d8c41d202a445ce",
-      "subject": "workspace: keep project folder names inside the byte limit (#2580)"
+      "ts": "2026-11-30T12:31:41Z",
+      "commit": "eef2225",
+      "commit_full": "eef222591de04eb8d2224e6a6eb33429bdac00dc",
+      "subject": "Fix URL for Google AI Studio API key (#2600)"
     },
-    "last_commit_ts": "2026-11-30T01:45:39Z",
+    "last_commit_ts": "2026-11-30T12:31:41Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
       63,
@@ -93,7 +93,7 @@
       8,
       6,
       91,
-      1
+      23
     ],
     "days": [
       {
@@ -648,18 +648,42 @@
       },
       {
         "d": "2026-11-30",
-        "code": 1,
+        "code": 23,
         "other": 0,
         "samples": [
           {
-            "commit": "a69c3ed",
-            "subject": "workspace: keep project folder names inside the byte limit (#2580)"
+            "commit": "eef2225",
+            "subject": "Fix URL for Google AI Studio API key (#2600)"
+          },
+          {
+            "commit": "96a37e1",
+            "subject": "Keep the saved plan height when growing a capped plan (R2.9) (#2599)"
+          },
+          {
+            "commit": "3ec53e7",
+            "subject": "Accept ASAR file sizes written as integral JSON numbers (5.0, 5e0, -0) (R3.12) (#2594)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.6.1-nightly.20261130.46375045018.1.gb68c6e4253ba",
+      "name": "craft-anything Nightly v0.6.1-nightly.20261130.46375045018.1.gb68c6e4253ba",
+      "ts": "2026-11-30T08:11:09Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1-nightly.20261130.46375045018.1.gb68c6e4253ba",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
       "name": "craft-anything Nightly v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
@@ -813,62 +837,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-10-31T14:52:14Z",
-      "kind": "content",
-      "commit": "f64ae3b",
-      "commit_full": "f64ae3bf3c8863a982af1304e06de20653803968",
-      "message": "Craft Anything"
-    },
-    {
-      "ts": "2026-10-31T15:01:25Z",
-      "kind": "content",
-      "commit": "c316051",
-      "commit_full": "c316051c9e01e1bf9863f3c802a805179afa4663",
-      "message": "Point links and release metadata at the storytold/craftanything repository (#1)"
-    },
-    {
-      "ts": "2026-11-01T00:27:44Z",
-      "kind": "content",
-      "commit": "6a12001",
-      "commit_full": "6a120011a1a986c979b60db62b351608fa656ebf",
-      "message": "Explain failed agent runs, keep a log to open, and stop offering git servers as computers (#3)"
-    },
-    {
-      "ts": "2026-11-01T01:01:06Z",
-      "kind": "content",
-      "commit": "8ba7b3f",
-      "commit_full": "8ba7b3fbddfd3fcaa858fa72930bcf09f75389b4",
-      "message": "Record the v0.1.0 release in the roadmap (#2)"
-    },
-    {
-      "ts": "2026-11-01T01:01:22Z",
-      "kind": "content",
-      "commit": "7ecce40",
-      "commit_full": "7ecce402f95b021151b66f64ec3a94baf2a506f9",
-      "message": "Try again picks up where a build stopped instead of starting over (#8)"
-    },
-    {
-      "ts": "2026-11-01T01:04:01Z",
-      "kind": "content",
-      "commit": "e244159",
-      "commit_full": "e244159c17a289bdbe9d8162109308c0feb9de5d",
-      "message": "Call a coding agent's cost an estimate, not the bill (#9)"
-    },
-    {
-      "ts": "2026-11-01T01:12:56Z",
-      "kind": "content",
-      "commit": "4756633",
-      "commit_full": "4756633f8985c5007dcd8b2e1b18ddf602c24325",
-      "message": "Show what a build is on now, and open up into its activity as it arrives (#10)"
-    },
-    {
-      "ts": "2026-11-01T09:32:54Z",
-      "kind": "content",
-      "commit": "83f396a",
-      "commit_full": "83f396ac748e13bc4e52cc216b3b19a6e3bdda30",
-      "message": "Skip an ext inode that starts at the end of the address space (#42)"
-    },
     {
       "ts": "2026-11-01T09:33:02Z",
       "kind": "content",
@@ -7749,8 +7717,127 @@
       "commit": "c3825ad",
       "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
       "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
+    },
+    {
+      "ts": "2026-11-30T06:52:27Z",
+      "kind": "content",
+      "commit": "de403e2",
+      "commit_full": "de403e2aa71147a776cc852d0baa83af2ff6b06c",
+      "message": "Stop exposing Python 3.14 TYPE_SLICE (':') marshal values as 3-element sequences (R3.12) (#2558)"
+    },
+    {
+      "ts": "2026-11-30T06:53:37Z",
+      "kind": "content",
+      "commit": "e0c2755",
+      "commit_full": "e0c2755c20b7d181213ddaf277eeebdf52214ad7",
+      "message": "Decode marshal TYPE_UNICODE with UTF-8 surrogatepass (R3.12) (#2560)"
+    },
+    {
+      "ts": "2026-11-30T07:15:58Z",
+      "kind": "content",
+      "commit": "57a6ff7",
+      "commit_full": "57a6ff74ce2229de768bc13daefa6fb20f644396",
+      "message": "Read Swift conformance requirements whose protocol is spelled out as a module and name (R3.12) (#2550)"
+    },
+    {
+      "ts": "2026-11-30T07:34:20Z",
+      "kind": "content",
+      "commit": "b68c6e4",
+      "commit_full": "b68c6e4253ba46a1a4fe4bf864e4c4eb6798ec3c",
+      "message": "Keep an empty builder turn's output in a failure log (R5.3, #2431) (#2583)"
+    },
+    {
+      "ts": "2026-11-30T07:40:29Z",
+      "kind": "content",
+      "commit": "1cd6fe2",
+      "commit_full": "1cd6fe2c8c8c12a1db2d99a979d1dbf695e20ccc",
+      "message": "Validate text-form Python marshal floats and complex numbers (f/x) (R3.12) (#2565)"
+    },
+    {
+      "ts": "2026-11-30T07:59:02Z",
+      "kind": "content",
+      "commit": "07e38f0",
+      "commit_full": "07e38f05e8d0715a54327be58935661bf1a8e23a",
+      "message": "Decode Python marshal ASCII/short-ASCII strings as Latin-1 (R3.12) (#2561)"
+    },
+    {
+      "ts": "2026-11-30T08:23:00Z",
+      "kind": "content",
+      "commit": "8ffc528",
+      "commit_full": "8ffc5281971fe1be01e392f002b74756bf4f98e7",
+      "message": "Keep the integer result of a signed quoted SQLite default (R3.12) (#2586)"
+    },
+    {
+      "ts": "2026-11-30T08:48:01Z",
+      "kind": "content",
+      "commit": "933ee1b",
+      "commit_full": "933ee1bef05a48a25f4fd6e7a0d60304298d65f2",
+      "message": "Coerce a bare signed SQLite blob DEFAULT as a number (-X'41' is 0) (R3.12) (#2587)"
+    },
+    {
+      "ts": "2026-11-30T08:49:51Z",
+      "kind": "content",
+      "commit": "b3c7621",
+      "commit_full": "b3c76216c004abb19040dac957a9ce4c67ecd61b",
+      "message": "Decode Swift generic not re-abstracted specializations (TG) (R3.12) (#2588)"
+    },
+    {
+      "ts": "2026-11-30T08:51:27Z",
+      "kind": "content",
+      "commit": "2ea1539",
+      "commit_full": "2ea15390de700d5f7591ca76a0a5c200e5e70980",
+      "message": "Preserve a numeric DEFAULT literal's spelling on pre-ALTER TEXT SQLite rows (R3.12) (#2589)"
+    },
+    {
+      "ts": "2026-11-30T08:58:06Z",
+      "kind": "content",
+      "commit": "3faac05",
+      "commit_full": "3faac05f1098885fa316bd4e23d1a116fbd8f103",
+      "message": "Do not wrap a signed quoted SQLite default of magnitude 2^63 back into an INTEGER (R3.12) (#2590)"
+    },
+    {
+      "ts": "2026-11-30T09:23:12Z",
+      "kind": "content",
+      "commit": "e62c360",
+      "commit_full": "e62c360943d4ab2326d778e4bb7e62975623ba64",
+      "message": "Serialize non-finite REAL cell values as SQLite text instead of JSON null (R3.12) (#2591)"
+    },
+    {
+      "ts": "2026-11-30T09:38:18Z",
+      "kind": "content",
+      "commit": "eea1d53",
+      "commit_full": "eea1d538d62333a8f4e76b2c4a05833cbbc43470",
+      "message": "Decode invalid-UTF8 ASAR header JSON bytes lossily (R3.12) (#2592)"
+    },
+    {
+      "ts": "2026-11-30T09:53:15Z",
+      "kind": "content",
+      "commit": "8ab3542",
+      "commit_full": "8ab354272bc79237d680be2546e7cc5d9dcbc29a",
+      "message": "Carry ASAR directory nodes' unpacked flag from the header (R3.12) (#2596)"
+    },
+    {
+      "ts": "2026-11-30T10:00:54Z",
+      "kind": "content",
+      "commit": "87237fa",
+      "commit_full": "87237fa93742ce4683ca26dad0983b0f2d1d5c63",
+      "message": "Keep the project's controls in sight when a tall plan is pinned in the smallest window (R2.9) (#2597)"
+    },
+    {
+      "ts": "2026-11-30T10:14:46Z",
+      "kind": "content",
+      "commit": "2a1dc47",
+      "commit_full": "2a1dc47c1f9122197be4eca3ebedece14cd9187e",
+      "message": "Parse ASAR header JSON with serde_json's recursion limit disabled (R3.12) (#2593)"
+    },
+    {
+      "ts": "2026-11-30T10:50:39Z",
+      "kind": "content",
+      "commit": "3ec53e7",
+      "commit_full": "3ec53e74f79323303c056f2c62e38c8fd31fe948",
+      "message": "Accept ASAR file sizes written as integral JSON numbers (5.0, 5e0, -0) (R3.12) (#2594)"
     }
   ],
   "history": [],
-  "updated_at": "2026-11-30T02:48:43+00:00"
+  "updated_at": "2026-11-30T12:33:15+00:00"
 }

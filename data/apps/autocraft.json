@@ -37,18 +37,18 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 24.6,
-    "active_days_7d": 6,
-    "changes_7d": 572,
-    "changes_14d": 806,
-    "housekeeping_7d": 3,
+    "score": 31.4,
+    "active_days_7d": 7,
+    "changes_7d": 781,
+    "changes_14d": 1015,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-11-29T02:44:29Z",
-      "commit": "4e09273",
-      "commit_full": "4e092731f592fb58df09268f1c40ee94476e08af",
-      "subject": "Merge branch 'pg-reset' into int-6"
+      "ts": "2026-11-30T10:11:13Z",
+      "commit": "065b5c3",
+      "commit_full": "065b5c39073e7653de2f3e0d00f8fec65d2cc55c",
+      "subject": "A fork's branch never gets a push that brings in the default branch's CI workflow changes, which GitHub refuses from the app: a ci-fix seeded at such a merge pu"
     },
-    "last_commit_ts": "2026-11-29T02:44:29Z",
+    "last_commit_ts": "2026-11-30T10:11:13Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
       4,
@@ -63,8 +63,8 @@
       73,
       52,
       172,
-      30,
-      0
+      217,
+      22
     ],
     "days": [
       {
@@ -525,20 +525,39 @@
       },
       {
         "d": "2026-11-29",
-        "code": 30,
+        "code": 217,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "af330d2",
+            "subject": "Merge branch 'core-v2-fixr4r-ci' into core-v2-r4"
+          },
+          {
+            "commit": "e13d633",
+            "subject": "Merge branch 'core-v2-fixr4r-merge' into core-v2-r4"
+          },
+          {
+            "commit": "c472321",
+            "subject": "Merge branch 'core-v2-fixr4r-mirror' into core-v2-r4"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 22,
         "other": 0,
         "samples": [
           {
-            "commit": "4e09273",
-            "subject": "Merge branch 'pg-reset' into int-6"
+            "commit": "065b5c3",
+            "subject": "A fork's branch never gets a push that brings in the default branch's CI workflow changes, which GitHub refuses from the app: a ci-fix seeded at such a merge pu"
           },
           {
-            "commit": "2f6a745",
-            "subject": "Fix the int-6 suite failures of the approved-stops merge: the park or cancel of a merge leg is decided where the workflow's blocker is read, a failed batch's qu"
+            "commit": "defa379",
+            "subject": "A build pod and a Task Runner get the owner of the task's repo, craft-fonts and craft-i18n with the task, so their environment step resolves repo slugs without "
           },
           {
-            "commit": "18b6eab",
-            "subject": "Merge branch 'conflict-infra' into int-6"
+            "commit": "cfbcd05",
+            "subject": "A merge's gate build tasks (lint, the build and test of a repo with no CI, the licence lookup) check out the merge's default-branch parent, which the pod can fe"
           }
         ]
       }
@@ -547,5 +566,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-11-30T02:49:19+00:00"
+  "updated_at": "2026-11-30T12:34:18+00:00"
 }
