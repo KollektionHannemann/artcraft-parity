@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/UCSLabs/mailcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/UCSLabs/mailcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "d64ba11",
-  "latest_commit_date": "2026-11-29T05:00:35Z",
-  "latest_message": "Brazilian and European Portuguese previews (pt_BR, pt_PT) (#2008)",
+  "latest_commit": "acc15a9",
+  "latest_commit_date": "2026-11-29T22:16:02Z",
+  "latest_message": "Release 0.16.0 (#2134)",
   "parsed": {
     "stage": "public beta",
     "next_stage": "leaving",
     "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-11-29",
     "metrics": {
       "full": {
         "label": "Full target (everything Outlook does)",
@@ -241,164 +241,164 @@
     ],
     "progress": [
       {
-        "date": "2026-11-20",
-        "text": "#1787: an empty folder or a search with no results keeps the message list's height and leaves its splitter usable with the reading pane at the bottom"
+        "date": "2026-11-29",
+        "text": "The browser version leaves a mailbox kept in its storage that it couldn't read as it is until the owner chooses to replace it (asked first, with a download of what is there offered); one tab at a time keeps the mailbox, and a tab that is behind another's save saves nothing more and says so; leaving the page with changes not kept asks first"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1745: the question before an agent's Undo or Redo no longer counts a subscribed calendar's events among those it would take away, also when the calendar was subscribed after the step or the clock has moved since; Undo and Redo keep them"
+        "date": "2026-11-29",
+        "text": "#1197: a table pasted into a message, or a draft's own table, keeps its grid unless the grid would show something the reading pane leaves out (a text, a picture's description, or a word's link, size, font, colour or list number), keeps a cell whose text is hidden, or reads past its caps; then it is read as the pane reads it, so nothing the pane leaves out is shown in the message being written, nor sent. A table that shows nothing gives the composer no empty one. A spreadsheet's hidden spacer row and a hidden row of a grid no longer cost the grid"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1734: with the reading pane off (Preview view too), selecting a message leaves it unread; opening it in its own window, or turning the pane on, marks it read"
+        "date": "2026-11-28",
+        "text": "European Portuguese as a preview language: its catalogue is derived from the Brazilian one by vocabulary and spelling (ficheiro, contacto, eliminar, guardar, ecrã, palavra-passe, transferir…) and every text is marked as not yet reviewed by a native speaker; Português europeu (pré-visualização) in File › Options; Automatic following pt-PT (and Android's pt-PT tag); day-first dates with a 24-hour clock and Monday first; Portuguese's two plural forms; after beta item 15 names fourteen preview languages"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1721: Paste Text Only in the right-click menu of a message's body and a signature being edited: the clipboard's text alone, without the HTML or picture beside it, so it comes in the message's own formatting; greyed with no host clipboard (the browser), not offered in one-line fields, and nothing when the clipboard has no text"
+        "date": "2026-11-28",
+        "text": "#2062: desktop Send/Receive retries one initial IMAP password refusal without replaying SMTP, retaining credentials for non-authentication failures"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1712: a dialog opened from a popped-out compose window's ribbon or keys (Insert Link, Word Count, Date & Time, Find…) comes up over that window, not over the main window behind it, where it was hidden"
+        "date": "2026-11-28",
+        "text": "A server's own Authentication-Results vouches for a sender only above the hop at which it took the mail in, unless the provider stamps every message (#901 follow-up, #2059)"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1657: Message list readability: darker row lines, unread senders in the accent, Shade Alternate Rows"
+        "date": "2026-11-28",
+        "text": "#1884: Undo of a move an IMAP server took says which messages it can't move; tests for servers without UIDPLUS, redo before the next run, and undo or redo while a run is under way"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1514: folders within an account and the Favorites kept in MailCraft are put in the owner's order, by dragging a row or with Move Up and Move Down in its menu (folder.reorder, folder.reorderFavorite); the order is kept in the mailbox, never sent to a server; Inbox, Drafts, Sent Items and Deleted Items stay at the top, and Outlook's own Favorites keep Outlook's order"
+        "date": "2026-11-27",
+        "text": "MR5: HTML mail keeps three more kinds of room it asks for, on the desktop and on Android: a table's cellpadding in every cell that gives none of its own, Outlook's own mso-padding-alt, mso-margin-top-alt and mso-margin-bottom-alt where the plain property is missing, and an empty block or cell of colour with a height as a bar of that height (at most 64 pixels), all capped like the padding there was (#1966)"
       },
       {
-        "date": "2026-11-19",
-        "text": "#1310: Pictures in the message being written are resized by dragging the bottom-right corner of a selected one (an outline follows the pointer, and letting go sets the width), or by its width or height in pixels in the Picture size strip along the foot of the message, with Reset Size for its own width; the height stays in proportion, and the width is the one the picture is shown and sent at (compose.picture.set, at most 1920 px; null for its own width). Each change is one step of the message's own undo; a signature's pictures are still sized in File › Signatures"
+        "date": "2026-11-27",
+        "text": "MR9: Android reading view: data tables fit before they scroll, row and column spans drawn as on the desktop, right-to-left paragraphs, cells and list items (#1966)"
       },
       {
-        "date": "2026-11-18",
-        "text": "#954: Local desktop dictionaries for spelling on Windows and macOS"
+        "date": "2026-11-27",
+        "text": "MR5: Android reading view spacing follows the desktop more closely: a run of pictures or of boxes counts as such for the room below it, every cell of a bordered table is as tall as its row, a box's margins give way left last, and blank lines grow with large text by the phone's own curve (#1966)"
       },
       {
-        "date": "2026-11-18",
-        "text": "#1674: Undo and Redo put back only the events their step changed, with the changes those were waiting to send; what downloads brought for the other events since stays, and their servers are told nothing of it"
+        "date": "2026-11-27",
+        "text": "MR7: Android reading view: signatures follow the desktop's rules, sent by the bridge: a layout table stacks below 110 dp, a cell of pictures is as wide as they ask, a bar of colour that holds nothing keeps its width and the row's height, inline and floated boxes stand side by side with their margins and gaps, a picture's padding and a height-only picture are honoured, a link without its line has none (#1966)"
       },
       {
-        "date": "2026-11-18",
-        "text": "#1527: Save Mailbox As writes one message at a time instead of loading all content and buffering the whole file; regression coverage includes 40,000 synthetic messages, compatible headers, reader size limits and failed exports"
+        "date": "2026-11-27",
+        "text": "MR6: Android reading view: a message's font list comes to the phone's sans-serif, serif, monospace or narrow face, and weights from 1 to 1000 (and lighter, bolder) are kept (#1966)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1568: mail that reaches Microsoft 365 through a filtering gateway no longer shows a failed check for every outside sender: Exchange Online's compauth=none reason=905 says it didn't enforce DMARC because the mail came through another service first; a sender at the account's own domain keeps the warning"
+        "date": "2026-11-27",
+        "text": "MR5: Android reading view: boxes keep their padding and frames as the desktop draws them (a box's room round its text, a table's frame over a filled cell, an accent bar the height of its card, the margins of a box on a line), and blank paragraphs and line breaks are blank lines of body text, no longer squashed (#1966)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#851: renaming a category on a Microsoft account gives the new name to the mail and events on the server that aren't kept on this computer too (in every folder, and in the account's own calendars), before the old name is deleted from Outlook's list; Undo gives them the old name again."
+        "date": "2026-11-27",
+        "text": "Nested IMAP folders show their short names even when the server omits their parent from its folder list (#2035)"
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.18: the phone keeps the calendar and Microsoft To Do in step on its own. The calendar's and the to-dos' jobs in flight moved below the window into mailcraft-host (calendarjob, tasksjob), which the desktop and the phone both call; what is due stays the engine's. The phone runs them between rounds and at the end of each round, its background run included, which also brings the bodies of new mail on a connection that is not metered; a to-do job whose sign-in doesn't cover Tasks.ReadWrite asks the app to put the question, never a page by itself, and the reminders' schedule follows what the jobs take in"
+        "date": "2026-11-26",
+        "text": "Composer: double-click or use the attachment menu to check the attached copy from a draft, including a reopened draft or one in its own window."
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.15: the Android app end to end on an emulator against the Graph stand-in: sign in, Send/Receive, read a message, answer it (the stand-in has the answer in Sent Items) and a calendar reminder's notification, in one instrumented test (connectedDebugAndroidTest with -Pmailcraft.e2e=true, whose Rust library sends the sign-in's token endpoint and Graph to the stand-in on the device's loopback address and refuses to make a release app; the test plays the sign-in page). The stand-in gains a token endpoint and --e2e data dated now. CI runs it every week, by hand and from the release workflow, never on a pull request (android-e2e.yml); docs/android.md says how to run it locally. The reminder's meeting is made on the phone until calendars come down from the server there"
+        "date": "2026-11-26",
+        "text": "MR5: Android reading view: a picture that was not downloaded is a box of its own size, at most 120 dp tall, and no longer leaves an empty space screens tall in a coloured table row (#1966)"
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.18: a calendar or To Do job's answer that comes back with somebody else's sign-in is refused whole, on the desktop and the phone alike: one check in mailcraft-host (jobsignin), applied in the job itself as soon as its sign-in is renewed, before anything goes up or is read (the To Do run, and the Graph run for a calendar job, judged by the owner's sign-in for a shared mailbox's calendar), and again as the job in flight hands its answer back (CalendarJobs::poll, TasksJobs::poll), so that nothing is sent with it, nothing of it reaches the mailbox, its token isn't kept, and the owner is told in the words each front end already uses for a sign-in of somebody else's; mail's Microsoft Graph runs (the Outbox, a Send/Receive, the Inbox pass, a shared mailbox's) are checked the same way, with the account's own sign-in or a shared mailbox's owner's, before their first request"
+        "date": "2026-11-26",
+        "text": "MR8: Android reading view: in the dark theme with the light page off, a message's own backgrounds turn dark and its text light, brand colours kept readable, pictures untouched (#1966)"
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.3: on Android a sign-in that works (a new account, or one signed in again) starts Send/Receive at once through the same path as a pull to refresh, so the list shows it updating; before, nothing came until the 15-minute background run or the next start. A new account's first sync goes through the room gate first, for its window's estimated size held to the space the owner gave its mail in Add Account (the core can't yet say how much mail the server holds), and a no starts nothing"
+        "date": "2026-11-26",
+        "text": "Android Settings › Appearance: Light, Dark or Follow system (#1997)"
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.3: a new account's first sync that the owner answers \"Not now\" for want of room holds the account back in the core (Core.holdbackgroundsync), kept as account ids in a small app preference and said to the core again at every start and before each background run, as the worker may start without the window; \"Sync anyway\" or a pull to refresh lets it go"
+        "date": "2026-11-26",
+        "text": "Android: MailCraft's own launcher icon (adaptive, themed) and status-bar icon for notifications (#1993)"
       },
       {
-        "date": "2026-11-17",
-        "text": "Desktop message-list swipes: choose Delete, Archive, Mark as Read, Flag or None for each direction in File › Options; both start off. A row follows the gesture, reveals the action and settles back or slides away before the command runs. It acts on the messages the row held at the start; on Windows horizontal mouse-wheel scrolling can trigger it too"
+        "date": "2026-11-26",
+        "text": "Android: buttons on new-mail notifications (Delete, Reply, Archive by default; up to three chosen in Settings) (#1992)"
       },
       {
-        "date": "2026-11-17",
-        "text": "MB3.12: the Android Calendar tab has a Week view (seven columns from the locale's first day, an hour grid with overlapping events side by side as in the day view, whole-day events above, today tinted; a touch on a day's head opens that day), and the day, week and month views are swiped between pages (a pager with one page for each day, week or month, anchored on the controller's day, so Previous, Next and Today turn it too and it keeps its page when the phone is turned); the views read the page on either side so a swipe shows its events as it comes in"
+        "date": "2026-11-26",
+        "text": "Android: one-line pictures banner (#1990)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1594: One Microsoft permission request, step 2: a sign-in's page asks for the shared mailboxes' and calendars' permissions (Mail.ReadWrite.Shared, Mail.Send.Shared, Calendars.ReadWrite.Shared) with everything else, and asks again without them when it won't have them; their questions of their own and their Ask again lines are gone, and an account that signed in before is put the one question of keeping in step with Outlook, whose page asks for everything it lacks"
+        "date": "2026-11-26",
+        "text": "#1981: a pull to refresh on Android brings the mail of the account on screen (every account's for a search of all) and stops its spinner once that mail is in, not waiting for the other accounts or for the calendar, to-dos and contacts; Send/Receive writes its timings, numbers only, to the device log"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1587: the ASCII stand-in of a non-ASCII attachment name keeps the extension."
+        "date": "2026-11-26",
+        "text": "Android: High importance shown in the mail list and on the message (#1978)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1581: a message that can't be downloaded over IMAP (a connection error or a refusal) no longer stops the run: a fresh connection and on with the next message and folder; held against the message only when the fresh connection works, counted per folder (Folder::failing), left out after three runs and said once, and taken up again by sync.retryFailed; a TLS record that fails its check says what to look at"
+        "date": "2026-11-26",
+        "text": "#1970: a picture the HTML shows by cid: is the body's, not an attachment, whatever its Content-Disposition or Graph's isInline says (one rule for the desktop, the phone's list and paperclip, and a forward)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1561 part 1: Save Message As writes a message as it was received, byte for byte: the bytes a signed or encrypted message keeps, or the server's own copy of a Microsoft, Exchange server or JMAP message, fetched for the save and held only until it is written; anything else is written from what this computer keeps and the status bar says so; a message only part of which is here is refused, never saved as if it were whole. Several at once, IMAP's own copy and streaming large messages to the file are still to come."
+        "date": "2026-11-26",
+        "text": "#1967 (MR1): the phone nests tables as deep as the parser does (20) and lays out anything deeper as plain paragraphs in reading order, so no text is dropped; a line height a message asks for is never shorter than its text, so a footer of links with line-height:10px no longer overlaps the line below."
       },
       {
-        "date": "2026-11-17",
-        "text": "#1558: the sign-in's loopback redirect skips the ports browsers block as unsafe (the Fetch standard's bad-port list), within its existing eight tries."
+        "date": "2026-11-26",
+        "text": "MR2 (#1964, #1965): Android reading view: message menu, slimmer reply bar, tabs hidden while a message is open"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1552: File › Signatures › Link opens the composer's own Insert Link dialog for the signature's text instead of doing nothing; Ctrl+K works there too, and the keyboard goes back to the signature's text when the dialog closes"
+        "date": "2026-11-26",
+        "text": "MR4: Android reading view: swipe left or right to the next or previous message of the list it was opened from (#1963)"
       },
       {
-        "date": "2026-11-17",
-        "text": "#1468: the first automatic Send/Receive round waits for the background read of the credential store, so accounts with a remembered password are fetched at start-up"
+        "date": "2026-11-26",
+        "text": "MR3 (#1962): Android reading view: attachments fold into one row by default (Settings › Reading › Attachments: Show or Fold)"
       },
       {
-        "date": "2026-11-16",
-        "text": "#1663: in the calendar grid, the all-day row and Month, a click selects one item, Ctrl+click toggles, Shift+click takes the range and Ctrl+A takes what is shown (up to 200, saying when there is more); Copy, Cut and Paste act on the whole set, from the keys, an item's menu, the Home tab's Clipboard group and Command Search, a cut left in place until the paste moves it, an ordinary appointment moved in its own calendar keeping its id, UID and details, its length and its spacing, and a day of a series changed as that day; one Undo for the set, and a paste that cannot be done whole changes nothing; a delete or a cut that writes to people asks once for the set, naming each item's account, time and people (somebody without an address counted too), and each meeting the account's server keeps is queued as a change of its own. Engine and egui regression tests cover selected-set and clipboard behaviour, including modeled window-focus guards. Real OS focus and system-level pointer modifiers, rendered pixels, browser interactions and live accounts remain outside that coverage; manual and native acceptance are unperformed"
+        "date": "2026-11-26",
+        "text": "#1950: a collapsed account in the folder pane shows its unread mail beside its name, and a collapsed All Accounts every account's"
       },
       {
-        "date": "2026-11-16",
-        "text": "#544: The optional system tray icon shows a red circle at its top left while an Inbox of the owner’s own server accounts has unread mail, with the account and folder scope of new-mail alerts. Shared mailboxes, local and imported mail, Archive and custom folders do not count. Reading or removing the last unread Inbox message clears it; reopening the window does not. The artwork is shared across desktop platforms; checked on Fedora 45 and macOS, with Windows runtime checks still pending. The badge works independently of desktop-alert settings, with the folder pane’s cached counts."
+        "date": "2026-11-26",
+        "text": "#1897: new mail works out the conversations of its own topics only, not of the whole mailbox at each piece of a first download (100,000 messages and 20,000 new: 11 s of window work down to about 2 s), and the first build over the mailbox works them out on threads (327,000 messages: 71–93 ms, was 447–708)"
       },
       {
-        "date": "2026-11-16",
-        "text": "#1176, follow-up: Move Items, Copy Items and the Move to Folder and Copy to Folder menus list the folders of every account, the one in view's first and the others' under their names, with a search that finds a folder by its mailbox too"
+        "date": "2026-11-25",
+        "text": "CS7 (#1917): Android People: the card says where a person is kept (contacts folder, or this phone), \"(read only)\" and \"Not sent yet\"; New person picks the contacts folder (people.new's default first, this phone on offer)"
       },
       {
-        "date": "2026-11-16",
-        "text": "#1176, follow-up: the Move to Folder and Copy to Folder menus build every account's folder tree once, when the menu opens, in one pass over the folders (as Move Items does) instead of on every frame, and fold a folder's search text once"
+        "date": "2026-11-25",
+        "text": "CS6 (#1917): People names the contacts folder each contact is kept in (\"Kept in: Contacts (ada@example.org)\", a shared mailbox's, a person's shared contacts, On this computer), marks read-only ones and turns Edit and Delete off for them, says \"Not sent yet\" while a change waits; the choice above the list shows one contacts folder alone (view.peopleFolder); New Contact picks the folder; changes the server keeps putting off are in Send/Receive Progress"
       },
       {
-        "date": "2026-11-16",
-        "text": "MB3.14, review fixes: Back in About's Licences leaves to About from the toolbar as from the system; a window or cap chosen while another goes through is applied after it, and a new window choice ends an earlier thinning run; a signature is cut by characters, never mid-pair; the phone's signature box never replaces a signature with formatting or links, a signature shared by accounts is copied for the one edited, and clearing it clears new and reply defaults; \"Primary mail only\" now holds back notifications for Gmail mail outside Primary (Microsoft's Focused and Other are not kept by the mailbox yet, so those are not told apart)"
+        "date": "2026-11-25",
+        "text": "CS5.1 (#1144): Move to contacts folder follow-up: a contact still being sent to its server, not yet tried, moves onto this computer under a new id with no record left behind (a late answer has the server delete it again); in a selection such a contact is left out and named, the others move; an undo while the source's deletion is on its way keeps the new copy until the source is made again; a file's out-of-range ids keep a move's link"
       },
       {
-        "date": "2026-11-16",
-        "text": "MB3.11: Android reminders. The core gives the next 64 calendar and task reminders with the instant each is due and a key that holds from one ask to the next (Core.reminderschedule, over the engine's new view::upcomingreminders), and says when they changed (ReminderScheduleChanged). The app sets an alarm for each (exact through USEEXACTALARM, within the system's window when exact alarms aren't allowed), replaces or calls off those of events that moved or were deleted, and sets them again at every open, after a restart, an update and a change of the clock or the zone. A reminder's notification has its own channel, Dismiss and Snooze, and shows only \"Reminders\" on a lock screen that hides private content; the Settings switch Reminders calls off every alarm"
+        "date": "2026-11-25",
+        "text": "CS2 (#1917): contacts sync hardened: an undo whose contact is in a folder that may only be read now is not undone (and says so); a mailbox file's contacts folders are cut to size, and its waiting contact changes dropped before they are capped, with no key a deletion waits on given out again"
       },
       {
-        "date": "2026-11-16",
-        "text": "#209 D4: account DAV settings (DavServer, per-collection state, hosts checked as text, a password per origin, never borrowed) and the six commands account.davSet, account.davOff, sync.davRequest, sync.applyDav, sync.davChanges, sync.applyDavUploaded, behind MAILCRAFTDAV=1 and refusing until D5/D6; agents cannot choose where a DAV password goes; nothing user-visible"
+        "date": "2026-11-25",
+        "text": "CS1–CS2 (#1917): contacts folders kept per account (own, shared mailbox, shared by a person; read-only refused with a reason); people made, changed and deleted in an account's folder wait to go up to its server (field by field, merged with what comes down, undo sends the opposite); the network part follows"
       },
       {
-        "date": "2026-11-16",
-        "text": "#209 D3 CodeRabbit fixes: TXT strings read one attribute each, fuzz oracle corrected"
+        "date": "2026-11-25",
+        "text": "#209 D5 review fixes: a cap on the event text kept for each account (64 MB), said when it is reached, with nothing held let go of; a listing that does not describe the collection itself removes nothing; a read asked for before the server was put away and set again is refused; titles, places, notes, people and categories lose format characters and are capped; a document that could not be read is not fetched again; a calendar the mailbox has no room for is not read; a server that answers with errors is said; what is in a server calendar but not from the server stays when the calendar goes; calendar names lose format characters; a full account or a server's errors are said without holding the account's runs back; a whole listing that empties a collection keeps no token, so the next run looks again"
       },
       {
-        "date": "2026-11-16",
-        "text": "#209 D3 home-set fixes: every home read, a home that is a collection, containers one level down, a TXT record with an escape passed over"
+        "date": "2026-11-25",
+        "text": "#209 D5 tester fixes: the first calendar read of a session waits for the credential store, so a remembered password no longer shows as missing; a change to a server calendar is refused saying this version sends nothing up, not that its owner forbids it; a member a change page could not describe, or one here under an ETag that comes without one, is read before the token moves past it"
       },
       {
-        "date": "2026-11-16",
-        "text": "#209 D3 per-origin homes: Located names every home and says collections keep their own origin; a Microsoft, Google or refusing home fails only itself"
+        "date": "2026-11-25",
+        "text": "#1917 CS3, CS4: Microsoft contacts both ways: every contacts folder (subfolders, shared mailboxes') read by delta, contacts made, changed or deleted here sent to the server, with the owner's permission asked for through the one question"
       },
       {
-        "date": "2026-11-16",
-        "text": "#209 D3 unproven home 401: an unproven origin that refuses in the listing phase fails only that home and is sent the password no more"
+        "date": "2026-11-25",
+        "text": "#1917 CS6.1: a contact's card (desktop and Android) marks each address, number or web page its account's server has no place for as kept on this computer only, and says why; people.get lists them as localOnly. Nothing is limited or refused for it"
       },
       {
-        "date": "2026-11-16",
-        "text": "#1544: React. A message can be answered with one emoji (👍 ❤️ 🎉 😂 😮 😢) from a button beside Forward in the reading pane, or with mail.react: a short reply to the sender in the mail-standard form (RFC 9078), sent through the account's normal sending and filed in Sent Items; it waits as long as Undo Send says; IMAP, JMAP and local accounts only (Microsoft and Exchange server accounts are refused), and not for drafts, own mail, Junk E-mail, automated mail or a message with a sender warning; it goes to the sender only, never to the Reply-To, and the row shows the address. Reactions that come in are not shown yet"
+        "date": "2026-11-25",
+        "text": "Account Settings has a desktop mail alert switch per account. Muted accounts also suppress rule-triggered desktop mail alerts; other accounts and reminders keep their behavior. Google sign-in actions protect unsaved alert changes (#1893)."
       },
       {
-        "date": "2026-11-16",
-        "text": "#1511: changing how the message list is arranged (Arrange By, Reverse Sort, conversations, groups, single line, preview lines, ready-made views, tighter spacing, Reset View) scrolls the list to the selected message and centres it, in the window and when an agent drives it through the control channel; nothing selected, nothing scrolls. Arranged by Size, equal sizes are in date order, newest first, as equal senders and subjects already were. The commands that arrange the list are named in keys::REARRANGESLIST and asked for at the end of MailApp::execute"
+        "date": "2026-11-25",
+        "text": "CS5 (#1144): Move to contacts folder, for one contact or a selection, between On this computer and any account's contacts folders (and between those): made in the target first, deleted from the source's server only once the target has it; asks about somebody there already in the window and on Android; one undo step"
       }
     ]
   },
@@ -407,7 +407,7 @@
     "value_since": "2026-10-12T18:17:00Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 269,
+    "revisions_since": 270,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -415,42 +415,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 274,
-    "revisions_7d": 7,
+    "revisions": 275,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-11-29T05:00:35Z",
-      "kind": "estimates",
-      "commit": "d64ba11",
-      "commit_full": "d64ba11fe6fa4006b4c2d6f427eb13f67d42de1b",
-      "message": "Brazilian and European Portuguese previews (pt_BR, pt_PT) (#2008)"
+      "ts": "2026-11-29T22:16:02Z",
+      "kind": "content",
+      "commit": "acc15a9",
+      "commit_full": "acc15a98e03ce38340814a9072c7c5dbc269e906",
+      "message": "Release 0.16.0 (#2134)"
     },
     "last_update": {
-      "ts": "2026-11-29T05:00:35Z",
-      "kind": "estimates",
-      "commit": "d64ba11",
-      "commit_full": "d64ba11fe6fa4006b4c2d6f427eb13f67d42de1b",
-      "message": "Brazilian and European Portuguese previews (pt_BR, pt_PT) (#2008)"
+      "ts": "2026-11-29T22:16:02Z",
+      "kind": "content",
+      "commit": "acc15a9",
+      "commit_full": "acc15a98e03ce38340814a9072c7c5dbc269e906",
+      "message": "Release 0.16.0 (#2134)"
     },
-    "self_reported": "2026-11-20"
+    "self_reported": "2026-11-29"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 19.4,
-    "active_days_7d": 7,
-    "changes_7d": 102,
-    "changes_14d": 222,
+    "score": 15.9,
+    "active_days_7d": 6,
+    "changes_7d": 98,
+    "changes_14d": 204,
     "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-11-29T20:06:11Z",
-      "commit": "813752a",
-      "commit_full": "813752a7cdbc0d8ae5d25ac5412877733d1f8371",
-      "subject": "Merge commit from fork"
+      "ts": "2026-11-29T22:16:02Z",
+      "commit": "acc15a9",
+      "commit_full": "acc15a98e03ce38340814a9072c7c5dbc269e906",
+      "subject": "Release 0.16.0 (#2134)"
     },
-    "last_commit_ts": "2026-11-29T20:06:11Z",
+    "last_commit_ts": "2026-11-29T22:16:02Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
-      20,
       33,
       27,
       14,
@@ -463,7 +462,8 @@
       13,
       9,
       48,
-      7
+      9,
+      0
     ],
     "days": [
       {
@@ -1372,19 +1372,19 @@
       },
       {
         "d": "2026-11-29",
-        "code": 7,
+        "code": 9,
         "other": 0,
         "samples": [
           {
+            "commit": "acc15a9",
+            "subject": "Release 0.16.0 (#2134)"
+          },
+          {
+            "commit": "e044d9d",
+            "subject": "Dependencies: osv-scanner ignore for RUSTSEC-2026-0620, in step with deny.toml (#2133)"
+          },
+          {
             "commit": "813752a",
-            "subject": "Merge commit from fork"
-          },
-          {
-            "commit": "1bafae5",
-            "subject": "Merge commit from fork"
-          },
-          {
-            "commit": "bd1cc5f",
             "subject": "Merge commit from fork"
           }
         ]
@@ -1392,6 +1392,23 @@
     ]
   },
   "releases": [
+    {
+      "tag": "v0.16.0",
+      "name": "MailCraft v0.16.0",
+      "ts": "2026-11-30T00:18:23Z",
+      "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.16.0",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.15.0",
       "name": "MailCraft v0.15.0",
@@ -1567,23 +1584,6 @@
       "name": "MailCraft v0.8.0",
       "ts": "2026-10-24T23:30:37Z",
       "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.8.0",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.7.0",
-      "name": "MailCraft v0.7.0",
-      "ts": "2026-10-22T21:20:58Z",
-      "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.7.0",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -7135,7 +7135,30 @@
       "breadth_pct": 79.4,
       "full_prev": 25.0,
       "kind": "estimates"
+    },
+    {
+      "commit": "acc15a9",
+      "commit_full": "acc15a98e03ce38340814a9072c7c5dbc269e906",
+      "commit_date": "2026-11-29T22:16:02Z",
+      "ts": "2026-11-29T22:16:02Z",
+      "message": "Release 0.16.0 (#2134)",
+      "stage": "public beta",
+      "next_stage": "leaving",
+      "last_updated": "2026-11-29",
+      "full_pct": 25.0,
+      "full_range": null,
+      "full_hours": [
+        410,
+        800
+      ],
+      "full_label": "Full target (everything Outlook does)",
+      "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
+      "mainstream_pct": 35.0,
+      "essentials_pct": 50.0,
+      "breadth_pct": 79.4,
+      "full_prev": 25.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T21:02:19+00:00"
+  "updated_at": "2026-11-30T02:49:11+00:00"
 }

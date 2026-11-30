@@ -483,7 +483,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:09:21Z",
     "value_since": "2026-10-10T18:09:21Z",
-    "releases_since": 10,
+    "releases_since": 9,
     "releases_since_capped": true,
     "revisions_since": 143,
     "hours_since": null,
@@ -505,7 +505,7 @@
   },
   "roadmap": {
     "revisions": 147,
-    "revisions_7d": 1,
+    "revisions_7d": 0,
     "last_revision": {
       "ts": "2026-11-23T22:45:43Z",
       "kind": "content",
@@ -524,22 +524,21 @@
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 8.8,
+    "level": "quiet",
+    "score": 7.3,
     "active_days_7d": 5,
-    "changes_7d": 16,
-    "changes_14d": 59,
-    "housekeeping_7d": 10,
+    "changes_7d": 17,
+    "changes_14d": 49,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-11-29T20:15:13Z",
-      "commit": "d3fce58",
-      "commit_full": "d3fce58facfdbf8354806daf6fd8776768dd77fa",
-      "subject": "test(nightly): preserve saved state and refuse invalid profile startup (#2458)"
+      "ts": "2026-11-29T21:39:11Z",
+      "commit": "03365c2",
+      "commit_full": "03365c2d7f5b26c26f96689a6b1a1778c8d789b4",
+      "subject": "Enable automated nightly schedule (01:00 UTC) and Stage 2 signer dispatch (#2433)"
     },
-    "last_commit_ts": "2026-11-29T20:47:10Z",
+    "last_commit_ts": "2026-11-29T21:39:11Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
-      11,
       6,
       11,
       4,
@@ -552,7 +551,8 @@
       8,
       1,
       2,
-      3
+      4,
+      0
     ],
     "days": [
       {
@@ -1428,9 +1428,13 @@
       },
       {
         "d": "2026-11-29",
-        "code": 3,
+        "code": 4,
         "other": 3,
         "samples": [
+          {
+            "commit": "03365c2",
+            "subject": "Enable automated nightly schedule (01:00 UTC) and Stage 2 signer dispatch (#2433)"
+          },
           {
             "commit": "d3fce58",
             "subject": "test(nightly): preserve saved state and refuse invalid profile startup (#2458)"
@@ -1438,16 +1442,28 @@
           {
             "commit": "05874ef",
             "subject": "feat(nightly): wire craft-nightly for direct-launch self-isolation (#2451)"
-          },
-          {
-            "commit": "b6dd921",
-            "subject": "fix(nightly): enable Linux package_formats (including Flatpak) in signing policy (#2445)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b",
+      "name": "deckcraft Nightly v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b",
+      "ts": "2026-11-30T01:43:17Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261129.46219243817.1.g39ab63b86bb9",
       "name": "deckcraft Nightly v0.20.0-nightly.20261129.46219243817.1.g39ab63b86bb9",
@@ -1623,23 +1639,6 @@
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.14.1",
       "changes": 20,
       "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.13.1",
-      "name": "DeckCraft v0.13.1",
-      "ts": "2026-10-31T03:48:16Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.13.1",
-      "changes": 64,
-      "new_contributors": 7,
       "platforms": [
         "macOS",
         "Windows",
@@ -5042,5 +5041,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T21:01:25+00:00"
+  "updated_at": "2026-11-30T02:48:32+00:00"
 }

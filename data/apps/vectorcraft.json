@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "2839022",
-  "latest_commit_date": "2026-11-29T10:23:17-08:00",
-  "latest_message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)",
+  "latest_commit": "cdc14eb",
+  "latest_commit_date": "2026-11-29T16:30:42-08:00",
+  "latest_message": "Arrange Tools: Match Objects gives the others the key object's size, angle and stacking place (#10072)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     "progress": [
       {
         "date": "2026-11-29",
+        "text": "Match Objects joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the other selected objects take the width, the height or both, the bounding-box angle and the stacking place of the key object, or of the top or the bottom selected object, about a reference point, with Preview, as one undo step (addon.arrange.match). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-29",
         "text": "Offset Objects joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the selected objects are chained one after another in a row or a column with a set gap (negative to overlap them), in stacking order or by position, either way; the first stays in place and the others move only along the row or column, as one undo step (addon.arrange.offset). A VectorCraft addition: headline numbers unchanged."
       },
       {
@@ -493,19 +497,15 @@
       {
         "date": "2026-11-11",
         "text": "Pattern libraries: Patterns › Grit Textures, a second built-in pattern library, holds eight seamless black textures (Fine Grain, Coarse Grit, Sand, Speckle, Stipple, Scratches, Sparse Flecks and Dense Flecks) on tiles of 18 to 36 pt, each drawn the same way every time; marks that reach past a tile edge continue on the next tile, so the tiles join without a seam (swatch.library.add). Scores and estimates unchanged."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "Pattern libraries: Patterns › Optical Effects, a third built-in pattern library, of VectorCraft's own designs, holds eight black wave, moiré and op-art tiles (Sine Bands, Ripple Lines, Interference Rings, Offset Rings, Warped Checks, Pinched Stripes, Chevron Pulse and Radiating Lenses) of 32 to 48 pt, each drawn the same way every time; each tile is one period of its design, and art that reaches past a tile edge continues on the next tile, so the tiles join without a seam (swatch.library.add). Scores and estimates unchanged."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:14Z",
     "value_since": "2026-10-10T18:11:14Z",
-    "releases_since": 12,
+    "releases_since": 11,
     "releases_since_capped": true,
-    "revisions_since": 268,
+    "revisions_since": 269,
     "hours_since": null,
     "areas_since": {
       "up": 3,
@@ -536,42 +536,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 269,
-    "revisions_7d": 10,
+    "revisions": 270,
+    "revisions_7d": 11,
     "last_revision": {
-      "ts": "2026-11-29T18:23:17Z",
+      "ts": "2026-11-30T00:30:42Z",
       "kind": "content",
-      "commit": "2839022",
-      "commit_full": "283902214f044194037e277c84f7ac65eb7ea502",
-      "message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)"
+      "commit": "cdc14eb",
+      "commit_full": "cdc14eb00736e9bd948781874f9f765ecaf7f25f",
+      "message": "Arrange Tools: Match Objects gives the others the key object's size, angle and stacking place (#10072)"
     },
     "last_update": {
-      "ts": "2026-11-29T18:23:17Z",
+      "ts": "2026-11-30T00:30:42Z",
       "kind": "content",
-      "commit": "2839022",
-      "commit_full": "283902214f044194037e277c84f7ac65eb7ea502",
-      "message": "Arrange Tools: Offset Objects chains the selection in a row or a column with a set gap (#10075)"
+      "commit": "cdc14eb",
+      "commit_full": "cdc14eb00736e9bd948781874f9f765ecaf7f25f",
+      "message": "Arrange Tools: Match Objects gives the others the key object's size, angle and stacking place (#10072)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 35.0,
+    "score": 31.3,
     "active_days_7d": 7,
-    "changes_7d": 939,
-    "changes_14d": 1652,
-    "housekeeping_7d": 28,
+    "changes_7d": 942,
+    "changes_14d": 1558,
+    "housekeeping_7d": 24,
     "last_code_change": {
-      "ts": "2026-11-29T20:53:25Z",
-      "commit": "4e6d3d0",
-      "commit_full": "4e6d3d0f8ec8aec405e2787acc9607df18de182b",
-      "subject": "Global Edit: the canvas shares the kept outlines instead of copying them each frame (#10119)"
+      "ts": "2026-11-30T02:22:52Z",
+      "commit": "4f95a30",
+      "commit_full": "4f95a30c987126e25cdba53122228708a29f25c9",
+      "subject": "Images: a selected image's color mode is read from its file header (#10167)"
     },
-    "last_commit_ts": "2026-11-29T20:57:37Z",
+    "last_commit_ts": "2026-11-30T02:22:52Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      103,
       114,
       219,
       173,
@@ -584,7 +583,8 @@
       198,
       219,
       269,
-      110
+      112,
+      7
     ],
     "days": [
       {
@@ -1716,26 +1716,61 @@
       },
       {
         "d": "2026-11-29",
-        "code": 110,
+        "code": 112,
         "other": 8,
         "samples": [
           {
+            "commit": "f4d422e",
+            "subject": "Build: the workspace manifest prints no unused-dependency or unused-patch warnings (#10093)"
+          },
+          {
+            "commit": "7694861",
+            "subject": "Pin Binaryen 133 for the web release optimizer (#10125)"
+          },
+          {
             "commit": "4e6d3d0",
             "subject": "Global Edit: the canvas shares the kept outlines instead of copying them each frame (#10119)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4f95a30",
+            "subject": "Images: a selected image's color mode is read from its file header (#10167)"
           },
           {
-            "commit": "429d60a",
-            "subject": "Status bar: scrolling the view no longer lays out the zoom and artboard controls again (#10117)"
+            "commit": "c767960",
+            "subject": "Tests: a held stored load waits for the test instead of a yield count (#10136)"
           },
           {
-            "commit": "7d717b6",
-            "subject": "Tools: the controls under the tools scroll with them in a short window (#10103)"
+            "commit": "ff60b80",
+            "subject": "Performance: an edit skips unchanged objects without reading them (#10132)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
+      "name": "vectorcraft Nightly v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
+      "ts": "2026-11-30T02:32:38Z",
+      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.24.1",
       "name": "VectorCraft v0.24.1",
@@ -1913,23 +1948,6 @@
       "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.16.0",
       "changes": 23,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.15.0",
-      "name": "VectorCraft v0.15.0",
-      "ts": "2026-10-22T20:44:27Z",
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.15.0",
-      "changes": 253,
-      "new_contributors": 15,
       "platforms": [
         "macOS",
         "Windows",
@@ -9006,7 +9024,33 @@
       "breadth_pct": 88.0,
       "full_prev": 62.0,
       "kind": "content"
+    },
+    {
+      "commit": "cdc14eb",
+      "commit_full": "cdc14eb00736e9bd948781874f9f765ecaf7f25f",
+      "commit_date": "2026-11-29T16:30:42-08:00",
+      "ts": "2026-11-30T00:30:42Z",
+      "message": "Arrange Tools: Match Objects gives the others the key object's size, angle and stacking place (#10072)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 62.0,
+      "full_range": [
+        57.0,
+        67.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 75.0,
+      "breadth_pct": 88.0,
+      "full_prev": 62.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T21:00:48+00:00"
+  "updated_at": "2026-11-30T02:48:01+00:00"
 }

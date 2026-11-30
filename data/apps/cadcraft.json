@@ -317,7 +317,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:13:04Z",
     "value_since": "2026-10-10T18:13:04Z",
-    "releases_since": 8,
+    "releases_since": 7,
     "releases_since_capped": true,
     "revisions_since": 15,
     "hours_since": null,
@@ -350,19 +350,18 @@
     "level": "active",
     "score": 15.4,
     "active_days_7d": 7,
-    "changes_7d": 83,
-    "changes_14d": 129,
-    "housekeeping_7d": 9,
+    "changes_7d": 82,
+    "changes_14d": 125,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-11-29T20:22:26Z",
-      "commit": "b7079ec",
-      "commit_full": "b7079ece624ce84f3384595e99e973e391137422",
-      "subject": "test(nightly): preserve saved state and refuse invalid profile startup (#3653)"
+      "ts": "2026-11-30T02:44:41Z",
+      "commit": "4568970",
+      "commit_full": "4568970e508ed1073ecf6a69d7970d19ea12a58a",
+      "subject": "Offset: OFFSETGAPTYPE extends, fillets or chamfers polyline corner gaps (#1506)"
     },
-    "last_commit_ts": "2026-11-29T20:54:17Z",
+    "last_commit_ts": "2026-11-30T02:44:41Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
-      10,
       0,
       13,
       1,
@@ -375,7 +374,8 @@
       33,
       11,
       18,
-      2
+      3,
+      5
     ],
     "days": [
       {
@@ -1214,9 +1214,13 @@
       },
       {
         "d": "2026-11-29",
-        "code": 2,
+        "code": 3,
         "other": 2,
         "samples": [
+          {
+            "commit": "cb12bc7",
+            "subject": "ci(nightly): enable automated 00:30 UTC schedule and Stage 2 signer dispatch (#3616)"
+          },
           {
             "commit": "b7079ec",
             "subject": "test(nightly): preserve saved state and refuse invalid profile startup (#3653)"
@@ -1226,10 +1230,45 @@
             "subject": "feat(nightly): adopt craft-nightly for direct-launch self-isolation (#3644)"
           }
         ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4568970",
+            "subject": "Offset: OFFSETGAPTYPE extends, fillets or chamfers polyline corner gaps (#1506)"
+          },
+          {
+            "commit": "7f212ef",
+            "subject": "Dimension text below the line (\\X) and leader text at DIMSCALE (#1055, #1056) (#1084)"
+          },
+          {
+            "commit": "9907d92",
+            "subject": "FILLET/CHAMFER with polylines: picked side, two polylines, middle segments, closed polylines, arc segments (#1223)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
+      "name": "cadcraft Nightly v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
+      "ts": "2026-11-30T01:34:02Z",
+      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
       "name": "cadcraft Nightly v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
@@ -1403,23 +1442,6 @@
       "url": "https://github.com/storytold/cadcraft/releases/tag/v0.17.0",
       "changes": 59,
       "new_contributors": 13,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.16.0",
-      "name": "CADCraft v0.16.0",
-      "ts": "2026-11-01T19:26:52Z",
-      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.16.0",
-      "changes": 24,
-      "new_contributors": 1,
       "platforms": [
         "macOS",
         "Windows",
@@ -1802,5 +1824,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T21:01:28+00:00"
+  "updated_at": "2026-11-30T02:48:34+00:00"
 }

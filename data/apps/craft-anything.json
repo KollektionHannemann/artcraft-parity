@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "b6c0a6c",
-  "latest_commit_date": "2026-11-30T03:39:05+07:00",
-  "latest_message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)",
+  "latest_commit": "c3825ad",
+  "latest_commit_date": "2026-11-30T04:27:24+07:00",
+  "latest_message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -45,42 +45,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 989,
-    "revisions_7d": 134,
+    "revisions": 991,
+    "revisions_7d": 136,
     "last_revision": {
-      "ts": "2026-11-29T20:39:05Z",
+      "ts": "2026-11-29T21:27:24Z",
       "kind": "content",
-      "commit": "b6c0a6c",
-      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
-      "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
+      "commit": "c3825ad",
+      "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
+      "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
     },
     "last_update": {
-      "ts": "2026-11-29T20:39:05Z",
+      "ts": "2026-11-29T21:27:24Z",
       "kind": "content",
-      "commit": "b6c0a6c",
-      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
-      "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
+      "commit": "c3825ad",
+      "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
+      "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 20.9,
+    "level": "active",
+    "score": 17.9,
     "active_days_7d": 7,
-    "changes_7d": 208,
-    "changes_14d": 433,
-    "housekeeping_7d": 13,
+    "changes_7d": 209,
+    "changes_14d": 404,
+    "housekeeping_7d": 12,
     "last_code_change": {
-      "ts": "2026-11-29T20:39:05Z",
-      "commit": "b6c0a6c",
-      "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
-      "subject": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
+      "ts": "2026-11-30T01:45:39Z",
+      "commit": "a69c3ed",
+      "commit_full": "a69c3ed75d6c1ead94035f7a2d8c41d202a445ce",
+      "subject": "workspace: keep project folder names inside the byte limit (#2580)"
     },
-    "last_commit_ts": "2026-11-29T20:54:17Z",
+    "last_commit_ts": "2026-11-30T01:45:39Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      33,
       63,
       80,
       28,
@@ -93,7 +92,8 @@
       6,
       8,
       6,
-      88
+      91,
+      1
     ],
     "days": [
       {
@@ -629,20 +629,31 @@
       },
       {
         "d": "2026-11-29",
-        "code": 88,
+        "code": 91,
         "other": 4,
         "samples": [
           {
-            "commit": "b6c0a6c",
-            "subject": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
+            "commit": "ceec35c",
+            "subject": "nightly: enable 07:30 UTC schedule and automatic signer dispatch (#2575)"
           },
           {
-            "commit": "57feb5c",
-            "subject": "Decode generic requirements on Swift protocol conformances (R3.12) (#2570)"
+            "commit": "c3825ad",
+            "subject": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
           },
           {
-            "commit": "d18c596",
-            "subject": "Read nested-depth generic parameters in Swift associated-type references (Qy) (R3.12) (#2569)"
+            "commit": "7d07350",
+            "subject": "Attach a trailing generic signature to its base type in Swift demangling (R3.12) (#2572)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "a69c3ed",
+            "subject": "workspace: keep project folder names inside the byte limit (#2580)"
           }
         ]
       }
@@ -7724,8 +7735,22 @@
       "commit": "b6c0a6c",
       "commit_full": "b6c0a6cbe85accd93e82adaef1c955ac1f0078d2",
       "message": "Demangle Swift metadata instantiation caches for nested generic types (R3.12) (#2571)"
+    },
+    {
+      "ts": "2026-11-29T21:03:40Z",
+      "kind": "content",
+      "commit": "7d07350",
+      "commit_full": "7d07350355bcbcc5055e64e7cd6fc9ece7cdb8d2",
+      "message": "Attach a trailing generic signature to its base type in Swift demangling (R3.12) (#2572)"
+    },
+    {
+      "ts": "2026-11-29T21:27:24Z",
+      "kind": "content",
+      "commit": "c3825ad",
+      "commit_full": "c3825ad128b203c2ba29ae5a36997d5ff640c636",
+      "message": "Decode Swift generic specializations with serialized q flag (R3.12) (#2568)"
     }
   ],
   "history": [],
-  "updated_at": "2026-11-29T21:01:41+00:00"
+  "updated_at": "2026-11-30T02:48:43+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "62978b2",
-  "latest_commit_date": "2026-11-15T11:22:15-05:00",
-  "latest_message": "Share MCP envelopes and restore SVG and DXF parity (#9)",
+  "latest_commit": "3e3c204",
+  "latest_commit_date": "2026-11-29T19:04:32-05:00",
+  "latest_message": "feat(help): show vendor design file compatibility (#173)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -31,6 +31,14 @@
     "features": [],
     "upcoming": [],
     "progress": [
+      {
+        "date": "2026-11-29",
+        "text": "— Help: added a read-only design-file compatibility reference naming vendor"
+      },
+      {
+        "date": "2026-11-29",
+        "text": "— native macOS menu bar uses the existing StencilCraft menu actions through shared craft-menu; state and shortcuts sync with editor focus, with the integrated window bar kept as fallback. Hosted validation pending."
+      },
       {
         "date": "2026-11-15",
         "text": "— Agent surface: JSON-RPC envelopes and bounded line reads use craft-jsonrpc;"
@@ -182,14 +190,6 @@
       {
         "date": "2026-11-02",
         "text": "— Import and trace: import (CLI) / importfile (MCP) read SVG, DXF,"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "— live text engine commands (docs/mcp.md › Text): text.add/text.edit"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "— path editing engine commands (docs/mcp.md): break, join, close,"
       }
     ]
   },
@@ -206,42 +206,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 59,
-    "revisions_7d": 0,
+    "revisions": 61,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-11-15T16:22:15Z",
+      "ts": "2026-11-30T00:04:32Z",
       "kind": "content",
-      "commit": "62978b2",
-      "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
-      "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+      "commit": "3e3c204",
+      "commit_full": "3e3c2048a8ad69ae626b56a91adebf061ad65d11",
+      "message": "feat(help): show vendor design file compatibility (#173)"
     },
     "last_update": {
-      "ts": "2026-11-15T16:22:15Z",
+      "ts": "2026-11-30T00:04:32Z",
       "kind": "content",
-      "commit": "62978b2",
-      "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
-      "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+      "commit": "3e3c204",
+      "commit_full": "3e3c2048a8ad69ae626b56a91adebf061ad65d11",
+      "message": "feat(help): show vendor design file compatibility (#173)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 12.7,
-    "active_days_7d": 6,
-    "changes_7d": 121,
-    "changes_14d": 121,
-    "housekeeping_7d": 21,
+    "score": 15.1,
+    "active_days_7d": 7,
+    "changes_7d": 145,
+    "changes_14d": 145,
+    "housekeeping_7d": 23,
     "last_code_change": {
-      "ts": "2026-11-29T13:14:35Z",
-      "commit": "bea1379",
-      "commit_full": "bea13793f32b2d955054dfd448a9681af63a0925",
-      "subject": "fix(test): use array chunks in feed-arrow mesh regression (#156)"
+      "ts": "2026-11-30T02:39:33Z",
+      "commit": "80f2e50",
+      "commit_full": "80f2e509c65386874526ce41887c46983378eae7",
+      "subject": "chore(i18n): pin the merged StencilCraft translation catalogs (#185)"
     },
-    "last_commit_ts": "2026-11-29T13:14:40Z",
+    "last_commit_ts": "2026-11-30T02:39:33Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -254,7 +253,8 @@
       46,
       1,
       4,
-      9
+      19,
+      14
     ],
     "days": [
       {
@@ -531,20 +531,39 @@
       },
       {
         "d": "2026-11-29",
-        "code": 9,
-        "other": 2,
+        "code": 19,
+        "other": 3,
         "samples": [
           {
-            "commit": "bea1379",
-            "subject": "fix(test): use array chunks in feed-arrow mesh regression (#156)"
+            "commit": "57d7c5c",
+            "subject": "fix(app): close New Document dialog after successful document controls (#170)"
           },
           {
-            "commit": "f1e5cd8",
-            "subject": "fix(ui): route canvas arrow nudges through craft-ui and pad Properties panel (#157)"
+            "commit": "66d191f",
+            "subject": "fix(windows): implement credential-free nightly build preflight (#169)"
           },
           {
-            "commit": "b43c638",
-            "subject": "refactor(ui): migrate remaining raw egui widgets and overlays to craft-ui (#155)"
+            "commit": "7c0382e",
+            "subject": "docs: showcase real StencilCraft artwork (#168)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 14,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "80f2e50",
+            "subject": "chore(i18n): pin the merged StencilCraft translation catalogs (#185)"
+          },
+          {
+            "commit": "c4c62ce",
+            "subject": "fix(i18n): localize new document labels and audit shared catalog coverage (#183)"
+          },
+          {
+            "commit": "08e54e0",
+            "subject": "fix(flatpak): use --device=all for flatpak-builder compatibility on Ubuntu 24.04 (#184)"
           }
         ]
       }
@@ -964,8 +983,22 @@
       "commit": "62978b2",
       "commit_full": "62978b2df0bcfe35927df331cce0fafcd3c2e6a8",
       "message": "Share MCP envelopes and restore SVG and DXF parity (#9)"
+    },
+    {
+      "ts": "2026-11-29T21:46:44Z",
+      "kind": "content",
+      "commit": "32c9d3e",
+      "commit_full": "32c9d3eb92d44c0d484e784c0553cbb51636ef97",
+      "message": "fix(macos): install shared native StencilCraft menu bar (#162)"
+    },
+    {
+      "ts": "2026-11-30T00:04:32Z",
+      "kind": "content",
+      "commit": "3e3c204",
+      "commit_full": "3e3c2048a8ad69ae626b56a91adebf061ad65d11",
+      "message": "feat(help): show vendor design file compatibility (#173)"
     }
   ],
   "history": [],
-  "updated_at": "2026-11-29T21:02:34+00:00"
+  "updated_at": "2026-11-30T02:49:23+00:00"
 }

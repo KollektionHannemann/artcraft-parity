@@ -457,7 +457,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:23:28Z",
     "value_since": "2026-10-15T06:21:11Z",
-    "releases_since": 12,
+    "releases_since": 11,
     "releases_since_capped": true,
     "revisions_since": 160,
     "hours_since": null,
@@ -477,7 +477,7 @@
   },
   "roadmap": {
     "revisions": 250,
-    "revisions_7d": 6,
+    "revisions_7d": 5,
     "last_revision": {
       "ts": "2026-11-26T16:48:11Z",
       "kind": "content",
@@ -497,21 +497,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.3,
-    "active_days_7d": 5,
-    "changes_7d": 61,
-    "changes_14d": 140,
-    "housekeeping_7d": 13,
+    "score": 10.9,
+    "active_days_7d": 4,
+    "changes_7d": 57,
+    "changes_14d": 134,
+    "housekeeping_7d": 10,
     "last_code_change": {
-      "ts": "2026-11-29T20:58:04Z",
-      "commit": "4ef8250",
-      "commit_full": "4ef8250943f14736b799f534288b0639b62c6002",
-      "subject": "feat(pdfcraft): wire craft-nightly for self-isolated nightly launches (#8669)"
+      "ts": "2026-11-29T22:41:47Z",
+      "commit": "984a6dd",
+      "commit_full": "984a6dd3db4894650578bbe79b26369064370454",
+      "subject": "nightly: enable 08:00 UTC schedule and automatic signer dispatch (#8680)"
     },
-    "last_commit_ts": "2026-11-29T20:58:04Z",
+    "last_commit_ts": "2026-11-30T02:16:49Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
-      7,
       6,
       41,
       9,
@@ -524,7 +523,8 @@
       37,
       4,
       8,
-      7
+      8,
+      0
     ],
     "days": [
       {
@@ -1591,9 +1591,13 @@
       },
       {
         "d": "2026-11-29",
-        "code": 7,
+        "code": 8,
         "other": 3,
         "samples": [
+          {
+            "commit": "984a6dd",
+            "subject": "nightly: enable 08:00 UTC schedule and automatic signer dispatch (#8680)"
+          },
           {
             "commit": "4ef8250",
             "subject": "feat(pdfcraft): wire craft-nightly for self-isolated nightly launches (#8669)"
@@ -1601,16 +1605,34 @@
           {
             "commit": "4b3d742",
             "subject": "Text Select Menu now uses Icons instead of text options (#8085)"
-          },
-          {
-            "commit": "65eaacb",
-            "subject": "test(ui-egui): wait for background opens in session reopen test (#8667)"
           }
         ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 0,
+        "other": 1,
+        "samples": []
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
+      "name": "pdfcraft Nightly v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
+      "ts": "2026-11-29T22:39:31Z",
+      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.22.0",
       "name": "PdfCraft v0.22.0",
@@ -1788,23 +1810,6 @@
       "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.15.0",
       "changes": 44,
       "new_contributors": 4,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.14.0",
-      "name": "PdfCraft v0.14.0",
-      "ts": "2026-10-25T13:56:05Z",
-      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.14.0",
-      "changes": 178,
-      "new_contributors": 18,
       "platforms": [
         "macOS",
         "Windows",
@@ -7569,5 +7574,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-29T21:01:04+00:00"
+  "updated_at": "2026-11-30T02:48:15+00:00"
 }
