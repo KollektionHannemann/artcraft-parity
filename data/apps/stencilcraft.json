@@ -227,21 +227,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.3,
-    "active_days_7d": 7,
-    "changes_7d": 147,
-    "changes_14d": 147,
-    "housekeeping_7d": 23,
+    "score": 12.7,
+    "active_days_7d": 6,
+    "changes_7d": 142,
+    "changes_14d": 149,
+    "housekeeping_7d": 24,
     "last_code_change": {
-      "ts": "2026-11-30T05:42:46Z",
-      "commit": "3ef187a",
-      "commit_full": "3ef187a83d65d7f174e4ff4c1914517177afe081",
-      "subject": "feat(nightly): wire craft-nightly for self-isolated direct launch (#188)"
+      "ts": "2026-11-30T21:42:56Z",
+      "commit": "2bdbc2c",
+      "commit_full": "2bdbc2c3d458b23673e950d8d4a465afd20e9566",
+      "subject": "fix(packaging): support -Required and -CheckOnly in Windows sign.ps1 (#193)"
     },
-    "last_commit_ts": "2026-11-30T05:42:46Z",
+    "last_commit_ts": "2026-11-30T22:44:28Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -254,7 +253,8 @@
       1,
       4,
       19,
-      16
+      18,
+      0
     ],
     "days": [
       {
@@ -550,26 +550,59 @@
       },
       {
         "d": "2026-11-30",
-        "code": 16,
-        "other": 1,
+        "code": 18,
+        "other": 3,
         "samples": [
+          {
+            "commit": "2bdbc2c",
+            "subject": "fix(packaging): support -Required and -CheckOnly in Windows sign.ps1 (#193)"
+          },
+          {
+            "commit": "3f9163b",
+            "subject": "build: use four release codegen units (#192)"
+          },
           {
             "commit": "3ef187a",
             "subject": "feat(nightly): wire craft-nightly for self-isolated direct launch (#188)"
-          },
-          {
-            "commit": "79cfa5e",
-            "subject": "ci(sonarcloud,nightly): set sonar projectName=stencilcraft and sync producer_workflow_id (#187)"
-          },
-          {
-            "commit": "80f2e50",
-            "subject": "chore(i18n): pin the merged StencilCraft translation catalogs (#185)"
           }
         ]
       }
     ]
   },
-  "releases": [],
+  "releases": [
+    {
+      "tag": "v0.1.0-nightly.20261130.46530128943.1.g0f6172591139",
+      "name": "stencilcraft Nightly v0.1.0-nightly.20261130.46530128943.1.g0f6172591139",
+      "ts": "2026-11-30T23:39:52Z",
+      "url": "https://github.com/storytold/stencilcraft/releases/tag/v0.1.0-nightly.20261130.46530128943.1.g0f6172591139",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
+    {
+      "tag": "v0.1.0-nightly.20261130.46494131390.1.ged510fa167b2",
+      "name": "stencilcraft Nightly v0.1.0-nightly.20261130.46494131390.1.ged510fa167b2",
+      "ts": "2026-11-30T21:42:29Z",
+      "url": "https://github.com/storytold/stencilcraft/releases/tag/v0.1.0-nightly.20261130.46494131390.1.ged510fa167b2",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    }
+  ],
   "roadmap_history": [
     {
       "ts": "2026-10-29T14:30:36Z",
@@ -1000,5 +1033,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-11-30T12:34:26+00:00"
+  "updated_at": "2026-12-01T03:23:17+00:00"
 }

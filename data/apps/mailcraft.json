@@ -436,21 +436,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.9,
+    "score": 17.2,
     "active_days_7d": 7,
-    "changes_7d": 99,
-    "changes_14d": 205,
+    "changes_7d": 101,
+    "changes_14d": 180,
     "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-11-30T11:57:17Z",
-      "commit": "b76a5f4",
-      "commit_full": "b76a5f4a7b7dd7b1395ec333004bfdf5350826a9",
-      "subject": "#30 part 5: Digital signatures at Send (#1036)"
+      "ts": "2026-12-01T02:04:59Z",
+      "commit": "d665f44",
+      "commit_full": "d665f447a4a33c36a2b296b8a3a699d2368636aa",
+      "subject": "EWS: moves and deletes go up to 25 to a request (#1912) (#1952)"
     },
-    "last_commit_ts": "2026-11-30T11:57:17Z",
+    "last_commit_ts": "2026-12-01T02:04:59Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
-      33,
       27,
       14,
       13,
@@ -463,7 +462,8 @@
       9,
       48,
       9,
-      1
+      3,
+      6
     ],
     "days": [
       {
@@ -1391,12 +1391,39 @@
       },
       {
         "d": "2026-11-30",
-        "code": 1,
-        "other": 0,
+        "code": 3,
+        "other": 1,
         "samples": [
+          {
+            "commit": "6b3a818",
+            "subject": "#2184: a headless MCP server takes the mailbox's lock (#2185)"
+          },
+          {
+            "commit": "996ca3c",
+            "subject": "#30 part 6: opening Encrypted messages (#1115)"
+          },
           {
             "commit": "b76a5f4",
             "subject": "#30 part 5: Digital signatures at Send (#1036)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-01",
+        "code": 6,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d665f44",
+            "subject": "EWS: moves and deletes go up to 25 to a request (#1912) (#1952)"
+          },
+          {
+            "commit": "90830ee",
+            "subject": "EWS: download 100 messages per round in the background instead of 10 (#1911) (#1948)"
+          },
+          {
+            "commit": "b24e7ba",
+            "subject": "EWS: pass over a message whose answer is over the size limit instead of stopping the download (#1910) (#1947)"
           }
         ]
       }
@@ -7171,5 +7198,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-11-30T12:34:00+00:00"
+  "updated_at": "2026-12-01T03:22:37+00:00"
 }

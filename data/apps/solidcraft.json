@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 40.3,
+    "score": 39.2,
     "active_days_7d": 7,
-    "changes_7d": 1881,
-    "changes_14d": 3238,
-    "housekeeping_7d": 63,
+    "changes_7d": 1844,
+    "changes_14d": 3319,
+    "housekeeping_7d": 62,
     "last_code_change": {
-      "ts": "2026-11-30T11:51:39Z",
-      "commit": "ed099c2",
-      "commit_full": "ed099c22461e29772218c86ca81be6e8328a66ff",
-      "subject": "Merge #24270: Assemblies, Fasteners & Sketches: ISO 7092 narrow washers, auto fastener length, rigid world move, where-used/propagate, joint loop diagnostics, a"
+      "ts": "2026-12-01T02:48:18Z",
+      "commit": "15139d7",
+      "commit_full": "15139d7d4cf6b16b5954387288c8831426b2c73e",
+      "subject": "Merge #24671: Fillet: symmetric 3x2 mixed corners pick the extended-face crossing nearest each corner's vertex (Part of #1370)"
     },
-    "last_commit_ts": "2026-11-30T11:51:39Z",
+    "last_commit_ts": "2026-12-01T02:48:18Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      181,
       177,
       215,
       189,
@@ -93,7 +92,8 @@
       314,
       295,
       247,
-      86
+      317,
+      31
     ],
     "days": [
       {
@@ -1124,26 +1124,62 @@
       },
       {
         "d": "2026-11-30",
-        "code": 86,
+        "code": 317,
+        "other": 10,
+        "samples": [
+          {
+            "commit": "d0ca331",
+            "subject": "Merge #23579: Pattern on Path: copies stay on the path, including around a closed loop (#22097)"
+          },
+          {
+            "commit": "264cbc4",
+            "subject": "Merge #24678: Offset Face: a top face moves when a hole cuts its rounded rim away from the cylinder's seam (#18277)"
+          },
+          {
+            "commit": "73b920e",
+            "subject": "Merge #24666: CI: the external corpus run exports nist_ctc_01 and reads it back, the same closed solid must return"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-01",
+        "code": 31,
         "other": 2,
         "samples": [
           {
-            "commit": "ed099c2",
-            "subject": "Merge #24270: Assemblies, Fasteners & Sketches: ISO 7092 narrow washers, auto fastener length, rigid world move, where-used/propagate, joint loop diagnostics, a"
+            "commit": "15139d7",
+            "subject": "Merge #24671: Fillet: symmetric 3x2 mixed corners pick the extended-face crossing nearest each corner's vertex (Part of #1370)"
           },
           {
-            "commit": "3e4acd1",
-            "subject": "Merge #24482: Boundary Surface: a cross curve with a corner on a G1 edge takes the tangent of its piece inside"
+            "commit": "a3dc788",
+            "subject": "Merge #24805: Thicken: an offset sheet is proved once where it is made, not again each time the body is saved to its record"
           },
           {
-            "commit": "1e6ee0d",
-            "subject": "Merge #24202: Kernel: a weld bead a hair off parallel to a sloped hull face can now be cut, joined and intersected"
+            "commit": "c887156",
+            "subject": "Merge #24750: Appearance: the look you pick shows on the picked bodies or faces while the dialog is open"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.53.0",
+      "name": "SolidCraft v0.53.0",
+      "ts": "2026-11-30T19:17:05Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.53.0",
+      "changes": 411,
+      "new_contributors": 12,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.52.0",
       "name": "SolidCraft v0.52.0",
@@ -1312,7 +1348,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.48.0-nightly.20261124.161.1",
@@ -1328,23 +1364,6 @@
         "Web"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.48.1",
-      "name": "SolidCraft v0.48.1",
-      "ts": "2026-11-24T05:12:06Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.48.1",
-      "changes": 2,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -2759,5 +2778,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-11-30T12:33:53+00:00"
+  "updated_at": "2026-12-01T03:22:26+00:00"
 }
