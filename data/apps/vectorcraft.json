@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "26e721e",
-  "latest_commit_date": "2026-11-30T15:11:50-08:00",
-  "latest_message": "Docs: readiness and depth scores match what main ships (#10199)",
+  "latest_commit": "3b69517",
+  "latest_commit_date": "2026-12-01T06:33:42-08:00",
+  "latest_message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,11 +340,23 @@
     "progress": [
       {
         "date": "2026-11-29",
+        "text": "Randomize Fill Colors joins the Color Effects add-on (Object › Plug-ins › Color Effects): each selected filled path, compound path and live compound shape, inside groups and graph series too, gets a fill color of its own at random: any color, tints of a global or spot swatch, or grays between a minimum and a maximum percent, with a seed that repeats the result and Preview, as one undo step (addon.color.randomFill); art on a locked artboard keeps its fill (also when ids names it), except new art made there while it is still selected."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Mark Bounds of Each joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): each selected object gets its own inward corner marks, or a rectangle, on its geometric or visual bounds, stroked in the color and weight given, stacked directly above it; clip groups are measured by their clipping path. A dialog with Preview, one undo step (addon.arrange.markBounds). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-29",
         "text": "Match Objects joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the other selected objects take the width, the height or both, the bounding-box angle and the stacking place of the key object, or of the top or the bottom selected object, about a reference point, with Preview, as one undo step (addon.arrange.match). A VectorCraft addition: headline numbers unchanged."
       },
       {
         "date": "2026-11-29",
         "text": "Offset Objects joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the selected objects are chained one after another in a row or a column with a set gap (negative to overlap them), in stacking order or by position, either way; the first stays in place and the others move only along the row or column, as one undo step (addon.arrange.offset). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Group by Row joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the selected objects whose visual bounds overlap from top to bottom go into one group for each row (or, by column, from left to right), within their own layer or group and artboard, at the stacking place of their frontmost member; an object alone in its row stays as it is. One undo step, with a previewed dialog (addon.arrange.groupRows). A VectorCraft addition: headline numbers unchanged."
       },
       {
         "date": "2026-11-28",
@@ -485,18 +497,6 @@
       {
         "date": "2026-11-13",
         "text": "Banner Hems and Grommets in the Cutting Tools add-on (Object › Plug-ins › Cutting Tools): on the chosen sides of the selected art's bounds, or of each artboard, a hem line at a set depth inside the edge and grommet marks (a circle with a cross) at a set inset, one at each end of a side and the rest spread evenly at most a set spacing apart, stroked in a chosen swatch; a dialog with Preview, one undo step (addon.cutting.banner). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "Gradient panel › Method: Hue Clockwise and Hue Counterclockwise mix a linear, radial, conic or diamond gradient's colors around the hue wheel in one direction, so red to blue passes through magenta one way and through yellow and green the other (paint.editGradient method: hue-clockwise, hue-counterclockwise); SVG and PDF exports write such a gradient as an image."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Stencil Bridges in the Cutting Tools add-on (Object › Plug-ins › Cutting Tools): strips of a set width are cut out of the selected art so that every island of a stencil cut from it (the inside of an O, a hole in a shape) stays attached to the sheet, by the shortest crossings first, vertical, horizontal or the shortest among 12 directions 15° apart, with up to 16 bridges per island; type is measured by its glyph outlines and stays type, and the original goes to a hidden layer or is replaced. One undo step (addon.cutting.bridges). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "Pattern libraries: Patterns › Grit Textures, a second built-in pattern library, holds eight seamless black textures (Fine Grain, Coarse Grit, Sand, Speckle, Stipple, Scratches, Sparse Flecks and Dense Flecks) on tiles of 18 to 36 pt, each drawn the same way every time; marks that reach past a tile edge continue on the next tile, so the tiles join without a seam (swatch.library.add). Scores and estimates unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 0,
+    "revisions_since": 3,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 271,
-    "revisions_7d": 12,
+    "revisions": 274,
+    "revisions_7d": 15,
     "last_revision": {
-      "ts": "2026-11-30T23:11:50Z",
-      "kind": "parity",
-      "commit": "26e721e",
-      "commit_full": "26e721e71900c088e0f12bc18f355e8e06c3a322",
-      "message": "Docs: readiness and depth scores match what main ships (#10199)"
+      "ts": "2026-12-01T14:33:42Z",
+      "kind": "content",
+      "commit": "3b69517",
+      "commit_full": "3b6951705b595a11f3a1e47f4cde4d5f7ffa63bc",
+      "message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)"
     },
     "last_update": {
-      "ts": "2026-11-30T23:11:50Z",
-      "kind": "parity",
-      "commit": "26e721e",
-      "commit_full": "26e721e71900c088e0f12bc18f355e8e06c3a322",
-      "message": "Docs: readiness and depth scores match what main ships (#10199)"
+      "ts": "2026-12-01T14:33:42Z",
+      "kind": "content",
+      "commit": "3b69517",
+      "commit_full": "3b6951705b595a11f3a1e47f4cde4d5f7ffa63bc",
+      "message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 31.1,
+    "score": 33.8,
     "active_days_7d": 7,
-    "changes_7d": 972,
-    "changes_14d": 1519,
+    "changes_7d": 1021,
+    "changes_14d": 1568,
     "housekeeping_7d": 36,
     "last_code_change": {
-      "ts": "2026-12-01T03:18:27Z",
-      "commit": "703252d",
-      "commit_full": "703252de65ef081ac45863b679840680c89fcdb5",
-      "subject": "Scripts: list rebuilds count against the run, a stop is not masked, bad answers throw at the call (#10334)"
+      "ts": "2026-12-01T21:11:17Z",
+      "commit": "a5a3e40",
+      "commit_full": "a5a3e40c5e3bd3ae1feab52d393f9a8c28775258",
+      "subject": "Scripts: Document.print prints to an installed printer and app.printerList lists the printers (#9087)"
     },
-    "last_commit_ts": "2026-12-01T03:18:27Z",
+    "last_commit_ts": "2026-12-01T21:11:17Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       219,
@@ -570,7 +570,7 @@
       269,
       112,
       74,
-      8
+      57
     ],
     "days": [
       {
@@ -1740,26 +1740,42 @@
       },
       {
         "d": "2026-12-01",
-        "code": 8,
+        "code": 57,
         "other": 1,
         "samples": [
           {
-            "commit": "703252d",
-            "subject": "Scripts: list rebuilds count against the run, a stop is not masked, bad answers throw at the call (#10334)"
+            "commit": "a5a3e40",
+            "subject": "Scripts: Document.print prints to an installed printer and app.printerList lists the printers (#9087)"
           },
           {
-            "commit": "e4da493",
-            "subject": "Selection: a path selected whole shows its anchors without direction handles (#10344)"
+            "commit": "085d231",
+            "subject": "Tests: ACL replacement tests run without the acl tools (#10461)"
           },
           {
-            "commit": "ec9c4cf",
-            "subject": "MCP: ui.menuDialog's params text names the dialog keys ui.inspect reports (#10084)"
+            "commit": "eb8e3b4",
+            "subject": "Vector Halftone: round and diamond dots stay in their cell, so dark tones join cleanly (#10452)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
+      "name": "vectorcraft Nightly v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
+      "ts": "2026-12-01T09:52:08Z",
+      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.25.1",
       "name": "VectorCraft v0.25.1",
@@ -1935,23 +1951,6 @@
       "ts": "2026-10-28T17:38:39Z",
       "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.18.0",
       "changes": 151,
-      "new_contributors": 8,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.17.0",
-      "name": "VectorCraft v0.17.0",
-      "ts": "2026-10-25T14:01:11Z",
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.17.0",
-      "changes": 212,
       "new_contributors": 8,
       "platforms": [
         "macOS",
@@ -9158,7 +9157,85 @@
       ],
       "full_prev": 62.0,
       "kind": "parity"
+    },
+    {
+      "commit": "83b2c22",
+      "commit_full": "83b2c22b784e8ad1111371245ee3818b97aa39a5",
+      "commit_date": "2026-12-01T06:18:27-08:00",
+      "ts": "2026-12-01T14:18:27Z",
+      "message": "Arrange Tools: Mark Bounds of Each draws corner marks or a rectangle on each selected object's bounds (#10148)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "38e453c",
+      "commit_full": "38e453c0349c56b84df6833d2edf5ae683c520e1",
+      "commit_date": "2026-12-01T06:26:18-08:00",
+      "ts": "2026-12-01T14:26:18Z",
+      "message": "Arrange Tools: Group by Row puts each row of the selection in its own group (#10139)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3b69517",
+      "commit_full": "3b6951705b595a11f3a1e47f4cde4d5f7ffa63bc",
+      "commit_date": "2026-12-01T06:33:42-08:00",
+      "ts": "2026-12-01T14:33:42Z",
+      "message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T03:19:55+00:00"
+  "updated_at": "2026-12-01T21:39:57+00:00"
 }

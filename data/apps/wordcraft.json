@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "303c80a",
-  "latest_commit_date": "2026-11-28T22:56:50Z",
-  "latest_message": "Layout: index numbering definition lookups (#4640)",
+  "latest_commit": "30b8f02",
+  "latest_commit_date": "2026-12-01T22:18:09+07:00",
+  "latest_message": "i18n: Hindi (hi) as an interface language (#8252)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-11-21",
+    "last_updated": "2026-11-28",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -329,12 +329,28 @@
     ],
     "progress": [
       {
+        "date": "2026-12-01",
+        "text": "Hindi interface language (hi): File › Options › Interface language offers हिन्दी, and hi, hi-IN and hiIN.UTF-8 system locales pick it. The catalog is craft-i18n's locales/hi/wordcraft.tsv (craft-i18n.rev at 217f413); interface text is drawn by the embedded Noto Sans Devanagari face. No Hindi proofing, so the Hindi interface doesn't set the language of new documents. Readiness estimates unchanged."
+      },
+      {
         "date": "2026-11-28",
         "text": "Layout indexes numbering definitions for each list and STYLEREF walk. List labels still follow the document's literal labels, start overrides and nested restart rules (#3615)."
       },
       {
+        "date": "2026-11-28",
+        "text": "Tracked changes made in WordCraft and saved as DOCX or Word XML are dated (w:date) in local wall-clock time with a Z, as Word writes and reads it, with their UTC time beside it in w16du:dateUtc (craft-libs#3220); they were saved in UTC, so Word showed them shifted by the author's offset from UTC (#6851). A change keeps its UTC time and is grouped by it, so two edits an hour apart in the repeated hour as daylight saving time ends stay separate changes, also after a save and reopen. A change read from a file is written as read: open doesn't guess the zone of a w:date without dateUtc. No ranked gap closed; readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-27",
+        "text": "Home › Paragraph › Borders with whole table cells selected (the table, rows, columns or a block of cells) borders the cells as one block, as Word does, instead of drawing a box around each paragraph in them: All Borders gives a continuous grid, Outside and Inside follow the block's edges, a single side toggles, and No Border clears the cells (#7874)."
+      },
+      {
         "date": "2026-11-27",
         "text": "Replace with curls a quote typed there when smart quotes are on, as typing does: finding ^034 and replacing with a typed \" curls stray straight quotes in bulk; ^034 and ^039 stay straight, and a curly quote a typed ' also finds is left and not counted (#7307)."
+      },
+      {
+        "date": "2026-11-25",
+        "text": "Review › Comments › Delete is a split button whose menu has Delete, Delete All Comments in Document and Delete All Resolved Comments, which deletes each resolved comment with its replies and keeps the open ones (review.deleteComment {\"resolved\": true}, #7818). Readiness estimates unchanged."
       },
       {
         "date": "2026-11-24",
@@ -471,31 +487,15 @@
       {
         "date": "2026-11-12",
         "text": "Competing distinct official relationship targets leave validator role selection ambiguous (#5875); coverage explains skipped dependent joins in either relationship order. Repeated targets remain unique. Synthetic checks only; readiness and format-fidelity estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "DOCX: w:lnNumType without a positive w:countBy leaves line numbering off, as Word does, instead of numbering every line on screen, in PDF export and on re-save (#6209). Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "PDF exports and print jobs mark tracked changes in the Track Changes Options colours and marks (insertions blue, deletions red in the reporter's setup), and deletions marked Hidden take no space; without Print Markup the print job lays out the final text, so its page count matches the export. The print preview pages as the job prints, and the preview and downloaded PNGs draw headers and footers at full strength (#5232, #6267). MCP and control-screenshot rendering (#6266), STYLEREF of hidden deletions (#6263) and the preview cache's numeral key (#6265) remain."
-      },
-      {
-        "date": "2026-11-09",
-        "text": "Touchpad and mouse-wheel scroll speed settings (#6146): scales Wayland touchpad point input by default (4×) so two-finger scrolling matches desktop speed rather than crawling 1:1, and scales mouse wheel line distance; File › Options › Advanced › Scrolling; commands ui.scrollSpeed and ui.touchpadScrollSpeed."
-      },
-      {
-        "date": "2026-11-09",
-        "text": "Touchpad and mouse-wheel scroll speed settings (#6146): scales Wayland touchpad point input by default (4×) so two-finger scrolling matches desktop speed rather than crawling 1:1, and scales mouse wheel line distance; File › Options › Advanced › Scrolling; commands ui.scrollSpeed and ui.touchpadScrollSpeed."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:53Z",
     "value_since": "2026-10-10T18:11:53Z",
-    "releases_since": 10,
+    "releases_since": 9,
     "releases_since_capped": true,
-    "revisions_since": 631,
+    "revisions_since": 635,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,39 +520,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 635,
-    "revisions_7d": 7,
+    "revisions": 639,
+    "revisions_7d": 11,
     "last_revision": {
-      "ts": "2026-11-28T22:56:50Z",
+      "ts": "2026-12-01T15:18:09Z",
       "kind": "content",
-      "commit": "303c80a",
-      "commit_full": "303c80a253413b18e26ac0f8cdb985273b1e8876",
-      "message": "Layout: index numbering definition lookups (#4640)"
+      "commit": "30b8f02",
+      "commit_full": "30b8f025d266c378621c82b32213915d99a4839f",
+      "message": "i18n: Hindi (hi) as an interface language (#8252)"
     },
     "last_update": {
-      "ts": "2026-11-28T22:56:50Z",
+      "ts": "2026-12-01T15:18:09Z",
       "kind": "content",
-      "commit": "303c80a",
-      "commit_full": "303c80a253413b18e26ac0f8cdb985273b1e8876",
-      "message": "Layout: index numbering definition lookups (#4640)"
+      "commit": "30b8f02",
+      "commit_full": "30b8f025d266c378621c82b32213915d99a4839f",
+      "message": "i18n: Hindi (hi) as an interface language (#8252)"
     },
-    "self_reported": "2026-11-21"
+    "self_reported": "2026-11-28"
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 17.4,
+    "level": "buzzing",
+    "score": 20.8,
     "active_days_7d": 7,
-    "changes_7d": 135,
-    "changes_14d": 211,
+    "changes_7d": 154,
+    "changes_14d": 230,
     "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-12-01T01:15:08Z",
-      "commit": "14112e7",
-      "commit_full": "14112e7137794b7b23fd187431a22fb5396eec12",
-      "subject": "Title bar: the search box is a quiet field again (#7682) (#8197)"
+      "ts": "2026-12-01T17:49:04Z",
+      "commit": "8b5bfa7",
+      "commit_full": "8b5bfa78bf52ebea7531f35d0d7b42fcae3f03fe",
+      "subject": "fix(options): show the Read Aloud speed with two decimals (#7987) (#8259)"
     },
-    "last_commit_ts": "2026-12-01T01:15:08Z",
+    "last_commit_ts": "2026-12-01T17:49:04Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       15,
@@ -568,7 +568,7 @@
       15,
       20,
       6,
-      1
+      20
     ],
     "days": [
       {
@@ -1561,18 +1561,42 @@
       },
       {
         "d": "2026-12-01",
-        "code": 1,
+        "code": 20,
         "other": 0,
         "samples": [
           {
-            "commit": "14112e7",
-            "subject": "Title bar: the search box is a quiet field again (#7682) (#8197)"
+            "commit": "8b5bfa7",
+            "subject": "fix(options): show the Read Aloud speed with two decimals (#7987) (#8259)"
+          },
+          {
+            "commit": "313e148",
+            "subject": "fix(chrome): widen the command search drop-down (#7983) (#8258)"
+          },
+          {
+            "commit": "9a8786a",
+            "subject": "fix(chrome): mute the AutoSave label while AutoSave is off (#7681) (#8257)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
+      "name": "wordcraft Nightly v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
+      "ts": "2026-12-01T08:19:16Z",
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.19.1-nightly.20261129.46219246875.1.ga3b0f9835fac",
       "name": "wordcraft Nightly v0.19.1-nightly.20261129.46219246875.1.ga3b0f9835fac",
@@ -1748,23 +1772,6 @@
       "url": "https://github.com/storytold/wordcraft/releases/tag/v0.14.0",
       "changes": 18,
       "new_contributors": 3,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.13.2",
-      "name": "WordCraft v0.13.2",
-      "ts": "2026-10-31T03:56:34Z",
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.13.2",
-      "changes": 54,
-      "new_contributors": 11,
       "platforms": [
         "macOS",
         "Windows",
@@ -16400,7 +16407,99 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "36e7ee7",
+      "commit_full": "36e7ee7adeb918bcedd6f7b1efc04f3a12330124",
+      "commit_date": "2026-12-01T10:54:25+01:00",
+      "ts": "2026-12-01T09:54:25Z",
+      "message": "#6851: tracked changes are dated in local time, as Word reads w:date (#6876)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e7588ff",
+      "commit_full": "e7588ff9312ee66a9e26933fdf1c8f4a79cbd764",
+      "commit_date": "2026-12-01T11:17:38+01:00",
+      "ts": "2026-12-01T10:17:38Z",
+      "message": "#7874: Home › Borders with whole table cells selected borders the cells (#7946)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "199162f",
+      "commit_full": "199162f96a915198f3415ee41d95373fb34507a7",
+      "commit_date": "2026-12-01T12:24:20+01:00",
+      "ts": "2026-12-01T11:24:20Z",
+      "message": "#7818: Review › Delete: Delete All Comments in Document and Delete All Resolved Comments (#7836)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "30b8f02",
+      "commit_full": "30b8f025d266c378621c82b32213915d99a4839f",
+      "commit_date": "2026-12-01T22:18:09+07:00",
+      "ts": "2026-12-01T15:18:09Z",
+      "message": "i18n: Hindi (hi) as an interface language (#8252)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T03:20:51+00:00"
+  "updated_at": "2026-12-01T21:40:24+00:00"
 }

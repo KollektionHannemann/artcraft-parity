@@ -36,19 +36,19 @@
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 31.3,
-    "active_days_7d": 7,
-    "changes_7d": 806,
-    "changes_14d": 1080,
-    "housekeeping_7d": 5,
+    "level": "quiet",
+    "score": 9.6,
+    "active_days_7d": 1,
+    "changes_7d": 40,
+    "changes_14d": 252,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-01T02:34:57Z",
-      "commit": "92f2b39",
-      "commit_full": "92f2b39417a35bb791bde95962b0b7060885d98f",
-      "subject": "Merge branch 'flaky-remote-calls' into int-1201b"
+      "ts": "2026-12-01T21:28:36Z",
+      "commit": "73b95f1",
+      "commit_full": "73b95f1ef7f6c86e5e95058870a6a2ae004fdf27",
+      "subject": "Route only tasks a runner can claim; issue reviews read no pull request diff (#154)"
     },
-    "last_commit_ts": "2026-12-01T02:34:57Z",
+    "last_commit_ts": "2026-12-01T21:28:36Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
       0,
@@ -56,15 +56,15 @@
       28,
       21,
       70,
-      62,
-      44,
-      201,
-      73,
-      52,
-      172,
-      217,
-      72,
-      19
+      42,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40
     ],
     "days": [
       {
@@ -411,172 +411,54 @@
       },
       {
         "d": "2026-11-23",
-        "code": 62,
+        "code": 42,
         "other": 0,
         "samples": [
           {
-            "commit": "6d9ce5c",
-            "subject": "Merge branch 'runner-login-gap'"
+            "commit": "f769684",
+            "subject": "Merge remote-tracking branch 'origin/main' into mcp-remote-builds"
           },
           {
-            "commit": "bc53025",
-            "subject": "Merge branch 'app-allowed-owners'"
+            "commit": "04b487a",
+            "subject": "Merge main into mcp-remote-builds"
           },
           {
-            "commit": "bde59d5",
-            "subject": "Merge branch 'migrate-retry'"
+            "commit": "e5b0c5f",
+            "subject": "MCP builds and workspaces: /mcp takes a body with a 1 MiB patch, a workspace whose patch failed refuses its other calls, results of a session that cannot settle"
           }
         ]
       },
       {
         "d": "2026-11-24",
-        "code": 44,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "7a25bad",
-            "subject": "Merge branch 'perf-n1'"
-          },
-          {
-            "commit": "e234930",
-            "subject": "Merge branch 'wf-own-lane'"
-          },
-          {
-            "commit": "9ea9e38",
-            "subject": "Merge branch 'fix-classify-select' into deploy3"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-25",
-        "code": 201,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "34cf293",
-            "subject": "Merge branch 'help-port' into decisions"
-          },
-          {
-            "commit": "c6fab54",
-            "subject": "After CI, beside a merge, reads as the merge it is, on the command's line or a later one"
-          },
-          {
-            "commit": "f823da7",
-            "subject": "A reading of a message that carves something out (except, without, other than) is proposed, never run"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-26",
-        "code": 73,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "6d8b144",
-            "subject": "Merge branch 'main' into b-approved-lane"
+            "commit": "18cedac",
+            "subject": "MCP builds test: on a build pod, a line that prints nothing is running once its container starts"
           },
           {
-            "commit": "709c6f2",
-            "subject": "Approved lane: each PR approved for merge gets its own Review, Pre-merge review, Fix-up and Fix job as soon as it is due, beside the repo's regular job, which l"
-          },
-          {
-            "commit": "265aa2b",
-            "subject": "Follow-up issues: cleaned public text, a finding filed before is not posted again, the newest issue is used, and the held merge waits on a named followups wait"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-27",
-        "code": 52,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "cb19771",
-            "subject": "Status comment pings: no option is named by a question or hedge, failed pings stand apart from edits and are given up after 3 tries, questions already shown are"
-          },
-          {
-            "commit": "e9ac3e8",
-            "subject": "Status comment questions ping the asked people once, and an implementation's PR takes the questions over from its issue"
-          },
-          {
-            "commit": "d87a070",
-            "subject": "Status comments of started items go out in repos without the PR status switch: the pr-status step no longer refuses its job there, so the planner queues it and "
-          }
-        ]
-      },
-      {
-        "d": "2026-11-28",
-        "code": 172,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "787714b",
-            "subject": "Merge branch 'live-guards' into int-5"
-          },
-          {
-            "commit": "52c3d38",
-            "subject": "Merge branch 'overlap-land' into int-5"
-          },
-          {
-            "commit": "ff1afcb",
-            "subject": "Merge branch 'conflict-loop' into int-5"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-29",
-        "code": 217,
-        "other": 3,
-        "samples": [
-          {
-            "commit": "af330d2",
-            "subject": "Merge branch 'core-v2-fixr4r-ci' into core-v2-r4"
-          },
-          {
-            "commit": "e13d633",
-            "subject": "Merge branch 'core-v2-fixr4r-merge' into core-v2-r4"
-          },
-          {
-            "commit": "c472321",
-            "subject": "Merge branch 'core-v2-fixr4r-mirror' into core-v2-r4"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-30",
-        "code": 72,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "250015a",
-            "subject": "Fetch pods and the mirror wait request 50m CPU, so a fetch schedules on its workspace's node while the workspace pod holds that node's CPU"
-          },
-          {
-            "commit": "109c6f1",
-            "subject": "A fix-up or review and implement on an item whose review has ended acts on that review at once"
-          },
-          {
-            "commit": "a3cc32b",
-            "subject": "A fix-up on an item approved for merge plans only the review's blocking and recommended findings"
+            "commit": "0164115",
+            "subject": "Merge origin/main into mcp-remote-builds"
           }
         ]
       },
       {
         "d": "2026-12-01",
-        "code": 19,
+        "code": 40,
         "other": 0,
         "samples": [
           {
-            "commit": "92f2b39",
-            "subject": "Merge branch 'flaky-remote-calls' into int-1201b"
+            "commit": "73b95f1",
+            "subject": "Route only tasks a runner can claim; issue reviews read no pull request diff (#154)"
           },
           {
-            "commit": "f602a06",
-            "subject": "Review fixes: a diff neither GitHub nor git gives is the item's named backoff wait and asks a person at the third failure at one head; files a review did not re"
+            "commit": "e51af5f",
+            "subject": "Merge pull request #127"
           },
           {
-            "commit": "4b38f3c",
-            "subject": "The automatic merge rule reads a diff GitHub does not serve from git and no longer holds a PR for size: test files beyond one review read are no reason, and a d"
+            "commit": "176b25e",
+            "subject": "Merge pull request #84"
           }
         ]
       }
@@ -585,5 +467,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-01T03:23:05+00:00"
+  "updated_at": "2026-12-01T21:41:18+00:00"
 }

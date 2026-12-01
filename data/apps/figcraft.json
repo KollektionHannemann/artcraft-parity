@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "571c0a5",
-  "latest_commit_date": "2026-11-28T15:52:30+01:00",
-  "latest_message": "Preserve macOS app signatures in shipped DMGs (#590)",
+  "latest_commit": "1ca3643",
+  "latest_commit_date": "2026-12-02T04:09:37+07:00",
+  "latest_message": "M6: Uno components, variants and code connect (#2171) (#2881)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Figma Design (desktop app 126.10.7)",
-    "last_updated": "2026-11-19",
+    "last_updated": "2026-12-01",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -339,6 +339,18 @@
     ],
     "progress": [
       {
+        "date": "2026-12-01",
+        "text": "· Saved-file refresh review follow-up (M1, #1392): failed automatic refreshes retry after 30 s even if the disk stamp stays unchanged, with immediate retry for an explicit file.refresh. The warning is shown once per file and failed replacement; recovery or a new replacement resets it. Busy tabs keep local work and have bounded retry deadlines. Regression tests cover same-stamp recovery, explicit retry, warning suppression and replacement changes. Numbers unchanged."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "· Saving a file open in two desktop app instances (M1, #1388): a filesystem watcher notices saved changes without repainting stable files, and file.refresh reloads clean native tabs, keeping their identity and view. Local edits, gestures, text and version previews, live sessions and open branch tabs are kept; conflicting saves are refused, including an explicit Save path or Save as to the same file. Path aliases reuse the open tab, and Save as cannot replace another open tab's file. Unsaved edits between independent processes still need a live session. Numbers unchanged."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "· Motion: keyframe animation (the Motion panel) lands — the timeline, the inspector and the easing panel all drive the engine commands (motion.keyframe, motion.keyframeMove, motion.keyframeDelete, motion.keyframeEase, motion.clip, motion.clipUpdate, motion.clipDelete, motion.track, motion.replace, motion.timeline), so a motion edit is one undo step and a read-only document refuses it; Animation is an entry beside Prototype in the mode switcher and opens the Motion timeline, and the preview renders the document at the playhead without ever swapping it into the document. The command set is registered and driven by the timeline, inspector and easing panels, and is exercised by the engine and UI unit tests; the engine command count rises by 10."
+      },
+      {
         "date": "2026-11-07",
         "text": "· M10, #1902: web builds with craft-fonts embed Noto Sans Arabic Regular by default, so Persian and Arabic text has a fallback without FIGCRAFTEMBEDSCRIPTS=Arab; required web builds reject catalogs without that face. Web faces are compressed losslessly at build time and restored once at runtime to keep the default catalog within the WASM size budget. A decode failure logs the unavailable face once; a compiler regression checks generated catalog initialization. Additional scripts remain opt-in. Exact Iran Sans appearance still needs the installed font through supported browsers' local font access. Numbers unchanged."
       },
@@ -485,18 +497,6 @@
       {
         "date": "2026-10-15",
         "text": "· Batch step references (M0.9, #400): a command.batch step can use the id an earlier step made ({\"$step\": n}, a reserved key), so a nested tree takes one call and one undo step. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-15",
-        "text": "· Removing someone from a live session (M9, #338): the host or the file's owner removes a person from the avatar's menu or with collab.removePerson; they keep their copy and can't rejoin while the session runs. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-15",
-        "text": "· Languages (M10, #257, #263, #469, #477, #288): Russian (one/few/many plurals) and Turkish catalogs reviewed by native speakers, Czech and Indonesian drafts, the Japanese draft completed; Preferences ▸ Language lists 12 languages and Latin American Spanish. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-15",
-        "text": "· Zoom previews (M8, #312): when renders from scratch are slow, a new zoom shows the whole view coarsely first, then refines it. Numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 256,
+    "revisions_since": 259,
     "hours_since": {
       "from": [
         273,
@@ -560,39 +560,39 @@
     }
   },
   "roadmap": {
-    "revisions": 308,
-    "revisions_7d": 21,
+    "revisions": 311,
+    "revisions_7d": 24,
     "last_revision": {
-      "ts": "2026-11-28T14:52:30Z",
+      "ts": "2026-12-01T21:09:37Z",
       "kind": "content",
-      "commit": "571c0a5",
-      "commit_full": "571c0a57c0845aaf375851c18c210187f7eb2c6f",
-      "message": "Preserve macOS app signatures in shipped DMGs (#590)"
+      "commit": "1ca3643",
+      "commit_full": "1ca3643b2b9fd6c1311881ab5a677eff21eb3683",
+      "message": "M6: Uno components, variants and code connect (#2171) (#2881)"
     },
     "last_update": {
-      "ts": "2026-11-28T14:52:30Z",
+      "ts": "2026-12-01T21:09:37Z",
       "kind": "content",
-      "commit": "571c0a5",
-      "commit_full": "571c0a57c0845aaf375851c18c210187f7eb2c6f",
-      "message": "Preserve macOS app signatures in shipped DMGs (#590)"
+      "commit": "1ca3643",
+      "commit_full": "1ca3643b2b9fd6c1311881ab5a677eff21eb3683",
+      "message": "M6: Uno components, variants and code connect (#2171) (#2881)"
     },
-    "self_reported": "2026-11-19"
+    "self_reported": "2026-12-01"
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 19.0,
+    "level": "buzzing",
+    "score": 21.9,
     "active_days_7d": 7,
-    "changes_7d": 214,
-    "changes_14d": 272,
-    "housekeeping_7d": 21,
+    "changes_7d": 287,
+    "changes_14d": 345,
+    "housekeeping_7d": 22,
     "last_code_change": {
-      "ts": "2026-12-01T03:19:08Z",
-      "commit": "2ffb737",
-      "commit_full": "2ffb7378244501f56f72ff582e60cdd3b1d7f594",
-      "subject": "M12: boards: a \"+\" let go on empty board opens a picker of the kinds for the next shape (#2801)"
+      "ts": "2026-12-01T21:36:09Z",
+      "commit": "0a0224e",
+      "commit_full": "0a0224ef233b98251562bd25902f750c36cc0cf4",
+      "subject": "perf(ui): cache prototype noodle edges per document version and page (#2894)"
     },
-    "last_commit_ts": "2026-12-01T03:19:08Z",
+    "last_commit_ts": "2026-12-01T21:36:09Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       39,
@@ -608,7 +608,7 @@
       54,
       34,
       10,
-      10
+      83
     ],
     "days": [
       {
@@ -1534,20 +1534,20 @@
       },
       {
         "d": "2026-12-01",
-        "code": 10,
-        "other": 0,
+        "code": 83,
+        "other": 1,
         "samples": [
           {
-            "commit": "2ffb737",
-            "subject": "M12: boards: a \"+\" let go on empty board opens a picker of the kinds for the next shape (#2801)"
+            "commit": "0a0224e",
+            "subject": "perf(ui): cache prototype noodle edges per document version and page (#2894)"
           },
           {
-            "commit": "a1b5234",
-            "subject": "M9: a page hosting the browser build can ask to publish the open file to its own server (#2798)"
+            "commit": "2f3cc9c",
+            "subject": "M5: the presenter's sharp detail renders off the UI thread (#2187) (#2880)"
           },
           {
-            "commit": "4c8471f",
-            "subject": "M3: image exposure follows the reference tool's curve (#2776)"
+            "commit": "1ca3643",
+            "subject": "M6: Uno components, variants and code connect (#2171) (#2881)"
           }
         ]
       }
@@ -9112,7 +9112,76 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "069dcbf",
+      "commit_full": "069dcbf0c0a0f5005a04a113da480228083c847c",
+      "commit_date": "2026-12-02T01:24:31+07:00",
+      "ts": "2026-12-01T18:24:31Z",
+      "message": "M4: keyframe animation - timeline, inspector and easing (#1624) (#2871)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-01",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0c5d774",
+      "commit_full": "0c5d774a9ad35f82557e8fcfa316a8c576d3ba4e",
+      "commit_date": "2026-12-02T03:12:05+07:00",
+      "ts": "2026-12-01T20:12:05Z",
+      "message": "M1: keep saved files in sync across windows (#1388) (#1392)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-01",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1ca3643",
+      "commit_full": "1ca3643b2b9fd6c1311881ab5a677eff21eb3683",
+      "commit_date": "2026-12-02T04:09:37+07:00",
+      "ts": "2026-12-01T21:09:37Z",
+      "message": "M6: Uno components, variants and code connect (#2171) (#2881)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-01",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T03:20:44+00:00"
+  "updated_at": "2026-12-01T21:40:20+00:00"
 }

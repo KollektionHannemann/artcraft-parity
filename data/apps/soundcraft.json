@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "60950ba",
-  "latest_commit_date": "2026-11-28T23:40:00+01:00",
-  "latest_message": "Localization: Simplified Chinese catalogs on the shared localization module (#783)",
+  "latest_commit": "a67a063",
+  "latest_commit_date": "2026-12-01T11:39:13+01:00",
+  "latest_message": "docs: bring ROADMAP.md current through 2026-11-15 (#1574)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -271,6 +271,10 @@
         "text": "(MIDI input): MIDI input devices: keyboards play record-enabled and input-monitored MIDI and instrument tracks live and are recorded into MIDI clips, with a device and channel choice per track. The device switches are in the MIDI inputs section of Setup › Playback Engine (Setup › MIDI › MIDI Input Devices opens the same window) and are kept in the app preferences, per computer, not in the session. Controllers, pitch bend and aftertouch reach the instrument live; a pitch held on two devices or channels sounds until both release it; a full input queue releases the notes of its device and marks the take incomplete. On Linux, live play was checked with a hardware keyboard (Akai MPK mini 3) and recording with a virtual one; macOS and Windows are type-checked only, and there is no MIDI input on FreeBSD or the web. Guide: docs/midi-input.md. No readiness percentage change until that is measured."
       },
       {
+        "date": "2026-11-15",
+        "text": "(27 October–15 November recap): Releases v0.14.0 through v0.20.1; clips draw as a small name pill with shared cut seams, alternate playlist lanes draw on screen and rating stars follow their own switch; the Edit window's I/O column sets volume and pan; edit modes, playback and record colours; Grid and Nudge time scales; a new-tracks workflow; Smart Tool/Pencil shortcuts, held zoom keys, track-colour Color Palette, Sub-counter format menu, searchable I/O menus, scrolling menus, distinct link icons and Insertion Follows Playback; folder-track indentation, stereo input pairs, sends that open their Send window, Alt-click marker deletion and selection-aware Clip menus; the playback engine applies the chosen device and buffer (#1077) and volume automation is read at every sample (#1355); a 256 MiB session cap with a tree-free parser (#892), overflow and bounds hardening across H.264, FLAC, WAV, CAF, tempo, grid, automation and timecode, MIDI tempo/track-flood limits (#890), bounded command journal and score output (#995, #993), clip-FX gain and send-level clamps (#884), clip-group path-traversal rejection and VST3 multi-out instruments with up to 64 buses; MIDI export keeps only the notes a trimmed clip plays, key signatures follow Insert/Cut Time, score export keeps short-bar notes and strips XML-forbidden characters, and WAV bounces carry BWF timecode; Enter presses the default button only without button focus (#1243), the 1/4t quantize grid (#1453), VST3 scan paths (#1450) and portable.txt (#1341) are fixed, CLAP resets keep note-offs (#1464, #1470) and hosted plugins learn when they render offline; the #1144 demo benchmark recorded about a 20 % faster mix bounce on its stated setup; shared craft-update with Flatpak self-update and Linux signing fixes, and a nightly release dry run (#1508); session format and H.264/ProRes codecs move to craft-libs, and audio formats to craft-audio; commands --json (#744), malformed control requests close the connection and Import Audio Browse selects several files (#1089). This is a historical summary, not a new measurement of readiness."
+      },
+      {
         "date": "2026-11-14",
         "text": "AAF import supports a strict CompositionMob SourceClip/Filler subset with external mono/stereo PCM WAV media, editable clips and handles, relink and absolute or relative timecode mapping. The reader shares cached object properties, caps retained property data at 128 MiB and rejects duplicate local references before expansion. AAF export, OMF and .ptx remain missing. No readiness percentage change."
       },
@@ -421,10 +425,6 @@
       {
         "date": "2026-10-12",
         "text": "soundcraft-cli convert rejects an unparsable or zero --rate and an unknown --bit-depth (exit 1, nothing written) instead of converting with a default (#256)"
-      },
-      {
-        "date": "2026-10-12",
-        "text": "Timecode labels with huge fields no longer overflow: frame counts are computed in 128 bits and clamp, so setup.currenttimecode and session.formattime saturate instead of failing (#248)"
       }
     ]
   },
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 9,
     "releases_since_capped": true,
-    "revisions_since": 33,
+    "revisions_since": 34,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 34,
-    "revisions_7d": 2,
+    "revisions": 35,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-11-28T22:40:00Z",
-      "kind": "estimates",
-      "commit": "60950ba",
-      "commit_full": "60950ba88458f927c9e42e718b7ed7cea16fecd8",
-      "message": "Localization: Simplified Chinese catalogs on the shared localization module (#783)"
+      "ts": "2026-12-01T10:39:13Z",
+      "kind": "content",
+      "commit": "a67a063",
+      "commit_full": "a67a0632809021f7745cd20ddfb0ef1389759717",
+      "message": "docs: bring ROADMAP.md current through 2026-11-15 (#1574)"
     },
     "last_update": {
-      "ts": "2026-11-28T22:40:00Z",
-      "kind": "estimates",
-      "commit": "60950ba",
-      "commit_full": "60950ba88458f927c9e42e718b7ed7cea16fecd8",
-      "message": "Localization: Simplified Chinese catalogs on the shared localization module (#783)"
+      "ts": "2026-12-01T10:39:13Z",
+      "kind": "content",
+      "commit": "a67a063",
+      "commit_full": "a67a0632809021f7745cd20ddfb0ef1389759717",
+      "message": "docs: bring ROADMAP.md current through 2026-11-15 (#1574)"
     },
     "self_reported": "2026-11-27"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.9,
-    "active_days_7d": 5,
-    "changes_7d": 58,
-    "changes_14d": 81,
-    "housekeeping_7d": 8,
+    "score": 9.9,
+    "active_days_7d": 6,
+    "changes_7d": 59,
+    "changes_14d": 82,
+    "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-11-29T21:16:21Z",
-      "commit": "bb48622",
-      "commit_full": "bb486228cd02001644ba239c65a0194cd7573851",
-      "subject": "Enable automated nightly schedule and Stage 2 signer dispatch (#1882)"
+      "ts": "2026-12-01T10:15:09Z",
+      "commit": "a3e10d8",
+      "commit_full": "a3e10d89d7c5b7eda9c8761f5620920b90aea007",
+      "subject": "Send menu: a new bus asks mono or stereo (#1547)"
     },
-    "last_commit_ts": "2026-11-29T21:16:21Z",
+    "last_commit_ts": "2026-12-01T10:39:13Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       11,
@@ -489,7 +489,7 @@
       38,
       8,
       0,
-      0
+      1
     ],
     "days": [
       {
@@ -1337,6 +1337,17 @@
           {
             "commit": "40497d7",
             "subject": "Adopt craft-nightly for self-isolated nightly builds (#1943)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-01",
+        "code": 1,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "a3e10d8",
+            "subject": "Send menu: a new bus asks mono or stereo (#1547)"
           }
         ]
       }
@@ -2328,7 +2339,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "estimates"
+    },
+    {
+      "commit": "a67a063",
+      "commit_full": "a67a0632809021f7745cd20ddfb0ef1389759717",
+      "commit_date": "2026-12-01T11:39:13+01:00",
+      "ts": "2026-12-01T10:39:13Z",
+      "message": "docs: bring ROADMAP.md current through 2026-11-15 (#1574)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-27",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T03:20:55+00:00"
+  "updated_at": "2026-12-01T21:40:26+00:00"
 }
