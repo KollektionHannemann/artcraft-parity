@@ -36,22 +36,21 @@
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 9.6,
-    "active_days_7d": 1,
-    "changes_7d": 40,
-    "changes_14d": 252,
-    "housekeeping_7d": 0,
+    "level": "active",
+    "score": 13.0,
+    "active_days_7d": 2,
+    "changes_7d": 77,
+    "changes_14d": 289,
+    "housekeeping_7d": 1,
     "last_code_change": {
-      "ts": "2026-12-01T21:28:36Z",
-      "commit": "73b95f1",
-      "commit_full": "73b95f1ef7f6c86e5e95058870a6a2ae004fdf27",
-      "subject": "Route only tasks a runner can claim; issue reviews read no pull request diff (#154)"
+      "ts": "2026-12-02T16:42:32Z",
+      "commit": "032952c",
+      "commit_full": "032952c4c8c1a31809d6b31d5c1a89ac82d55dcc",
+      "subject": "pg_write_mode follow-ups: no rejoin loop, lock identity, client-side release (#352)"
     },
-    "last_commit_ts": "2026-12-01T21:28:36Z",
+    "last_commit_ts": "2026-12-02T16:42:32Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
-      0,
       49,
       28,
       21,
@@ -64,7 +63,8 @@
       0,
       0,
       0,
-      40
+      45,
+      32
     ],
     "days": [
       {
@@ -445,20 +445,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 40,
+        "code": 45,
         "other": 0,
         "samples": [
           {
-            "commit": "73b95f1",
-            "subject": "Route only tasks a runner can claim; issue reviews read no pull request diff (#154)"
+            "commit": "fb730f6",
+            "subject": "Merge pull request #122"
           },
           {
-            "commit": "e51af5f",
-            "subject": "Merge pull request #127"
+            "commit": "ccb9589",
+            "subject": "Merge pull request #128"
           },
           {
-            "commit": "176b25e",
-            "subject": "Merge pull request #84"
+            "commit": "1e3e4f7",
+            "subject": "Merge pull request #130"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 32,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "032952c",
+            "subject": "pg_write_mode follow-ups: no rejoin loop, lock identity, client-side release (#352)"
+          },
+          {
+            "commit": "c3b382a",
+            "subject": "Postgres writes without the global writer lock: setting pg_write_mode (lock | serializable) (#348)"
+          },
+          {
+            "commit": "c16507c",
+            "subject": "Webhook drain runs beside the sync (#341)"
           }
         ]
       }
@@ -467,5 +486,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-01T21:41:18+00:00"
+  "updated_at": "2026-12-02T17:09:18+00:00"
 }

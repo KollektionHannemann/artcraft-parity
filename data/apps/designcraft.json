@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a948ed8",
-  "latest_commit_date": "2026-12-01T21:40:05+07:00",
-  "latest_message": "Hyphenation: Hindi, Malayalam, Tamil and eight other Indian languages hyphenate (#3404)",
+  "latest_commit": "31e2697",
+  "latest_commit_date": "2026-12-02T15:02:33+01:00",
+  "latest_message": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -310,6 +310,10 @@
     ],
     "progress": [
       {
+        "date": "2026-11-30",
+        "text": "· The view follows the caret (#3405): when typing, the arrow keys, undo or a command such as Insert Footnote takes the caret to where its line isn't in view, the view scrolls just enough to show the whole line, keeping zoom, as in InDesign. Scrolling away by hand, or showing another document, doesn't pull the view back. No readiness percentage change."
+      },
+      {
         "date": "2026-11-29",
         "text": "· With the Type tool, a click (Shift or not) on empty page or on the pasteboard deselects, dropping the caret and the frame holding it, as in InDesign; before, the frame stayed selected until another frame was clicked or the tool changed. Deselecting is not an undo step, and a drag from empty canvas still draws a new text frame. No readiness percentage change."
       },
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-01",
         "text": "· Parent page resizing (#1620): Properties, the Page Tool Control panel and on-page handles resize the selected parent page independently of document pages. Stable parent IDs, repeated resizing, anchors and liquid rules are preserved on the current command modules. Inline parent margin editing targets only the selected parent page and preserves opposite-page margins and document overrides; document commands retain their first-page default before the canvas is initialized. No readiness percentage change."
-      },
-      {
-        "date": "2026-10-31",
-        "text": "· font.list reports the embedding licence of the face that sets each font's text: its OS/2 fsType and what the bits mean (restrictedLicence, bitmapOnly, noSubsetting, editable, previewPrint; null when the font is missing or has no OS/2 table). A script or host that makes PDFs can check every face, bundled and installed ones included, without reading font files. Export behaviour is unchanged. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 7,
     "releases_since_capped": true,
-    "revisions_since": 239,
+    "revisions_since": 242,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,42 +484,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 240,
-    "revisions_7d": 11,
+    "revisions": 243,
+    "revisions_7d": 14,
     "last_revision": {
-      "ts": "2026-12-01T14:40:05Z",
+      "ts": "2026-12-02T14:02:33Z",
       "kind": "content",
-      "commit": "a948ed8",
-      "commit_full": "a948ed8971f5071aaf8002493be75d32e09ff9a1",
-      "message": "Hyphenation: Hindi, Malayalam, Tamil and eight other Indian languages hyphenate (#3404)"
+      "commit": "31e2697",
+      "commit_full": "31e26977dfc5d2bc3e35380386a37ff9727662bf",
+      "message": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)"
     },
     "last_update": {
-      "ts": "2026-12-01T14:40:05Z",
+      "ts": "2026-12-02T14:02:33Z",
       "kind": "content",
-      "commit": "a948ed8",
-      "commit_full": "a948ed8971f5071aaf8002493be75d32e09ff9a1",
-      "message": "Hyphenation: Hindi, Malayalam, Tamil and eight other Indian languages hyphenate (#3404)"
+      "commit": "31e2697",
+      "commit_full": "31e26977dfc5d2bc3e35380386a37ff9727662bf",
+      "message": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.8,
+    "score": 13.8,
     "active_days_7d": 7,
-    "changes_7d": 70,
-    "changes_14d": 110,
+    "changes_7d": 78,
+    "changes_14d": 108,
     "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-01T19:47:28Z",
-      "commit": "109c99d",
-      "commit_full": "109c99d00f8237b678e13716bc6e871e5ac33b29",
-      "subject": "Keep the font picker anchored to its field (#3355)"
+      "ts": "2026-12-02T14:02:33Z",
+      "commit": "31e2697",
+      "commit_full": "31e26977dfc5d2bc3e35380386a37ff9727662bf",
+      "subject": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)"
     },
-    "last_commit_ts": "2026-12-01T19:47:28Z",
+    "last_commit_ts": "2026-12-02T14:02:33Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
-      12,
       8,
       5,
       6,
@@ -532,7 +531,8 @@
       2,
       3,
       5,
-      32
+      40,
+      2
     ],
     "days": [
       {
@@ -1607,20 +1607,35 @@
       },
       {
         "d": "2026-12-01",
-        "code": 32,
+        "code": 40,
         "other": 0,
         "samples": [
           {
-            "commit": "109c99d",
-            "subject": "Keep the font picker anchored to its field (#3355)"
+            "commit": "de79aeb",
+            "subject": "Keep white pixels transparent for uncoloured 1-bit bitmap rasters (#3379) (#3456)"
           },
           {
-            "commit": "6b3578d",
-            "subject": "Merge pull request #2912"
+            "commit": "19b51e7",
+            "subject": "Character Style Options: clearly unset Font Family, show/clear Auto Leading, and commit cleared numeric fields before OK (#3317) (#3337)"
           },
           {
-            "commit": "4f1cec9",
-            "subject": "Merge pull request #2813"
+            "commit": "5b05ac1",
+            "subject": "Export linked anchored images in HTML and reflowable EPUB (#3273) (#3333)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "31e2697",
+            "subject": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)"
+          },
+          {
+            "commit": "128e042",
+            "subject": "View follows the caret (#3405)"
           }
         ]
       }
@@ -7348,7 +7363,76 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "8db3a0b",
+      "commit_full": "8db3a0b18707f744c8ad09af5a59ab4cdbc360c9",
+      "commit_date": "2026-12-02T00:38:39+01:00",
+      "ts": "2026-12-01T23:38:39Z",
+      "message": "Anchored objects: select and resize them with the Selection tool (#1195)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "128e042",
+      "commit_full": "128e042feed23e93d2ad4f8c9d6bde496db2b63b",
+      "commit_date": "2026-12-01T18:28:57-06:00",
+      "ts": "2026-12-02T00:28:57Z",
+      "message": "View follows the caret (#3405)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "31e2697",
+      "commit_full": "31e26977dfc5d2bc3e35380386a37ff9727662bf",
+      "commit_date": "2026-12-02T15:02:33+01:00",
+      "ts": "2026-12-02T14:02:33Z",
+      "message": "Tables keep their column widths past a narrower text column, as in InDesign (#1682)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:40:17+00:00"
+  "updated_at": "2026-12-02T17:06:53+00:00"
 }

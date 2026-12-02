@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/gridcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/gridcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "16c9ef0",
-  "latest_commit_date": "2026-11-26T22:32:05+01:00",
-  "latest_message": "XLSX: keep an unedited embedded chart's XML on save (#1668) (#2404)",
+  "latest_commit": "80e5bf2",
+  "latest_commit_date": "2026-12-02T10:11:27+01:00",
+  "latest_message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -435,7 +435,7 @@
     "value_since": "2026-10-10T18:09:06Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 124,
+    "revisions_since": 125,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -443,42 +443,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 127,
-    "revisions_7d": 15,
+    "revisions": 128,
+    "revisions_7d": 16,
     "last_revision": {
-      "ts": "2026-11-26T21:32:05Z",
+      "ts": "2026-12-02T09:11:27Z",
       "kind": "content",
-      "commit": "16c9ef0",
-      "commit_full": "16c9ef0b76aa9612c84450ccc2a08038888051cb",
-      "message": "XLSX: keep an unedited embedded chart's XML on save (#1668) (#2404)"
+      "commit": "80e5bf2",
+      "commit_full": "80e5bf28573f32d3156c0d1b5a7b1ece5ed9b659",
+      "message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
     },
     "last_update": {
-      "ts": "2026-11-26T21:32:05Z",
+      "ts": "2026-12-02T09:11:27Z",
       "kind": "content",
-      "commit": "16c9ef0",
-      "commit_full": "16c9ef0b76aa9612c84450ccc2a08038888051cb",
-      "message": "XLSX: keep an unedited embedded chart's XML on save (#1668) (#2404)"
+      "commit": "80e5bf2",
+      "commit_full": "80e5bf28573f32d3156c0d1b5a7b1ece5ed9b659",
+      "message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
     },
     "self_reported": "2026-11-16"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.8,
+    "score": 12.1,
     "active_days_7d": 6,
-    "changes_7d": 75,
-    "changes_14d": 128,
+    "changes_7d": 83,
+    "changes_14d": 111,
     "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-01T10:29:43Z",
-      "commit": "226a5d3",
-      "commit_full": "226a5d3d2645959378f78c6501e10e6a74a93b05",
-      "subject": "Print: sheets left out of whole-workbook printing (ODS groundwork) (#4104)"
+      "ts": "2026-12-02T10:00:25Z",
+      "commit": "79c31a6",
+      "commit_full": "79c31a6a9f2cf36597d733d7d826a1711de7391f",
+      "subject": "JSON workbooks: loaded ranges are ordered and on the sheet, damaged arrays are dropped (#2160) (#2328)"
     },
-    "last_commit_ts": "2026-12-01T10:29:43Z",
+    "last_commit_ts": "2026-12-02T10:00:25Z",
     "repo_since": "2026-10-06T02:09:42Z",
     "window": [
-      27,
       7,
       13,
       0,
@@ -491,7 +490,8 @@
       2,
       5,
       0,
-      4
+      7,
+      7
     ],
     "days": [
       {
@@ -1381,20 +1381,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 4,
+        "code": 7,
         "other": 0,
         "samples": [
           {
-            "commit": "226a5d3",
-            "subject": "Print: sheets left out of whole-workbook printing (ODS groundwork) (#4104)"
+            "commit": "d176602",
+            "subject": "dax: aggregation, logical, information and model-info functions (#2228) (#3407)"
           },
           {
-            "commit": "585970c",
-            "subject": "formula: printer dialects and parsing from tokens (ODS groundwork) (#4135)"
+            "commit": "14493aa",
+            "subject": "Dependencies: quick-xml 0.41 to 0.42 (xlsx reads names and values as &str) (#2665)"
           },
           {
-            "commit": "9ed28ba",
-            "subject": "functions: XIRR rejects a Boolean guess (#4045) (#4251)"
+            "commit": "d4ef606",
+            "subject": "Print text that overflows out of the last used column in PDF export (#2333) (#2365)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "79c31a6",
+            "subject": "JSON workbooks: loaded ranges are ordered and on the sheet, damaged arrays are dropped (#2160) (#2328)"
+          },
+          {
+            "commit": "80e5bf2",
+            "subject": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
+          },
+          {
+            "commit": "52276ad",
+            "subject": "Function Arguments dialog: one box per argument with live values (fx, Shift+F3) (#4538)"
           }
         ]
       }
@@ -4524,7 +4543,30 @@
       "breadth_pct": 75.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "80e5bf2",
+      "commit_full": "80e5bf28573f32d3156c0d1b5a7b1ece5ed9b659",
+      "commit_date": "2026-12-02T10:11:27+01:00",
+      "ts": "2026-12-02T09:11:27Z",
+      "message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1050
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Excel (Microsoft 365)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 75.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:40:34+00:00"
+  "updated_at": "2026-12-02T17:07:28+00:00"
 }

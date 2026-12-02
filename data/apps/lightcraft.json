@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/lightcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/lightcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "6f3819a",
-  "latest_commit_date": "2026-12-01T11:03:57+01:00",
-  "latest_message": "LR-EDIT-CURVE: show the selected Tone Curve's sampled input histogram (#987) (#2531)",
+  "latest_commit": "12bfc45",
+  "latest_commit_date": "2026-12-02T00:43:46+01:00",
+  "latest_message": "LR-MERGE-PANO: report omitted photos and pair verification outcomes (#2492)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -50,7 +50,7 @@
       "ready": null,
       "breadth": {
         "label": "Feature breadth (checklist)",
-        "pct": 81.6,
+        "pct": 83.2,
         "range": null,
         "hours": null
       }
@@ -293,6 +293,10 @@
         "text": "Print page setup and PDF output gain the Japanese photo and postcard papers — L判"
       },
       {
+        "date": "2026-10-21",
+        "text": "Panorama diagnostics identify omitted source photos, including all exposures in HDR"
+      },
+      {
         "date": "2026-10-18",
         "text": "Minolta / Konica Minolta MRW decodes from sensor data (12-bit packed and 16-bit words,"
       },
@@ -395,7 +399,7 @@
     "value_since": "2026-11-05T21:23:31Z",
     "releases_since": 5,
     "releases_since_capped": false,
-    "revisions_since": 3,
+    "revisions_since": 4,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -412,42 +416,41 @@
     }
   },
   "roadmap": {
-    "revisions": 20,
-    "revisions_7d": 1,
+    "revisions": 21,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-01T10:03:57Z",
-      "kind": "content",
-      "commit": "6f3819a",
-      "commit_full": "6f3819ab4c233fe885b1219810b24f5f4d3217db",
-      "message": "LR-EDIT-CURVE: show the selected Tone Curve's sampled input histogram (#987) (#2531)"
+      "ts": "2026-12-01T23:43:46Z",
+      "kind": "estimates",
+      "commit": "12bfc45",
+      "commit_full": "12bfc45506d686f9b351d1a9d53a77aaf5a923fb",
+      "message": "LR-MERGE-PANO: report omitted photos and pair verification outcomes (#2492)"
     },
     "last_update": {
-      "ts": "2026-12-01T10:03:57Z",
-      "kind": "content",
-      "commit": "6f3819a",
-      "commit_full": "6f3819ab4c233fe885b1219810b24f5f4d3217db",
-      "message": "LR-EDIT-CURVE: show the selected Tone Curve's sampled input histogram (#987) (#2531)"
+      "ts": "2026-12-01T23:43:46Z",
+      "kind": "estimates",
+      "commit": "12bfc45",
+      "commit_full": "12bfc45506d686f9b351d1a9d53a77aaf5a923fb",
+      "message": "LR-MERGE-PANO: report omitted photos and pair verification outcomes (#2492)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.3,
+    "score": 15.7,
     "active_days_7d": 7,
-    "changes_7d": 102,
-    "changes_14d": 172,
+    "changes_7d": 116,
+    "changes_14d": 169,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-01T10:40:11Z",
-      "commit": "84b296e",
-      "commit_full": "84b296e0d6ee01f47267dd9fd2f1c092c4633e53",
-      "subject": "Import: optional backup copy that mirrors the destination (#4840) (#4847)"
+      "ts": "2026-12-02T14:34:26Z",
+      "commit": "e3e76fd",
+      "commit_full": "e3e76fd0f0a07af1c6d9d2009433721724357b3c",
+      "subject": "Wait for the GPU warm-up before a test or headless process ends (#620) (#4697)"
     },
-    "last_commit_ts": "2026-12-01T10:40:11Z",
+    "last_commit_ts": "2026-12-02T14:34:26Z",
     "repo_since": "2026-09-30T14:04:12Z",
     "window": [
-      19,
       3,
       20,
       9,
@@ -460,7 +463,8 @@
       10,
       1,
       2,
-      6
+      9,
+      13
     ],
     "days": [
       {
@@ -1519,20 +1523,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 6,
+        "code": 9,
         "other": 0,
         "samples": [
           {
-            "commit": "84b296e",
-            "subject": "Import: optional backup copy that mirrors the destination (#4840) (#4847)"
+            "commit": "c1f2cf6",
+            "subject": "LR-EDIT-DETAIL-DENOISE: Choose and remember the denoiser per photo (#4905)"
           },
           {
-            "commit": "1f583dd",
-            "subject": "LR-LIB-CAPTURETIME: give every selected photo the same capture time (#4205) (#4206)"
+            "commit": "7dd7851",
+            "subject": "Desktop: the panic log is kept in the settings folder, never the shared temp folder (#2572) (#2633)"
           },
           {
-            "commit": "56aa693",
-            "subject": "LR-FILT-RATING: = or ≤ no stars shows the unrated photos instead of every photo (#3417) (#3433)"
+            "commit": "12bfc45",
+            "subject": "LR-MERGE-PANO: report omitted photos and pair verification outcomes (#2492)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 13,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "e3e76fd",
+            "subject": "Wait for the GPU warm-up before a test or headless process ends (#620) (#4697)"
+          },
+          {
+            "commit": "e944599",
+            "subject": "Share one GPU device in the thumbnail tests (#4992)"
+          },
+          {
+            "commit": "d5bfabd",
+            "subject": "perf(merge): grid ring search for ANMS point thinning (#4953) (#5003)"
           }
         ]
       }
@@ -2211,7 +2234,30 @@
       "breadth_pct": 81.6,
       "full_prev": 62.0,
       "kind": "content"
+    },
+    {
+      "commit": "12bfc45",
+      "commit_full": "12bfc45506d686f9b351d1a9d53a77aaf5a923fb",
+      "commit_date": "2026-12-02T00:43:46+01:00",
+      "ts": "2026-12-01T23:43:46Z",
+      "message": "LR-MERGE-PANO: report omitted photos and pair verification outcomes (#2492)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": null,
+      "full_pct": 62.0,
+      "full_range": null,
+      "full_hours": [
+        980,
+        1750
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 83.2,
+      "full_prev": 62.0,
+      "kind": "estimates"
     }
   ],
-  "updated_at": "2026-12-01T21:40:05+00:00"
+  "updated_at": "2026-12-02T17:06:25+00:00"
 }

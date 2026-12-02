@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "1ca3643",
-  "latest_commit_date": "2026-12-02T04:09:37+07:00",
-  "latest_message": "M6: Uno components, variants and code connect (#2171) (#2881)",
+  "latest_commit": "c7546e9",
+  "latest_commit_date": "2026-12-02T10:16:44+07:00",
+  "latest_message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Figma Design (desktop app 126.10.7)",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -375,6 +375,10 @@
         "text": "· M1, #2003: the Design panel's Boolean groups menu leads Union, Subtract, Intersect and Exclude with original icons drawn in code from rectangles and polygons (two offset squares, the result filled at reduced alpha); each entry still runs its command."
       },
       {
+        "date": "2026-11-01",
+        "text": "· Korean wraps word by word (M4, #1233): a text layer can ask for wordBreak: keepAll (props, text.wordBreak {mode, ids? | all?}, the Type settings checkbox), and lines break at the spaces between words instead of between Hangul syllables (KLREQ, CSS word-break: keep-all) — a word wider than the box still breaks, as overflow-wrap: break-word. Hanja inside a Korean word stays with it; Chinese and Japanese are untouched (a break is suppressed only when a Hangul letter is one of the two sides). normal stays the default, so every existing file and import wraps as before; node.get reports the option, HTML/CSS code export writes the two CSS rules. keepallpairs, two wrapping tests in crates/text, koreantexttests. Numbers unchanged."
+      },
+      {
         "date": "2026-10-30",
         "text": "M8, #1125: damaged trak size-table offsets are checked instead of wrapping on 32-bit targets, and an incomplete normal track is dropped entirely, never returned in part. Font indexing makes its existing bounds explicit, preserving later faces and sparse name-table reads. Synthetic regression tests in fontdbtests.rs. Numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-10-15",
         "text": "· A text box by dragging (M1, #363): a drag with the Text tool makes a fixed-size text box the size of the drag; a click still makes auto-width text. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-15",
-        "text": "· Batch step references (M0.9, #400): a command.batch step can use the id an earlier step made ({\"$step\": n}, a reserved key), so a nested tree takes one call and one undo step. Numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 259,
+    "revisions_since": 262,
     "hours_since": {
       "from": [
         273,
@@ -560,42 +560,41 @@
     }
   },
   "roadmap": {
-    "revisions": 311,
-    "revisions_7d": 24,
+    "revisions": 314,
+    "revisions_7d": 27,
     "last_revision": {
-      "ts": "2026-12-01T21:09:37Z",
+      "ts": "2026-12-02T03:16:44Z",
       "kind": "content",
-      "commit": "1ca3643",
-      "commit_full": "1ca3643b2b9fd6c1311881ab5a677eff21eb3683",
-      "message": "M6: Uno components, variants and code connect (#2171) (#2881)"
+      "commit": "c7546e9",
+      "commit_full": "c7546e9e0ee05e937d089440c82c9569fb26e3e5",
+      "message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
     },
     "last_update": {
-      "ts": "2026-12-01T21:09:37Z",
+      "ts": "2026-12-02T03:16:44Z",
       "kind": "content",
-      "commit": "1ca3643",
-      "commit_full": "1ca3643b2b9fd6c1311881ab5a677eff21eb3683",
-      "message": "M6: Uno components, variants and code connect (#2171) (#2881)"
+      "commit": "c7546e9",
+      "commit_full": "c7546e9e0ee05e937d089440c82c9569fb26e3e5",
+      "message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
     },
-    "self_reported": "2026-12-01"
+    "self_reported": "2026-12-02"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 21.9,
+    "score": 21.8,
     "active_days_7d": 7,
-    "changes_7d": 287,
-    "changes_14d": 345,
-    "housekeeping_7d": 22,
+    "changes_7d": 308,
+    "changes_14d": 329,
+    "housekeeping_7d": 24,
     "last_code_change": {
-      "ts": "2026-12-01T21:36:09Z",
-      "commit": "0a0224e",
-      "commit_full": "0a0224ef233b98251562bd25902f750c36cc0cf4",
-      "subject": "perf(ui): cache prototype noodle edges per document version and page (#2894)"
+      "ts": "2026-12-02T08:32:20Z",
+      "commit": "5975fa0",
+      "commit_full": "5975fa0dedcb4ad10f646d238ccfb76abd269b2b",
+      "subject": "M5: the presenter's detail margin grows it to at most half the whole-frame texture's pixels (#2879) (#2902)"
     },
-    "last_commit_ts": "2026-12-01T21:36:09Z",
+    "last_commit_ts": "2026-12-02T08:32:20Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      39,
       7,
       8,
       1,
@@ -608,7 +607,8 @@
       54,
       34,
       10,
-      83
+      91,
+      15
     ],
     "days": [
       {
@@ -1534,20 +1534,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 83,
+        "code": 91,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "726365d",
+            "subject": "M12: board tables size rows by their borders and take cell colours (#1736)"
+          },
+          {
+            "commit": "784196a",
+            "subject": "Korean wraps word by word (wordBreak: keepAll) (#1805)"
+          },
+          {
+            "commit": "2ac3a12",
+            "subject": "M6: Link instances to library keeps edits made after the import, and the import keeps no instance swap ids (#2442 follow-up) (#2885)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 15,
         "other": 1,
         "samples": [
           {
-            "commit": "0a0224e",
-            "subject": "perf(ui): cache prototype noodle edges per document version and page (#2894)"
+            "commit": "5975fa0",
+            "subject": "M5: the presenter's detail margin grows it to at most half the whole-frame texture's pixels (#2879) (#2902)"
           },
           {
-            "commit": "2f3cc9c",
-            "subject": "M5: the presenter's sharp detail renders off the UI thread (#2187) (#2880)"
+            "commit": "c7546e9",
+            "subject": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
           },
           {
-            "commit": "1ca3643",
-            "subject": "M6: Uno components, variants and code connect (#2171) (#2881)"
+            "commit": "6194792",
+            "subject": "M11: a plugin can read the web hosts its manifest names (#1883) (#2911)"
           }
         ]
       }
@@ -9181,7 +9200,76 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "784196a",
+      "commit_full": "784196a97ffb11a4ce59c1336e740c0b6175c041",
+      "commit_date": "2026-12-02T06:49:51+07:00",
+      "ts": "2026-12-01T23:49:51Z",
+      "message": "Korean wraps word by word (wordBreak: keepAll) (#1805)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-01",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "61b7590",
+      "commit_full": "61b7590a795b8b11b383de6dde2f8db3e93b987d",
+      "commit_date": "2026-12-02T09:21:10+07:00",
+      "ts": "2026-12-02T02:21:10Z",
+      "message": "M8: Redraw layers while dragging can be turned off, so only the outline moves (#1569) (#2913)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-01",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c7546e9",
+      "commit_full": "c7546e9e0ee05e937d089440c82c9569fb26e3e5",
+      "commit_date": "2026-12-02T10:16:44+07:00",
+      "ts": "2026-12-02T03:16:44Z",
+      "message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-02",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:40:20+00:00"
+  "updated_at": "2026-12-02T17:06:58+00:00"
 }

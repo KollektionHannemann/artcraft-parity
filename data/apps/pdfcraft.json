@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "36d9fd7",
-  "latest_commit_date": "2026-11-26T17:48:11+01:00",
-  "latest_message": "Refuse unsafe stream-qualified tag mutations (#3280)",
+  "latest_commit": "9888be8",
+  "latest_commit_date": "2026-12-02T10:40:18+01:00",
+  "latest_message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 11,
     "releases_since_capped": true,
-    "revisions_since": 160,
+    "revisions_since": 161,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,42 +476,41 @@
     }
   },
   "roadmap": {
-    "revisions": 250,
-    "revisions_7d": 5,
+    "revisions": 251,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-11-26T16:48:11Z",
+      "ts": "2026-12-02T09:40:18Z",
       "kind": "content",
-      "commit": "36d9fd7",
-      "commit_full": "36d9fd726804d87087aff6dce70d1242bb68d82e",
-      "message": "Refuse unsafe stream-qualified tag mutations (#3280)"
+      "commit": "9888be8",
+      "commit_full": "9888be8a18be1dda7c095d516cc5c35a85755808",
+      "message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)"
     },
     "last_update": {
-      "ts": "2026-11-26T16:48:11Z",
+      "ts": "2026-12-02T09:40:18Z",
       "kind": "content",
-      "commit": "36d9fd7",
-      "commit_full": "36d9fd726804d87087aff6dce70d1242bb68d82e",
-      "message": "Refuse unsafe stream-qualified tag mutations (#3280)"
+      "commit": "9888be8",
+      "commit_full": "9888be8a18be1dda7c095d516cc5c35a85755808",
+      "message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)"
     },
     "self_reported": "2026-11-16"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.5,
-    "active_days_7d": 6,
-    "changes_7d": 72,
-    "changes_14d": 143,
-    "housekeeping_7d": 12,
+    "score": 14.9,
+    "active_days_7d": 7,
+    "changes_7d": 89,
+    "changes_14d": 119,
+    "housekeeping_7d": 14,
     "last_code_change": {
-      "ts": "2026-12-01T09:55:10Z",
-      "commit": "4cf59f8",
-      "commit_full": "4cf59f81c27132d1a270ca107d26c726b0323459",
-      "subject": "cli: read option values without matching another option's operand (#7558)"
+      "ts": "2026-12-02T12:16:49Z",
+      "commit": "cf106de",
+      "commit_full": "cf106debf2553b759d46cd464ad539e6649a6546",
+      "subject": "Track clipping, form bounds and layer visibility in the redaction audit (#3155)"
     },
-    "last_commit_ts": "2026-12-01T09:55:10Z",
+    "last_commit_ts": "2026-12-02T13:38:23Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
-      41,
       9,
       15,
       0,
@@ -524,7 +523,8 @@
       8,
       8,
       13,
-      2
+      2,
+      17
     ],
     "days": [
       {
@@ -1641,10 +1641,46 @@
             "subject": "Wait for the redaction fixture to open and verify its saved PDF (#8891)"
           }
         ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 17,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "cf106de",
+            "subject": "Track clipping, form bounds and layer visibility in the redaction audit (#3155)"
+          },
+          {
+            "commit": "6c2abd6",
+            "subject": "test: keep the nightly socket tests from installing the process-wide profile (#9059)"
+          },
+          {
+            "commit": "b5e13c2",
+            "subject": "test(ui): wait for an encrypted document's view before reading its text layer (#9066)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.23.2",
+      "name": "PdfCraft v0.23.2",
+      "ts": "2026-12-02T11:09:44Z",
+      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.23.1",
       "name": "PdfCraft v0.23.1",
@@ -1821,23 +1857,6 @@
       "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.0",
       "changes": 28,
       "new_contributors": 3,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.17.0",
-      "name": "PdfCraft v0.17.0",
-      "ts": "2026-11-01T19:33:10Z",
-      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.17.0",
-      "changes": 12,
-      "new_contributors": 2,
       "platforms": [
         "macOS",
         "Windows",
@@ -7600,7 +7619,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "9888be8",
+      "commit_full": "9888be8a18be1dda7c095d516cc5c35a85755808",
+      "commit_date": "2026-12-02T10:40:18+01:00",
+      "ts": "2026-12-02T09:40:18Z",
+      "message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:40:10+00:00"
+  "updated_at": "2026-12-02T17:06:37+00:00"
 }

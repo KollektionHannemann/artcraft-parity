@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/UCSLabs/mailcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/UCSLabs/mailcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "d914177",
-  "latest_commit_date": "2026-12-01T11:19:43Z",
-  "latest_message": "Add automatic sentence capitals to the composer (#1719)",
+  "latest_commit": "8a7e847",
+  "latest_commit_date": "2026-12-02T01:00:58Z",
+  "latest_message": "i18n: add Turkish (tr) preview interface language (#1711)",
   "parsed": {
     "stage": "public beta",
     "next_stage": "leaving",
@@ -122,7 +122,7 @@
         "pct": 60.0
       },
       {
-        "label": "Languages (one complete, sixteen previews)",
+        "label": "Languages (one complete, seventeen previews)",
         "pct": 20.0
       },
       {
@@ -407,7 +407,7 @@
     "value_since": "2026-10-12T18:17:00Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 271,
+    "revisions_since": 272,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -415,42 +415,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 276,
-    "revisions_7d": 7,
+    "revisions": 277,
+    "revisions_7d": 8,
     "last_revision": {
-      "ts": "2026-12-01T11:19:43Z",
-      "kind": "content",
-      "commit": "d914177",
-      "commit_full": "d914177fbce27b5c0bba5e5d575127af58c57b6c",
-      "message": "Add automatic sentence capitals to the composer (#1719)"
+      "ts": "2026-12-02T01:00:58Z",
+      "kind": "estimates",
+      "commit": "8a7e847",
+      "commit_full": "8a7e84753caf541a40d888c93f199e4fd3e8a9dd",
+      "message": "i18n: add Turkish (tr) preview interface language (#1711)"
     },
     "last_update": {
-      "ts": "2026-12-01T11:19:43Z",
-      "kind": "content",
-      "commit": "d914177",
-      "commit_full": "d914177fbce27b5c0bba5e5d575127af58c57b6c",
-      "message": "Add automatic sentence capitals to the composer (#1719)"
+      "ts": "2026-12-02T01:00:58Z",
+      "kind": "estimates",
+      "commit": "8a7e847",
+      "commit_full": "8a7e84753caf541a40d888c93f199e4fd3e8a9dd",
+      "message": "i18n: add Turkish (tr) preview interface language (#1711)"
     },
     "self_reported": "2026-11-29"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 19.1,
+    "score": 18.8,
     "active_days_7d": 7,
-    "changes_7d": 121,
-    "changes_14d": 200,
-    "housekeeping_7d": 7,
+    "changes_7d": 118,
+    "changes_14d": 183,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-01T19:38:14Z",
-      "commit": "570bafe",
-      "commit_full": "570bafef47b4fdff5643b408f178ccff941732e6",
-      "subject": "#2222: encrypting at Send follow-ups (#2236)"
+      "ts": "2026-12-02T14:44:08Z",
+      "commit": "13f457a",
+      "commit_full": "13f457a9b196e25197c66f060ef455de72e83f0d",
+      "subject": "An Exchange server account takes in the signature saved in Outlook on the web (#2165)"
     },
-    "last_commit_ts": "2026-12-01T19:38:14Z",
+    "last_commit_ts": "2026-12-02T14:44:08Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
-      27,
       14,
       13,
       4,
@@ -463,7 +462,8 @@
       48,
       9,
       3,
-      26
+      27,
+      9
     ],
     "days": [
       {
@@ -1410,9 +1410,13 @@
       },
       {
         "d": "2026-12-01",
-        "code": 26,
+        "code": 27,
         "other": 2,
         "samples": [
+          {
+            "commit": "0afdca8",
+            "subject": "#1683: Hebrew dialogs and pages read from the right, through one shared helper (#2218)"
+          },
           {
             "commit": "570bafe",
             "subject": "#2222: encrypting at Send follow-ups (#2236)"
@@ -1420,10 +1424,25 @@
           {
             "commit": "d1ced9a",
             "subject": "#2160: ask STATUS one folder at a time when a server stalls on a batch (#2212)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 9,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "13f457a",
+            "subject": "An Exchange server account takes in the signature saved in Outlook on the web (#2165)"
           },
           {
-            "commit": "ada6874",
-            "subject": "Zimbra accounts, part 1: account kind and the crates/zimbra protocol (#1538)"
+            "commit": "05764c1",
+            "subject": "Reules edit (#1177)"
+          },
+          {
+            "commit": "9c1b762",
+            "subject": "Printing follow-ups: a job's report survives a dialog on top; web pictures print as the pane has them (#2266)"
           }
         ]
       }
@@ -7219,7 +7238,30 @@
       "breadth_pct": 79.4,
       "full_prev": 25.0,
       "kind": "content"
+    },
+    {
+      "commit": "8a7e847",
+      "commit_full": "8a7e84753caf541a40d888c93f199e4fd3e8a9dd",
+      "commit_date": "2026-12-02T01:00:58Z",
+      "ts": "2026-12-02T01:00:58Z",
+      "message": "i18n: add Turkish (tr) preview interface language (#1711)",
+      "stage": "public beta",
+      "next_stage": "leaving",
+      "last_updated": "2026-11-29",
+      "full_pct": 25.0,
+      "full_range": null,
+      "full_hours": [
+        410,
+        800
+      ],
+      "full_label": "Full target (everything Outlook does)",
+      "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
+      "mainstream_pct": 35.0,
+      "essentials_pct": 50.0,
+      "breadth_pct": 79.4,
+      "full_prev": 25.0,
+      "kind": "estimates"
     }
   ],
-  "updated_at": "2026-12-01T21:41:12+00:00"
+  "updated_at": "2026-12-02T17:09:04+00:00"
 }

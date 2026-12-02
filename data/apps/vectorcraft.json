@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3b69517",
-  "latest_commit_date": "2026-12-01T06:33:42-08:00",
-  "latest_message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)",
+  "latest_commit": "3860a80",
+  "latest_commit_date": "2026-12-01T18:28:19-08:00",
+  "latest_message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-01",
+        "text": "Common Tangents and Smooth Bridge are one dialog, Common Tangents… (#10465): Connect tangents joins the two tangents of each kind into one closed shape, and with External, Straight or Curved picks between the tangent lines and Smooth Bridge's curved outline, with Radius, Constant Gap, Reach and Keep Originals; the Smooth Bridge… menu item is gone, and addon.pathtools.bridge still runs and opens the dialog with External and Curved (connect and curved on addon.pathtools.commonTangents). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
         "date": "2026-11-29",
         "text": "Randomize Fill Colors joins the Color Effects add-on (Object › Plug-ins › Color Effects): each selected filled path, compound path and live compound shape, inside groups and graph series too, gets a fill color of its own at random: any color, tints of a global or spot swatch, or grays between a minimum and a maximum percent, with a seed that repeats the result and Preview, as one undo step (addon.color.randomFill); art on a locked artboard keeps its fill (also when ids names it), except new art made there while it is still selected."
       },
@@ -389,6 +393,10 @@
       {
         "date": "2026-11-19",
         "text": "Quick Pen toolbar on the canvas while the tool is active: Straight Line, Continuous Arc and Sharp Corner Arc, Flip Arc, and More Options with Hide Toolbar, Pin Toolbar Position and Reset Toolbar Position; it follows the drawing beside the path's last point and its handle drags it (tool.quickPen.flipArc, window.quickPenToolbar, Window › Quick Pen Toolbar; part of #2660). Headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Quick Pen arc size with Ctrl+wheel: over the canvas, a touchpad scroll or a mouse wheel turned with Ctrl makes the arc size 15° larger or smaller per step, as ] and [ do, and the view stays put (tool.quickPen.arcLarger, tool.quickPen.arcSmaller; part of #2660). Headline numbers unchanged."
       },
       {
         "date": "2026-11-19",
@@ -489,14 +497,6 @@
       {
         "date": "2026-11-14",
         "text": "Unit Converter add-on (Object › Plug-ins › Unit Converter): a panel with one field per unit (pt, picas, in, mm, cm, px, ft & in, m, yd, ft, Q, Ha) where a length typed in any field updates the others as it is typed; From Selection reads the selection's width or height, Apply sets it as one undo step, and each field copies its value with or without the unit (addon.units.convert, addon.units.selectionSize, #5528). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "Packaging Tools add-on (Object › Plug-ins › Packaging Tools): fold line roles for dielines (Cut, Crease, Partial Cut, Perforation), each carried by the swatch on a path's top stroke through a per-document role table that native files keep; PDF prints a role line on its swatch's separation when that swatch is a spot color, as the default role swatches are, and SVG, DXF and HP-GL keep the stroke's color. Make Cut Line, Make Crease Line, Make Partial Cut Line and Make Perforation Line give the selected paths a role, overprinting by default, and make a missing role swatch; the Fold Lines panel counts each role in the selection or the document, and its Role Swatches… picks another swatch for a role (addon.packaging.setRole, addon.packaging.roles, addon.packaging.setRoleSwatch). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "Banner Hems and Grommets in the Cutting Tools add-on (Object › Plug-ins › Cutting Tools): on the chosen sides of the selected art's bounds, or of each artboard, a hem line at a set depth inside the edge and grommet marks (a circle with a cross) at a set inset, one at each end of a side and the rest spread evenly at most a set spacing apart, stroked in a chosen swatch; a dialog with Preview, one undo step (addon.cutting.banner). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 3,
+    "revisions_since": 5,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 274,
-    "revisions_7d": 15,
+    "revisions": 276,
+    "revisions_7d": 14,
     "last_revision": {
-      "ts": "2026-12-01T14:33:42Z",
+      "ts": "2026-12-02T02:28:19Z",
       "kind": "content",
-      "commit": "3b69517",
-      "commit_full": "3b6951705b595a11f3a1e47f4cde4d5f7ffa63bc",
-      "message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)"
+      "commit": "3860a80",
+      "commit_full": "3860a8025c3f2186d0843d3ee05bf84738045aab",
+      "message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)"
     },
     "last_update": {
-      "ts": "2026-12-01T14:33:42Z",
+      "ts": "2026-12-02T02:28:19Z",
       "kind": "content",
-      "commit": "3b69517",
-      "commit_full": "3b6951705b595a11f3a1e47f4cde4d5f7ffa63bc",
-      "message": "Color Effects: Randomize Fill Colors gives each selected filled path its own random fill (#10091)"
+      "commit": "3860a80",
+      "commit_full": "3860a8025c3f2186d0843d3ee05bf84738045aab",
+      "message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.8,
+    "score": 33.3,
     "active_days_7d": 7,
-    "changes_7d": 1021,
-    "changes_14d": 1568,
-    "housekeeping_7d": 36,
+    "changes_7d": 998,
+    "changes_14d": 1418,
+    "housekeeping_7d": 34,
     "last_code_change": {
-      "ts": "2026-12-01T21:11:17Z",
-      "commit": "a5a3e40",
-      "commit_full": "a5a3e40c5e3bd3ae1feab52d393f9a8c28775258",
-      "subject": "Scripts: Document.print prints to an installed printer and app.printerList lists the printers (#9087)"
+      "ts": "2026-12-02T16:17:26Z",
+      "commit": "766d1ce",
+      "commit_full": "766d1cece877e40ff91f4215b9a883ae7329ae96",
+      "subject": "xtask: test-lint fails on a hit of any rule in the changed lines (#10591)"
     },
-    "last_commit_ts": "2026-12-01T21:11:17Z",
+    "last_commit_ts": "2026-12-02T16:17:26Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      219,
       173,
       19,
       38,
@@ -570,7 +569,8 @@
       269,
       112,
       74,
-      57
+      67,
+      59
     ],
     "days": [
       {
@@ -1740,20 +1740,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 57,
+        "code": 67,
         "other": 1,
         "samples": [
           {
-            "commit": "a5a3e40",
-            "subject": "Scripts: Document.print prints to an installed printer and app.printerList lists the printers (#9087)"
+            "commit": "3852fa4",
+            "subject": "Pathfinder: Divide and Live Paint report paths too complex to map (#10484)"
           },
           {
-            "commit": "085d231",
-            "subject": "Tests: ACL replacement tests run without the acl tools (#10461)"
+            "commit": "977062a",
+            "subject": "Tests: check the contrast answer for a Difference square in an isolating group (#10462)"
           },
           {
-            "commit": "eb8e3b4",
-            "subject": "Vector Halftone: round and diamond dots stay in their cell, so dark tones join cleanly (#10452)"
+            "commit": "ae508e0",
+            "subject": "Preferences: Reset All Warning Dialogs turns dismissed warnings back on (#10500)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 59,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "766d1ce",
+            "subject": "xtask: test-lint fails on a hit of any rule in the changed lines (#10591)"
+          },
+          {
+            "commit": "86600f5",
+            "subject": "CI: run vectorcraft-engine's integration tests on shard 4 (#10426)"
+          },
+          {
+            "commit": "9ad67bd",
+            "subject": "Save: a checked save refuses a folder moved outside the write root (#10579)"
           }
         ]
       }
@@ -9235,7 +9254,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "aa557da",
+      "commit_full": "aa557da659dcd49b5e7f775d9510f3225db7603d",
+      "commit_date": "2026-12-01T14:57:33-08:00",
+      "ts": "2026-12-01T22:57:33Z",
+      "message": "Quick Pen: Ctrl+wheel over the canvas changes the arc size (#8808)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3860a80",
+      "commit_full": "3860a8025c3f2186d0843d3ee05bf84738045aab",
+      "commit_date": "2026-12-01T18:28:19-08:00",
+      "ts": "2026-12-02T02:28:19Z",
+      "message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:39:57+00:00"
+  "updated_at": "2026-12-02T17:06:07+00:00"
 }

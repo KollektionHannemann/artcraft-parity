@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 41.8,
+    "score": 40.7,
     "active_days_7d": 7,
-    "changes_7d": 2017,
-    "changes_14d": 3492,
-    "housekeeping_7d": 65,
+    "changes_7d": 1779,
+    "changes_14d": 3464,
+    "housekeeping_7d": 59,
     "last_code_change": {
-      "ts": "2026-12-01T20:28:34Z",
-      "commit": "b388f38",
-      "commit_full": "b388f3880242f96da3c8decad4a097bc54f9e404",
-      "subject": "Merge #21899: Releases: keep version changes visible above installation details"
+      "ts": "2026-12-02T15:50:53Z",
+      "commit": "5ef0aba",
+      "commit_full": "5ef0aba802002972bf4d690a70a82b026808406c",
+      "subject": "solidcore: blend and sweep become their own crates; crate names follow one rule (#25505)"
     },
-    "last_commit_ts": "2026-12-01T20:28:34Z",
+    "last_commit_ts": "2026-12-02T15:50:53Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      177,
       215,
       189,
       120,
@@ -93,7 +92,8 @@
       295,
       247,
       317,
-      204
+      258,
+      95
     ],
     "days": [
       {
@@ -1143,26 +1143,79 @@
       },
       {
         "d": "2026-12-01",
-        "code": 204,
-        "other": 5,
+        "code": 258,
+        "other": 7,
         "samples": [
           {
-            "commit": "b388f38",
-            "subject": "Merge #21899: Releases: keep version changes visible above installation details"
+            "commit": "3531547",
+            "subject": "Merge #25254: Kernel layer stage 8d: a registered kernel thickens, offsets, moves and drafts faces of the bodies it holds"
           },
           {
-            "commit": "268da0d",
-            "subject": "Merge #25153: Kernel layer stage 6h: a registered kernel reads back the bodies it stored for the model cache"
+            "commit": "2e4d786",
+            "subject": "Merge #25253: Kernel layer stage 8c: a registered kernel takes set-back rounds and face-carrying chamfers"
           },
           {
-            "commit": "f56030f",
-            "subject": "Merge #25151: Kernel layer stage 6g: a kernel with its own topology gives its triangles' faces and edges by its own ids"
+            "commit": "be9a840",
+            "subject": "Merge #23155: Threads: the Hole and Thread tools read one thread library"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 95,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5ef0aba",
+            "subject": "solidcore: blend and sweep become their own crates; crate names follow one rule (#25505)"
+          },
+          {
+            "commit": "3039b7f",
+            "subject": "solidcore: offset, shell and thicken become their own crate, solidcore-offset (#25442)"
+          },
+          {
+            "commit": "1dcf429",
+            "subject": "Merge #25375: Insert Design: keep mesh bodies on their subcomponents when structure is kept"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.54.0",
+      "name": "SolidCraft v0.54.0",
+      "ts": "2026-12-02T06:35:59Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.54.0",
+      "changes": 414,
+      "new_contributors": 16,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "minor"
+    },
+    {
+      "tag": "v0.53.0-nightly.20261202.184.1",
+      "name": "SolidCraft v0.53.0-nightly.20261202.184.1 (nightly)",
+      "ts": "2026-12-02T05:56:16Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.53.0-nightly.20261202.184.1",
+      "changes": 413,
+      "new_contributors": 16,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.53.0",
       "name": "SolidCraft v0.53.0",
@@ -1314,7 +1367,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.49.0-nightly.20261125.163.1",
@@ -1322,40 +1375,6 @@
       "ts": "2026-11-25T05:43:42Z",
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.49.0-nightly.20261125.163.1",
       "changes": 58,
-      "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.49.0",
-      "name": "SolidCraft v0.49.0",
-      "ts": "2026-11-25T02:20:04Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.49.0",
-      "changes": null,
-      "new_contributors": 24,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.48.0-nightly.20261124.161.1",
-      "name": "SolidCraft v0.48.0-nightly.20261124.161.1 (nightly)",
-      "ts": "2026-11-24T05:40:11Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.48.0-nightly.20261124.161.1",
-      "changes": 42,
       "new_contributors": 1,
       "platforms": [
         "macOS",
@@ -2778,5 +2797,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-01T21:41:07+00:00"
+  "updated_at": "2026-12-02T17:08:53+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "30b8f02",
-  "latest_commit_date": "2026-12-01T22:18:09+07:00",
-  "latest_message": "i18n: Hindi (hi) as an interface language (#8252)",
+  "latest_commit": "8367994",
+  "latest_commit_date": "2026-12-02T08:39:07+01:00",
+  "latest_message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -495,7 +495,7 @@
     "value_since": "2026-10-10T18:11:53Z",
     "releases_since": 9,
     "releases_since_capped": true,
-    "revisions_since": 635,
+    "revisions_since": 643,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,42 +520,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 639,
-    "revisions_7d": 11,
+    "revisions": 647,
+    "revisions_7d": 18,
     "last_revision": {
-      "ts": "2026-12-01T15:18:09Z",
+      "ts": "2026-12-02T07:39:07Z",
       "kind": "content",
-      "commit": "30b8f02",
-      "commit_full": "30b8f025d266c378621c82b32213915d99a4839f",
-      "message": "i18n: Hindi (hi) as an interface language (#8252)"
+      "commit": "8367994",
+      "commit_full": "836799463a6b9ff061fc7ebf875e0a1d84630ba3",
+      "message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)"
     },
     "last_update": {
-      "ts": "2026-12-01T15:18:09Z",
+      "ts": "2026-12-02T07:39:07Z",
       "kind": "content",
-      "commit": "30b8f02",
-      "commit_full": "30b8f025d266c378621c82b32213915d99a4839f",
-      "message": "i18n: Hindi (hi) as an interface language (#8252)"
+      "commit": "8367994",
+      "commit_full": "836799463a6b9ff061fc7ebf875e0a1d84630ba3",
+      "message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)"
     },
     "self_reported": "2026-11-28"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 20.8,
+    "score": 22.1,
     "active_days_7d": 7,
-    "changes_7d": 154,
-    "changes_14d": 230,
-    "housekeeping_7d": 9,
+    "changes_7d": 152,
+    "changes_14d": 253,
+    "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-01T17:49:04Z",
-      "commit": "8b5bfa7",
-      "commit_full": "8b5bfa78bf52ebea7531f35d0d7b42fcae3f03fe",
-      "subject": "fix(options): show the Read Aloud speed with two decimals (#7987) (#8259)"
+      "ts": "2026-12-02T07:39:07Z",
+      "commit": "e862c6a",
+      "commit_full": "e862c6ad517d73eff2c15ee0fffb906a5cbe5c07",
+      "subject": "Merge pull request #7880"
     },
-    "last_commit_ts": "2026-12-01T17:49:04Z",
+    "last_commit_ts": "2026-12-02T07:39:07Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      15,
       0,
       11,
       9,
@@ -568,7 +567,8 @@
       15,
       20,
       6,
-      20
+      23,
+      35
     ],
     "days": [
       {
@@ -1561,20 +1561,39 @@
       },
       {
         "d": "2026-12-01",
-        "code": 20,
+        "code": 23,
         "other": 0,
         "samples": [
           {
-            "commit": "8b5bfa7",
-            "subject": "fix(options): show the Read Aloud speed with two decimals (#7987) (#8259)"
+            "commit": "012afe2",
+            "subject": "Symbol: the Special Characters \"Shortcut key:\" header is not clipped (#7982) (#8226)"
           },
           {
-            "commit": "313e148",
-            "subject": "fix(chrome): widen the command search drop-down (#7983) (#8258)"
+            "commit": "6c7d31a",
+            "subject": "Customize Ribbon: the \"Show\" column header is not clipped (#7981) (#8212)"
           },
           {
-            "commit": "9a8786a",
-            "subject": "fix(chrome): mute the AutoSave label while AutoSave is off (#7681) (#8257)"
+            "commit": "830e629",
+            "subject": "Equation tab: the Tools group keeps its labels (#7975) (#8198)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 35,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "e862c6a",
+            "subject": "Merge pull request #7880"
+          },
+          {
+            "commit": "c2f7c65",
+            "subject": "Merge pull request #8248"
+          },
+          {
+            "commit": "678e813",
+            "subject": "Merge pull request #8218"
           }
         ]
       }
@@ -16499,7 +16518,191 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "057a8b7",
+      "commit_full": "057a8b79b1d89db008ba7c399df11aba262fc010",
+      "commit_date": "2026-12-02T05:24:22+01:00",
+      "ts": "2026-12-02T04:24:22Z",
+      "message": "#3639: Header and footer commands change the section of the header the caret is in (#3925)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "866b188",
+      "commit_full": "866b188e2a2a5324ec949fbccb141a82aa57a43d",
+      "commit_date": "2026-12-02T05:26:11+01:00",
+      "ts": "2026-12-02T04:26:11Z",
+      "message": "PDF: reuse paragraph-prefix lookups for figure tags (#3614) (#4823)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8e5200f",
+      "commit_full": "8e5200fc47f43d0e52df126da64d56a09b6ceb88",
+      "commit_date": "2026-12-02T07:19:42+01:00",
+      "ts": "2026-12-02T06:19:42Z",
+      "message": "Right-to-left text: Latin text keeps its digits, spaces and punctuation in order (#2150) (#2186)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c5375d8",
+      "commit_full": "c5375d8186f976e11c4091b0a2f5f1a957e7ad87",
+      "commit_date": "2026-12-02T07:21:02+01:00",
+      "ts": "2026-12-02T06:21:02Z",
+      "message": "M15 #1: opt-in DOCX corpus harness (#2899)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "733a410",
+      "commit_full": "733a4100951a65f2181e3eea927f159369ea96ec",
+      "commit_date": "2026-12-02T08:13:42+01:00",
+      "ts": "2026-12-02T07:13:42Z",
+      "message": "Design: apply paragraph spacing presets to built-in styles (#1913) (#2011)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4cf4eac",
+      "commit_full": "4cf4eacc910da167404bad1d24f837824fc4594f",
+      "commit_date": "2026-12-02T08:14:20+01:00",
+      "ts": "2026-12-02T07:14:20Z",
+      "message": "Offer Blank document, Browse… and Home in the empty window (#3126) (#3181)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e70879e",
+      "commit_full": "e70879e08583a68e8be70bb309e4a03625acac14",
+      "commit_date": "2026-12-02T08:38:16+01:00",
+      "ts": "2026-12-02T07:38:16Z",
+      "message": "Mail merge: a recipient list over what it keeps is refused while it is read (#4055)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8367994",
+      "commit_full": "836799463a6b9ff061fc7ebf875e0a1d84630ba3",
+      "commit_date": "2026-12-02T08:39:07+01:00",
+      "ts": "2026-12-02T07:39:07Z",
+      "message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-28",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-01T21:40:24+00:00"
+  "updated_at": "2026-12-02T17:07:07+00:00"
 }
