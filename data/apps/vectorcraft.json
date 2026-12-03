@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3860a80",
-  "latest_commit_date": "2026-12-01T18:28:19-08:00",
-  "latest_message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)",
+  "latest_commit": "7fcf5f3",
+  "latest_commit_date": "2026-12-03T10:46:43-08:00",
+  "latest_message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,8 +339,20 @@
     ],
     "progress": [
       {
+        "date": "2026-12-03",
+        "text": "View › Show Curvature Comb (view.curvatureComb) draws the curvature comb of the selected paths and compound paths: teeth along the normal as long as the curvature, and a line through their tips (#10659). Headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "The desktop Print dialog looks up installed printers in the background. Named printers become selectable after the lookup returns and the dialog applies the list. PDF File is available at once. Physical printing waits for the list to be applied, and Done can save settings while the lookup runs. The dialog shows and announces discovery and disables physical Print until the list is applied."
+      },
+      {
         "date": "2026-12-01",
         "text": "Common Tangents and Smooth Bridge are one dialog, Common Tangents… (#10465): Connect tangents joins the two tangents of each kind into one closed shape, and with External, Straight or Curved picks between the tangent lines and Smooth Bridge's curved outline, with Radius, Constant Gap, Reach and Keep Originals; the Smooth Bridge… menu item is gone, and addon.pathtools.bridge still runs and opens the dialog with External and Curved (connect and curved on addon.pathtools.commonTangents). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "3D and Materials › Materials › Properties: Roughness and Metallic for Extrude & Bevel, Revolve, Inflate and Rotate, shaded with glTF 2.0's metallic-roughness BRDF and written into glTF and USD exports (three-d.md); scores and estimates unchanged."
       },
       {
         "date": "2026-11-29",
@@ -361,6 +373,10 @@
       {
         "date": "2026-11-29",
         "text": "Group by Row joins the Arrange Tools add-on (Object › Plug-ins › Arrange Tools): the selected objects whose visual bounds overlap from top to bottom go into one group for each row (or, by column, from left to right), within their own layer or group and artboard, at the stacking place of their frontmost member; an object alone in its row stays as it is. One undo step, with a previewed dialog (addon.arrange.groupRows). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Flood Fill Artboards joins the Document Tools add-on (Object › Plug-ins › Document Tools): an editable rectangle exactly the size of the active artboard, or of every artboard, in the current fill or a chosen color with no stroke (a chosen RGB color goes into the document's color model, or stays RGB with keepModel), on a layer named Flood Fill (or another name typed), which is made at the bottom of the layers when no top-level layer has that name and otherwise keeps its lock and visibility (a layer that holds a clipping mask is refused). A dialog with Preview, one undo step (addon.document.floodFillArtboards). A VectorCraft addition: headline numbers unchanged."
       },
       {
         "date": "2026-11-28",
@@ -481,31 +497,15 @@
       {
         "date": "2026-11-15",
         "text": "Smooth Bridge joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): two selected circles become one closed outline joined by two concave arcs that touch both circles, so every anchor is smooth; the arcs' radius is a percentage of the smaller circle's radius (1 to 1000%, 100% by default), and Keep Originals adds the outline above the circles instead of replacing them. A dialog with Preview, one undo step (addon.pathtools.bridge). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "Built-in symbol library Weather Icons: adds a sixth procedural symbol library (Window › Symbol Libraries, the Symbols panel's Symbol Libraries Menu) containing six original vector symbols (Sun, Moon, Cloud, Rain, Thunder, Snow) generated in code without default 9-slice guides (part of Gap 5). Headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "Built-in Tech Circuit brush library: Circuit Trace (chamfered art with 45-degree elbows and terminal pads), Bus Lines (parallel conductor pattern) and Terminal Nodes (repeating solder pads, test points and leads), all original geometry generated in code. Ten built-in brush libraries; G5 remaining estimate 3–13 h (estimated), headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "Nest Shapes in the Cutting Tools add-on (Object › Plug-ins › Cutting Tools): the selected objects move close together onto an artboard, a sheet of a set size or a roll of a set width, packed by their bounding boxes with a margin inside the edges and a spacing between them, optionally turning objects 90° to fit; objects that do not fit go in a column beside the sheet; a dialog with Preview, one undo step (addon.cutting.nest). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "Unit Converter add-on (Object › Plug-ins › Unit Converter): a panel with one field per unit (pt, picas, in, mm, cm, px, ft & in, m, yd, ft, Q, Ha) where a length typed in any field updates the others as it is typed; From Selection reads the selection's width or height, Apply sets it as one undo step, and each field copies its value with or without the unit (addon.units.convert, addon.units.selectionSize, #5528). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:14Z",
     "value_since": "2026-11-30T23:11:50Z",
-    "releases_since": 0,
+    "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 5,
+    "revisions_since": 11,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 276,
-    "revisions_7d": 14,
+    "revisions": 282,
+    "revisions_7d": 16,
     "last_revision": {
-      "ts": "2026-12-02T02:28:19Z",
+      "ts": "2026-12-03T18:46:43Z",
       "kind": "content",
-      "commit": "3860a80",
-      "commit_full": "3860a8025c3f2186d0843d3ee05bf84738045aab",
-      "message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)"
+      "commit": "7fcf5f3",
+      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
+      "message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
     },
     "last_update": {
-      "ts": "2026-12-02T02:28:19Z",
+      "ts": "2026-12-03T18:46:43Z",
       "kind": "content",
-      "commit": "3860a80",
-      "commit_full": "3860a8025c3f2186d0843d3ee05bf84738045aab",
-      "message": "Path Precision Tools: Common Tangents and Smooth Bridge are one dialog (#10502)"
+      "commit": "7fcf5f3",
+      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
+      "message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.3,
+    "score": 34.1,
     "active_days_7d": 7,
-    "changes_7d": 998,
-    "changes_14d": 1418,
-    "housekeeping_7d": 34,
+    "changes_7d": 939,
+    "changes_14d": 1384,
+    "housekeeping_7d": 35,
     "last_code_change": {
-      "ts": "2026-12-02T16:17:26Z",
-      "commit": "766d1ce",
-      "commit_full": "766d1cece877e40ff91f4215b9a883ae7329ae96",
-      "subject": "xtask: test-lint fails on a hit of any rule in the changed lines (#10591)"
+      "ts": "2026-12-03T18:46:43Z",
+      "commit": "7fcf5f3",
+      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
+      "subject": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
     },
-    "last_commit_ts": "2026-12-02T16:17:26Z",
+    "last_commit_ts": "2026-12-03T18:46:43Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      173,
       19,
       38,
       47,
@@ -570,7 +569,8 @@
       112,
       74,
       67,
-      59
+      91,
+      107
     ],
     "days": [
       {
@@ -1759,26 +1759,62 @@
       },
       {
         "d": "2026-12-02",
-        "code": 59,
-        "other": 1,
+        "code": 91,
+        "other": 2,
         "samples": [
           {
-            "commit": "766d1ce",
-            "subject": "xtask: test-lint fails on a hit of any rule in the changed lines (#10591)"
+            "commit": "c800d92",
+            "subject": "Tools: show Edit Toolbar alone in the one-column rail (#10610)"
           },
           {
-            "commit": "86600f5",
-            "subject": "CI: run vectorcraft-engine's integration tests on shard 4 (#10426)"
+            "commit": "822651d",
+            "subject": "Scripts: exportFile writes DXF with ExportOptionsAutoCAD (#9266)"
           },
           {
-            "commit": "9ad67bd",
-            "subject": "Save: a checked save refuses a folder moved outside the write root (#10579)"
+            "commit": "923fd71",
+            "subject": "Tests: the PDF 1.3 transparency check reads dictionaries only (#10600)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 107,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "7fcf5f3",
+            "subject": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
+          },
+          {
+            "commit": "6ec7bdd",
+            "subject": "Scripts: path points of other Global Edit members go stale when Global Edit changes them (#10696)"
+          },
+          {
+            "commit": "de5157c",
+            "subject": "Color Picker: the canvas stays undimmed while the picker and preview dialogs are open (#10729)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.25.2",
+      "name": "VectorCraft v0.25.2",
+      "ts": "2026-12-03T07:42:27Z",
+      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.2",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
       "name": "vectorcraft Nightly v0.25.1-nightly.20261201.46594001454.1.g84335645dabd",
@@ -1954,23 +1990,6 @@
       "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.19.0",
       "changes": 294,
       "new_contributors": 13,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "VectorCraft v0.18.0",
-      "ts": "2026-10-28T17:38:39Z",
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.18.0",
-      "changes": 151,
-      "new_contributors": 8,
       "platforms": [
         "macOS",
         "Windows",
@@ -9306,7 +9325,163 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "f207334",
+      "commit_full": "f2073340707778e92ca3b155330b587a2b2d6183",
+      "commit_date": "2026-12-02T13:50:53-08:00",
+      "ts": "2026-12-02T21:50:53Z",
+      "message": "Print: the dialog finds printers on a background job (#10592)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "44c6916",
+      "commit_full": "44c6916bde96092ce9cd625f5113f5ec8b8c3914",
+      "commit_date": "2026-12-03T07:17:43-08:00",
+      "ts": "2026-12-03T15:17:43Z",
+      "message": "Document Tools: Flood Fill Artboards adds an artboard-sized rectangle on its own layer (#10077)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "de87966",
+      "commit_full": "de87966ac0e5cbbb09323a18f889b168ad06800d",
+      "commit_date": "2026-12-03T07:19:16-08:00",
+      "ts": "2026-12-03T15:19:16Z",
+      "message": "Docs: ROADMAP matches what main ships (#10182)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7a14274",
+      "commit_full": "7a14274d569d82705681b5ee8afaf4a20024cb54",
+      "commit_date": "2026-12-03T07:21:12-08:00",
+      "ts": "2026-12-03T15:21:12Z",
+      "message": "3D: Roughness and Metallic on the Materials tab shade and export the surface (#10211)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "20d8cda",
+      "commit_full": "20d8cda7aff7d951a48edb01131d7e6abdd84215",
+      "commit_date": "2026-12-03T07:24:09-08:00",
+      "ts": "2026-12-03T15:24:09Z",
+      "message": "ROADMAP: the Stage line uses the rescored readiness, ~67% (#10366)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7fcf5f3",
+      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
+      "commit_date": "2026-12-03T10:46:43-08:00",
+      "ts": "2026-12-03T18:46:43Z",
+      "message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-02T17:06:07+00:00"
+  "updated_at": "2026-12-03T18:56:20+00:00"
 }

@@ -457,7 +457,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:23:28Z",
     "value_since": "2026-10-15T06:21:11Z",
-    "releases_since": 11,
+    "releases_since": 10,
     "releases_since_capped": true,
     "revisions_since": 161,
     "hours_since": null,
@@ -477,7 +477,7 @@
   },
   "roadmap": {
     "revisions": 251,
-    "revisions_7d": 6,
+    "revisions_7d": 1,
     "last_revision": {
       "ts": "2026-12-02T09:40:18Z",
       "kind": "content",
@@ -497,21 +497,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.9,
+    "score": 13.8,
     "active_days_7d": 7,
-    "changes_7d": 89,
-    "changes_14d": 119,
-    "housekeeping_7d": 14,
+    "changes_7d": 57,
+    "changes_14d": 115,
+    "housekeeping_7d": 12,
     "last_code_change": {
-      "ts": "2026-12-02T12:16:49Z",
-      "commit": "cf106de",
-      "commit_full": "cf106debf2553b759d46cd464ad539e6649a6546",
-      "subject": "Track clipping, form bounds and layer visibility in the redaction audit (#3155)"
+      "ts": "2026-12-03T14:39:04Z",
+      "commit": "1f26293",
+      "commit_full": "1f262934822557831b5f6a8fb81a95516a74fab5",
+      "subject": "Save per-file batch log with step status and failure reasons (#6519)"
     },
-    "last_commit_ts": "2026-12-02T13:38:23Z",
+    "last_commit_ts": "2026-12-03T14:39:04Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
-      9,
       15,
       0,
       1,
@@ -524,7 +523,8 @@
       8,
       13,
       2,
-      17
+      20,
+      2
     ],
     "days": [
       {
@@ -1644,26 +1644,57 @@
       },
       {
         "d": "2026-12-02",
-        "code": 17,
-        "other": 2,
+        "code": 20,
+        "other": 3,
         "samples": [
           {
-            "commit": "cf106de",
-            "subject": "Track clipping, form bounds and layer visibility in the redaction audit (#3155)"
+            "commit": "f785466",
+            "subject": "test(ci): consolidate integration tests into tests/it across 6 crates (#9050)"
           },
           {
-            "commit": "6c2abd6",
-            "subject": "test: keep the nightly socket tests from installing the process-wide profile (#9059)"
+            "commit": "2e7c774",
+            "subject": "test(ui): wait for the installed fonts before the Format text font field is opened (#9055)"
           },
           {
-            "commit": "b5e13c2",
-            "subject": "test(ui): wait for an encrypted document's view before reading its text layer (#9066)"
+            "commit": "91aed4b",
+            "subject": "ci: trial: Windows tests only what is Windows-specific, through nextest (#9063)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "1f26293",
+            "subject": "Save per-file batch log with step status and failure reasons (#6519)"
+          },
+          {
+            "commit": "54d1d5e",
+            "subject": "test(ui-egui): build the sign dialog's dummy passwords instead of writing literals, so Sonar S2068 stops blocking nightlies (#9179)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
+      "name": "pdfcraft Nightly v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
+      "ts": "2026-12-03T11:06:43Z",
+      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.23.2",
       "name": "PdfCraft v0.23.2",
@@ -1840,23 +1871,6 @@
       "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.1",
       "changes": 28,
       "new_contributors": 6,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "PdfCraft v0.18.0",
-      "ts": "2026-11-03T00:59:28Z",
-      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.0",
-      "changes": 28,
-      "new_contributors": 3,
       "platforms": [
         "macOS",
         "Windows",
@@ -7644,5 +7658,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-02T17:06:37+00:00"
+  "updated_at": "2026-12-03T18:56:42+00:00"
 }

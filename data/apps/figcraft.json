@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "c7546e9",
-  "latest_commit_date": "2026-12-02T10:16:44+07:00",
-  "latest_message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)",
+  "latest_commit": "a861545",
+  "latest_commit_date": "2026-12-03T06:33:57+07:00",
+  "latest_message": "M1, #316: the window draws on the power-saving GPU on every start (#2918)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -505,7 +505,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 262,
+    "revisions_since": 265,
     "hours_since": {
       "from": [
         273,
@@ -560,42 +560,41 @@
     }
   },
   "roadmap": {
-    "revisions": 314,
-    "revisions_7d": 27,
+    "revisions": 317,
+    "revisions_7d": 29,
     "last_revision": {
-      "ts": "2026-12-02T03:16:44Z",
+      "ts": "2026-12-02T23:33:57Z",
       "kind": "content",
-      "commit": "c7546e9",
-      "commit_full": "c7546e9e0ee05e937d089440c82c9569fb26e3e5",
-      "message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
+      "commit": "a861545",
+      "commit_full": "a86154580f0a78cb5dab7013cee88244bd598621",
+      "message": "M1, #316: the window draws on the power-saving GPU on every start (#2918)"
     },
     "last_update": {
-      "ts": "2026-12-02T03:16:44Z",
+      "ts": "2026-12-02T23:33:57Z",
       "kind": "content",
-      "commit": "c7546e9",
-      "commit_full": "c7546e9e0ee05e937d089440c82c9569fb26e3e5",
-      "message": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
+      "commit": "a861545",
+      "commit_full": "a86154580f0a78cb5dab7013cee88244bd598621",
+      "message": "M1, #316: the window draws on the power-saving GPU on every start (#2918)"
     },
     "self_reported": "2026-12-02"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 21.8,
+    "score": 23.5,
     "active_days_7d": 7,
-    "changes_7d": 308,
-    "changes_14d": 329,
-    "housekeeping_7d": 24,
+    "changes_7d": 349,
+    "changes_14d": 369,
+    "housekeeping_7d": 28,
     "last_code_change": {
-      "ts": "2026-12-02T08:32:20Z",
-      "commit": "5975fa0",
-      "commit_full": "5975fa0dedcb4ad10f646d238ccfb76abd269b2b",
-      "subject": "M5: the presenter's detail margin grows it to at most half the whole-frame texture's pixels (#2879) (#2902)"
+      "ts": "2026-12-03T18:47:04Z",
+      "commit": "bafdf62",
+      "commit_full": "bafdf62ca91d50f23be1f13de6c65f7cc6224692",
+      "subject": "fix(render): a frame that doesn't clip its content strokes under its children (#2931) (#2991)"
     },
-    "last_commit_ts": "2026-12-02T08:32:20Z",
+    "last_commit_ts": "2026-12-03T18:47:04Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      7,
       8,
       1,
       3,
@@ -608,7 +607,8 @@
       34,
       10,
       91,
-      15
+      33,
+      29
     ],
     "days": [
       {
@@ -1553,20 +1553,39 @@
       },
       {
         "d": "2026-12-02",
-        "code": 15,
-        "other": 1,
+        "code": 33,
+        "other": 2,
         "samples": [
           {
-            "commit": "5975fa0",
-            "subject": "M5: the presenter's detail margin grows it to at most half the whole-frame texture's pixels (#2879) (#2902)"
+            "commit": "a861545",
+            "subject": "M1, #316: the window draws on the power-saving GPU on every start (#2918)"
           },
           {
-            "commit": "c7546e9",
-            "subject": "M6: Open and import Adobe XD (.xd) files, best effort (#2077) (#2912)"
+            "commit": "11d1269",
+            "subject": "perf(render): pages of a large image-heavy file stop decoding their images again on every zoom (#2955) (#2956)"
           },
           {
-            "commit": "6194792",
-            "subject": "M11: a plugin can read the web hosts its manifest names (#1883) (#2911)"
+            "commit": "a0d5aeb",
+            "subject": "M1: the icon set starter has 54 icons (#1453) (#2923)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 29,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "bafdf62",
+            "subject": "fix(render): a frame that doesn't clip its content strokes under its children (#2931) (#2991)"
+          },
+          {
+            "commit": "c184068",
+            "subject": "M6: a .fig kit's Mode binding switches variants and keeps a stretched size (#2865)"
+          },
+          {
+            "commit": "dcc2562",
+            "subject": "M6: .fig export writes no size overrides on a scaled instance (#2936) (#2987)"
           }
         ]
       }
@@ -9269,7 +9288,76 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "163250b",
+      "commit_full": "163250b50edddc446024f7b3cede58efec050187",
+      "commit_date": "2026-12-03T04:54:07+07:00",
+      "ts": "2026-12-02T21:54:07Z",
+      "message": "M7: an Icons tab downloads open icon libraries and places their icons (#1300) (#2929)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-02",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e7f3e11",
+      "commit_full": "e7f3e11469973abff32d07950ca0b761c87d487d",
+      "commit_date": "2026-12-03T05:36:50+07:00",
+      "ts": "2026-12-02T22:36:50Z",
+      "message": "M1: a bell in the tab bar keeps the session's messages, with unread and copy (#2946) (#2948)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-02",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a861545",
+      "commit_full": "a86154580f0a78cb5dab7013cee88244bd598621",
+      "commit_date": "2026-12-03T06:33:57+07:00",
+      "ts": "2026-12-02T23:33:57Z",
+      "message": "M1, #316: the window draws on the power-saving GPU on every start (#2918)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-02",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-02T17:06:58+00:00"
+  "updated_at": "2026-12-03T18:56:56+00:00"
 }

@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 40.7,
+    "score": 41.5,
     "active_days_7d": 7,
-    "changes_7d": 1779,
-    "changes_14d": 3464,
-    "housekeeping_7d": 59,
+    "changes_7d": 1841,
+    "changes_14d": 3564,
+    "housekeeping_7d": 51,
     "last_code_change": {
-      "ts": "2026-12-02T15:50:53Z",
-      "commit": "5ef0aba",
-      "commit_full": "5ef0aba802002972bf4d690a70a82b026808406c",
-      "subject": "solidcore: blend and sweep become their own crates; crate names follow one rule (#25505)"
+      "ts": "2026-12-03T17:48:14Z",
+      "commit": "48cd604",
+      "commit_full": "48cd6043f65d94120584838caecf6bdeeba567b8",
+      "subject": "Merge #25938: Loft: a railed loft its rails cannot follow through runs of one curve builds piece by piece again (T-3530)"
     },
-    "last_commit_ts": "2026-12-02T15:50:53Z",
+    "last_commit_ts": "2026-12-03T17:48:14Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      215,
       189,
       120,
       203,
@@ -93,7 +92,8 @@
       247,
       317,
       258,
-      95
+      198,
+      212
     ],
     "days": [
       {
@@ -1162,26 +1162,79 @@
       },
       {
         "d": "2026-12-02",
-        "code": 95,
-        "other": 0,
+        "code": 198,
+        "other": 1,
         "samples": [
           {
-            "commit": "5ef0aba",
-            "subject": "solidcore: blend and sweep become their own crates; crate names follow one rule (#25505)"
+            "commit": "2b3349e",
+            "subject": "Merge #25637: Sketch profiles: split partially overlapping segments when merging regions"
           },
           {
-            "commit": "3039b7f",
-            "subject": "solidcore: offset, shell and thicken become their own crate, solidcore-offset (#25442)"
+            "commit": "e6aa6ec",
+            "subject": "Merge #25486: fix(ui): keep active Assistant turn alive when opening another document (#25406)"
           },
           {
-            "commit": "1dcf429",
-            "subject": "Merge #25375: Insert Design: keep mesh bodies on their subcomponents when structure is kept"
+            "commit": "c5cdcc1",
+            "subject": "Merge #24587: Sheet metal: hems on edges that meet at a corner build, mitred at the corner (#19706)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 212,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "48cd604",
+            "subject": "Merge #25938: Loft: a railed loft its rails cannot follow through runs of one curve builds piece by piece again (T-3530)"
+          },
+          {
+            "commit": "096928e",
+            "subject": "Merge #25910: Foreign CAD files: import and export go through one boundary crate (RFC 0021)"
+          },
+          {
+            "commit": "1368054",
+            "subject": "Merge #25787: Development: the certified development replaces the sheet model's chart"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.54.0-nightly.20261203.187.1",
+      "name": "SolidCraft v0.54.0-nightly.20261203.187.1 (nightly)",
+      "ts": "2026-12-03T05:56:26Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.54.0-nightly.20261203.187.1",
+      "changes": 194,
+      "new_contributors": 5,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
+    {
+      "tag": "v0.54.1",
+      "name": "SolidCraft v0.54.1",
+      "ts": "2026-12-02T21:21:06Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.54.1",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.54.0",
       "name": "SolidCraft v0.54.0",
@@ -1349,40 +1402,6 @@
         "Web"
       ],
       "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.49.1",
-      "name": "SolidCraft v0.49.1",
-      "ts": "2026-11-25T12:40:48Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.49.1",
-      "changes": 64,
-      "new_contributors": 2,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.49.0-nightly.20261125.163.1",
-      "name": "SolidCraft v0.49.0-nightly.20261125.163.1 (nightly)",
-      "ts": "2026-11-25T05:43:42Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.49.0-nightly.20261125.163.1",
-      "changes": 58,
-      "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
       "source": "release",
       "kind": null
     }
@@ -2797,5 +2816,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-02T17:08:53+00:00"
+  "updated_at": "2026-12-03T18:58:21+00:00"
 }

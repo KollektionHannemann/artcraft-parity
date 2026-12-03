@@ -444,7 +444,7 @@
   },
   "roadmap": {
     "revisions": 128,
-    "revisions_7d": 16,
+    "revisions_7d": 1,
     "last_revision": {
       "ts": "2026-12-02T09:11:27Z",
       "kind": "content",
@@ -464,21 +464,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 12.1,
+    "score": 11.4,
     "active_days_7d": 6,
-    "changes_7d": 83,
-    "changes_14d": 111,
-    "housekeeping_7d": 7,
+    "changes_7d": 31,
+    "changes_14d": 107,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-02T10:00:25Z",
-      "commit": "79c31a6",
-      "commit_full": "79c31a6a9f2cf36597d733d7d826a1711de7391f",
-      "subject": "JSON workbooks: loaded ranges are ordered and on the sheet, damaged arrays are dropped (#2160) (#2328)"
+      "ts": "2026-12-03T15:01:18Z",
+      "commit": "6230613",
+      "commit_full": "623061303f437ed91124d44fb1a092b3aeeb18ac",
+      "subject": "Recalculate TRIMRANGE faster on mostly empty sheets (#5020)"
     },
-    "last_commit_ts": "2026-12-02T10:00:25Z",
+    "last_commit_ts": "2026-12-03T15:01:18Z",
     "repo_since": "2026-10-06T02:09:42Z",
     "window": [
-      7,
       13,
       0,
       2,
@@ -491,7 +490,8 @@
       5,
       0,
       7,
-      7
+      8,
+      2
     ],
     "days": [
       {
@@ -1400,9 +1400,13 @@
       },
       {
         "d": "2026-12-02",
-        "code": 7,
+        "code": 8,
         "other": 0,
         "samples": [
+          {
+            "commit": "a4d025e",
+            "subject": "XLSX: split overlong scalar text literals on save (#3673) (#4965)"
+          },
           {
             "commit": "79c31a6",
             "subject": "JSON workbooks: loaded ranges are ordered and on the sheet, damaged arrays are dropped (#2160) (#2328)"
@@ -1410,10 +1414,21 @@
           {
             "commit": "80e5bf2",
             "subject": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "6230613",
+            "subject": "Recalculate TRIMRANGE faster on mostly empty sheets (#5020)"
           },
           {
-            "commit": "52276ad",
-            "subject": "Function Arguments dialog: one box per argument with live values (fx, Shift+F3) (#4538)"
+            "commit": "c05683b",
+            "subject": "fix(functions): a blank XMATCH/XLOOKUP lookup reference is blank, not zero (#4044) (#4256)"
           }
         ]
       }
@@ -4568,5 +4583,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-02T17:07:28+00:00"
+  "updated_at": "2026-12-03T18:57:18+00:00"
 }

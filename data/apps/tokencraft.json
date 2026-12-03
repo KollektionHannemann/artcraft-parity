@@ -37,21 +37,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.6,
+    "score": 17.9,
     "active_days_7d": 6,
-    "changes_7d": 381,
-    "changes_14d": 381,
-    "housekeeping_7d": 9,
+    "changes_7d": 330,
+    "changes_14d": 398,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-02T14:25:06Z",
-      "commit": "6319fc2",
-      "commit_full": "6319fc230b7c5af5dff5f83c9447011e153267df",
-      "subject": "Prepare TokenCraft for hosted cutover"
+      "ts": "2026-12-03T17:47:50Z",
+      "commit": "190a273",
+      "commit_full": "190a273b9cbfa0fa8192503c2ebd3019ccf04be3",
+      "subject": "Preserve inference and reuse the gateway on Cloudflare releases (#9)"
     },
-    "last_commit_ts": "2026-12-02T14:25:06Z",
+    "last_commit_ts": "2026-12-03T17:47:50Z",
     "repo_since": "2026-07-04T17:45:50Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -64,7 +63,8 @@
       47,
       107,
       0,
-      1
+      5,
+      13
     ],
     "days": [
       {
@@ -282,12 +282,39 @@
       },
       {
         "d": "2026-12-02",
-        "code": 1,
+        "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "6319fc2",
-            "subject": "Prepare TokenCraft for hosted cutover"
+            "commit": "6a993bc",
+            "subject": "Prepare Cloudflare production with an empty provider catalog"
+          },
+          {
+            "commit": "cd81a77",
+            "subject": "Honor database backpressure during connector load checks"
+          },
+          {
+            "commit": "3a74a23",
+            "subject": "Make outage responses non-storable and stop automatic preview deployments"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 13,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "190a273",
+            "subject": "Preserve inference and reuse the gateway on Cloudflare releases (#9)"
+          },
+          {
+            "commit": "1b2f385",
+            "subject": "Show Google sign-in and explicit registration in hosted TokenCraft"
+          },
+          {
+            "commit": "d897d7b",
+            "subject": "Merge remote-tracking branch 'origin/main' into codex/artcraft-hosted-models"
           }
         ]
       }
@@ -296,5 +323,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-02T17:09:28+00:00"
+  "updated_at": "2026-12-03T18:58:50+00:00"
 }
