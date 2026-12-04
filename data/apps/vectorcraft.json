@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "7fcf5f3",
-  "latest_commit_date": "2026-12-03T10:46:43-08:00",
-  "latest_message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)",
+  "latest_commit": "f010eb8",
+  "latest_commit_date": "2026-12-04T10:15:16-08:00",
+  "latest_message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,7 +340,7 @@
     "progress": [
       {
         "date": "2026-12-03",
-        "text": "View › Show Curvature Comb (view.curvatureComb) draws the curvature comb of the selected paths and compound paths: teeth along the normal as long as the curvature, and a line through their tips (#10659). Headline numbers unchanged."
+        "text": "View › Show Curvature Comb (view.curvatureComb) draws the curvature comb of the selected paths and compound paths: teeth along the normal as long as the curvature, and a line through their tips that starts again where the path turns back on itself at a cusp, a straight segment included (#10659). Headline numbers unchanged."
       },
       {
         "date": "2026-12-02",
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 11,
+    "revisions_since": 13,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 282,
-    "revisions_7d": 15,
+    "revisions": 284,
+    "revisions_7d": 17,
     "last_revision": {
-      "ts": "2026-12-03T18:46:43Z",
+      "ts": "2026-12-04T18:15:16Z",
       "kind": "content",
-      "commit": "7fcf5f3",
-      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
-      "message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
+      "commit": "f010eb8",
+      "commit_full": "f010eb86f72c8b925e18b6d27bf25c9f5ea34950",
+      "message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)"
     },
     "last_update": {
-      "ts": "2026-12-03T18:46:43Z",
+      "ts": "2026-12-04T18:15:16Z",
       "kind": "content",
-      "commit": "7fcf5f3",
-      "commit_full": "7fcf5f33e40688553d09fa951f72bf74691b751d",
-      "message": "View: Curvature Comb overlay on selected paths (Fixes #10659) (#10735)"
+      "commit": "f010eb8",
+      "commit_full": "f010eb86f72c8b925e18b6d27bf25c9f5ea34950",
+      "message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 32.2,
+    "score": 33.6,
     "active_days_7d": 7,
-    "changes_7d": 753,
-    "changes_14d": 1398,
-    "housekeeping_7d": 35,
+    "changes_7d": 787,
+    "changes_14d": 1432,
+    "housekeeping_7d": 36,
     "last_code_change": {
-      "ts": "2026-12-04T09:44:56Z",
-      "commit": "780199a",
-      "commit_full": "780199ad43ce715fd5f0dfed8bc02547ce2a7eba",
-      "subject": "Print: the File › Print dialog is titled Print (#10765)"
+      "ts": "2026-12-04T18:15:36Z",
+      "commit": "2df909a",
+      "commit_full": "2df909ac0d1e6601081cf809e3720c1b9ae0fa24",
+      "subject": "Variables: an unfinished Data Set name stays with its document and data set (#10787)"
     },
-    "last_commit_ts": "2026-12-04T09:44:56Z",
+    "last_commit_ts": "2026-12-04T18:15:36Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       38,
@@ -570,7 +570,7 @@
       67,
       91,
       120,
-      20
+      54
     ],
     "days": [
       {
@@ -1797,20 +1797,20 @@
       },
       {
         "d": "2026-12-04",
-        "code": 20,
-        "other": 1,
+        "code": 54,
+        "other": 2,
         "samples": [
           {
-            "commit": "780199a",
-            "subject": "Print: the File › Print dialog is titled Print (#10765)"
+            "commit": "2df909a",
+            "subject": "Variables: an unfinished Data Set name stays with its document and data set (#10787)"
           },
           {
-            "commit": "154d5f6",
-            "subject": "Home: head the recent files \"Recent Files\" (#10760)"
+            "commit": "ef74a39",
+            "subject": "Symbols: the panel and Control bar find the selected instances' symbols once per revision (#10789)"
           },
           {
-            "commit": "3613c7f",
-            "subject": "Direct Selection: Ctrl held before pressing a handle mirrors the opposite handle (#10781)"
+            "commit": "d742a49",
+            "subject": "Type: an unfinished Font Size value stays with the text it was typed for (#10793)"
           }
         ]
       }
@@ -9500,7 +9500,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "24151df",
+      "commit_full": "24151dfe333ae2b9f1ef4fd97cd0de475b28b4bf",
+      "commit_date": "2026-12-04T07:13:51-08:00",
+      "ts": "2026-12-04T15:13:51Z",
+      "message": "Show missing-link markers on the canvas (#5911)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f010eb8",
+      "commit_full": "f010eb86f72c8b925e18b6d27bf25c9f5ea34950",
+      "commit_date": "2026-12-04T10:15:16-08:00",
+      "ts": "2026-12-04T18:15:16Z",
+      "message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T09:50:56+00:00"
+  "updated_at": "2026-12-04T18:30:46+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "2d565ad",
-  "latest_commit_date": "2026-12-04T15:51:51+07:00",
-  "latest_message": "M1: Edit in PhotoCraft waits instead of guessing a fill, keeps links on refused writes and failed batches (#3002) (#3009)",
+  "latest_commit": "d650c5f",
+  "latest_commit_date": "2026-12-04T18:42:47+07:00",
+  "latest_message": "M7: files record the fonts their text uses, so another computer can tell the same face from another version (#1025) (#2928)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -505,7 +505,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 270,
+    "revisions_since": 273,
     "hours_since": {
       "from": [
         273,
@@ -560,39 +560,39 @@
     }
   },
   "roadmap": {
-    "revisions": 322,
-    "revisions_7d": 21,
+    "revisions": 325,
+    "revisions_7d": 24,
     "last_revision": {
-      "ts": "2026-12-04T08:51:51Z",
+      "ts": "2026-12-04T11:42:47Z",
       "kind": "content",
-      "commit": "2d565ad",
-      "commit_full": "2d565add72746b413ffae72d103528041c2bfe33",
-      "message": "M1: Edit in PhotoCraft waits instead of guessing a fill, keeps links on refused writes and failed batches (#3002) (#3009)"
+      "commit": "d650c5f",
+      "commit_full": "d650c5f32d17c572cc23405757e57abec37b8843",
+      "message": "M7: files record the fonts their text uses, so another computer can tell the same face from another version (#1025) (#2928)"
     },
     "last_update": {
-      "ts": "2026-12-04T08:51:51Z",
+      "ts": "2026-12-04T11:42:47Z",
       "kind": "content",
-      "commit": "2d565ad",
-      "commit_full": "2d565add72746b413ffae72d103528041c2bfe33",
-      "message": "M1: Edit in PhotoCraft waits instead of guessing a fill, keeps links on refused writes and failed batches (#3002) (#3009)"
+      "commit": "d650c5f",
+      "commit_full": "d650c5f32d17c572cc23405757e57abec37b8843",
+      "message": "M7: files record the fonts their text uses, so another computer can tell the same face from another version (#1025) (#2928)"
     },
     "self_reported": "2026-12-04"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 23.3,
+    "score": 23.9,
     "active_days_7d": 7,
-    "changes_7d": 269,
-    "changes_14d": 379,
-    "housekeeping_7d": 19,
+    "changes_7d": 278,
+    "changes_14d": 388,
+    "housekeeping_7d": 20,
     "last_code_change": {
-      "ts": "2026-12-04T08:51:51Z",
-      "commit": "2d565ad",
-      "commit_full": "2d565add72746b413ffae72d103528041c2bfe33",
-      "subject": "M1: Edit in PhotoCraft waits instead of guessing a fill, keeps links on refused writes and failed batches (#3002) (#3009)"
+      "ts": "2026-12-04T17:26:59Z",
+      "commit": "a751ae9",
+      "commit_full": "a751ae968d880419ea95aad701a6b039f96a1b43",
+      "subject": "M3: deleting a file's variables reaches library copies bound to them (#3030) (#3032)"
     },
-    "last_commit_ts": "2026-12-04T08:51:51Z",
+    "last_commit_ts": "2026-12-04T17:26:59Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       1,
@@ -608,7 +608,7 @@
       91,
       33,
       29,
-      18
+      27
     ],
     "days": [
       {
@@ -1591,20 +1591,20 @@
       },
       {
         "d": "2026-12-04",
-        "code": 18,
-        "other": 0,
+        "code": 27,
+        "other": 1,
         "samples": [
           {
-            "commit": "2d565ad",
-            "subject": "M1: Edit in PhotoCraft waits instead of guessing a fill, keeps links on refused writes and failed batches (#3002) (#3009)"
+            "commit": "a751ae9",
+            "subject": "M3: deleting a file's variables reaches library copies bound to them (#3030) (#3032)"
           },
           {
-            "commit": "38b5795",
-            "subject": "M3: a scaled instance keeps its scale in another variant (#3008)"
+            "commit": "113ad66",
+            "subject": "fix(pages): deleting the open page keeps the pages list where it was (#3022) (#3023)"
           },
           {
-            "commit": "78be671",
-            "subject": "M1: Edit in PhotoCraft opens an image fill's file there, and each save updates the fill (#3002) (#3007)"
+            "commit": "1f95caf",
+            "subject": "M3: a selected variant lists the set's boolean, text and instance swap properties (#3020) (#3021)"
           }
         ]
       }
@@ -9491,7 +9491,76 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "13e5737",
+      "commit_full": "13e5737f1dfe0bec87e68d5264046a403d1a57fe",
+      "commit_date": "2026-12-04T17:04:32+07:00",
+      "ts": "2026-12-04T10:04:32Z",
+      "message": "M1: Edit in PhotoCraft takes a waiting save in once an undo tells its fill apart, and never takes a failed batch's own write as a save (#3002) (#3010)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-04",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "dd8bad3",
+      "commit_full": "dd8bad312e7deca324984ba57143c8e88ff43753",
+      "commit_date": "2026-12-04T17:59:56+07:00",
+      "ts": "2026-12-04T10:59:56Z",
+      "message": "M5: Unlock all unlocks every locked layer on the page in one step (#3012) (#3013)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-04",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d650c5f",
+      "commit_full": "d650c5f32d17c572cc23405757e57abec37b8843",
+      "commit_date": "2026-12-04T18:42:47+07:00",
+      "ts": "2026-12-04T11:42:47Z",
+      "message": "M7: files record the fonts their text uses, so another computer can tell the same face from another version (#1025) (#2928)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-04",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T09:51:48+00:00"
+  "updated_at": "2026-12-04T18:31:28+00:00"
 }

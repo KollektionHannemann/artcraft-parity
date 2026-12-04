@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "8367994",
-  "latest_commit_date": "2026-12-02T08:39:07+01:00",
-  "latest_message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)",
+  "latest_commit": "3f33f90",
+  "latest_commit_date": "2026-12-04T10:37:24-06:00",
+  "latest_message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-04",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -329,6 +329,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-04",
+        "text": "Windows: a document window can be maximized again, by its maximize button, Win+Up or a drag to the top of the screen, and View › Window › Full Screen fills the screen again (#8838, #8861). Since v0.20.0, where each document is a window of its own, the window was sent back to its normal place a few passes after the system maximized it, so it shook and stayed its normal size, and full screen slid it to the side. The fix is in craft-libs (storytold/craft-libs#5339): a window's own state, read with its place, keeps the normal place from being sent while it is maximized, full screen or minimized. Readiness estimates unchanged."
+      },
+      {
         "date": "2026-12-01",
         "text": "Hindi interface language (hi): File › Options › Interface language offers हिन्दी, and hi, hi-IN and hiIN.UTF-8 system locales pick it. The catalog is craft-i18n's locales/hi/wordcraft.tsv (craft-i18n.rev at 217f413); interface text is drawn by the embedded Noto Sans Devanagari face. No Hindi proofing, so the Hindi interface doesn't set the language of new documents. Readiness estimates unchanged."
       },
@@ -483,10 +487,6 @@
       {
         "date": "2026-11-12",
         "text": "Mixed Transitional/Strict package entry points to the same target leave the validator profile uncertain (#5875). Both orders skip document checks with coverage. Distinct competing roots retain ambiguity treatment and independent per-part checks without evaluating the profile gate. Synthetic controls only; readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Competing distinct official relationship targets leave validator role selection ambiguous (#5875); coverage explains skipped dependent joins in either relationship order. Repeated targets remain unique. Synthetic checks only; readiness and format-fidelity estimates unchanged."
       }
     ]
   },
@@ -495,7 +495,7 @@
     "value_since": "2026-10-10T18:11:53Z",
     "releases_since": 8,
     "releases_since_capped": true,
-    "revisions_since": 643,
+    "revisions_since": 644,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,39 +520,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 647,
-    "revisions_7d": 14,
+    "revisions": 648,
+    "revisions_7d": 15,
     "last_revision": {
-      "ts": "2026-12-02T07:39:07Z",
+      "ts": "2026-12-04T16:37:24Z",
       "kind": "content",
-      "commit": "8367994",
-      "commit_full": "836799463a6b9ff061fc7ebf875e0a1d84630ba3",
-      "message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)"
+      "commit": "3f33f90",
+      "commit_full": "3f33f90f31a7e19653b90da023a6026cbad8d72f",
+      "message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)"
     },
     "last_update": {
-      "ts": "2026-12-02T07:39:07Z",
+      "ts": "2026-12-04T16:37:24Z",
       "kind": "content",
-      "commit": "8367994",
-      "commit_full": "836799463a6b9ff061fc7ebf875e0a1d84630ba3",
-      "message": "Equations: Left and Right step into an equation next to the caret, as in Word (#4169)"
+      "commit": "3f33f90",
+      "commit_full": "3f33f90f31a7e19653b90da023a6026cbad8d72f",
+      "message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)"
     },
-    "self_reported": "2026-11-28"
+    "self_reported": "2026-12-04"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 23.5,
+    "score": 26.4,
     "active_days_7d": 7,
-    "changes_7d": 235,
-    "changes_14d": 378,
-    "housekeeping_7d": 14,
+    "changes_7d": 281,
+    "changes_14d": 424,
+    "housekeeping_7d": 18,
     "last_code_change": {
-      "ts": "2026-12-04T05:11:22Z",
-      "commit": "2d9790c",
-      "commit_full": "2d9790c3743bd565f8708f85b448b69c93a739bd",
-      "subject": "#7887: hovering a tracked change shows its kind, author and time (#7967)"
+      "ts": "2026-12-04T16:37:24Z",
+      "commit": "0866c5b",
+      "commit_full": "0866c5bfaab3e2680839f0316efe4d3983726df4",
+      "subject": "Merge pull request #8870"
     },
-    "last_commit_ts": "2026-12-04T05:11:22Z",
+    "last_commit_ts": "2026-12-04T17:53:43Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       9,
@@ -568,7 +568,7 @@
       23,
       66,
       99,
-      6
+      52
     ],
     "days": [
       {
@@ -1618,20 +1618,20 @@
       },
       {
         "d": "2026-12-04",
-        "code": 6,
-        "other": 1,
+        "code": 52,
+        "other": 5,
         "samples": [
           {
-            "commit": "2d9790c",
-            "subject": "#7887: hovering a tracked change shows its kind, author and time (#7967)"
+            "commit": "0866c5b",
+            "subject": "Merge pull request #8870"
           },
           {
-            "commit": "17da903",
-            "subject": "packaging(linux): riscv64 smoke test sets MALLOC_TRIM_THRESHOLD_ so the CLI doesn't restart under QEMU (#8786)"
+            "commit": "68680e0",
+            "subject": "Merge pull request #8867"
           },
           {
-            "commit": "500e150",
-            "subject": "Merge pull request #8733"
+            "commit": "78d6825",
+            "subject": "Merge pull request #8873"
           }
         ]
       }
@@ -16739,7 +16739,30 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "3f33f90",
+      "commit_full": "3f33f90f31a7e19653b90da023a6026cbad8d72f",
+      "commit_date": "2026-12-04T10:37:24-06:00",
+      "ts": "2026-12-04T16:37:24Z",
+      "message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-04",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T09:51:56+00:00"
+  "updated_at": "2026-12-04T18:31:35+00:00"
 }
