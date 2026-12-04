@@ -39,7 +39,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from roadmap_parser import clean, parse_roadmap  # noqa: E402
-from app_catalog import LAUNCHER_URL, DIRECTORY_URL, parse_launcher_catalog, parse_app_directory  # noqa: E402
+from app_catalog import LAUNCHER_URL, LEGACY_LAUNCHER_URL, DIRECTORY_URL, parse_launcher_catalog, parse_app_directory  # noqa: E402
 
 APPS_FILE = ROOT / "apps.json"
 CONFIG = json.loads(APPS_FILE.read_text(encoding="utf-8"))
@@ -177,6 +177,8 @@ def fetch_raw(repo: str, ref: str, path="ROADMAP.md"):
 def fetch_catalog(state: dict, errors: list) -> list:
     """Union two authoritative inventories; keep cached membership when a source fails."""
     cache = state.setdefault("catalog_sources", {})
+    if LEGACY_LAUNCHER_URL in cache:
+        cache.setdefault(LAUNCHER_URL, cache.pop(LEGACY_LAUNCHER_URL))
     entries = {}
     for url, parse in ((DIRECTORY_URL, parse_app_directory), (LAUNCHER_URL, parse_launcher_catalog)):
         try:

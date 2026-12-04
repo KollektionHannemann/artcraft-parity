@@ -3,7 +3,8 @@ import json
 import re
 from html.parser import HTMLParser
 
-LAUNCHER_URL = "https://raw.githubusercontent.com/storytold/craft-launcher/main/crates/core/catalog.toml"
+LAUNCHER_URL = "https://getartcraft.com/launcher-catalog.toml"
+LEGACY_LAUNCHER_URL = "https://raw.githubusercontent.com/storytold/craft-launcher/main/crates/core/catalog.toml"
 DIRECTORY_URL = "https://getartcraft.com/apps"
 REPOSITORY = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z")
 

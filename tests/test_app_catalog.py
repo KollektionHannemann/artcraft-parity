@@ -8,7 +8,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import update
-from app_catalog import LAUNCHER_URL, DIRECTORY_URL, parse_launcher_catalog, parse_app_directory
+from app_catalog import LAUNCHER_URL, LEGACY_LAUNCHER_URL, DIRECTORY_URL, parse_launcher_catalog, parse_app_directory
 
 SOURCE = (Path(__file__).parent / "fixtures/launcher-catalog.toml").read_text()
 
@@ -60,6 +60,17 @@ class CatalogTest(unittest.TestCase):
             apps = update.fetch_catalog({}, [])
         self.assertEqual(len(apps), 18)
         self.assertIn("newcraft", [a["id"] for a in apps])
+
+    def test_legacy_cache_survives_source_migration_and_outage(self):
+        cached = parse_launcher_catalog(SOURCE)
+        state = {"catalog_sources": {LEGACY_LAUNCHER_URL: cached}}
+        errors = []
+        with mock.patch.object(update, "fetch_text", side_effect=OSError("offline")):
+            apps = update.fetch_catalog(state, errors)
+        self.assertEqual(apps, cached)
+        self.assertEqual(state["catalog_sources"][LAUNCHER_URL], cached)
+        self.assertNotIn(LEGACY_LAUNCHER_URL, state["catalog_sources"])
+        self.assertEqual(len(errors), 2)
 
 
 if __name__ == "__main__":

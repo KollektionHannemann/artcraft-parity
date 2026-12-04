@@ -198,7 +198,7 @@ To add the ntfy push, pick a random topic name, subscribe to it in the ntfy app,
 Every scheduled run reconciles two authoritative sources:
 
 - The [official Crafting Apps directory](https://getartcraft.com/apps).
-- The complete [ArtCraft Launcher catalog](https://github.com/storytold/craft-launcher/blob/main/crates/core/catalog.toml), including community apps and their own GitHub accounts.
+- The complete [ArtCraft Launcher catalog](https://getartcraft.com/launcher-catalog.toml), including community apps and their own GitHub accounts.
 
 A catalog app is added regardless of whether it has a roadmap or a recognizable readiness percentage.
 Every `[[apps]]` table of the launcher catalog must yield an id, name, repository, kind and tagline, and app IDs must
