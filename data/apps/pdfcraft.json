@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "9888be8",
-  "latest_commit_date": "2026-12-02T10:40:18+01:00",
-  "latest_message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)",
+  "latest_commit": "8285b34",
+  "latest_commit_date": "2026-12-04T07:53:23+01:00",
+  "latest_message": "Print remembers Reverse pages for each printer (#9031)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -293,6 +293,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-01",
+        "text": "(M10, #2001 follow-up): The Print dialog remembers Reverse pages for each printer, across restarts, with its paper, page sizing and two-sided choice: a printer that stacks its output face up keeps it on, and the others stay in order. It comes back when the printer is chosen and when the dialog opens on it; settings saved before keep every setup, in order. Odd/even pages, copies and the pages to print still start fresh for each job. Estimates unchanged."
+      },
+      {
         "date": "2026-11-18",
         "text": "(M7, #7687): PDF-page watermarks clip the source CropBox to MediaBox before sizing and rotating the imported form. Synthetic geometry and save/reopen render regressions cover oversized and partially overlapping crops; estimates unchanged."
       },
@@ -447,19 +451,15 @@
       {
         "date": "2026-10-28",
         "text": "(M10, #4119 partial): Scan & OCR ▸ Enhance scanned file cleans scanned pages in place: background removal (level 0–100, as the camera clean-up), edge shadow removal (book gutters, copier borders) and despeckle. Each scan image is decoded, cleaned and written back into its own object at the same size and colour space (JPEG stays JPEG, others lossless, 1-bit stays 1-bit), so the OCR text layer, comments and links stay; one undo step, shared images once, unsupported images (CMYK, indexed, JPEG 2000, JBIG2, CCITT, broken data) reported. pageenhancescan drives it headlessly. Not yet an option of Recognize text. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-28",
-        "text": "(M2, PR #4172): Integrated main 5af10276, preserving both roadmap histories and reviewing auto-merged export tests and accessibility UI changes. Validation: 488 scoped tests passed (18 engine, 412 renderer unit, 43 renderer integration, 15 Combine; one existing renderer integration test ignored); scoped all-target Clippy with -D warnings, formatting, layers, assets, parity and renderer/engine WASM checks passed. Viewer-only CJK fallback and print/output font policy remain unchanged; estimates unchanged."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:23:28Z",
     "value_since": "2026-10-15T06:21:11Z",
-    "releases_since": 10,
+    "releases_since": 9,
     "releases_since_capped": true,
-    "revisions_since": 161,
+    "revisions_since": 162,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 251,
-    "revisions_7d": 1,
+    "revisions": 252,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-02T09:40:18Z",
+      "ts": "2026-12-04T06:53:23Z",
       "kind": "content",
-      "commit": "9888be8",
-      "commit_full": "9888be8a18be1dda7c095d516cc5c35a85755808",
-      "message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)"
+      "commit": "8285b34",
+      "commit_full": "8285b34bee5ae11e1ddbe31bb5ec923a174f4452",
+      "message": "Print remembers Reverse pages for each printer (#9031)"
     },
     "last_update": {
-      "ts": "2026-12-02T09:40:18Z",
+      "ts": "2026-12-04T06:53:23Z",
       "kind": "content",
-      "commit": "9888be8",
-      "commit_full": "9888be8a18be1dda7c095d516cc5c35a85755808",
-      "message": "Remember form-field reminder dismissal across sessions (#2725) (#3233)"
+      "commit": "8285b34",
+      "commit_full": "8285b34bee5ae11e1ddbe31bb5ec923a174f4452",
+      "message": "Print remembers Reverse pages for each printer (#9031)"
     },
     "self_reported": "2026-11-16"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.4,
-    "active_days_7d": 6,
-    "changes_7d": 54,
-    "changes_14d": 101,
+    "score": 15.8,
+    "active_days_7d": 7,
+    "changes_7d": 75,
+    "changes_14d": 122,
     "housekeeping_7d": 11,
     "last_code_change": {
-      "ts": "2026-12-03T23:52:30Z",
-      "commit": "c08c218",
-      "commit_full": "c08c21849da3e3ae7f196a5e328f5c05dc6a08d6",
-      "subject": "packaging(macos): ship pdfcraft-cli inside PdfCraft.app (#9176)"
+      "ts": "2026-12-04T09:18:38Z",
+      "commit": "4228044",
+      "commit_full": "4228044d87daabe468e03aa2c3bc453c76195a82",
+      "subject": "fix(ui): closing a side panel keeps its rail icon (#8831)"
     },
-    "last_commit_ts": "2026-12-03T23:52:30Z",
+    "last_commit_ts": "2026-12-04T09:18:38Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -524,7 +524,7 @@
       2,
       20,
       3,
-      0
+      21
     ],
     "days": [
       {
@@ -1679,10 +1679,45 @@
             "subject": "test(ui-egui): build the sign dialog's dummy passwords instead of writing literals, so Sonar S2068 stops blocking nightlies (#9179)"
           }
         ]
+      },
+      {
+        "d": "2026-12-04",
+        "code": 21,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4228044",
+            "subject": "fix(ui): closing a side panel keeps its rail icon (#8831)"
+          },
+          {
+            "commit": "8b95625",
+            "subject": "ui: Set Page Boxes preview fills the room above the buttons and resizes with the dialog (#9076)"
+          },
+          {
+            "commit": "fae6ae4",
+            "subject": "fix(organize): preserve indirect page label styles and starting numbers (#8647)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
+      "name": "pdfcraft Nightly v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
+      "ts": "2026-12-04T09:32:25Z",
+      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
       "name": "pdfcraft Nightly v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
@@ -1858,23 +1893,6 @@
       "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.2",
       "changes": null,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.18.1",
-      "name": "PdfCraft v0.18.1",
-      "ts": "2026-11-04T03:51:06Z",
-      "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.1",
-      "changes": 28,
-      "new_contributors": 6,
       "platforms": [
         "macOS",
         "Windows",
@@ -7660,7 +7678,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "8285b34",
+      "commit_full": "8285b34bee5ae11e1ddbe31bb5ec923a174f4452",
+      "commit_date": "2026-12-04T07:53:23+01:00",
+      "ts": "2026-12-04T06:53:23Z",
+      "message": "Print remembers Reverse pages for each printer (#9031)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T03:15:47+00:00"
+  "updated_at": "2026-12-04T09:51:26+00:00"
 }

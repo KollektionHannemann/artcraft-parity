@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "9db2fa0",
-  "latest_commit_date": "2026-11-23T16:45:43-06:00",
-  "latest_message": "docs: bring ROADMAP.md current through 2026-11-15 (#2138)",
+  "latest_commit": "352ecf8",
+  "latest_commit_date": "2026-12-04T10:39:19+01:00",
+  "latest_message": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -128,7 +128,7 @@
       },
       {
         "label": "Localization",
-        "pct": 8.0
+        "pct": 15.0
       },
       {
         "label": "Performance (unmeasured)",
@@ -440,6 +440,10 @@
       },
       {
         "date": "2026-10-28",
+        "text": "Interface languages (#15): DeckCraft reads the craft-i18n catalogs (CRAFTI18NDIR, pinned in craft-i18n.rev), follows the system language and has Preferences › Interface language and app.language. German is the first language: ribbon, menus, command palette, status bar, File tab, dialogs and panes"
+      },
+      {
+        "date": "2026-10-28",
         "text": "CLI run --cmd-file FILE reads UTF-8 commands in order alongside --cmd, skips blank/comment lines, and reports file/line errors before final save/export (#1098)"
       },
       {
@@ -473,10 +477,6 @@
       {
         "date": "2026-10-25",
         "text": "Format Shape ▸ Fill: Slide background fill shows the slide background through the shape (shape.fill {background: true}, saved as useBgFill). A shape opened from a file with this fill showed it as Automatic, and the pane offered no way to set it"
-      },
-      {
-        "date": "2026-10-24",
-        "text": "AutoFormat as you type: a paragraph that starts with , -, --, >, <>, 1., 1), I., i., A., a. or a) and a space or tab becomes a bulleted or numbered list in that style; Backspace right after puts the typed text back, and Tools ▸ AutoCorrect and text.autocorrect {lists} turn it off"
       }
     ]
   },
@@ -485,7 +485,7 @@
     "value_since": "2026-10-10T18:09:21Z",
     "releases_since": 7,
     "releases_since_capped": true,
-    "revisions_since": 143,
+    "revisions_since": 144,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 147,
-    "revisions_7d": 0,
+    "revisions": 148,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-11-23T22:45:43Z",
-      "kind": "content",
-      "commit": "9db2fa0",
-      "commit_full": "9db2fa0ca994ad8ae8d9cc5032d860ae985477d5",
-      "message": "docs: bring ROADMAP.md current through 2026-11-15 (#2138)"
+      "ts": "2026-12-04T09:39:19Z",
+      "kind": "estimates",
+      "commit": "352ecf8",
+      "commit_full": "352ecf87b7ad492cb793f392f4118959e858c283",
+      "message": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)"
     },
     "last_update": {
-      "ts": "2026-11-23T22:45:43Z",
-      "kind": "content",
-      "commit": "9db2fa0",
-      "commit_full": "9db2fa0ca994ad8ae8d9cc5032d860ae985477d5",
-      "message": "docs: bring ROADMAP.md current through 2026-11-15 (#2138)"
+      "ts": "2026-12-04T09:39:19Z",
+      "kind": "estimates",
+      "commit": "352ecf8",
+      "commit_full": "352ecf87b7ad492cb793f392f4118959e858c283",
+      "message": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)"
     },
     "self_reported": "2026-11-20"
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 7.4,
-    "active_days_7d": 5,
-    "changes_7d": 33,
-    "changes_14d": 47,
+    "level": "active",
+    "score": 8.9,
+    "active_days_7d": 6,
+    "changes_7d": 35,
+    "changes_14d": 49,
     "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-03T15:02:40Z",
-      "commit": "c405f40",
-      "commit_full": "c405f4005f61c3f914d9abedd8eb870f5de6a92c",
-      "subject": "Insert Picture: standalone EMF and WMF files insert as pictures (#2392) (#2534)"
+      "ts": "2026-12-04T09:39:19Z",
+      "commit": "352ecf8",
+      "commit_full": "352ecf87b7ad492cb793f392f4118959e858c283",
+      "subject": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)"
     },
-    "last_commit_ts": "2026-12-03T15:02:40Z",
+    "last_commit_ts": "2026-12-04T09:39:19Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       2,
@@ -552,7 +552,7 @@
       23,
       0,
       3,
-      0
+      2
     ],
     "days": [
       {
@@ -1491,6 +1491,21 @@
           {
             "commit": "577ada3",
             "subject": "Tests: the many-runs import test compares two sizes instead of timing one against 20 s (#2585)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-04",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "352ecf8",
+            "subject": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)"
+          },
+          {
+            "commit": "052435f",
+            "subject": "Prepare animated slide-show frames faster (#2584)"
           }
         ]
       }
@@ -5086,7 +5101,30 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "content"
+    },
+    {
+      "commit": "352ecf8",
+      "commit_full": "352ecf87b7ad492cb793f392f4118959e858c283",
+      "commit_date": "2026-12-04T10:39:19+01:00",
+      "ts": "2026-12-04T09:39:19Z",
+      "message": "i18n: interface languages from craft-i18n, English and German (#15) (#1488)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-20",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "estimates"
     }
   ],
-  "updated_at": "2026-12-04T03:16:03+00:00"
+  "updated_at": "2026-12-04T09:52:07+00:00"
 }
