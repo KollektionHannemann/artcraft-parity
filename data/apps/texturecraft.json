@@ -277,21 +277,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.9,
+    "score": 12.3,
     "active_days_7d": 7,
-    "changes_7d": 49,
-    "changes_14d": 109,
+    "changes_7d": 37,
+    "changes_14d": 103,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-04T18:13:19Z",
-      "commit": "e9b4c98",
-      "commit_full": "e9b4c981c3e7e0ba99e0fc60d251446c01506acc",
-      "subject": "The viewport shows GPU shader compiles, and a second start on Vulkan skips them (a material: 1.5 s to 9 ms) (#980)"
+      "ts": "2026-12-05T00:17:27Z",
+      "commit": "40f898b",
+      "commit_full": "40f898b2438bb3560edc77484cedc5c46c346d3f",
+      "subject": "Layer stacks, previews and most brush strokes stay on the GPU: no fixed GPU size caps, no fixed memory limit in Auto (#971)"
     },
-    "last_commit_ts": "2026-12-04T18:13:19Z",
+    "last_commit_ts": "2026-12-05T00:17:27Z",
     "repo_since": "2026-10-14T18:33:13Z",
     "window": [
-      8,
       5,
       4,
       4,
@@ -304,7 +303,8 @@
       1,
       2,
       7,
-      9
+      10,
+      1
     ],
     "days": [
       {
@@ -992,9 +992,13 @@
       },
       {
         "d": "2026-12-04",
-        "code": 9,
+        "code": 10,
         "other": 1,
         "samples": [
+          {
+            "commit": "ff9c818",
+            "subject": "Layer masks: add a bitmap mask from the layer menu, copy and paste masks between layers (Ctrl+Alt+C / Ctrl+Alt+V), flatten all instances at once, and flatten on"
+          },
           {
             "commit": "e9b4c98",
             "subject": "The viewport shows GPU shader compiles, and a second start on Vulkan skips them (a material: 1.5 s to 9 ms) (#980)"
@@ -1002,10 +1006,17 @@
           {
             "commit": "a2c3c08",
             "subject": "Large projects no longer hit fixed limits: undo length, cache size and resource settings work everywhere (#972)"
-          },
+          }
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 1,
+        "other": 0,
+        "samples": [
           {
-            "commit": "2502696",
-            "subject": "ci: reduce dev profile debuginfo size (#933)"
+            "commit": "40f898b",
+            "subject": "Layer stacks, previews and most brush strokes stay on the GPU: no fixed GPU size caps, no fixed memory limit in Auto (#971)"
           }
         ]
       }
@@ -1394,5 +1405,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T18:31:59+00:00"
+  "updated_at": "2026-12-05T01:27:45+00:00"
 }

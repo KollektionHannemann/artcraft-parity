@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "f010eb8",
-  "latest_commit_date": "2026-12-04T10:15:16-08:00",
-  "latest_message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)",
+  "latest_commit": "3368ac5",
+  "latest_commit_date": "2026-12-04T16:29:31-08:00",
+  "latest_message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-04",
+        "text": "Paste from CAD apps: on Windows, Paste reads the enhanced metafile CAD and office apps copy as vector art, and a .dxf, .dwg or HP-GL plot file copied in a file manager pastes as its drawing through the new command clipboard.importCad (#10819). Headline numbers unchanged."
+      },
+      {
         "date": "2026-12-03",
         "text": "View › Show Curvature Comb (view.curvatureComb) draws the curvature comb of the selected paths and compound paths: teeth along the normal as long as the curvature, and a line through their tips that starts again where the path turns back on itself at a cusp, a straight segment included (#10659). Headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-15",
         "text": "With Smart Guides and Snap to Tangent on, a Line Segment drag pressed on one convex curved path and dragged near another lands on a common tangent of the two: both ends move to where the line touches the paths, each labeled \"tangent\" (#7845). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "Smooth Bridge joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): two selected circles become one closed outline joined by two concave arcs that touch both circles, so every anchor is smooth; the arcs' radius is a percentage of the smaller circle's radius (1 to 1000%, 100% by default), and Keep Originals adds the outline above the circles instead of replacing them. A dialog with Preview, one undo step (addon.pathtools.bridge). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 13,
+    "revisions_since": 14,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 284,
-    "revisions_7d": 17,
+    "revisions": 285,
+    "revisions_7d": 18,
     "last_revision": {
-      "ts": "2026-12-04T18:15:16Z",
+      "ts": "2026-12-05T00:29:31Z",
       "kind": "content",
-      "commit": "f010eb8",
-      "commit_full": "f010eb86f72c8b925e18b6d27bf25c9f5ea34950",
-      "message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)"
+      "commit": "3368ac5",
+      "commit_full": "3368ac519c86c256adc4f1e9815d41eb9218c965",
+      "message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)"
     },
     "last_update": {
-      "ts": "2026-12-04T18:15:16Z",
+      "ts": "2026-12-05T00:29:31Z",
       "kind": "content",
-      "commit": "f010eb8",
-      "commit_full": "f010eb86f72c8b925e18b6d27bf25c9f5ea34950",
-      "message": "Curvature comb: the line through the tips breaks where a straight segment turns back (#10811)"
+      "commit": "3368ac5",
+      "commit_full": "3368ac519c86c256adc4f1e9815d41eb9218c965",
+      "message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.6,
+    "score": 30.4,
     "active_days_7d": 7,
-    "changes_7d": 787,
-    "changes_14d": 1432,
-    "housekeeping_7d": 36,
+    "changes_7d": 554,
+    "changes_14d": 1430,
+    "housekeeping_7d": 33,
     "last_code_change": {
-      "ts": "2026-12-04T18:15:36Z",
-      "commit": "2df909a",
-      "commit_full": "2df909ac0d1e6601081cf809e3720c1b9ae0fa24",
-      "subject": "Variables: an unfinished Data Set name stays with its document and data set (#10787)"
+      "ts": "2026-12-05T01:03:30Z",
+      "commit": "ecf3096",
+      "commit_full": "ecf3096ff03ed06bdb7b60b19b626fd6f2040a44",
+      "subject": "Docs: the save-changes question takes choice dontSave, not discard (#10867)"
     },
-    "last_commit_ts": "2026-12-04T18:15:36Z",
+    "last_commit_ts": "2026-12-05T01:03:34Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      38,
       47,
       6,
       45,
@@ -570,7 +569,8 @@
       67,
       91,
       120,
-      54
+      85,
+      5
     ],
     "days": [
       {
@@ -1797,20 +1797,39 @@
       },
       {
         "d": "2026-12-04",
-        "code": 54,
-        "other": 2,
+        "code": 85,
+        "other": 4,
         "samples": [
           {
-            "commit": "2df909a",
-            "subject": "Variables: an unfinished Data Set name stays with its document and data set (#10787)"
+            "commit": "93c4a47",
+            "subject": "Live Corners: an unfinished corner radius stays with the corners it was typed for (#10864)"
           },
           {
-            "commit": "ef74a39",
-            "subject": "Symbols: the panel and Control bar find the selected instances' symbols once per revision (#10789)"
+            "commit": "99ee6dd",
+            "subject": "Attributes: Undo and Redo drop an unfinished URL or note (#10858)"
           },
           {
-            "commit": "d742a49",
-            "subject": "Type: an unfinished Font Size value stays with the text it was typed for (#10793)"
+            "commit": "304ce77",
+            "subject": "New Document: Background Contents shows its color chip again (#10614)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 5,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "ecf3096",
+            "subject": "Docs: the save-changes question takes choice dontSave, not discard (#10867)"
+          },
+          {
+            "commit": "1a4e9fe",
+            "subject": "Agents: control clients can't change the agent settings (#10850)"
+          },
+          {
+            "commit": "ecd771c",
+            "subject": "Panels: the Color and Gradient pop-outs run one pass a frame (#10644)"
           }
         ]
       }
@@ -9552,7 +9571,33 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "3368ac5",
+      "commit_full": "3368ac519c86c256adc4f1e9815d41eb9218c965",
+      "commit_date": "2026-12-04T16:29:31-08:00",
+      "ts": "2026-12-05T00:29:31Z",
+      "message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-04T18:30:46+00:00"
+  "updated_at": "2026-12-05T01:27:05+00:00"
 }
