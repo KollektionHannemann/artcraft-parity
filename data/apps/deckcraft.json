@@ -483,7 +483,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:09:21Z",
     "value_since": "2026-10-10T18:09:21Z",
-    "releases_since": 7,
+    "releases_since": 6,
     "releases_since_capped": true,
     "revisions_since": 144,
     "hours_since": null,
@@ -525,18 +525,18 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 9.7,
-    "active_days_7d": 5,
-    "changes_7d": 55,
-    "changes_14d": 69,
+    "score": 11.4,
+    "active_days_7d": 6,
+    "changes_7d": 58,
+    "changes_14d": 72,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-04T20:05:43Z",
-      "commit": "078493b",
-      "commit_full": "078493b2ad78c0cb0839fcd243919fdcc0859dea",
-      "subject": "Merge pull request #2630"
+      "ts": "2026-12-05T07:37:23Z",
+      "commit": "2c11c1e",
+      "commit_full": "2c11c1e08a3b08b8958289fd6cc58e4a8f793186",
+      "subject": "packaging(macos): ship deckcraft-cli inside DeckCraft.app (#2596)"
     },
-    "last_commit_ts": "2026-12-04T20:05:43Z",
+    "last_commit_ts": "2026-12-05T07:37:23Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       1,
@@ -551,8 +551,8 @@
       23,
       0,
       3,
-      24,
-      0
+      25,
+      2
     ],
     "days": [
       {
@@ -1496,9 +1496,13 @@
       },
       {
         "d": "2026-12-04",
-        "code": 24,
+        "code": 25,
         "other": 1,
         "samples": [
+          {
+            "commit": "c2e9cb6",
+            "subject": "Merge pull request #2441"
+          },
           {
             "commit": "078493b",
             "subject": "Merge pull request #2630"
@@ -1506,16 +1510,43 @@
           {
             "commit": "c648428",
             "subject": "Merge pull request #2198"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "2c11c1e",
+            "subject": "packaging(macos): ship deckcraft-cli inside DeckCraft.app (#2596)"
           },
           {
-            "commit": "b575800",
-            "subject": "Merge pull request #2427"
+            "commit": "1d699e7",
+            "subject": "feat(automation): agents in the open window through the ArtCraft Launcher's switch (#2592)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
+      "name": "deckcraft Nightly v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
+      "ts": "2026-12-05T01:53:25Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
       "name": "deckcraft Nightly v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
@@ -1688,23 +1719,6 @@
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.16.0",
       "changes": 72,
       "new_contributors": 6,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.15.1",
-      "name": "DeckCraft v0.15.1",
-      "ts": "2026-11-05T01:24:47Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.15.1",
-      "changes": null,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -5130,5 +5144,5 @@
       "kind": "estimates"
     }
   ],
-  "updated_at": "2026-12-05T01:27:36+00:00"
+  "updated_at": "2026-12-05T09:26:22+00:00"
 }

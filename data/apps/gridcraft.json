@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/gridcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/gridcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "80e5bf2",
-  "latest_commit_date": "2026-12-02T10:11:27+01:00",
-  "latest_message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)",
+  "latest_commit": "44e40fd",
+  "latest_commit_date": "2026-12-05T02:37:01-05:00",
+  "latest_message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -269,6 +269,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-02",
+        "text": "Agents in the open window: while the ArtCraft Launcher's AI agents switch names GridCraft, plain gridcraft-cli mcp reaches the open window by itself (no port or token in the client's configuration; the window proves it holds the token first), confined to the agent folders; File › Options › Agents shows the link and the folders, the agentfolders tool names them, and --headless / --when-closed choose a session without a window; --connect is deprecated (#5012)"
+      },
+      {
         "date": "2026-11-16",
         "text": "A selected chart outlines its data as Excel does (series names red, category labels purple, values one blue block), and dragging a corner of the values outline changes the cells the chart plots: series keep their formatting, a wider block adds series, aligned names and labels follow, one undo step, Esc cancels; chart.setValuesRange does the same for scripts, the CLI and MCP (#4389, #4390)"
       },
@@ -423,19 +427,15 @@
       {
         "date": "2026-10-23",
         "text": "Accounting negatives in text: $(1,234), $ (5) and (5)% read as negative numbers when typed, coerced by arithmetic or passed to VALUE, like Excel 365; (-5), ((5)), $5% and dates or times in parentheses stay text"
-      },
-      {
-        "date": "2026-10-23",
-        "text": "Calc: INDEX(A1:C3,2) (one index on a reference of several rows and columns) is #REF! as in Excel, instead of the whole row; INDEX(A1:C3,2,) still gives the row"
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:09:06Z",
     "value_since": "2026-10-10T18:09:06Z",
-    "releases_since": 7,
+    "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 125,
+    "revisions_since": 126,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -443,39 +443,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 128,
-    "revisions_7d": 1,
+    "revisions": 129,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-02T09:11:27Z",
+      "ts": "2026-12-05T07:37:01Z",
       "kind": "content",
-      "commit": "80e5bf2",
-      "commit_full": "80e5bf28573f32d3156c0d1b5a7b1ece5ed9b659",
-      "message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
+      "commit": "44e40fd",
+      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
+      "message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
     },
     "last_update": {
-      "ts": "2026-12-02T09:11:27Z",
+      "ts": "2026-12-05T07:37:01Z",
       "kind": "content",
-      "commit": "80e5bf2",
-      "commit_full": "80e5bf28573f32d3156c0d1b5a7b1ece5ed9b659",
-      "message": "formula: Polish formula language (FormulaLocale::Pl) (#1883)"
+      "commit": "44e40fd",
+      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
+      "message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
     },
     "self_reported": "2026-11-16"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.2,
-    "active_days_7d": 5,
-    "changes_7d": 31,
-    "changes_14d": 103,
+    "score": 11.2,
+    "active_days_7d": 6,
+    "changes_7d": 32,
+    "changes_14d": 104,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-04T12:20:54Z",
-      "commit": "31f1ad0",
-      "commit_full": "31f1ad07f451d7766c7272329781d55462870bbd",
-      "subject": "XLSX: keep a table's query table on save (#2507)"
+      "ts": "2026-12-05T07:37:01Z",
+      "commit": "44e40fd",
+      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
+      "subject": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
     },
-    "last_commit_ts": "2026-12-04T14:48:56Z",
+    "last_commit_ts": "2026-12-05T07:37:01Z",
     "repo_since": "2026-10-06T02:09:42Z",
     "window": [
       2,
@@ -491,7 +491,7 @@
       8,
       2,
       9,
-      0
+      1
     ],
     "days": [
       {
@@ -1450,10 +1450,37 @@
             "subject": "README: install on Gentoo from the ::snakebyte overlay (#7)"
           }
         ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "44e40fd",
+            "subject": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261205.47473794189.1.gfe6195d20704",
+      "name": "gridcraft Nightly v0.20.0-nightly.20261205.47473794189.1.gfe6195d20704",
+      "ts": "2026-12-05T04:13:01Z",
+      "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261205.47473794189.1.gfe6195d20704",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261204.47260098717.1.g623061303f43",
       "name": "gridcraft Nightly v0.20.0-nightly.20261204.47260098717.1.g623061303f43",
@@ -1626,23 +1653,6 @@
       "url": "https://github.com/storytold/gridcraft/releases/tag/v0.16.1",
       "changes": null,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.16.0",
-      "name": "GridCraft v0.16.0",
-      "ts": "2026-11-03T00:45:51Z",
-      "url": "https://github.com/storytold/gridcraft/releases/tag/v0.16.0",
-      "changes": 16,
-      "new_contributors": 3,
       "platforms": [
         "macOS",
         "Windows",
@@ -4599,7 +4609,30 @@
       "breadth_pct": 75.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "44e40fd",
+      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
+      "commit_date": "2026-12-05T02:37:01-05:00",
+      "ts": "2026-12-05T07:37:01Z",
+      "message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1050
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Excel (Microsoft 365)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 75.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-05T01:27:41+00:00"
+  "updated_at": "2026-12-05T09:26:29+00:00"
 }

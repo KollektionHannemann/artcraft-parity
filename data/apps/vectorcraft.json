@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3368ac5",
-  "latest_commit_date": "2026-12-04T16:29:31-08:00",
-  "latest_message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)",
+  "latest_commit": "5ba94c7",
+  "latest_commit_date": "2026-12-04T22:28:20-08:00",
+  "latest_message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     "progress": [
       {
         "date": "2026-12-04",
+        "text": "Raster Settings OK edits the objects selected when the dialog opened. It keeps the dialog open with the reason if its document is not active, was reverted or had an Undo, a Redo or a canceled edit that put back an earlier state, if a target was changed, deleted, locked or hidden, if another edit is in progress, or if the change is refused. Headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-04",
         "text": "Paste from CAD apps: on Windows, Paste reads the enhanced metafile CAD and office apps copy as vector art, and a .dxf, .dwg or HP-GL plot file copied in a file manager pastes as its drawing through the new command clipboard.importCad (#10819). Headline numbers unchanged."
       },
       {
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-15",
         "text": "Common Tangents in the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): the straight lines that touch two selected convex closed paths (ellipses at any rotation and scale, or convex Bézier paths) without crossing either are added as open paths with the current stroke: external, internal or all, and the line joining the centers if asked; a path inside the other has none unless the two touch, and a message says why; a dialog with Preview, one undo step (addon.pathtools.commonTangents, #7845). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "With Smart Guides and Snap to Tangent on, a Line Segment drag pressed on one convex curved path and dragged near another lands on a common tangent of the two: both ends move to where the line touches the paths, each labeled \"tangent\" (#7845). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 14,
+    "revisions_since": 15,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 285,
-    "revisions_7d": 18,
+    "revisions": 286,
+    "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-05T00:29:31Z",
+      "ts": "2026-12-05T06:28:20Z",
       "kind": "content",
-      "commit": "3368ac5",
-      "commit_full": "3368ac519c86c256adc4f1e9815d41eb9218c965",
-      "message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)"
+      "commit": "5ba94c7",
+      "commit_full": "5ba94c7509fa9adc09b7e039412385c1cfd6f273",
+      "message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)"
     },
     "last_update": {
-      "ts": "2026-12-05T00:29:31Z",
+      "ts": "2026-12-05T06:28:20Z",
       "kind": "content",
-      "commit": "3368ac5",
-      "commit_full": "3368ac519c86c256adc4f1e9815d41eb9218c965",
-      "message": "Paste: read CAD apps' metafiles on Windows and copied DXF, DWG and HP-GL files (#10871)"
+      "commit": "5ba94c7",
+      "commit_full": "5ba94c7509fa9adc09b7e039412385c1cfd6f273",
+      "message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 30.4,
+    "score": 33.2,
     "active_days_7d": 7,
-    "changes_7d": 554,
-    "changes_14d": 1430,
+    "changes_7d": 590,
+    "changes_14d": 1466,
     "housekeeping_7d": 33,
     "last_code_change": {
-      "ts": "2026-12-05T01:03:30Z",
-      "commit": "ecf3096",
-      "commit_full": "ecf3096ff03ed06bdb7b60b19b626fd6f2040a44",
-      "subject": "Docs: the save-changes question takes choice dontSave, not discard (#10867)"
+      "ts": "2026-12-05T06:38:25Z",
+      "commit": "f10dd40",
+      "commit_full": "f10dd40cb4bd2c9f2d9319eac669dcb43f99e9a9",
+      "subject": "Artboards: touching artboards cast no shadow on each other (#10537)"
     },
-    "last_commit_ts": "2026-12-05T01:03:34Z",
+    "last_commit_ts": "2026-12-05T06:38:25Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       47,
@@ -570,7 +570,7 @@
       91,
       120,
       85,
-      5
+      41
     ],
     "days": [
       {
@@ -1816,20 +1816,20 @@
       },
       {
         "d": "2026-12-05",
-        "code": 5,
+        "code": 41,
         "other": 1,
         "samples": [
           {
-            "commit": "ecf3096",
-            "subject": "Docs: the save-changes question takes choice dontSave, not discard (#10867)"
+            "commit": "f10dd40",
+            "subject": "Artboards: touching artboards cast no shadow on each other (#10537)"
           },
           {
-            "commit": "1a4e9fe",
-            "subject": "Agents: control clients can't change the agent settings (#10850)"
+            "commit": "65d61c5",
+            "subject": "Type Tools: Create Font Sheet sets a sample text in every font, labeled (#10133)"
           },
           {
-            "commit": "ecd771c",
-            "subject": "Panels: the Color and Gradient pop-outs run one pass a frame (#10644)"
+            "commit": "a15bd42",
+            "subject": "Scripts: pathItems.removeAll keeps a clipping path that still holds an image (#10834)"
           }
         ]
       }
@@ -9597,7 +9597,33 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "5ba94c7",
+      "commit_full": "5ba94c7509fa9adc09b7e039412385c1cfd6f273",
+      "commit_date": "2026-12-04T22:28:20-08:00",
+      "ts": "2026-12-05T06:28:20Z",
+      "message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-05T01:27:05+00:00"
+  "updated_at": "2026-12-05T09:25:34+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "3c5047f",
-  "latest_commit_date": "2026-12-04T10:50:51-05:00",
-  "latest_message": "fix(kerf): offset growing contours through VectorCraft, from source curves (#204)",
+  "latest_commit": "5daa1c3",
+  "latest_commit_date": "2026-12-04T23:04:22-05:00",
+  "latest_message": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -31,6 +31,14 @@
     "features": [],
     "upcoming": [],
     "progress": [
+      {
+        "date": "2026-12-04",
+        "text": "— Shape picking, the lasso, and contour nesting in layout and machine jobs use"
+      },
+      {
+        "date": "2026-12-04",
+        "text": "— SVG import takes <g> structure from craft-svg's importer"
+      },
       {
         "date": "2026-12-04",
         "text": "— Kerf: growing contours now go through VectorCraft's path offsetter like"
@@ -182,14 +190,6 @@
       {
         "date": "2026-11-03",
         "text": "— Production groundwork: shape operation and contour metadata, reversible"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— control socket without frames: requests the window does not pick up"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "— New Document dialog (M1.3): File › New… (Ctrl/Cmd+N), New from Template…"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 64,
-    "revisions_7d": 5,
+    "revisions": 66,
+    "revisions_7d": 7,
     "last_revision": {
-      "ts": "2026-12-04T15:50:51Z",
+      "ts": "2026-12-05T04:04:22Z",
       "kind": "content",
-      "commit": "3c5047f",
-      "commit_full": "3c5047f42ac2929c5be09a5efd12b03cc717d7b9",
-      "message": "fix(kerf): offset growing contours through VectorCraft, from source curves (#204)"
+      "commit": "5daa1c3",
+      "commit_full": "5daa1c3f117ee063b2fcf1686259828f6f42b532",
+      "message": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)"
     },
     "last_update": {
-      "ts": "2026-12-04T15:50:51Z",
+      "ts": "2026-12-05T04:04:22Z",
       "kind": "content",
-      "commit": "3c5047f",
-      "commit_full": "3c5047f42ac2929c5be09a5efd12b03cc717d7b9",
-      "message": "fix(kerf): offset growing contours through VectorCraft, from source curves (#204)"
+      "commit": "5daa1c3",
+      "commit_full": "5daa1c3f117ee063b2fcf1686259828f6f42b532",
+      "message": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.8,
-    "active_days_7d": 5,
-    "changes_7d": 43,
-    "changes_14d": 155,
+    "score": 10.4,
+    "active_days_7d": 6,
+    "changes_7d": 45,
+    "changes_14d": 157,
     "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-04T15:50:51Z",
-      "commit": "3c5047f",
-      "commit_full": "3c5047f42ac2929c5be09a5efd12b03cc717d7b9",
-      "subject": "fix(kerf): offset growing contours through VectorCraft, from source curves (#204)"
+      "ts": "2026-12-05T04:04:22Z",
+      "commit": "5daa1c3",
+      "commit_full": "5daa1c3f117ee063b2fcf1686259828f6f42b532",
+      "subject": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)"
     },
-    "last_commit_ts": "2026-12-04T15:50:51Z",
+    "last_commit_ts": "2026-12-05T04:04:22Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       0,
@@ -254,7 +254,7 @@
       0,
       1,
       3,
-      0
+      2
     ],
     "days": [
       {
@@ -609,6 +609,21 @@
           {
             "commit": "6091857",
             "subject": "refactor: use the shared hex colour parser (#203)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5daa1c3",
+            "subject": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)"
+          },
+          {
+            "commit": "c4f15ca",
+            "subject": "refactor: use VectorCraft hit testing for picking, lasso and contour nesting (#207)"
           }
         ]
       }
@@ -1112,8 +1127,22 @@
       "commit": "3c5047f",
       "commit_full": "3c5047f42ac2929c5be09a5efd12b03cc717d7b9",
       "message": "fix(kerf): offset growing contours through VectorCraft, from source curves (#204)"
+    },
+    {
+      "ts": "2026-12-05T03:40:56Z",
+      "kind": "content",
+      "commit": "c4f15ca",
+      "commit_full": "c4f15caff12412add7f843d88e4486fa048286c7",
+      "message": "refactor: use VectorCraft hit testing for picking, lasso and contour nesting (#207)"
+    },
+    {
+      "ts": "2026-12-05T04:04:22Z",
+      "kind": "content",
+      "commit": "5daa1c3",
+      "commit_full": "5daa1c3f117ee063b2fcf1686259828f6f42b532",
+      "message": "fix(import): take SVG group structure from craft-svg instead of a second XML walk (#206)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-05T01:28:35+00:00"
+  "updated_at": "2026-12-05T09:27:52+00:00"
 }
