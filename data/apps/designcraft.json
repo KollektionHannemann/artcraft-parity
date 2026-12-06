@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "f64cd7e",
-  "latest_commit_date": "2026-12-05T15:29:10Z",
-  "latest_message": "Merge pull request #3009",
+  "latest_commit": "e02e95c",
+  "latest_commit_date": "2026-12-06T07:30:54Z",
+  "latest_message": "Merge pull request #2784",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -363,6 +363,10 @@
       },
       {
         "date": "2026-11-14",
+        "text": "· A text frame whose insets fill its height sets no line and its text is overset, with a Fixed first baseline as with the others; before, a Fixed first baseline with a minimum of 0 set one line on the top inset with its descenders below the frame. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-14",
         "text": "· PDF export presets other than PDF/X-1a:2003 keep transparency live instead of applying a 72 ppi Low Resolution flattener, and confirming or loading a named preset persists its flattener choice (flattenChosen) so the global flattener fallback does not override it on reopen or in Separations Preview (#2370). No readiness percentage change."
       },
       {
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-04",
         "text": "· Esperanto is a text language (Character › Language, type.char {language: \"Esperanto\"}, IDML $ID/Esperanto): tag eo, English-style quotes; not hyphenated yet (#1201). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-04",
-        "text": "· Interface Language › Português (Brasil) translates the whole interface: 996 strings the catalog lacked (tool names, window and guide commands, Keyboard Shortcuts sets, panel docking, Edit › Menus paths, the Japanese typesetting dialogs, special characters, Load Styles, Data Merge, Preflight, font replacement, the Package summary, OpenType features, page presets, About) and File › New's unit names, and a path is \"demarcador\" throughout. cargo xtask i18n-report counts 2,936 of 2,939 strings for pt-BR (1,933 before); only the Control panel's IT, VA and Y: captions stay English, as in every language. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 5,
     "releases_since_capped": true,
-    "revisions_since": 258,
+    "revisions_since": 259,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 260,
-    "revisions_7d": 21,
+    "revisions": 261,
+    "revisions_7d": 22,
     "last_revision": {
-      "ts": "2026-12-05T15:29:10Z",
+      "ts": "2026-12-06T07:30:54Z",
       "kind": "content",
-      "commit": "f64cd7e",
-      "commit_full": "f64cd7e36966ea668aee5a0a1288653989b303db",
-      "message": "Merge pull request #3009"
+      "commit": "e02e95c",
+      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
+      "message": "Merge pull request #2784"
     },
     "last_update": {
-      "ts": "2026-12-05T15:29:10Z",
+      "ts": "2026-12-06T07:30:54Z",
       "kind": "content",
-      "commit": "f64cd7e",
-      "commit_full": "f64cd7e36966ea668aee5a0a1288653989b303db",
-      "message": "Merge pull request #3009"
+      "commit": "e02e95c",
+      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
+      "message": "Merge pull request #2784"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.9,
-    "active_days_7d": 6,
-    "changes_7d": 153,
-    "changes_14d": 193,
+    "score": 19.7,
+    "active_days_7d": 7,
+    "changes_7d": 159,
+    "changes_14d": 199,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-05T15:29:10Z",
-      "commit": "f64cd7e",
-      "commit_full": "f64cd7e36966ea668aee5a0a1288653989b303db",
-      "subject": "Merge pull request #3009"
+      "ts": "2026-12-06T15:29:47Z",
+      "commit": "747b139",
+      "commit_full": "747b1392e21b492f146d0457f481cf2ac4b45589",
+      "subject": "Merge pull request #3807"
     },
-    "last_commit_ts": "2026-12-05T15:29:10Z",
+    "last_commit_ts": "2026-12-06T15:29:47Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       7,
@@ -532,7 +532,7 @@
       28,
       23,
       22,
-      0
+      6
     ],
     "days": [
       {
@@ -1697,6 +1697,25 @@
           {
             "commit": "4de658a",
             "subject": "Merge pull request #2375"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-06",
+        "code": 6,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "747b139",
+            "subject": "Merge pull request #3807"
+          },
+          {
+            "commit": "58aadea",
+            "subject": "Merge pull request #3802"
+          },
+          {
+            "commit": "e3937ae",
+            "subject": "Merge pull request #3800"
           }
         ]
       }
@@ -7882,7 +7901,30 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "e02e95c",
+      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
+      "commit_date": "2026-12-06T07:30:54Z",
+      "ts": "2026-12-06T07:30:54Z",
+      "message": "Merge pull request #2784",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-06T07:54:48+00:00"
+  "updated_at": "2026-12-06T16:40:35+00:00"
 }
