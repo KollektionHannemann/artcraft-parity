@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5ba94c7",
-  "latest_commit_date": "2026-12-04T22:28:20-08:00",
-  "latest_message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)",
+  "latest_commit": "5ac4a39",
+  "latest_commit_date": "2026-12-05T14:14:55-08:00",
+  "latest_message": "Swatches: a Swatch Strip panel of one-click color chips that docks along any edge (#10968)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-05",
+        "text": "Window › Swatch Strip shows a None chip and the document's color swatches as a strip of chips that wraps to the panel's room: docked on the window's bottom edge it runs across in one line, and in a dock column or a narrow floating window it runs down. A click sets the fill and a right-click or Alt-click sets the stroke (#10951). A VectorCraft addition: headline numbers unchanged."
+      },
+      {
         "date": "2026-12-04",
         "text": "Raster Settings OK edits the objects selected when the dialog opened. It keeps the dialog open with the reason if its document is not active, was reverted or had an Undo, a Redo or a canceled edit that put back an earlier state, if a target was changed, deleted, locked or hidden, if another edit is in progress, or if the change is refused. Headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-15",
         "text": "Tangent Circle joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): the circles that touch two selected paths or compound paths at a set radius, or three of them (up to eight for three circles), touching each outline without crossing it; circles, rotated ellipses and other paths alike. A dialog that previews every circle or one picked by number, the current paint, one undo step (addon.pathtools.tangentCircle). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "Common Tangents in the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): the straight lines that touch two selected convex closed paths (ellipses at any rotation and scale, or convex Bézier paths) without crossing either are added as open paths with the current stroke: external, internal or all, and the line joining the centers if asked; a path inside the other has none unless the two touch, and a message says why; a dialog with Preview, one undo step (addon.pathtools.commonTangents, #7845). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 15,
+    "revisions_since": 17,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 286,
+    "revisions": 288,
     "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-05T06:28:20Z",
+      "ts": "2026-12-05T22:14:55Z",
       "kind": "content",
-      "commit": "5ba94c7",
-      "commit_full": "5ba94c7509fa9adc09b7e039412385c1cfd6f273",
-      "message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)"
+      "commit": "5ac4a39",
+      "commit_full": "5ac4a390a931009240affe749c38b60b21250c85",
+      "message": "Swatches: a Swatch Strip panel of one-click color chips that docks along any edge (#10968)"
     },
     "last_update": {
-      "ts": "2026-12-05T06:28:20Z",
+      "ts": "2026-12-05T22:14:55Z",
       "kind": "content",
-      "commit": "5ba94c7",
-      "commit_full": "5ba94c7509fa9adc09b7e039412385c1cfd6f273",
-      "message": "3D: Raster Settings OK sets the objects the dialog opened on (#10882)"
+      "commit": "5ac4a39",
+      "commit_full": "5ac4a390a931009240affe749c38b60b21250c85",
+      "message": "Swatches: a Swatch Strip panel of one-click color chips that docks along any edge (#10968)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 34.3,
-    "active_days_7d": 7,
-    "changes_7d": 641,
-    "changes_14d": 1517,
-    "housekeeping_7d": 34,
+    "score": 28.2,
+    "active_days_7d": 6,
+    "changes_7d": 560,
+    "changes_14d": 1501,
+    "housekeeping_7d": 27,
     "last_code_change": {
-      "ts": "2026-12-05T18:14:53Z",
-      "commit": "4e1f2bf",
-      "commit_full": "4e1f2bfa540251906f9201e698171c41d0fb7e5d",
-      "subject": "Swatches: the panel checks a large selection in one read of the swatches (#10915)"
+      "ts": "2026-12-05T23:45:59Z",
+      "commit": "66b6db1",
+      "commit_full": "66b6db183d3cb6808ae8e80bc0af518e6e1b33ce",
+      "subject": "Windows: dialogs and popups open on a connected monitor, clear of the taskbar (#10989)"
     },
-    "last_commit_ts": "2026-12-05T18:14:53Z",
+    "last_commit_ts": "2026-12-05T23:45:59Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      47,
       6,
       45,
       92,
@@ -570,7 +569,8 @@
       91,
       120,
       85,
-      92
+      123,
+      0
     ],
     "days": [
       {
@@ -1816,20 +1816,20 @@
       },
       {
         "d": "2026-12-05",
-        "code": 92,
-        "other": 2,
+        "code": 123,
+        "other": 3,
         "samples": [
           {
-            "commit": "4e1f2bf",
-            "subject": "Swatches: the panel checks a large selection in one read of the swatches (#10915)"
+            "commit": "66b6db1",
+            "subject": "Windows: dialogs and popups open on a connected monitor, clear of the taskbar (#10989)"
           },
           {
-            "commit": "d847eef",
-            "subject": "Scripting: a self-crossing clip path counts as enclosing an area (#10966)"
+            "commit": "fd47069",
+            "subject": "Effects: a whole-object raster keeps its origin across whole-pixel pans of a centered view (#10986)"
           },
           {
-            "commit": "5a11dde",
-            "subject": "Type menu: show conversions for the selected text kinds (#10833)"
+            "commit": "59e6a3e",
+            "subject": "Windows: a pen or touch stroke stays down until the pen lifts (#10977)"
           }
         ]
       }
@@ -9623,7 +9623,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "c47b079",
+      "commit_full": "c47b079671d459191fd159afe6547e70e259c18c",
+      "commit_date": "2026-12-05T11:55:04-08:00",
+      "ts": "2026-12-05T19:55:04Z",
+      "message": "i18n: Gujarati status and error messages, and the remaining interface strings (carries #10603) (#10964)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5ac4a39",
+      "commit_full": "5ac4a390a931009240affe749c38b60b21250c85",
+      "commit_date": "2026-12-05T14:14:55-08:00",
+      "ts": "2026-12-05T22:14:55Z",
+      "message": "Swatches: a Swatch Strip panel of one-click color chips that docks along any edge (#10968)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-05T18:15:34+00:00"
+  "updated_at": "2026-12-06T00:20:49+00:00"
 }

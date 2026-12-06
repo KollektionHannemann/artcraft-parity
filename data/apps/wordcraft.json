@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3f33f90",
-  "latest_commit_date": "2026-12-04T10:37:24-06:00",
-  "latest_message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)",
+  "latest_commit": "f333552",
+  "latest_commit_date": "2026-12-05T20:45:52Z",
+  "latest_message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -362,7 +362,15 @@
       },
       {
         "date": "2026-11-21",
+        "text": "Page text on the shared page view is sharp again. After the port, pages were rasterised at the view's own scale and rounded up to whole pixels, which left a picture a pixel or two larger than its place on screen (2017 × 2852 for 2016 × 2851); the shared painter fits a picture into its place, so it was squeezed by a twentieth of a percent and the text slid off the pixel grid and back down the page: a reporter's screenshot showed baselines spread over three pixel rows. Pictures are now made exactly as many pixels each way as the place the view last rested at, which the painter draws one pixel for one. A headless test through the real page view and picture store holds this at three zooms and two screen densities. Not yet seen in the running app. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-21",
         "text": "Layout: strict column balancing measures a kept paragraph again in each candidate column, so a float in one column does not make the paragraph skip another where it fits (#6821). Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-20",
+        "text": "The sharper page text, subpixel (LCD) text and the Screen text smoothing option are ported onto the shared page view and Options that the UI port (#7101) brought. Two things changed on the way. The page view asks for page pictures rounded up to a multiple of 16 pixels and scales them into place, which resamples every glyph (A4 at 100 % on a 2x screen: 2256 pixels for 2245), so pages are now rasterised at the view's own scale wherever it accounts for the side asked for, and subpixel text is drawn only on such pictures. And the app no longer reads the system's text settings itself: system access moved to craft-libs' platform::appearance, which has none, so pages are drawn each platform's fixed way plus the user's own Screen text smoothing choice until craft-libs reports them (the 2026-11-19 entry on following the system no longer holds). Two shared-API gaps are recorded in docs/ui-parity.md: the text settings reader, and drawing a screen-scale page picture at its own pixel size. Run on macOS only; not seen in the running app since the port. Readiness estimates unchanged."
       },
       {
         "date": "2026-11-20",
@@ -371,6 +379,18 @@
       {
         "date": "2026-11-20",
         "text": "trivial · Progress log: wordcraft-cli mcp needs both automation roots; --connect refused (#7124)"
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Page text can be drawn with subpixel (LCD) antialiasing: File › Options › General › Screen text smoothing offers Use system setting, Grayscale and Subpixel (LCD); view.textSmoothing reaches the same setting headlessly. A page is rasterised three times with only its text a third of a pixel apart and each colour channel is taken from the pass that matches its stripe, so drawing order, coloured text, dark pages and rotated text need no special cases and nothing but text gets coloured edges. Once the system settings are read (nothing reads them yet), \"Use system setting\" will turn it on where the system asks for it (ClearType, or rgba antialiasing on a Linux desktop) on screens below 2x; macOS never asks, so there it is the user's choice. Exports are unchanged. Run on macOS only, on headless rasters: not yet seen on a 1x LCD, on Windows or on Linux, and not timed. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Page drawing can take the system's text settings (darkening strength, hinting, subpixel order), but nothing reads them from the system yet, so pages are drawn each platform's fixed way and \"Use system setting\" is greyscale. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Page text on macOS and Windows is no longer soft. Baselines sit on whole device pixels, so the feet of the letters fill one pixel row instead of greying two; and the macOS font smoothing we imitate thickens letters sideways only, by widening each outline and filling it once, where a stroke all round added a third of a pixel of grey above and below every letter. Found by comparing 144 dpi screenshots of the same paragraph in WordCraft, Preview and OpenOffice: none of the three used subpixel antialiasing; WordCraft alone had its serifs spread over two rows. Linux and BSD text was already hinted onto the grid; exports are unchanged. Readiness estimates unchanged."
       },
       {
         "date": "2026-11-19",
@@ -467,26 +487,6 @@
       {
         "date": "2026-11-12",
         "text": "#5875 W5 activates comment-threading checks symmetrically and unifies duplicate relationship-ID binding; synthetic controls and existing optional-part policy preserved."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "#5875 W3/W4 attach collection completeness to per-part facts and separate glossary owners; remove unreached-to-main joins. The declared package-registry scope preserves custom-XML declarations and informational comment coverage. Synthetic controls only; estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Representation lane introduces decimal/hex identity keys and lexical relationship/style types; seven existing ownership expectations exceed the lane's change limit, so ownership migration awaits owner disposition (#5875)."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Selected glossary traversal retains nested glossary descendants; main and no-owner fallback exclude transitive glossary subtrees. Direct main reachability still establishes main ownership (#5875). Synthetic controls only; readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Glossary-typed parts stay outside main ownership; multiple content-type fallback candidates produce glossary ambiguity with no chosen anchor (#5875). Synthetic controls cover both ZIP orders and no-main discovery; readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Mixed Transitional/Strict package entry points to the same target leave the validator profile uncertain (#5875). Both orders skip document checks with coverage. Distinct competing roots retain ambiguity treatment and independent per-part checks without evaluating the profile gate. Synthetic controls only; readiness estimates unchanged."
       }
     ]
   },
@@ -495,7 +495,7 @@
     "value_since": "2026-10-10T18:11:53Z",
     "releases_since": 7,
     "releases_since_capped": true,
-    "revisions_since": 644,
+    "revisions_since": 645,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,42 +520,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 648,
-    "revisions_7d": 13,
+    "revisions": 649,
+    "revisions_7d": 14,
     "last_revision": {
-      "ts": "2026-12-04T16:37:24Z",
+      "ts": "2026-12-05T20:45:52Z",
       "kind": "content",
-      "commit": "3f33f90",
-      "commit_full": "3f33f90f31a7e19653b90da023a6026cbad8d72f",
-      "message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)"
+      "commit": "f333552",
+      "commit_full": "f333552fe59408879224c6d7ce2edb7c1f1cae9b",
+      "message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)"
     },
     "last_update": {
-      "ts": "2026-12-04T16:37:24Z",
+      "ts": "2026-12-05T20:45:52Z",
       "kind": "content",
-      "commit": "3f33f90",
-      "commit_full": "3f33f90f31a7e19653b90da023a6026cbad8d72f",
-      "message": "#8838: a document window can be maximized and taken full screen again on Windows (#8871)"
+      "commit": "f333552",
+      "commit_full": "f333552fe59408879224c6d7ce2edb7c1f1cae9b",
+      "message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)"
     },
     "self_reported": "2026-12-04"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 28.6,
-    "active_days_7d": 7,
-    "changes_7d": 394,
-    "changes_14d": 543,
+    "score": 23.5,
+    "active_days_7d": 6,
+    "changes_7d": 409,
+    "changes_14d": 560,
     "housekeeping_7d": 28,
     "last_code_change": {
-      "ts": "2026-12-05T16:29:45Z",
-      "commit": "2daca58",
-      "commit_full": "2daca588a4bca1240f93a0b4ef14b93378daa21d",
-      "subject": "Merge pull request #9301"
+      "ts": "2026-12-05T20:45:52Z",
+      "commit": "c658b7a",
+      "commit_full": "c658b7a3bab2cc7eca452772ea9c31be9322897b",
+      "subject": "Merge pull request #9307"
     },
-    "last_commit_ts": "2026-12-05T16:29:45Z",
+    "last_commit_ts": "2026-12-05T20:45:52Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      18,
       5,
       18,
       40,
@@ -568,7 +567,8 @@
       66,
       99,
       61,
-      119
+      154,
+      0
     ],
     "days": [
       {
@@ -1637,20 +1637,20 @@
       },
       {
         "d": "2026-12-05",
-        "code": 119,
-        "other": 10,
+        "code": 154,
+        "other": 12,
         "samples": [
           {
-            "commit": "2daca58",
-            "subject": "Merge pull request #9301"
+            "commit": "c658b7a",
+            "subject": "Merge pull request #9307"
           },
           {
-            "commit": "ae4f2db",
-            "subject": "Merge pull request #9284"
+            "commit": "d89f035",
+            "subject": "Merge pull request #9406"
           },
           {
-            "commit": "f6d1207",
-            "subject": "Merge pull request #9269"
+            "commit": "860d728",
+            "subject": "Merge pull request #9369"
           }
         ]
       }
@@ -16780,7 +16780,30 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "f333552",
+      "commit_full": "f333552fe59408879224c6d7ce2edb7c1f1cae9b",
+      "commit_date": "2026-12-05T20:45:52Z",
+      "ts": "2026-12-05T20:45:52Z",
+      "message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-04",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-05T18:16:13+00:00"
+  "updated_at": "2026-12-06T00:21:29+00:00"
 }
