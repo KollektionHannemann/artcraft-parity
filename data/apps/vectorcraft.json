@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "bfc37af",
-  "latest_commit_date": "2026-12-06T18:11:10-08:00",
-  "latest_message": "i18n: Arabic is offered as an interface language (#11093)",
+  "latest_commit": "3b97d2b",
+  "latest_commit_date": "2026-12-07T06:28:18-08:00",
+  "latest_message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,8 +339,16 @@
     ],
     "progress": [
       {
+        "date": "2026-12-07",
+        "text": "Cut job order past its work budgets: the 2026-12-05 cut jobs line says inner paths are cut first and then the nearest path next. Finding which paths lie inside others stops after 200 million box and point comparisons, with a warning. Picking the nearest next path has a budget of 200 million paths weighed, one for each path free to cut at each pick, and stops with a warning when the next pick would go past it. When picking stops, the rest of the paths are cut in the order they came in, each still after the paths inside it. When finding the paths inside others stops, every path is cut in the order it came in, so an outer shape can be cut before its holes. Docs only: headline numbers unchanged."
+      },
+      {
         "date": "2026-12-06",
         "text": "File › Cut… sets up a cut job for the selected paths: a machine from a list of generic HP-GL and GP-GL cutters and Graphtec and Silhouette models, its language and tool, speed, force and blade offset where the machine's language sets them, passes, overcut, the layout and the media size. The dialog draws the toolpaths on the media as the settings change, with lengths, time, warnings and the reason a setting is refused; Export Cut File writes the program, Dry Run shows it as text (cut.dryRun), and each machine's tool settings are remembered. Silhouette cutters get their own GP-GL dialect, and cut.machines lists the machines. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "Print and cut: Object › Cutting › Add Registration Marks (cut.marks) puts three-mark or four-mark registration marks around an artboard on a locked Registration Marks layer. While they are shown, cut.preview and cut.export cut the art where it lies on the printed page, measured from the marks, never cut the marks, and in a Silhouette language export a Silhouette GP-GL program that searches for the marks before it cuts (HP-GL and plain GP-GL refuse a marked job); moving or deleting the marks updates or clears the registration. A VectorCraft addition: headline numbers unchanged."
       },
       {
         "date": "2026-12-05",
@@ -489,23 +497,15 @@
       {
         "date": "2026-11-16",
         "text": "Check Fold Lines in the Packaging Tools add-on (Object › Plug-ins › Packaging Tools, and the Fold Lines panel's Check button): the fold lines of the selection or the document are split into blanks, panels and hinges (cut lines bound the material, and creases, partial cuts and perforations divide it into panels), and 15 kinds of issue are listed, errors and warnings, each naming its lines: cut lines that enclose nothing or end loose, gaps closed within a tolerance, a cut on top of a crease, duplicate lines, creases that end inside a panel, divide nothing, lie outside the blank or are not straight, gaps too narrow to map, fold lines in a hole, panels joined by no crease, and fold lines on a non-printing layer. The panel lists the issues in the interface language; clicking one selects its lines (addon.packaging.check). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-16",
-        "text": "Fold Preview in the Packaging Tools add-on (Object › Plug-ins › Packaging Tools, and the Fold Lines panel's Fold Preview button): a window that folds the document's blank into its 3D shape about its largest panel, or the panel double-clicked, with the printed art on the outside of each panel (fold lines and non-printing layers left out, unless Show Fold Lines is on) and the board's inside color on the back. Creases and perforations fold 90° away from the print and partial cuts 90° toward it; a Fold slider goes from flat to folded, and the view turns by dragging and the arrow keys, zooms, moves and takes a perspective and seven view presets. The status line says when a joint does not close or two panels pass through each other (addon.packaging.fold, ui.foldPreview). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "With Smart Guides and Snap to Tangent on, a circle drawn from its center with the Ellipse tool (Alt and Shift) snaps its radius so that the circle touches a nearby path (a straight segment, a curve, or another circle from outside or inside) when the radius comes within the snapping tolerance of that size, and the touch point shows the \"tangent\" label. A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:14Z",
     "value_since": "2026-11-30T23:11:50Z",
-    "releases_since": 1,
+    "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 20,
+    "revisions_since": 22,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 291,
-    "revisions_7d": 20,
+    "revisions": 293,
+    "revisions_7d": 22,
     "last_revision": {
-      "ts": "2026-12-07T02:11:10Z",
+      "ts": "2026-12-07T14:28:18Z",
       "kind": "content",
-      "commit": "bfc37af",
-      "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
-      "message": "i18n: Arabic is offered as an interface language (#11093)"
+      "commit": "3b97d2b",
+      "commit_full": "3b97d2b694b59e7c1844d3d87e9c7ac5c736a4a2",
+      "message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)"
     },
     "last_update": {
-      "ts": "2026-12-07T02:11:10Z",
+      "ts": "2026-12-07T14:28:18Z",
       "kind": "content",
-      "commit": "bfc37af",
-      "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
-      "message": "i18n: Arabic is offered as an interface language (#11093)"
+      "commit": "3b97d2b",
+      "commit_full": "3b97d2b694b59e7c1844d3d87e9c7ac5c736a4a2",
+      "message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 31.5,
+    "score": 33.3,
     "active_days_7d": 7,
-    "changes_7d": 553,
-    "changes_14d": 1562,
-    "housekeeping_7d": 18,
+    "changes_7d": 590,
+    "changes_14d": 1599,
+    "housekeeping_7d": 19,
     "last_code_change": {
-      "ts": "2026-12-07T03:45:41Z",
-      "commit": "71a118a",
-      "commit_full": "71a118a80747d83c6d29bb73340ffb148b6c0a6f",
-      "subject": "Transform: a pixel-aligned object takes the whole size nearest a typed W or H (#11038)"
+      "ts": "2026-12-07T15:28:23Z",
+      "commit": "cfc1547",
+      "commit_full": "cfc15476d1a27b0dbb3b7439a76955828f4991c3",
+      "subject": "Main: the cut job and a color test import craft-geom (#11183)"
     },
-    "last_commit_ts": "2026-12-07T03:45:41Z",
+    "last_commit_ts": "2026-12-07T15:28:23Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       45,
@@ -570,7 +570,7 @@
       85,
       123,
       53,
-      14
+      51
     ],
     "days": [
       {
@@ -1854,26 +1854,43 @@
       },
       {
         "d": "2026-12-07",
-        "code": 14,
-        "other": 0,
+        "code": 51,
+        "other": 1,
         "samples": [
           {
-            "commit": "71a118a",
-            "subject": "Transform: a pixel-aligned object takes the whole size nearest a typed W or H (#11038)"
+            "commit": "cfc1547",
+            "subject": "Main: the cut job and a color test import craft-geom (#11183)"
           },
           {
-            "commit": "8a13f78",
-            "subject": "Clipboard: Linux Copy offers SVG, PDF and PNG together, and Paste reads SVG and PDF (#11104)"
+            "commit": "74355bd",
+            "subject": "Cutting: HP-GL export uses craft-plotter's HP-GL writer (#11154)"
           },
           {
-            "commit": "3c6442f",
-            "subject": "macOS: files asked to open before the OpenGL fallback still open (#11086)"
+            "commit": "bc84c16",
+            "subject": "Geometry: VectorCraft uses craft-geom instead of its own copy (#11095)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.25.3",
+      "name": "VectorCraft v0.25.3",
+      "ts": "2026-12-07T13:53:05Z",
+      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.3",
+      "changes": 836,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.25.2",
       "name": "VectorCraft v0.25.2",
@@ -2049,23 +2066,6 @@
       "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.20.0",
       "changes": 157,
       "new_contributors": 5,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.19.0",
-      "name": "VectorCraft v0.19.0",
-      "ts": "2026-10-31T04:08:53Z",
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.19.0",
-      "changes": 294,
-      "new_contributors": 13,
       "platforms": [
         "macOS",
         "Windows",
@@ -9791,7 +9791,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "0c5d543",
+      "commit_full": "0c5d54393079090c2a7d75e0723808578da5033c",
+      "commit_date": "2026-12-07T03:51:24-08:00",
+      "ts": "2026-12-07T11:51:24Z",
+      "message": "Cutting: registration marks for print and cut (#11094)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3b97d2b",
+      "commit_full": "3b97d2b694b59e7c1844d3d87e9c7ac5c736a4a2",
+      "commit_date": "2026-12-07T06:28:18-08:00",
+      "ts": "2026-12-07T14:28:18Z",
+      "message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T04:00:56+00:00"
+  "updated_at": "2026-12-07T15:52:35+00:00"
 }

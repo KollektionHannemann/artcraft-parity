@@ -66,18 +66,18 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 40.8,
+    "score": 42.1,
     "active_days_7d": 7,
-    "changes_7d": 1714,
-    "changes_14d": 3826,
-    "housekeeping_7d": 26,
+    "changes_7d": 1848,
+    "changes_14d": 3960,
+    "housekeeping_7d": 28,
     "last_code_change": {
-      "ts": "2026-12-07T03:24:08Z",
-      "commit": "ad43d1b",
-      "commit_full": "ad43d1b73e9846e556325e695f1e6f25bc670ad1",
-      "subject": "Merge #27589: solidcore: the B-spline basis moves to a neutral crate, cad-nurbs"
+      "ts": "2026-12-07T15:19:39Z",
+      "commit": "043a3aa",
+      "commit_full": "043a3aa85b51cd7b9c777f39e08a93b0979078f8",
+      "subject": "Merge #27829: perf(io): index curve endpoints via 2D spatial grid in native_cad::design::build_sketch"
     },
-    "last_commit_ts": "2026-12-07T03:24:08Z",
+    "last_commit_ts": "2026-12-07T15:22:29Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
       299,
@@ -93,7 +93,7 @@
       265,
       242,
       364,
-      89
+      223
     ],
     "days": [
       {
@@ -1257,26 +1257,43 @@
       },
       {
         "d": "2026-12-07",
-        "code": 89,
-        "other": 0,
+        "code": 223,
+        "other": 2,
         "samples": [
           {
-            "commit": "ad43d1b",
-            "subject": "Merge #27589: solidcore: the B-spline basis moves to a neutral crate, cad-nurbs"
+            "commit": "043a3aa",
+            "subject": "Merge #27829: perf(io): index curve endpoints via 2D spatial grid in native_cad::design::build_sketch"
           },
           {
-            "commit": "1853e7a",
-            "subject": "Merge #27572: Loft and Surface Loft: pick each end's continuity in the dialog, Position (G0) to Curvature change (G3)"
+            "commit": "1fa0330",
+            "subject": "Merge #27826: perf(fabrication): index candidate normals in plate_contact::plate_faces"
           },
           {
-            "commit": "d682a53",
-            "subject": "Merge #27665: Surface Loft: an end at Tangent (G1) or above meets its section's extrusion exactly, as Loft's does"
+            "commit": "3005bec",
+            "subject": "Merge #27825: perf(mesh-fit): scan group adjacency instead of O(M^2) member pairs in supergroup::pieces"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.57.0-nightly.20261207.194.1",
+      "name": "SolidCraft v0.57.0-nightly.20261207.194.1 (nightly)",
+      "ts": "2026-12-07T06:07:07Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.57.0-nightly.20261207.194.1",
+      "changes": 252,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.57.0",
       "name": "SolidCraft v0.57.0",
@@ -1454,23 +1471,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.52.0",
       "changes": 294,
       "new_contributors": 11,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.51.2",
-      "name": "SolidCraft v0.51.2",
-      "ts": "2026-11-28T04:18:46Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.51.2",
-      "changes": 99,
-      "new_contributors": 5,
       "platforms": [
         "macOS",
         "Windows",
@@ -2892,5 +2892,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-07T04:02:46+00:00"
+  "updated_at": "2026-12-07T15:53:59+00:00"
 }

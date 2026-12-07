@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "f333552",
-  "latest_commit_date": "2026-12-05T20:45:52Z",
-  "latest_message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)",
+  "latest_commit": "3af1143",
+  "latest_commit_date": "2026-12-07T14:41:58Z",
+  "latest_message": "Tables: text wrapping options in Table Properties (#5907)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-07",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -493,9 +493,9 @@
   "parity": {
     "tracked_since": "2026-10-10T18:11:53Z",
     "value_since": "2026-10-10T18:11:53Z",
-    "releases_since": 7,
+    "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 645,
+    "revisions_since": 646,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,39 +520,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 649,
-    "revisions_7d": 14,
+    "revisions": 650,
+    "revisions_7d": 15,
     "last_revision": {
-      "ts": "2026-12-05T20:45:52Z",
+      "ts": "2026-12-07T14:41:58Z",
       "kind": "content",
-      "commit": "f333552",
-      "commit_full": "f333552fe59408879224c6d7ce2edb7c1f1cae9b",
-      "message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)"
+      "commit": "3af1143",
+      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
+      "message": "Tables: text wrapping options in Table Properties (#5907)"
     },
     "last_update": {
-      "ts": "2026-12-05T20:45:52Z",
+      "ts": "2026-12-07T14:41:58Z",
       "kind": "content",
-      "commit": "f333552",
-      "commit_full": "f333552fe59408879224c6d7ce2edb7c1f1cae9b",
-      "message": "Page text on screen: sharp baselines, system text settings, subpixel (LCD) edges (#8720)"
+      "commit": "3af1143",
+      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
+      "message": "Tables: text wrapping options in Table Properties (#5907)"
     },
-    "self_reported": "2026-12-04"
+    "self_reported": "2026-12-07"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 27.7,
+    "score": 29.2,
     "active_days_7d": 7,
-    "changes_7d": 526,
-    "changes_14d": 678,
+    "changes_7d": 540,
+    "changes_14d": 692,
     "housekeeping_7d": 35,
     "last_code_change": {
-      "ts": "2026-12-07T02:51:43Z",
-      "commit": "9156eed",
-      "commit_full": "9156eed4fbd0a4201aa51381505bb7fbab7e83b0",
-      "subject": "Tests: measure Dictate cradle clearance from the SVG"
+      "ts": "2026-12-07T14:41:58Z",
+      "commit": "3af1143",
+      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
+      "subject": "Tables: text wrapping options in Table Properties (#5907)"
     },
-    "last_commit_ts": "2026-12-07T02:51:43Z",
+    "last_commit_ts": "2026-12-07T14:41:58Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       18,
@@ -568,7 +568,7 @@
       61,
       154,
       116,
-      7
+      21
     ],
     "days": [
       {
@@ -1675,26 +1675,42 @@
       },
       {
         "d": "2026-12-07",
-        "code": 7,
+        "code": 21,
         "other": 1,
         "samples": [
           {
-            "commit": "9156eed",
-            "subject": "Tests: measure Dictate cradle clearance from the SVG"
+            "commit": "3af1143",
+            "subject": "Tables: text wrapping options in Table Properties (#5907)"
           },
           {
-            "commit": "a52704e",
-            "subject": "Merge pull request #9962"
+            "commit": "538c385",
+            "subject": "Tests: restore the shortcut recorder name and value test (#7581)"
           },
           {
-            "commit": "23f01c6",
-            "subject": "Merge pull request #9960"
+            "commit": "ae45d8f",
+            "subject": "Merge pull request #10012"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
+      "name": "wordcraft Nightly v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
+      "ts": "2026-12-07T08:15:36Z",
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.2",
       "name": "WordCraft v0.20.2",
@@ -1867,23 +1883,6 @@
       "url": "https://github.com/storytold/wordcraft/releases/tag/v0.18.0",
       "changes": 35,
       "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.17.0",
-      "name": "WordCraft v0.17.0",
-      "ts": "2026-11-09T12:07:17Z",
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.17.0",
-      "changes": 99,
-      "new_contributors": 12,
       "platforms": [
         "macOS",
         "Windows",
@@ -16841,7 +16840,30 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "3af1143",
+      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
+      "commit_date": "2026-12-07T14:41:58Z",
+      "ts": "2026-12-07T14:41:58Z",
+      "message": "Tables: text wrapping options in Table Properties (#5907)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-07",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T04:01:31+00:00"
+  "updated_at": "2026-12-07T15:53:05+00:00"
 }

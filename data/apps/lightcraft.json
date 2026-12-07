@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/lightcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/lightcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "de377af",
-  "latest_commit_date": "2026-12-06T18:02:22Z",
-  "latest_message": "Merge main (20910b6c) into the pull request",
+  "latest_commit": "bed4601",
+  "latest_commit_date": "2026-12-07T09:36:54+05:30",
+  "latest_message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -281,6 +281,10 @@
     ],
     "progress": [
       {
+        "date": "2026-11-08",
+        "text": "The catalog loader refuses a library with an unknown layout before anything is written (#3962): an unrecognized top-level key in catalog.snap (named in the error) or a segments/ folder beside it now gets the \"written by a newer version\" refusal, at the current format and the previous one, instead of opening as an empty catalog and being overwritten on save. The segments/ folder is refused with no catalog.snap present too, where a new empty snapshot would otherwise be written beside it, and a store that can't tell whether the folder is there stops the open with that error."
+      },
+      {
         "date": "2026-11-07",
         "text": "Compressed ORF support withdrawn pending provenance review; uncompressed support remains. Regenerated camera coverage: 557 verified, 665 unverified, 187 preview-only and 37 unsupported; 94% use-weighted coverage. See ORF status."
       },
@@ -399,7 +403,7 @@
     "value_since": "2026-12-06T18:02:22Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 0,
+    "revisions_since": 1,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -416,39 +420,39 @@
     }
   },
   "roadmap": {
-    "revisions": 16,
-    "revisions_7d": 1,
+    "revisions": 17,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-06T18:02:22Z",
-      "kind": "parity",
-      "commit": "de377af",
-      "commit_full": "de377afd33039c6818cabe5112aae818aa761bf0",
-      "message": "Merge main (20910b6c) into the pull request"
+      "ts": "2026-12-07T04:06:54Z",
+      "kind": "content",
+      "commit": "bed4601",
+      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
+      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)"
     },
     "last_update": {
-      "ts": "2026-12-06T18:02:22Z",
-      "kind": "parity",
-      "commit": "de377af",
-      "commit_full": "de377afd33039c6818cabe5112aae818aa761bf0",
-      "message": "Merge main (20910b6c) into the pull request"
+      "ts": "2026-12-07T04:06:54Z",
+      "kind": "content",
+      "commit": "bed4601",
+      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
+      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 2.1,
-    "active_days_7d": 1,
-    "changes_7d": 5,
-    "changes_14d": 5,
-    "housekeeping_7d": 0,
+    "score": 7.2,
+    "active_days_7d": 2,
+    "changes_7d": 38,
+    "changes_14d": 38,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-06T20:28:25Z",
-      "commit": "2212a6d",
-      "commit_full": "2212a6d0d98c296a06ae2ae07b026bfb235f53c9",
-      "subject": "Library: the empty-folder hint names Include subfolders only while it is off (#4887)"
+      "ts": "2026-12-07T15:01:15Z",
+      "commit": "f857f7e",
+      "commit_full": "f857f7e1b3294a5291dee9b51ca35a1d92b0d53e",
+      "subject": "Merge pull request #5171"
     },
-    "last_commit_ts": "2026-12-06T20:28:25Z",
+    "last_commit_ts": "2026-12-07T15:01:15Z",
     "repo_since": "2026-09-30T14:04:12Z",
     "window": [
       0,
@@ -464,7 +468,7 @@
       0,
       0,
       5,
-      0
+      33
     ],
     "days": [
       {
@@ -1058,6 +1062,25 @@
             "subject": "Merge pull request #4157"
           }
         ]
+      },
+      {
+        "d": "2026-12-07",
+        "code": 33,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "f857f7e",
+            "subject": "Merge pull request #5171"
+          },
+          {
+            "commit": "e4224e5",
+            "subject": "fix(denoise): redact the token in ServerOptions Debug output (#5173)"
+          },
+          {
+            "commit": "9a39f27",
+            "subject": "test(ui): wait for rename preview before clicking (#5158) (#5159)"
+          }
+        ]
       }
     ]
   },
@@ -1639,7 +1662,30 @@
       "breadth_pct": 83.2,
       "full_prev": 61.0,
       "kind": "parity"
+    },
+    {
+      "commit": "bed4601",
+      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
+      "commit_date": "2026-12-07T09:36:54+05:30",
+      "ts": "2026-12-07T04:06:54Z",
+      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": null,
+      "full_pct": 62.0,
+      "full_range": null,
+      "full_hours": [
+        980,
+        1750
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 83.2,
+      "full_prev": 62.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T04:01:06+00:00"
+  "updated_at": "2026-12-07T15:52:43+00:00"
 }

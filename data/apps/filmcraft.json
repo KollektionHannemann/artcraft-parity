@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "8f6514c",
-  "latest_commit_date": "2026-12-03T04:27:28+01:00",
-  "latest_message": "color: tone-map iPhone HLG footage consistently to SDR (#3312)",
+  "latest_commit": "5997f09",
+  "latest_commit_date": "2026-12-06T21:53:51-08:00",
+  "latest_message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -238,7 +238,7 @@
       }
     ],
     "upcoming": [
-      "No launch crashes, and CI on pull requests (macOS 12, Intel UHD, Windows 11 reports; no workflow runs the tests today). 40–80 h.",
+      "No launch crashes, and finish CI on pull requests (Windows 11 start-up reports; Linux runs cargo xtask ci on every pull request, Windows part of the tests, macOS none). 40–80 h.",
       "Open Premiere's .prproj, the beta blocker. 60–120 h.",
       "10-bit / 4:2:2 camera media without hardware (H.264 High 10 / 4:2:2, HEVC 4:2:2; #626). 30–50 h.",
       "Measure fidelity against Premiere and add cargo xtask parity. 50–90 h.",
@@ -415,7 +415,7 @@
     "value_since": "2026-10-10T18:09:14Z",
     "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 16,
+    "revisions_since": 17,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -423,39 +423,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 18,
-    "revisions_7d": 1,
+    "revisions": 19,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-03T03:27:28Z",
+      "ts": "2026-12-07T05:53:51Z",
       "kind": "content",
-      "commit": "8f6514c",
-      "commit_full": "8f6514c47114243a64eff5850ad9809413f6e850",
-      "message": "color: tone-map iPhone HLG footage consistently to SDR (#3312)"
+      "commit": "5997f09",
+      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
+      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)"
     },
     "last_update": {
-      "ts": "2026-12-03T03:27:28Z",
+      "ts": "2026-12-07T05:53:51Z",
       "kind": "content",
-      "commit": "8f6514c",
-      "commit_full": "8f6514c47114243a64eff5850ad9809413f6e850",
-      "message": "color: tone-map iPhone HLG footage consistently to SDR (#3312)"
+      "commit": "5997f09",
+      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
+      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)"
     },
     "self_reported": "2026-11-15"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.8,
+    "score": 13.8,
     "active_days_7d": 7,
-    "changes_7d": 36,
-    "changes_14d": 64,
-    "housekeeping_7d": 2,
+    "changes_7d": 50,
+    "changes_14d": 78,
+    "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-07T02:51:27Z",
-      "commit": "ded130a",
-      "commit_full": "ded130a71dadb18e87dd11966431e26d53dbe974",
-      "subject": "engine: a project file copied away from its media still finds it (#5568) (#5570)"
+      "ts": "2026-12-07T11:47:25Z",
+      "commit": "7b3de29",
+      "commit_full": "7b3de290f81676d626402ccd7bd922560d1491b5",
+      "subject": "Merge pull request #5550"
     },
-    "last_commit_ts": "2026-12-07T02:51:27Z",
+    "last_commit_ts": "2026-12-07T11:47:25Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
       0,
@@ -471,7 +471,7 @@
       12,
       6,
       3,
-      1
+      15
     ],
     "days": [
       {
@@ -1657,18 +1657,43 @@
       },
       {
         "d": "2026-12-07",
-        "code": 1,
-        "other": 0,
+        "code": 15,
+        "other": 1,
         "samples": [
           {
-            "commit": "ded130a",
-            "subject": "engine: a project file copied away from its media still finds it (#5568) (#5570)"
+            "commit": "7b3de29",
+            "subject": "Merge pull request #5550"
+          },
+          {
+            "commit": "6849c6a",
+            "subject": "Merge pull request #5535"
+          },
+          {
+            "commit": "5cc1669",
+            "subject": "Merge pull request #5597"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.1",
+      "name": "FilmCraft v0.21.1",
+      "ts": "2026-12-07T05:12:12Z",
+      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1",
+      "changes": 3,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
       "name": "filmcraft Nightly v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
@@ -1840,23 +1865,6 @@
       "url": "https://github.com/storytold/filmcraft/releases/tag/v0.18.0",
       "changes": 91,
       "new_contributors": 12,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.17.1",
-      "name": "FilmCraft v0.17.1",
-      "ts": "2026-11-05T01:47:53Z",
-      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.17.1",
-      "changes": null,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -2283,7 +2291,30 @@
       "breadth_pct": 86.0,
       "full_prev": 56.0,
       "kind": "content"
+    },
+    {
+      "commit": "5997f09",
+      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
+      "commit_date": "2026-12-06T21:53:51-08:00",
+      "ts": "2026-12-07T05:53:51Z",
+      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-15",
+      "full_pct": 56.0,
+      "full_range": null,
+      "full_hours": [
+        1450,
+        2600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Premiere Pro 2026 (26.5.2)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 60.0,
+      "breadth_pct": 86.0,
+      "full_prev": 56.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T04:01:01+00:00"
+  "updated_at": "2026-12-07T15:52:39+00:00"
 }

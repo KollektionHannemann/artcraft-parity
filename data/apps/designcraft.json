@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "e02e95c",
-  "latest_commit_date": "2026-12-06T07:30:54Z",
-  "latest_message": "Merge pull request #2784",
+  "latest_commit": "9c5006e",
+  "latest_commit_date": "2026-12-07T13:53:22Z",
+  "latest_message": "Merge pull request #3812",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -310,6 +310,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-06",
+        "text": "· Hidden characters follow type on a path (#3779): the space, tab and end-of-story marks are mapped onto the path, as the glyphs, caret and selection already were, instead of sitting where the text would be set straight. No readiness percentage change."
+      },
+      {
         "date": "2026-12-03",
         "text": "· preflight.run {inkLimit} reports the areas whose total ink is over the limit, such as a 400% rich black or a [Registration] fill (#2950): each spread is separated at 72 dpi as ink.separations separates it, and each area is a warning with its highest total, its size and its page. It runs only when the limit is given, not in the live Preflight panel. No readiness percentage change."
       },
@@ -336,6 +340,10 @@
       {
         "date": "2026-11-19",
         "text": "· footnote.list says where each footnote is laid out: page (0-based) and bounds ([x0, y0, x1, y1] in spread coordinates, as the PDF export draws it), null while the footnote's reference is overset, so a script can keep objects it places clear of the footnote area. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-18",
+        "text": "· IDML keeps images' alt text: custom alt text and decorative images (Object Export Options) are read from and written to ObjectExportOption, including anchored objects and object styles; alt text InDesign takes from image metadata imports as none with a warning (#2974). No readiness percentage changes."
       },
       {
         "date": "2026-11-18",
@@ -460,14 +468,6 @@
       {
         "date": "2026-11-05",
         "text": "· Keep with Previous: a paragraph can keep its first line in the same column as the previous paragraph's last line, so a heading no longer ends a page when the text under it keeps with it. IDML reads and writes KeepWithPrevious; Keep Options has the checkbox. A command heading in an InDesign quick-reference card ended page 5 alone; it now starts page 6, as in InDesign. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-04",
-        "text": "· Striped strokes retain out-and-back cubic segments whose second control point is away from the coincident endpoints and first control point. A geometry regression checks the offset extent and both stripe bands. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-04",
-        "text": "· Esperanto is a text language (Character › Language, type.char {language: \"Esperanto\"}, IDML $ID/Esperanto): tag eo, English-style quotes; not hyphenated yet (#1201). No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 4,
     "releases_since_capped": true,
-    "revisions_since": 259,
+    "revisions_since": 261,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 261,
-    "revisions_7d": 21,
+    "revisions": 263,
+    "revisions_7d": 23,
     "last_revision": {
-      "ts": "2026-12-06T07:30:54Z",
+      "ts": "2026-12-07T13:53:22Z",
       "kind": "content",
-      "commit": "e02e95c",
-      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
-      "message": "Merge pull request #2784"
+      "commit": "9c5006e",
+      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
+      "message": "Merge pull request #3812"
     },
     "last_update": {
-      "ts": "2026-12-06T07:30:54Z",
+      "ts": "2026-12-07T13:53:22Z",
       "kind": "content",
-      "commit": "e02e95c",
-      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
-      "message": "Merge pull request #2784"
+      "commit": "9c5006e",
+      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
+      "message": "Merge pull request #3812"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.3,
-    "active_days_7d": 6,
-    "changes_7d": 156,
-    "changes_14d": 194,
+    "score": 19.4,
+    "active_days_7d": 7,
+    "changes_7d": 164,
+    "changes_14d": 202,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-06T16:08:59Z",
-      "commit": "4a5e921",
-      "commit_full": "4a5e9218db501dd73e190808c2d6a20947680612",
-      "subject": "Merge pull request #2427"
+      "ts": "2026-12-07T13:53:22Z",
+      "commit": "9c5006e",
+      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
+      "subject": "Merge pull request #3812"
     },
-    "last_commit_ts": "2026-12-06T16:08:59Z",
+    "last_commit_ts": "2026-12-07T13:53:22Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       0,
@@ -532,7 +532,7 @@
       23,
       22,
       8,
-      0
+      8
     ],
     "days": [
       {
@@ -1716,6 +1716,25 @@
           {
             "commit": "747b139",
             "subject": "Merge pull request #3807"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-07",
+        "code": 8,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "9c5006e",
+            "subject": "Merge pull request #3812"
+          },
+          {
+            "commit": "439ce46",
+            "subject": "Merge pull request #3793"
+          },
+          {
+            "commit": "b282125",
+            "subject": "Merge pull request #3524"
           }
         ]
       }
@@ -7923,7 +7942,53 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "439ce46",
+      "commit_full": "439ce4600b34387c6652a33a422227677abef7ae",
+      "commit_date": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-07T13:53:22Z",
+      "message": "Merge pull request #3793",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9c5006e",
+      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
+      "commit_date": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-07T13:53:22Z",
+      "message": "Merge pull request #3812",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T04:01:23+00:00"
+  "updated_at": "2026-12-07T15:52:58+00:00"
 }
