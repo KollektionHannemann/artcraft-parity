@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "c456b05",
-  "latest_commit_date": "2026-12-06T14:05:51-08:00",
-  "latest_message": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)",
+  "latest_commit": "bfc37af",
+  "latest_commit_date": "2026-12-06T18:11:10-08:00",
+  "latest_message": "i18n: Arabic is offered as an interface language (#11093)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-06",
+        "text": "File › Cut… sets up a cut job for the selected paths: a machine from a list of generic HP-GL and GP-GL cutters and Graphtec and Silhouette models, its language and tool, speed, force and blade offset where the machine's language sets them, passes, overcut, the layout and the media size. The dialog draws the toolpaths on the media as the settings change, with lengths, time, warnings and the reason a setting is refused; Export Cut File writes the program, Dry Run shows it as text (cut.dryRun), and each machine's tool settings are remembered. Silhouette cutters get their own GP-GL dialect, and cut.machines lists the machines. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
         "date": "2026-12-05",
         "text": "Window › Swatch Strip shows a None chip and the document's color swatches as a strip of chips that wraps to the panel's room: docked on the window's bottom edge it runs across in one line, and in a dock column or a narrow floating window it runs down. A click sets the fill and a right-click or Alt-click sets the stroke (#10951). A VectorCraft addition: headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-15",
         "text": "With Smart Guides and Snap to Tangent on, a circle drawn from its center with the Ellipse tool (Alt and Shift) snaps its radius so that the circle touches a nearby path (a straight segment, a curve, or another circle from outside or inside) when the radius comes within the snapping tolerance of that size, and the touch point shows the \"tangent\" label. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "Circle through three points: three Shift-clicks with the Ellipse tool, or shape.circleThroughPoints with three points or three selected anchor points, draw the circle whose edge passes through them, with the current paint, in one undo step; after two points the tool previews the circle through the pointer, and two points that are the same or three on one line are refused with a message. Scores and estimates unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 18,
+    "revisions_since": 20,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 289,
+    "revisions": 291,
     "revisions_7d": 20,
     "last_revision": {
-      "ts": "2026-12-06T22:05:51Z",
+      "ts": "2026-12-07T02:11:10Z",
       "kind": "content",
-      "commit": "c456b05",
-      "commit_full": "c456b05065af76808d1f113697e873d040ff3689",
-      "message": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)"
+      "commit": "bfc37af",
+      "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
+      "message": "i18n: Arabic is offered as an interface language (#11093)"
     },
     "last_update": {
-      "ts": "2026-12-06T22:05:51Z",
+      "ts": "2026-12-07T02:11:10Z",
       "kind": "content",
-      "commit": "c456b05",
-      "commit_full": "c456b05065af76808d1f113697e873d040ff3689",
-      "message": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)"
+      "commit": "bfc37af",
+      "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
+      "message": "i18n: Arabic is offered as an interface language (#11093)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.9,
+    "score": 31.5,
     "active_days_7d": 7,
-    "changes_7d": 612,
-    "changes_14d": 1553,
-    "housekeeping_7d": 31,
+    "changes_7d": 553,
+    "changes_14d": 1562,
+    "housekeeping_7d": 18,
     "last_code_change": {
-      "ts": "2026-12-06T22:35:48Z",
-      "commit": "e73100e",
-      "commit_full": "e73100e3a298315bae8f9ffa3401d49d52d8b59f",
-      "subject": "Canvas: plug-in and font changes redraw placed documents and remake their bitmaps (#11087)"
+      "ts": "2026-12-07T03:45:41Z",
+      "commit": "71a118a",
+      "commit_full": "71a118a80747d83c6d29bb73340ffb148b6c0a6f",
+      "subject": "Transform: a pixel-aligned object takes the whole size nearest a typed W or H (#11038)"
     },
-    "last_commit_ts": "2026-12-06T22:35:48Z",
+    "last_commit_ts": "2026-12-07T03:45:41Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      6,
       45,
       92,
       198,
@@ -570,7 +569,8 @@
       120,
       85,
       123,
-      52
+      53,
+      14
     ],
     "days": [
       {
@@ -1835,9 +1835,13 @@
       },
       {
         "d": "2026-12-06",
-        "code": 52,
+        "code": 53,
         "other": 4,
         "samples": [
+          {
+            "commit": "6b5e1f1",
+            "subject": "Properties, Tabs, SVG Interactivity: Undo and canceled previews drop unfinished field values (#11103)"
+          },
           {
             "commit": "e73100e",
             "subject": "Canvas: plug-in and font changes redraw placed documents and remake their bitmaps (#11087)"
@@ -1845,10 +1849,25 @@
           {
             "commit": "c456b05",
             "subject": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-07",
+        "code": 14,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "71a118a",
+            "subject": "Transform: a pixel-aligned object takes the whole size nearest a typed W or H (#11038)"
           },
           {
-            "commit": "c8306ef",
-            "subject": "Main: engine tests pass in one process (shared fixture folders, DWG allowed by another test) (#11100)"
+            "commit": "8a13f78",
+            "subject": "Clipboard: Linux Copy offers SVG, PDF and PNG together, and Paste reads SVG and PDF (#11104)"
+          },
+          {
+            "commit": "3c6442f",
+            "subject": "macOS: files asked to open before the OpenGL fallback still open (#11086)"
           }
         ]
       }
@@ -9720,7 +9739,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "c2c4f18",
+      "commit_full": "c2c4f189c9e87b82ee8ae993fab1b5268ae601e1",
+      "commit_date": "2026-12-06T17:55:41-08:00",
+      "ts": "2026-12-07T01:55:41Z",
+      "message": "Cutting: File > Cut sets up a cut job for a machine and previews its toolpaths (#11065)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bfc37af",
+      "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
+      "commit_date": "2026-12-06T18:11:10-08:00",
+      "ts": "2026-12-07T02:11:10Z",
+      "message": "i18n: Arabic is offered as an interface language (#11093)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-06T22:59:34+00:00"
+  "updated_at": "2026-12-07T04:00:56+00:00"
 }

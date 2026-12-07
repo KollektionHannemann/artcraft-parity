@@ -31,6 +31,50 @@
   ],
   "latest_events": [
     {
+      "id": "filmcraft",
+      "name": "FilmCraft",
+      "type": "release",
+      "ts": "2026-12-07T03:55:15Z",
+      "tag": "v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
+      "prerelease": true
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "type": "release",
+      "ts": "2026-12-07T03:43:15Z",
+      "tag": "v0.20.2",
+      "kind": "patch",
+      "changes": 518,
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2",
+      "prerelease": false
+    },
+    {
+      "id": "designcraft",
+      "name": "DesignCraft",
+      "type": "release",
+      "ts": "2026-12-07T02:36:23Z",
+      "tag": "v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
+      "prerelease": true
+    },
+    {
+      "id": "cadcraft",
+      "name": "CADCraft",
+      "type": "release",
+      "ts": "2026-12-07T01:33:30Z",
+      "tag": "v0.21.0-nightly.20261207.47724773395.1.g787864e05626",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261207.47724773395.1.g787864e05626",
+      "prerelease": true
+    },
+    {
       "id": "photocraft",
       "name": "PhotoCraft",
       "type": "release",
@@ -372,17 +416,6 @@
       "prerelease": true
     },
     {
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "type": "release",
-      "ts": "2026-12-04T09:30:20Z",
-      "tag": "v0.20.0",
-      "kind": "minor",
-      "changes": null,
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.0",
-      "prerelease": false
-    },
-    {
       "id": "stencilcraft",
       "name": "StencilCraft",
       "type": "release",
@@ -436,42 +469,20 @@
       "changes": null,
       "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261204.47260098717.1.g623061303f43",
       "prerelease": true
-    },
-    {
-      "id": "filmcraft",
-      "name": "FilmCraft",
-      "type": "release",
-      "ts": "2026-12-04T03:54:58Z",
-      "tag": "v0.21.0-nightly.20261204.47256696636.1.g98d72eb35e57",
-      "kind": "patch",
-      "changes": null,
-      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261204.47256696636.1.g98d72eb35e57",
-      "prerelease": true
-    },
-    {
-      "id": "effectcraft",
-      "name": "EffectCraft",
-      "type": "release",
-      "ts": "2026-12-04T02:59:56Z",
-      "tag": "v0.26.0-nightly.20261204.47248409534.1.ged525612b7e0",
-      "kind": "patch",
-      "changes": null,
-      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261204.47248409534.1.ged525612b7e0",
-      "prerelease": true
-    },
-    {
-      "id": "deckcraft",
-      "name": "DeckCraft",
-      "type": "release",
-      "ts": "2026-12-04T02:25:51Z",
-      "tag": "v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
-      "kind": "patch",
-      "changes": null,
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
-      "prerelease": true
     }
   ],
   "release_waves": [
+    {
+      "day": "2026-12-07",
+      "apps": 1,
+      "changes": 518,
+      "largest": {
+        "id": "wordcraft",
+        "name": "WordCraft",
+        "tag": "v0.20.2",
+        "changes": 518
+      }
+    },
     {
       "day": "2026-12-06",
       "apps": 4,
@@ -543,17 +554,6 @@
         "tag": "v0.53.0",
         "changes": 411
       }
-    },
-    {
-      "day": "2026-11-29",
-      "apps": 4,
-      "changes": 1072,
-      "largest": {
-        "id": "effectcraft",
-        "name": "EffectCraft",
-        "tag": "v0.26.0",
-        "changes": 473
-      }
     }
   ],
   "apps": [
@@ -624,21 +624,20 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.9,
+        "score": 10.6,
         "active_days_7d": 7,
         "changes_7d": 25,
-        "changes_14d": 101,
+        "changes_14d": 98,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-06T21:35:15Z",
-          "commit": "25b70c0",
-          "commit_full": "25b70c0213d60c3e6d2096ce2a24c331d6cb676e",
-          "subject": "Smooth out 8K painting, masking and filter edits with GPU layer caching and fix full-resolution previews (#1002)"
+          "ts": "2026-12-07T01:32:24Z",
+          "commit": "86136dc",
+          "commit_full": "86136dc373300bb13577e350f76efa354f322a37",
+          "subject": "Prepare shaders in the background and reload GPU filter pipelines about 200X faster (#1004)"
         },
-        "last_commit_ts": "2026-12-06T21:35:15Z",
+        "last_commit_ts": "2026-12-07T01:32:24Z",
         "repo_since": "2026-10-14T18:33:13Z",
         "window": [
-          4,
           4,
           14,
           18,
@@ -651,7 +650,8 @@
           7,
           10,
           1,
-          3
+          3,
+          1
         ]
       },
       "release": {
@@ -722,7 +722,7 @@
         "value_since": "2026-11-30T23:11:50Z",
         "releases_since": 1,
         "releases_since_capped": false,
-        "revisions_since": 18,
+        "revisions_since": 20,
         "hours_since": null,
         "areas_since": null,
         "changes": 1,
@@ -739,42 +739,41 @@
         }
       },
       "roadmap": {
-        "revisions": 289,
+        "revisions": 291,
         "revisions_7d": 20,
         "last_revision": {
-          "ts": "2026-12-06T22:05:51Z",
+          "ts": "2026-12-07T02:11:10Z",
           "kind": "content",
-          "commit": "c456b05",
-          "commit_full": "c456b05065af76808d1f113697e873d040ff3689",
-          "message": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)"
+          "commit": "bfc37af",
+          "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
+          "message": "i18n: Arabic is offered as an interface language (#11093)"
         },
         "last_update": {
-          "ts": "2026-12-06T22:05:51Z",
+          "ts": "2026-12-07T02:11:10Z",
           "kind": "content",
-          "commit": "c456b05",
-          "commit_full": "c456b05065af76808d1f113697e873d040ff3689",
-          "message": "Cutting: cut jobs lay paths out on the media and export HP-GL or GP-GL (#11040)"
+          "commit": "bfc37af",
+          "commit_full": "bfc37affcf0eb753534d2ee1f299a699c1bab8a1",
+          "message": "i18n: Arabic is offered as an interface language (#11093)"
         },
         "self_reported": "2026-11-22"
       },
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 33.9,
+        "score": 31.5,
         "active_days_7d": 7,
-        "changes_7d": 612,
-        "changes_14d": 1553,
-        "housekeeping_7d": 31,
+        "changes_7d": 553,
+        "changes_14d": 1562,
+        "housekeeping_7d": 18,
         "last_code_change": {
-          "ts": "2026-12-06T22:35:48Z",
-          "commit": "e73100e",
-          "commit_full": "e73100e3a298315bae8f9ffa3401d49d52d8b59f",
-          "subject": "Canvas: plug-in and font changes redraw placed documents and remake their bitmaps (#11087)"
+          "ts": "2026-12-07T03:45:41Z",
+          "commit": "71a118a",
+          "commit_full": "71a118a80747d83c6d29bb73340ffb148b6c0a6f",
+          "subject": "Transform: a pixel-aligned object takes the whole size nearest a typed W or H (#11038)"
         },
-        "last_commit_ts": "2026-12-06T22:35:48Z",
+        "last_commit_ts": "2026-12-07T03:45:41Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
-          6,
           45,
           92,
           198,
@@ -787,7 +786,8 @@
           120,
           85,
           123,
-          52
+          53,
+          14
         ]
       },
       "release": {
@@ -817,11 +817,11 @@
           "v": 67.0
         },
         {
-          "t": "2026-12-06T22:05:51Z",
+          "t": "2026-12-07T02:11:10Z",
           "v": 67.0
         }
       ],
-      "history_len": 289
+      "history_len": 291
     },
     {
       "repo_url": "https://github.com/storytold/lightcraft",
@@ -893,7 +893,7 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 2.6,
+        "score": 2.1,
         "active_days_7d": 1,
         "changes_7d": 5,
         "changes_14d": 5,
@@ -919,8 +919,8 @@
           0,
           0,
           0,
-          0,
-          5
+          5,
+          0
         ]
       },
       "release": {
@@ -1030,21 +1030,20 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 30.3,
+        "score": 27.7,
         "active_days_7d": 7,
-        "changes_7d": 524,
-        "changes_14d": 675,
-        "housekeeping_7d": 36,
+        "changes_7d": 526,
+        "changes_14d": 678,
+        "housekeeping_7d": 35,
         "last_code_change": {
-          "ts": "2026-12-06T20:15:42Z",
-          "commit": "ad5537f",
-          "commit_full": "ad5537f31c6c233f16c9cd3674bc99960237b083",
-          "subject": "Merge pull request #9924"
+          "ts": "2026-12-07T02:51:43Z",
+          "commit": "9156eed",
+          "commit_full": "9156eed4fbd0a4201aa51381505bb7fbab7e83b0",
+          "subject": "Tests: measure Dictate cradle clearance from the SVG"
         },
-        "last_commit_ts": "2026-12-06T20:15:42Z",
+        "last_commit_ts": "2026-12-07T02:51:43Z",
         "repo_since": "2026-10-06T00:23:39Z",
         "window": [
-          5,
           18,
           40,
           37,
@@ -1057,16 +1056,17 @@
           99,
           61,
           154,
-          115
+          116,
+          7
         ]
       },
       "release": {
-        "tag": "v0.20.1",
-        "name": "WordCraft v0.20.1",
-        "ts": "2026-12-04T20:49:51Z",
-        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1",
-        "changes": 1,
-        "new_contributors": null,
+        "tag": "v0.20.2",
+        "name": "WordCraft v0.20.2",
+        "ts": "2026-12-07T03:43:15Z",
+        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2",
+        "changes": 518,
+        "new_contributors": 5,
         "platforms": [
           "macOS",
           "Windows",
@@ -1119,7 +1119,7 @@
       "parity": {
         "tracked_since": "2026-10-10T18:09:14Z",
         "value_since": "2026-10-10T18:09:14Z",
-        "releases_since": 7,
+        "releases_since": 6,
         "releases_since_capped": true,
         "revisions_since": 16,
         "hours_since": null,
@@ -1150,21 +1150,20 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.1,
-        "active_days_7d": 6,
-        "changes_7d": 35,
-        "changes_14d": 66,
+        "score": 10.8,
+        "active_days_7d": 7,
+        "changes_7d": 36,
+        "changes_14d": 64,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-06T20:28:07Z",
-          "commit": "f14976f",
-          "commit_full": "f14976f539e05494529e211245abd4591d675a44",
-          "subject": "Testkit: compute the p99 rank without overflow and check bless size before writing (#4826)"
+          "ts": "2026-12-07T02:51:27Z",
+          "commit": "ded130a",
+          "commit_full": "ded130a71dadb18e87dd11966431e26d53dbe974",
+          "subject": "engine: a project file copied away from its media still finds it (#5568) (#5570)"
         },
-        "last_commit_ts": "2026-12-06T20:28:07Z",
+        "last_commit_ts": "2026-12-07T02:51:27Z",
         "repo_since": "2026-09-30T09:22:00Z",
         "window": [
-          3,
           0,
           3,
           16,
@@ -1177,7 +1176,8 @@
           2,
           12,
           6,
-          3
+          3,
+          1
         ]
       },
       "release": {
@@ -1281,9 +1281,9 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.7,
-        "active_days_7d": 6,
-        "changes_7d": 67,
+        "score": 10.4,
+        "active_days_7d": 5,
+        "changes_7d": 66,
         "changes_14d": 84,
         "housekeeping_7d": 1,
         "last_code_change": {
@@ -1296,7 +1296,6 @@
         "repo_since": "2026-10-06T02:13:02Z",
         "window": [
           0,
-          0,
           2,
           8,
           1,
@@ -1308,7 +1307,8 @@
           3,
           25,
           13,
-          2
+          2,
+          0
         ]
       },
       "release": {
@@ -1372,7 +1372,7 @@
         "value_since": "2026-10-11T21:41:28Z",
         "releases_since": 8,
         "releases_since_capped": true,
-        "revisions_since": 274,
+        "revisions_since": 275,
         "hours_since": {
           "from": [
             273,
@@ -1427,42 +1427,41 @@
         }
       },
       "roadmap": {
-        "revisions": 326,
-        "revisions_7d": 18,
+        "revisions": 327,
+        "revisions_7d": 19,
         "last_revision": {
-          "ts": "2026-12-06T15:51:47Z",
+          "ts": "2026-12-07T03:41:08Z",
           "kind": "content",
-          "commit": "dbca5c9",
-          "commit_full": "dbca5c926677ec2c68a0b17ba88c77becaa5e606",
-          "message": "M12: boards have 30 shapes with text: queue, file, folder, multiple documents, shield, summing junction and or (#3125)"
+          "commit": "2ddced3",
+          "commit_full": "2ddced332447d456944e8f3a8dfcbb1ea8219c60",
+          "message": "M3: library analytics count variable modes (#3121)"
         },
         "last_update": {
-          "ts": "2026-12-06T15:51:47Z",
+          "ts": "2026-12-07T03:41:08Z",
           "kind": "content",
-          "commit": "dbca5c9",
-          "commit_full": "dbca5c926677ec2c68a0b17ba88c77becaa5e606",
-          "message": "M12: boards have 30 shapes with text: queue, file, folder, multiple documents, shield, summing junction and or (#3125)"
+          "commit": "2ddced3",
+          "commit_full": "2ddced332447d456944e8f3a8dfcbb1ea8219c60",
+          "message": "M3: library analytics count variable modes (#3121)"
         },
-        "self_reported": "2026-12-04"
+        "self_reported": "2026-12-06"
       },
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 24.5,
+        "score": 24.2,
         "active_days_7d": 7,
-        "changes_7d": 241,
-        "changes_14d": 435,
+        "changes_7d": 249,
+        "changes_14d": 453,
         "housekeeping_7d": 9,
         "last_code_change": {
-          "ts": "2026-12-06T19:43:11Z",
-          "commit": "bd75eb1",
-          "commit_full": "bd75eb143f041927ee9ca7892e3663bdabab7266",
-          "subject": "M3: collections drag to a new place in the Local variables window's list (#3085)"
+          "ts": "2026-12-07T04:01:17Z",
+          "commit": "ace2a2c",
+          "commit_full": "ace2a2c950857a987084b7474042bb37996f9ac3",
+          "subject": "[Bug] Detached preview window is fixed in position, cannot be dragged/sn (#3153) (#3174)"
         },
-        "last_commit_ts": "2026-12-06T19:43:11Z",
+        "last_commit_ts": "2026-12-07T04:01:17Z",
         "repo_since": "2026-10-09T15:38:50Z",
         "window": [
-          0,
           0,
           2,
           6,
@@ -1475,7 +1474,8 @@
           29,
           27,
           22,
-          29
+          32,
+          15
         ]
       },
       "release": {
@@ -1517,11 +1517,11 @@
           "v": 53.0
         },
         {
-          "t": "2026-12-06T15:51:47Z",
+          "t": "2026-12-07T03:41:08Z",
           "v": 53.0
         }
       ],
-      "history_len": 326
+      "history_len": 327
     },
     {
       "repo_url": "https://github.com/storytold/pdfcraft",
@@ -1593,7 +1593,7 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 3.0,
+        "score": 2.5,
         "active_days_7d": 1,
         "changes_7d": 7,
         "changes_14d": 7,
@@ -1619,8 +1619,8 @@
           0,
           0,
           0,
-          0,
-          7
+          7,
+          0
         ]
       },
       "release": {
@@ -1717,10 +1717,10 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.5,
+        "score": 9.3,
         "active_days_7d": 6,
         "changes_7d": 31,
-        "changes_14d": 106,
+        "changes_14d": 102,
         "housekeeping_7d": 2,
         "last_code_change": {
           "ts": "2026-12-06T20:30:26Z",
@@ -1731,7 +1731,6 @@
         "last_commit_ts": "2026-12-06T20:30:26Z",
         "repo_since": "2026-10-06T02:09:42Z",
         "window": [
-          4,
           0,
           2,
           55,
@@ -1744,7 +1743,8 @@
           2,
           9,
           3,
-          2
+          2,
+          0
         ]
       },
       "release": {
@@ -1806,7 +1806,7 @@
       "parity": {
         "tracked_since": "2026-10-10T18:09:17Z",
         "value_since": "2026-10-10T18:09:17Z",
-        "releases_since": 5,
+        "releases_since": 4,
         "releases_since_capped": true,
         "revisions_since": 259,
         "hours_since": null,
@@ -1817,7 +1817,7 @@
       },
       "roadmap": {
         "revisions": 261,
-        "revisions_7d": 22,
+        "revisions_7d": 21,
         "last_revision": {
           "ts": "2026-12-06T07:30:54Z",
           "kind": "content",
@@ -1836,11 +1836,11 @@
       },
       "milestone": null,
       "activity": {
-        "level": "buzzing",
-        "score": 20.1,
-        "active_days_7d": 7,
-        "changes_7d": 161,
-        "changes_14d": 201,
+        "level": "active",
+        "score": 16.3,
+        "active_days_7d": 6,
+        "changes_7d": 156,
+        "changes_14d": 194,
         "housekeeping_7d": 3,
         "last_code_change": {
           "ts": "2026-12-06T16:08:59Z",
@@ -1851,7 +1851,6 @@
         "last_commit_ts": "2026-12-06T16:08:59Z",
         "repo_since": "2026-10-01T13:00:02Z",
         "window": [
-          7,
           0,
           2,
           21,
@@ -1864,7 +1863,8 @@
           28,
           23,
           22,
-          8
+          8,
+          0
         ]
       },
       "release": {
@@ -1957,21 +1957,20 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 31.5,
+        "score": 27.9,
         "active_days_7d": 7,
-        "changes_7d": 697,
-        "changes_14d": 807,
+        "changes_7d": 675,
+        "changes_14d": 796,
         "housekeeping_7d": 12,
         "last_code_change": {
-          "ts": "2026-12-06T21:27:09Z",
-          "commit": "d09c617",
-          "commit_full": "d09c617d13b633b787a649f4b21da025afa720d4",
-          "subject": "Merge pull request #21077"
+          "ts": "2026-12-07T01:30:01Z",
+          "commit": "641c69c",
+          "commit_full": "641c69cf2c2c46c93c96a9afd0f6fae52e439e3d",
+          "subject": "Merge pull request #21472"
         },
-        "last_commit_ts": "2026-12-06T21:27:09Z",
+        "last_commit_ts": "2026-12-07T01:30:01Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
-          18,
           18,
           12,
           20,
@@ -1984,7 +1983,8 @@
           85,
           235,
           92,
-          85
+          88,
+          4
         ]
       },
       "release": {
@@ -2077,10 +2077,10 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 13.2,
+        "score": 10.7,
         "active_days_7d": 6,
         "changes_7d": 45,
-        "changes_14d": 93,
+        "changes_14d": 88,
         "housekeeping_7d": 0,
         "last_code_change": {
           "ts": "2026-12-06T20:33:43Z",
@@ -2091,7 +2091,6 @@
         "last_commit_ts": "2026-12-06T20:33:43Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
-          5,
           1,
           2,
           17,
@@ -2104,7 +2103,8 @@
           1,
           11,
           4,
-          7
+          7,
+          0
         ]
       },
       "release": {
@@ -2197,10 +2197,10 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 8.0,
+        "score": 6.4,
         "active_days_7d": 5,
         "changes_7d": 15,
-        "changes_14d": 78,
+        "changes_14d": 75,
         "housekeeping_7d": 2,
         "last_code_change": {
           "ts": "2026-12-05T07:37:32Z",
@@ -2211,7 +2211,6 @@
         "last_commit_ts": "2026-12-05T07:37:32Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
-          3,
           2,
           2,
           9,
@@ -2224,6 +2223,7 @@
           1,
           10,
           2,
+          0,
           0
         ]
       },
@@ -2286,7 +2286,7 @@
       "parity": {
         "tracked_since": "2026-10-10T18:13:04Z",
         "value_since": "2026-10-10T18:13:04Z",
-        "releases_since": 3,
+        "releases_since": 2,
         "releases_since_capped": true,
         "revisions_since": 16,
         "hours_since": null,
@@ -2317,10 +2317,10 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.0,
-        "active_days_7d": 5,
-        "changes_7d": 61,
-        "changes_14d": 145,
+        "score": 9.6,
+        "active_days_7d": 4,
+        "changes_7d": 50,
+        "changes_14d": 138,
         "housekeeping_7d": 5,
         "last_code_change": {
           "ts": "2026-12-04T15:16:10Z",
@@ -2331,7 +2331,6 @@
         "last_commit_ts": "2026-12-04T15:16:10Z",
         "repo_since": "2026-10-06T00:15:47Z",
         "window": [
-          7,
           5,
           7,
           33,
@@ -2343,6 +2342,7 @@
           4,
           19,
           12,
+          0,
           0,
           0
         ]
@@ -2437,21 +2437,20 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 18.5,
+        "score": 19.0,
         "active_days_7d": 7,
-        "changes_7d": 85,
-        "changes_14d": 189,
+        "changes_7d": 97,
+        "changes_14d": 198,
         "housekeeping_7d": 7,
         "last_code_change": {
-          "ts": "2026-12-06T13:14:10Z",
-          "commit": "22103fc",
-          "commit_full": "22103fc91bffb53c73879b6d1159c8452dbbb063",
-          "subject": "#1072: JMAP accounts: show the server's calendars and events (read only) (#2228)"
+          "ts": "2026-12-07T03:22:46Z",
+          "commit": "198e860",
+          "commit_full": "198e8604b9cfc0549e3090afe3bd0f74024f5bf0",
+          "subject": "#2424: a forward in Plain Text carries its original's pictures (#2465)"
         },
-        "last_commit_ts": "2026-12-06T16:37:56Z",
+        "last_commit_ts": "2026-12-07T03:22:46Z",
         "repo_since": "2026-10-12T18:17:00Z",
         "window": [
-          6,
           6,
           13,
           13,
@@ -2464,7 +2463,8 @@
           9,
           6,
           6,
-          19
+          19,
+          15
         ]
       },
       "release": {
@@ -2554,21 +2554,20 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 6.2,
-        "active_days_7d": 4,
-        "changes_7d": 9,
-        "changes_14d": 25,
-        "housekeeping_7d": 3,
+        "score": 6.9,
+        "active_days_7d": 5,
+        "changes_7d": 12,
+        "changes_14d": 28,
+        "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-06T18:56:11Z",
-          "commit": "cc81d59",
-          "commit_full": "cc81d5991e58d421d6c0425acf2aa69c145eb621",
-          "subject": "feat(automation): agents in the open window without the AI-MCP flag, MCP setup docs (#381)"
+          "ts": "2026-12-07T02:40:11Z",
+          "commit": "d0758e3",
+          "commit_full": "d0758e3dbd31106964c8c63cdc53b8aa17434096",
+          "subject": "Stabilize asynchronous Explorer and cook tests (#388)"
         },
-        "last_commit_ts": "2026-12-06T18:56:11Z",
+        "last_commit_ts": "2026-12-07T02:40:11Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
-          0,
           1,
           2,
           3,
@@ -2581,7 +2580,8 @@
           3,
           2,
           0,
-          3
+          4,
+          2
         ]
       },
       "release": {
@@ -2642,7 +2642,7 @@
       },
       "roadmap": {
         "revisions": 1000,
-        "revisions_7d": 31,
+        "revisions_7d": 8,
         "last_revision": {
           "ts": "2026-12-04T23:41:11Z",
           "kind": "content",
@@ -2661,11 +2661,11 @@
       },
       "milestone": null,
       "activity": {
-        "level": "active",
-        "score": 9.6,
-        "active_days_7d": 4,
-        "changes_7d": 46,
-        "changes_14d": 257,
+        "level": "quiet",
+        "score": 7.7,
+        "active_days_7d": 3,
+        "changes_7d": 13,
+        "changes_14d": 254,
         "housekeeping_7d": 3,
         "last_code_change": {
           "ts": "2026-12-04T22:46:23Z",
@@ -2676,7 +2676,6 @@
         "last_commit_ts": "2026-12-04T23:41:11Z",
         "repo_since": "2026-10-31T14:52:14Z",
         "window": [
-          3,
           82,
           15,
           6,
@@ -2688,6 +2687,7 @@
           0,
           8,
           4,
+          0,
           0,
           0
         ]
@@ -2770,21 +2770,20 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 42.4,
+        "score": 40.8,
         "active_days_7d": 7,
-        "changes_7d": 1915,
-        "changes_14d": 3982,
-        "housekeeping_7d": 36,
+        "changes_7d": 1714,
+        "changes_14d": 3826,
+        "housekeeping_7d": 26,
         "last_code_change": {
-          "ts": "2026-12-06T22:33:46Z",
-          "commit": "79d9415",
-          "commit_full": "79d9415e811b654fd56997f3e0eb9fe01b2d2891",
-          "subject": "Merge #27307: STEP import: a cone face that reaches its apex reads with its form ending on the apex (tangency-labs/solidcore#3510)"
+          "ts": "2026-12-07T03:24:08Z",
+          "commit": "ad43d1b",
+          "commit_full": "ad43d1b73e9846e556325e695f1e6f25bc670ad1",
+          "subject": "Merge #27589: solidcore: the B-spline basis moves to a neutral crate, cad-nurbs"
         },
-        "last_commit_ts": "2026-12-06T22:33:46Z",
+        "last_commit_ts": "2026-12-07T03:24:08Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
-          272,
           299,
           387,
           253,
@@ -2797,7 +2796,8 @@
           298,
           265,
           242,
-          337
+          364,
+          89
         ]
       },
       "release": {
@@ -2866,10 +2866,10 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 5.9,
-        "active_days_7d": 5,
-        "changes_7d": 8,
-        "changes_14d": 36,
+        "score": 4.8,
+        "active_days_7d": 4,
+        "changes_7d": 7,
+        "changes_14d": 35,
         "housekeeping_7d": 2,
         "last_code_change": {
           "ts": "2026-12-05T02:01:35Z",
@@ -2880,7 +2880,6 @@
         "last_commit_ts": "2026-12-05T02:01:35Z",
         "repo_since": "2026-11-06T06:58:25Z",
         "window": [
-          1,
           6,
           5,
           1,
@@ -2893,6 +2892,7 @@
           2,
           2,
           1,
+          0,
           0
         ]
       },
@@ -2961,21 +2961,20 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.3,
+        "score": 9.8,
         "active_days_7d": 5,
-        "changes_7d": 95,
-        "changes_14d": 139,
+        "changes_7d": 97,
+        "changes_14d": 99,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-06T21:18:39Z",
-          "commit": "e994486",
-          "commit_full": "e994486d3f18a9b422a32ccf9ee025526b0fd288",
-          "subject": "All eight parts are made. `pnpm run check` (tsc, oxlint and the docs, sc"
+          "ts": "2026-12-06T23:42:19Z",
+          "commit": "593ae60",
+          "commit_full": "593ae60eda2e3564c5900ddf4ecc134e61f0eb0d",
+          "subject": "All nine parts are made in the working tree. `pnpm run check` and the fu"
         },
-        "last_commit_ts": "2026-12-06T21:18:39Z",
+        "last_commit_ts": "2026-12-06T23:42:19Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
-          42,
           2,
           0,
           0,
@@ -2988,7 +2987,8 @@
           1,
           0,
           11,
-          34
+          36,
+          0
         ]
       },
       "release": null,
@@ -3041,21 +3041,20 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 16.0,
+        "score": 14.9,
         "active_days_7d": 6,
-        "changes_7d": 146,
-        "changes_14d": 419,
-        "housekeeping_7d": 4,
+        "changes_7d": 44,
+        "changes_14d": 424,
+        "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-06T09:03:37Z",
-          "commit": "a3dc1aa",
-          "commit_full": "a3dc1aa79b0d0f2f4ec4352b0474033cc1c81e3c",
-          "subject": "Refresh the landing sections below the hero (#16)"
+          "ts": "2026-12-07T01:26:08Z",
+          "commit": "40daa67",
+          "commit_full": "40daa67ecd876e2e3bf8d1e3383049cc43116e6b",
+          "subject": "Keep the account usage smoke test aligned with project key reads"
         },
-        "last_commit_ts": "2026-12-06T09:03:37Z",
+        "last_commit_ts": "2026-12-07T01:26:08Z",
         "repo_since": "2026-07-04T17:45:50Z",
         "window": [
-          0,
           0,
           0,
           68,
@@ -3068,7 +3067,8 @@
           22,
           4,
           5,
-          3
+          7,
+          1
         ]
       },
       "release": null,
@@ -3113,7 +3113,7 @@
       },
       "roadmap": {
         "revisions": 67,
-        "revisions_7d": 7,
+        "revisions_7d": 6,
         "last_revision": {
           "ts": "2026-12-06T17:38:52Z",
           "kind": "content",
@@ -3133,11 +3133,11 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.1,
-        "active_days_7d": 6,
-        "changes_7d": 28,
+        "score": 8.3,
+        "active_days_7d": 5,
+        "changes_7d": 10,
         "changes_14d": 159,
-        "housekeeping_7d": 5,
+        "housekeeping_7d": 2,
         "last_code_change": {
           "ts": "2026-12-06T17:38:52Z",
           "commit": "60c916c",
@@ -3147,7 +3147,6 @@
         "last_commit_ts": "2026-12-06T17:38:52Z",
         "repo_since": "2026-10-29T14:30:36Z",
         "window": [
-          0,
           7,
           54,
           46,
@@ -3160,7 +3159,8 @@
           1,
           3,
           2,
-          2
+          2,
+          0
         ]
       },
       "release": {
@@ -3240,7 +3240,7 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 1.6,
+        "score": 1.3,
         "active_days_7d": 1,
         "changes_7d": 5,
         "changes_14d": 6,
@@ -3257,7 +3257,6 @@
           0,
           0,
           0,
-          0,
           1,
           0,
           0,
@@ -3265,6 +3264,7 @@
           0,
           0,
           5,
+          0,
           0,
           0,
           0
@@ -3332,11 +3332,11 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.5,
-        "active_days_7d": 7,
-        "changes_7d": 71,
-        "changes_14d": 129,
-        "housekeeping_7d": 8,
+        "score": 14.1,
+        "active_days_7d": 6,
+        "changes_7d": 62,
+        "changes_14d": 120,
+        "housekeeping_7d": 7,
         "last_code_change": {
           "ts": "2026-12-06T16:24:46Z",
           "commit": "dfcce33",
@@ -3346,7 +3346,6 @@
         "last_commit_ts": "2026-12-06T18:20:32Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
-          9,
           14,
           13,
           5,
@@ -3359,7 +3358,8 @@
           10,
           16,
           12,
-          7
+          7,
+          0
         ]
       },
       "release": {
@@ -3383,15 +3383,12 @@
       "history_len": 0
     }
   ],
-  "errors": [
-    "lightcraft: 6 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events",
-    "pdfcraft: 70 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events"
-  ],
+  "errors": [],
   "discovery": {
     "catalog_count": 22,
     "tracked_from_catalog": 22,
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-06T23:01:05+00:00"
+  "generated_at": "2026-12-07T04:03:16+00:00"
 }
