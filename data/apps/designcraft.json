@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "9c5006e",
+  "latest_commit": "7c24d9e",
   "latest_commit_date": "2026-12-07T13:53:22Z",
-  "latest_message": "Merge pull request #3812",
+  "latest_message": "Merge pull request #3230",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -330,6 +330,10 @@
         "text": "· Text frames show their column guides (#2398): each gutter's two edges and, for a frame with an inset, the box its text is set in, paler than the frame's edge, on every frame whether selected or not, as in InDesign. They sit where the composed text places its columns, and hide with frame edges and in Preview. Not for text on a path, or the inset box of a frame that isn't a rectangle. No readiness percentage change."
       },
       {
+        "date": "2026-11-24",
+        "text": "· Tagged PDF structure text keeps complete All Caps paragraphs when uppercase glyphs are reused for mixed-case source text (#1898). Export uses the displayed uppercase spelling for transformed single letters instead of nesting per-letter ActualText in the paragraph's structure span; Poppler now returns complete headings. The decision uses the resolved All Caps state and the source transformation before OpenType substitution, so an alternate glyph (for example c2sc) keeps the displayed uppercase spelling too; ordinary lowercase text keeps its source spelling even in a font whose lowercase and uppercase forms share a glyph. Ordinary and All Caps runs use separate font subsets when one glyph needs different Unicode spellings, so either paragraph order keeps complete structure text without nested ActualText. Ordinary/small-cap behavior is unchanged. No readiness percentage change."
+      },
+      {
         "date": "2026-11-23",
         "text": "· File ▸ Open and File ▸ Place suggest the active document's folder in native file pickers when it exists (#3166). No readiness percentage change."
       },
@@ -464,19 +468,15 @@
       {
         "date": "2026-11-05",
         "text": "· Document tabs that overflow the bar scroll (trackpad, wheel, arrows), keep the active tab in view and list every open document in a menu. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-05",
-        "text": "· Keep with Previous: a paragraph can keep its first line in the same column as the previous paragraph's last line, so a heading no longer ends a page when the text under it keeps with it. IDML reads and writes KeepWithPrevious; Keep Options has the checkbox. A command heading in an InDesign quick-reference card ended page 5 alone; it now starts page 6, as in InDesign. No readiness percentage change."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:09:17Z",
     "value_since": "2026-10-10T18:09:17Z",
-    "releases_since": 4,
+    "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 261,
+    "revisions_since": 262,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,42 +484,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 263,
-    "revisions_7d": 23,
+    "revisions": 264,
+    "revisions_7d": 22,
     "last_revision": {
       "ts": "2026-12-07T13:53:22Z",
       "kind": "content",
-      "commit": "9c5006e",
-      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
-      "message": "Merge pull request #3812"
+      "commit": "7c24d9e",
+      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
+      "message": "Merge pull request #3230"
     },
     "last_update": {
       "ts": "2026-12-07T13:53:22Z",
       "kind": "content",
-      "commit": "9c5006e",
-      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
-      "message": "Merge pull request #3812"
+      "commit": "7c24d9e",
+      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
+      "message": "Merge pull request #3230"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 19.4,
-    "active_days_7d": 7,
-    "changes_7d": 164,
-    "changes_14d": 202,
+    "score": 16.1,
+    "active_days_7d": 6,
+    "changes_7d": 125,
+    "changes_14d": 203,
     "housekeeping_7d": 3,
     "last_code_change": {
       "ts": "2026-12-07T13:53:22Z",
-      "commit": "9c5006e",
-      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
-      "subject": "Merge pull request #3812"
+      "commit": "7c24d9e",
+      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
+      "subject": "Merge pull request #3230"
     },
     "last_commit_ts": "2026-12-07T13:53:22Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
-      0,
       2,
       21,
       5,
@@ -532,7 +531,8 @@
       23,
       22,
       8,
-      8
+      9,
+      0
     ],
     "days": [
       {
@@ -1721,9 +1721,13 @@
       },
       {
         "d": "2026-12-07",
-        "code": 8,
+        "code": 9,
         "other": 0,
         "samples": [
+          {
+            "commit": "7c24d9e",
+            "subject": "Merge pull request #3230"
+          },
           {
             "commit": "9c5006e",
             "subject": "Merge pull request #3812"
@@ -1731,16 +1735,28 @@
           {
             "commit": "439ce46",
             "subject": "Merge pull request #3793"
-          },
-          {
-            "commit": "b282125",
-            "subject": "Merge pull request #3524"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
+      "name": "designcraft Nightly v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
+      "ts": "2026-12-08T02:34:41Z",
+      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
       "name": "designcraft Nightly v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
@@ -1910,23 +1926,6 @@
       "url": "https://github.com/storytold/designcraft/releases/tag/v0.20.1",
       "changes": 1,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.20.0",
-      "name": "DesignCraft v0.20.0",
-      "ts": "2026-11-11T16:35:00Z",
-      "url": "https://github.com/storytold/designcraft/releases/tag/v0.20.0",
-      "changes": 10,
-      "new_contributors": 3,
       "platforms": [
         "macOS",
         "Windows",
@@ -7988,7 +7987,30 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "7c24d9e",
+      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
+      "commit_date": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-07T13:53:22Z",
+      "message": "Merge pull request #3230",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T15:52:58+00:00"
+  "updated_at": "2026-12-08T04:42:59+00:00"
 }

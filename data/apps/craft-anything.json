@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "6eda28d",
-  "latest_commit_date": "2026-12-07T13:13:29+01:00",
-  "latest_message": "Show the request rate of an API backend and where the time of each request goes (R5.4) (#2769)",
+  "latest_commit": "4872ec9",
+  "latest_commit_date": "2026-12-07T18:12:20-07:00",
+  "latest_message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 10,
+    "revisions_7d": 15,
     "last_revision": {
-      "ts": "2026-12-07T12:13:29Z",
+      "ts": "2026-12-08T01:12:20Z",
       "kind": "content",
-      "commit": "6eda28d",
-      "commit_full": "6eda28d4f08011416b8239abd51c63db1a313410",
-      "message": "Show the request rate of an API backend and where the time of each request goes (R5.4) (#2769)"
+      "commit": "4872ec9",
+      "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
+      "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
     },
     "last_update": {
-      "ts": "2026-12-07T12:13:29Z",
+      "ts": "2026-12-08T01:12:20Z",
       "kind": "content",
-      "commit": "6eda28d",
-      "commit_full": "6eda28d4f08011416b8239abd51c63db1a313410",
-      "message": "Show the request rate of an API backend and where the time of each request goes (R5.4) (#2769)"
+      "commit": "4872ec9",
+      "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
+      "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.9,
-    "active_days_7d": 4,
-    "changes_7d": 21,
-    "changes_14d": 262,
-    "housekeeping_7d": 3,
+    "score": 9.1,
+    "active_days_7d": 3,
+    "changes_7d": 25,
+    "changes_14d": 185,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-07T13:55:03Z",
-      "commit": "92fb575",
-      "commit_full": "92fb575e7288e8c63dfeae67f6d38f9d691130a5",
-      "subject": "Export the observed backend API as an OpenAPI document (#2706)"
+      "ts": "2026-12-07T23:21:30Z",
+      "commit": "402c97e",
+      "commit_full": "402c97e6c71bcdccc6f2a4fdf08e97c0d1aa4846",
+      "subject": "Merge pull request #2819"
     },
-    "last_commit_ts": "2026-12-07T13:55:03Z",
+    "last_commit_ts": "2026-12-08T01:12:20Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      82,
       15,
       6,
       8,
@@ -93,7 +92,8 @@
       4,
       0,
       0,
-      8
+      13,
+      0
     ],
     "days": [
       {
@@ -716,26 +716,48 @@
       },
       {
         "d": "2026-12-07",
-        "code": 8,
-        "other": 0,
+        "code": 13,
+        "other": 2,
         "samples": [
           {
-            "commit": "92fb575",
-            "subject": "Export the observed backend API as an OpenAPI document (#2706)"
+            "commit": "402c97e",
+            "subject": "Merge pull request #2819"
           },
           {
-            "commit": "aae947d",
-            "subject": "Answer question-only build follow-ups without changing files (#2779)"
+            "commit": "ceed212",
+            "subject": "Merge pull request #2786"
           },
           {
-            "commit": "1983aa1",
-            "subject": "Keep headless app tests reading English on a computer set to another language (#2780) (#2781)"
+            "commit": "feb6fd7",
+            "subject": "Add notes on changes people will notice and a check for changed defaults (R5.3) (#2831)"
           }
         ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 0,
+        "other": 2,
+        "samples": []
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.6.1-nightly.20261208.47952717649.1.g402c97e6c71b",
+      "name": "craft-anything Nightly v0.6.1-nightly.20261208.47952717649.1.g402c97e6c71b",
+      "ts": "2026-12-08T00:57:05Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1-nightly.20261208.47952717649.1.g402c97e6c71b",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.6.1-nightly.20261205.47494664280.1.gbb3209f684b1",
       "name": "craft-anything Nightly v0.6.1-nightly.20261205.47494664280.1.gbb3209f684b1",
@@ -915,69 +937,10 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.2.0",
-      "name": "Craft Anything v0.2.0",
-      "ts": "2026-11-01T10:11:55Z",
-      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.2.0",
-      "changes": 25,
-      "new_contributors": 3,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
       "kind": null
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T06:26:37Z",
-      "kind": "content",
-      "commit": "35d7694",
-      "commit_full": "35d76945caaf41d41a016d2c13ac9c3f575eb72f",
-      "message": "ELF files with no section headers show their dynamic symbols and functions (#233)"
-    },
-    {
-      "ts": "2026-11-02T06:34:50Z",
-      "kind": "content",
-      "commit": "e935ba5",
-      "commit_full": "e935ba5758b9807eff8a8a5bd1d8cc0f837b09d7",
-      "message": "The roadmap and status say how approvals differ between agents (#244)"
-    },
-    {
-      "ts": "2026-11-02T06:45:29Z",
-      "kind": "content",
-      "commit": "ede9d7f",
-      "commit_full": "ede9d7fa48c810a89a2893e2251c13c3a2414889",
-      "message": "The README says what to do when macOS blocks the command-line zip (#265)"
-    },
-    {
-      "ts": "2026-11-02T07:44:02Z",
-      "kind": "content",
-      "commit": "2a9bfe6",
-      "commit_full": "2a9bfe628ea03f058ead2a43f4b70482f7988453",
-      "message": "Objective-C chained offsets past PAGEZERO resolve to the image (#298)"
-    },
-    {
-      "ts": "2026-11-02T07:45:04Z",
-      "kind": "content",
-      "commit": "434c0ca",
-      "commit_full": "434c0ca7c9e304a809901b9533124a3f34c8b17f",
-      "message": "Add a Korean README (#310)"
-    },
-    {
-      "ts": "2026-11-02T08:04:00Z",
-      "kind": "content",
-      "commit": "8b5826f",
-      "commit_full": "8b5826f9bd944fcac0661fab213bd413dea40f60",
-      "message": "Selected macOS app folders and nested XPC services are recognised (#297)"
-    },
     {
       "ts": "2026-11-02T15:29:10Z",
       "kind": "content",
@@ -7935,8 +7898,50 @@
       "commit": "6eda28d",
       "commit_full": "6eda28d4f08011416b8239abd51c63db1a313410",
       "message": "Show the request rate of an API backend and where the time of each request goes (R5.4) (#2769)"
+    },
+    {
+      "ts": "2026-12-07T21:14:11Z",
+      "kind": "content",
+      "commit": "ab5938f",
+      "commit_full": "ab5938ff14da880122aa91baca20e2c53d7e7ce1",
+      "message": "Decide the build spending and command time limits, and how people choose them (R5.3) (#2774)"
+    },
+    {
+      "ts": "2026-12-07T21:59:14Z",
+      "kind": "content",
+      "commit": "948fc8f",
+      "commit_full": "948fc8f7f04ce9112eb5cf2f45f214209085e0c5",
+      "message": "Only the person answers approvals and loosens asset spending (R2.8) (#2773)"
+    },
+    {
+      "ts": "2026-12-07T22:51:55Z",
+      "kind": "content",
+      "commit": "5bd28b9",
+      "commit_full": "5bd28b9f53603fb28a04f6d5299a3316814e81f0",
+      "message": "An agent's own CLI stays in the run's Clean room, and can't turn on generated assets (R2.8) (#2830)"
+    },
+    {
+      "ts": "2026-12-07T23:21:30Z",
+      "kind": "content",
+      "commit": "feb6fd7",
+      "commit_full": "feb6fd7b8d45e82eb1b081ea4e4a008f31a830d1",
+      "message": "Add notes on changes people will notice and a check for changed defaults (R5.3) (#2831)"
+    },
+    {
+      "ts": "2026-12-08T00:57:28Z",
+      "kind": "content",
+      "commit": "7721892",
+      "commit_full": "7721892c3341e213303dcd06c83aa4e9ea10dafb",
+      "message": "ROADMAP: point R5.1 at the next release (#2817)"
+    },
+    {
+      "ts": "2026-12-08T01:12:20Z",
+      "kind": "content",
+      "commit": "4872ec9",
+      "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
+      "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-07T15:53:25+00:00"
+  "updated_at": "2026-12-08T04:43:39+00:00"
 }

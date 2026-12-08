@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 42.1,
+    "score": 40.9,
     "active_days_7d": 7,
-    "changes_7d": 1848,
-    "changes_14d": 3960,
-    "housekeeping_7d": 28,
+    "changes_7d": 1816,
+    "changes_14d": 3887,
+    "housekeeping_7d": 22,
     "last_code_change": {
-      "ts": "2026-12-07T15:19:39Z",
-      "commit": "043a3aa",
-      "commit_full": "043a3aa85b51cd7b9c777f39e08a93b0979078f8",
-      "subject": "Merge #27829: perf(io): index curve endpoints via 2D spatial grid in native_cad::design::build_sketch"
+      "ts": "2026-12-08T03:59:16Z",
+      "commit": "11e3424",
+      "commit_full": "11e34243882def01c12ef9f75c609ea10129597e",
+      "subject": "Merge #28476: Release 0.58.2"
     },
-    "last_commit_ts": "2026-12-07T15:22:29Z",
+    "last_commit_ts": "2026-12-08T03:59:16Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      299,
       387,
       253,
       314,
@@ -93,7 +92,8 @@
       265,
       242,
       364,
-      223
+      376,
+      73
     ],
     "days": [
       {
@@ -1257,26 +1257,79 @@
       },
       {
         "d": "2026-12-07",
-        "code": 223,
+        "code": 376,
         "other": 2,
         "samples": [
           {
-            "commit": "043a3aa",
-            "subject": "Merge #27829: perf(io): index curve endpoints via 2D spatial grid in native_cad::design::build_sketch"
+            "commit": "fd74269",
+            "subject": "Merge #28353: Release 0.58.1"
           },
           {
-            "commit": "1fa0330",
-            "subject": "Merge #27826: perf(fabrication): index candidate normals in plate_contact::plate_faces"
+            "commit": "31b24b7",
+            "subject": "Merge #28311: Open: rebuild beside the window keeps saved bodies off the window thread and restarts on any edit"
           },
           {
-            "commit": "3005bec",
-            "subject": "Merge #27825: perf(mesh-fit): scan group adjacency instead of O(M^2) member pairs in supergroup::pieces"
+            "commit": "abd73cb",
+            "subject": "Retest batch #3171-#3182 on main f20a116033"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 73,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "11e3424",
+            "subject": "Merge #28476: Release 0.58.2"
+          },
+          {
+            "commit": "ba1011f",
+            "subject": "Merge #28186: Assemblies: an Assemble mode where you drag parts into place and spin free ones, each drag captured"
+          },
+          {
+            "commit": "840c25e",
+            "subject": "Merge #28377: Fillets: setback corners stop building fills nobody reads"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.58.1",
+      "name": "SolidCraft v0.58.1",
+      "ts": "2026-12-08T01:41:57Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.1",
+      "changes": 52,
+      "new_contributors": 1,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
+    {
+      "tag": "v0.58.0",
+      "name": "SolidCraft v0.58.0",
+      "ts": "2026-12-07T22:28:24Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.0",
+      "changes": 272,
+      "new_contributors": 2,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.57.0-nightly.20261207.194.1",
       "name": "SolidCraft v0.57.0-nightly.20261207.194.1 (nightly)",
@@ -1411,7 +1464,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.54.0",
@@ -1428,7 +1481,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.53.0-nightly.20261202.184.1",
@@ -1444,40 +1497,6 @@
         "Web"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.53.0",
-      "name": "SolidCraft v0.53.0",
-      "ts": "2026-11-30T19:17:05Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.53.0",
-      "changes": 411,
-      "new_contributors": 12,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.52.0",
-      "name": "SolidCraft v0.52.0",
-      "ts": "2026-11-29T03:45:03Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.52.0",
-      "changes": 294,
-      "new_contributors": 11,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -2892,5 +2911,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-07T15:53:59+00:00"
+  "updated_at": "2026-12-08T04:44:31+00:00"
 }

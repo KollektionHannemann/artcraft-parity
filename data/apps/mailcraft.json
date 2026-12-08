@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/UCSLabs/mailcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/UCSLabs/mailcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "21e88af",
-  "latest_commit_date": "2026-12-06T11:02:30Z",
-  "latest_message": "#1522: JMAP push in the browser build (EventSource over streaming fetch) (#2227)",
+  "latest_commit": "7810fb8",
+  "latest_commit_date": "2026-12-07T22:00:39Z",
+  "latest_message": "#2433: packaging, docs and CI P3s (#2505)",
   "parsed": {
     "stage": "public beta",
     "next_stage": "leaving",
@@ -230,7 +230,7 @@
       }
     ],
     "upcoming": [
-      "Printing",
+      "Printing: shipped; a print preview and other calendar styles remain (gap 15)",
       "Paragraph alignment",
       "Message list columns",
       "The To-Do Bar",
@@ -407,7 +407,7 @@
     "value_since": "2026-10-12T18:17:00Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 276,
+    "revisions_since": 277,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -415,42 +415,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 281,
+    "revisions": 282,
     "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-06T11:02:30Z",
+      "ts": "2026-12-07T22:00:39Z",
       "kind": "content",
-      "commit": "21e88af",
-      "commit_full": "21e88afa5ce68c59d44776643fac32a9bef93a5a",
-      "message": "#1522: JMAP push in the browser build (EventSource over streaming fetch) (#2227)"
+      "commit": "7810fb8",
+      "commit_full": "7810fb8ca8258f781c6312a73fe0ccecb5c49679",
+      "message": "#2433: packaging, docs and CI P3s (#2505)"
     },
     "last_update": {
-      "ts": "2026-12-06T11:02:30Z",
+      "ts": "2026-12-07T22:00:39Z",
       "kind": "content",
-      "commit": "21e88af",
-      "commit_full": "21e88afa5ce68c59d44776643fac32a9bef93a5a",
-      "message": "#1522: JMAP push in the browser build (EventSource over streaming fetch) (#2227)"
+      "commit": "7810fb8",
+      "commit_full": "7810fb8ca8258f781c6312a73fe0ccecb5c49679",
+      "message": "#2433: packaging, docs and CI P3s (#2505)"
     },
     "self_reported": "2026-11-29"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 19.5,
+    "score": 18.7,
     "active_days_7d": 7,
-    "changes_7d": 103,
-    "changes_14d": 204,
-    "housekeeping_7d": 10,
+    "changes_7d": 93,
+    "changes_14d": 215,
+    "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-12-07T13:21:17Z",
-      "commit": "e8a1aae",
-      "commit_full": "e8a1aae7f0ef3b01aa05cf3814babbd789b0f16f",
-      "subject": "#2422: keys and signing P3s (#2496)"
+      "ts": "2026-12-08T02:25:38Z",
+      "commit": "0760c22",
+      "commit_full": "0760c222e23b53719bd7f42e4425f16519ae74f3",
+      "subject": "#1871: a mailbox in a Cryptomator vault is saved every time, not only the first (#2003)"
     },
-    "last_commit_ts": "2026-12-07T15:15:18Z",
+    "last_commit_ts": "2026-12-08T02:25:38Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
-      6,
       13,
       13,
       9,
@@ -463,7 +462,8 @@
       6,
       6,
       19,
-      21
+      34,
+      4
     ],
     "days": [
       {
@@ -1524,20 +1524,39 @@
       },
       {
         "d": "2026-12-07",
-        "code": 21,
-        "other": 4,
+        "code": 34,
+        "other": 5,
         "samples": [
           {
-            "commit": "e8a1aae",
-            "subject": "#2422: keys and signing P3s (#2496)"
+            "commit": "c2f30e1",
+            "subject": "#2431: print P3s (#2502)"
           },
           {
-            "commit": "f9f72f5",
-            "subject": "#2421: OpenPGP, S/MIME and BER P3s (#2489)"
+            "commit": "53d9cf7",
+            "subject": "#2428: Zimbra delta paging, caps, resume and doc gaps (#2503)"
           },
           {
-            "commit": "99c341d",
-            "subject": "#2415: EWS series rules go up as they are or are refused, and come back whole (#2471)"
+            "commit": "9149ce8",
+            "subject": "#2416: EWS directory reads: caps, rights and calendar refusals (#2485)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0760c22",
+            "subject": "#1871: a mailbox in a Cryptomator vault is saved every time, not only the first (#2003)"
+          },
+          {
+            "commit": "c10edb3",
+            "subject": "#2430: server rule changes fail closed (P3s) (#2498)"
+          },
+          {
+            "commit": "686588c",
+            "subject": "CI: stop Linux building the workspace again for the doc-tests and the GNOME bus tests (#2495)"
           }
         ]
       }
@@ -7448,7 +7467,30 @@
       "breadth_pct": 79.4,
       "full_prev": 25.0,
       "kind": "content"
+    },
+    {
+      "commit": "7810fb8",
+      "commit_full": "7810fb8ca8258f781c6312a73fe0ccecb5c49679",
+      "commit_date": "2026-12-07T22:00:39Z",
+      "ts": "2026-12-07T22:00:39Z",
+      "message": "#2433: packaging, docs and CI P3s (#2505)",
+      "stage": "public beta",
+      "next_stage": "leaving",
+      "last_updated": "2026-11-29",
+      "full_pct": 25.0,
+      "full_range": null,
+      "full_hours": [
+        410,
+        800
+      ],
+      "full_label": "Full target (everything Outlook does)",
+      "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
+      "mainstream_pct": 35.0,
+      "essentials_pct": 50.0,
+      "breadth_pct": 79.4,
+      "full_prev": 25.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T15:54:05+00:00"
+  "updated_at": "2026-12-08T04:44:39+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3b97d2b",
-  "latest_commit_date": "2026-12-07T06:28:18-08:00",
-  "latest_message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)",
+  "latest_commit": "ff1fd28",
+  "latest_commit_date": "2026-12-07T15:17:26-08:00",
+  "latest_message": "Cutting: cut jobs export DMPL (#11156)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,11 +340,19 @@
     "progress": [
       {
         "date": "2026-12-07",
+        "text": "Cut jobs write DMPL too: language: \"dmpl\" and the Generic DMPL cutter in cut.machines and File › Cut… export the toolpaths in 0.001 in steps with y up from the media's bottom edge, as HP-GL export measures it, and the travel counts the closing move back to the origin. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-07",
         "text": "Cut job order past its work budgets: the 2026-12-05 cut jobs line says inner paths are cut first and then the nearest path next. Finding which paths lie inside others stops after 200 million box and point comparisons, with a warning. Picking the nearest next path has a budget of 200 million paths weighed, one for each path free to cut at each pick, and stops with a warning when the next pick would go past it. When picking stops, the rest of the paths are cut in the order they came in, each still after the paths inside it. When finding the paths inside others stops, every path is cut in the order it came in, so an outer shape can be cut before its holes. Docs only: headline numbers unchanged."
       },
       {
         "date": "2026-12-06",
-        "text": "File › Cut… sets up a cut job for the selected paths: a machine from a list of generic HP-GL and GP-GL cutters and Graphtec and Silhouette models, its language and tool, speed, force and blade offset where the machine's language sets them, passes, overcut, the layout and the media size. The dialog draws the toolpaths on the media as the settings change, with lengths, time, warnings and the reason a setting is refused; Export Cut File writes the program, Dry Run shows it as text (cut.dryRun), and each machine's tool settings are remembered. Silhouette cutters get their own GP-GL dialect, and cut.machines lists the machines. A VectorCraft addition: headline numbers unchanged."
+        "text": "File › Cut… sets up a cut job for the selected paths: a machine from a list of generic HP-GL and GP-GL cutters and Graphtec and Silhouette models, its language and tool, speed, force and blade offset where the machine's language sets them, passes, overcut, the layout and the media size. The dialog draws the toolpaths on the media as the settings change, with lengths, time, warnings and the reason a setting is refused; Export Cut File writes the program, Dry Run shows it as text (cut.dryRun), up to its first 500 lines with a note of how many more there are, and each machine's tool settings are remembered. Silhouette cutters get their own GP-GL dialect, and cut.machines lists the machines. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "The Cut dialog's Send sends the job to a connected cutter over USB, a serial port, the network (port 9100) or a file or device, in the background with progress and Cancel Send, and reports the bytes sent or why it stopped. Silhouette machines reached over USB, a serial port or the network are asked for their status until ready, and a job with registration marks waits for the marks to be found; a file or device gets no status check and takes no job with registration marks. Experimental: it has not been tried on a machine. The desktop app only, and no command sends a job. A VectorCraft addition: headline numbers unchanged."
       },
       {
         "date": "2026-12-06",
@@ -489,14 +497,6 @@
       {
         "date": "2026-11-17",
         "text": "Tangent Circle Tool joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools, and the All Tools drawer): click a path segment, then another, to draw the circle tangent to the first where it was clicked that touches the second; Shift uses the tool's radius and a drag from the second segment sets the radius (Shift in round steps, Cmd/Ctrl slowly), the circle then touching the first segment anywhere along it. The circle shows with its center and radii before the click, one undo step (tangentCircle). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Three-Point Arc tool, in the Line Segment tool's group after the Arc tool: two ends placed by a drag or two clicks, then a third point the open circular arc passes through, or with Third Point Sets Direction (Tool Options, or ] while drawing) the direction the arc leaves an end in; it previews the arc, its center and, with Measurement Labels on, its radius, and draws it in one undo step (shape.threePointArc). Points with no arc are refused with a message. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-16",
-        "text": "Check Fold Lines in the Packaging Tools add-on (Object › Plug-ins › Packaging Tools, and the Fold Lines panel's Check button): the fold lines of the selection or the document are split into blanks, panels and hinges (cut lines bound the material, and creases, partial cuts and perforations divide it into panels), and 15 kinds of issue are listed, errors and warnings, each naming its lines: cut lines that enclose nothing or end loose, gaps closed within a tolerance, a cut on top of a crease, duplicate lines, creases that end inside a panel, divide nothing, lie outside the blank or are not straight, gaps too narrow to map, fold lines in a hole, panels joined by no crease, and fold lines on a non-printing layer. The panel lists the issues in the interface language; clicking one selects its lines (addon.packaging.check). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 22,
+    "revisions_since": 24,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 293,
-    "revisions_7d": 22,
+    "revisions": 295,
+    "revisions_7d": 20,
     "last_revision": {
-      "ts": "2026-12-07T14:28:18Z",
+      "ts": "2026-12-07T23:17:26Z",
       "kind": "content",
-      "commit": "3b97d2b",
-      "commit_full": "3b97d2b694b59e7c1844d3d87e9c7ac5c736a4a2",
-      "message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)"
+      "commit": "ff1fd28",
+      "commit_full": "ff1fd28a7c267f2270384bc1abacc6d80ab47d06",
+      "message": "Cutting: cut jobs export DMPL (#11156)"
     },
     "last_update": {
-      "ts": "2026-12-07T14:28:18Z",
+      "ts": "2026-12-07T23:17:26Z",
       "kind": "content",
-      "commit": "3b97d2b",
-      "commit_full": "3b97d2b694b59e7c1844d3d87e9c7ac5c736a4a2",
-      "message": "ROADMAP: cut jobs keep paint order past the containment work budget (#11160)"
+      "commit": "ff1fd28",
+      "commit_full": "ff1fd28a7c267f2270384bc1abacc6d80ab47d06",
+      "message": "Cutting: cut jobs export DMPL (#11156)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.3,
+    "score": 31.6,
     "active_days_7d": 7,
-    "changes_7d": 590,
-    "changes_14d": 1599,
-    "housekeeping_7d": 19,
+    "changes_7d": 565,
+    "changes_14d": 1596,
+    "housekeeping_7d": 18,
     "last_code_change": {
-      "ts": "2026-12-07T15:28:23Z",
-      "commit": "cfc1547",
-      "commit_full": "cfc15476d1a27b0dbb3b7439a76955828f4991c3",
-      "subject": "Main: the cut job and a color test import craft-geom (#11183)"
+      "ts": "2026-12-08T04:40:37Z",
+      "commit": "175582b",
+      "commit_full": "175582b633050c838ebd315c6659654d44c695b6",
+      "subject": "Blend tool: anchor clicks reach grouped paths, compound members and later subpaths (#11270)"
     },
-    "last_commit_ts": "2026-12-07T15:28:23Z",
+    "last_commit_ts": "2026-12-08T04:40:37Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      45,
       92,
       198,
       219,
@@ -570,7 +569,8 @@
       85,
       123,
       53,
-      51
+      76,
+      17
     ],
     "days": [
       {
@@ -1854,20 +1854,39 @@
       },
       {
         "d": "2026-12-07",
-        "code": 51,
+        "code": 76,
         "other": 1,
         "samples": [
           {
-            "commit": "cfc1547",
-            "subject": "Main: the cut job and a color test import craft-geom (#11183)"
+            "commit": "5c86d32",
+            "subject": "Fix #11207: flip button icons show the mirror a rotated object gets (#11245)"
           },
           {
-            "commit": "74355bd",
-            "subject": "Cutting: HP-GL export uses craft-plotter's HP-GL writer (#11154)"
+            "commit": "072413d",
+            "subject": "Logging: panics on any thread are written to vectorcraft.log and a crash log (#11198)"
           },
           {
-            "commit": "bc84c16",
-            "subject": "Geometry: VectorCraft uses craft-geom instead of its own copy (#11095)"
+            "commit": "4d23e76",
+            "subject": "Swatches: Recent Colors cells match the swatch grid's size (#11256)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 17,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "175582b",
+            "subject": "Blend tool: anchor clicks reach grouped paths, compound members and later subpaths (#11270)"
+          },
+          {
+            "commit": "e2f8862",
+            "subject": "Color: a gradient fill's chip opens the Gradient panel on its stops (#11271)"
+          },
+          {
+            "commit": "c53b5b1",
+            "subject": "Gradient panel: a double-clicked stop's popover stays open and recolors the stop (#11277)"
           }
         ]
       }
@@ -9843,7 +9862,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "4d02802",
+      "commit_full": "4d028020d79226b7041e3ae994a18599bd44b846",
+      "commit_date": "2026-12-07T08:25:52-08:00",
+      "ts": "2026-12-07T16:25:52Z",
+      "message": "Cutting: the Cut dialog's Send sends the job to a connected cutter over USB, serial, network or a file (#11111)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ff1fd28",
+      "commit_full": "ff1fd28a7c267f2270384bc1abacc6d80ab47d06",
+      "commit_date": "2026-12-07T15:17:26-08:00",
+      "ts": "2026-12-07T23:17:26Z",
+      "message": "Cutting: cut jobs export DMPL (#11156)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-07T15:52:35+00:00"
+  "updated_at": "2026-12-08T04:42:23+00:00"
 }
