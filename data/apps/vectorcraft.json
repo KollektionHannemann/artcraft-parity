@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ff1fd28",
-  "latest_commit_date": "2026-12-07T15:17:26-08:00",
-  "latest_message": "Cutting: cut jobs export DMPL (#11156)",
+  "latest_commit": "13fcfda",
+  "latest_commit_date": "2026-12-08T06:08:33-08:00",
+  "latest_message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,22 @@
     ],
     "progress": [
       {
+        "date": "2026-12-08",
+        "text": "The Cut dialog's Send offers USB on Linux, Windows and macOS. On FreeBSD, the app builds without USB cutter discovery and sends over a serial port, the network or a file or device. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "The Cut dialog's Send offers USB on Linux, Windows, macOS and FreeBSD, where USB cutters go through the system's libusb. On other systems the dialog does not offer USB and sends over a serial port, the network or a file or device. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Cut jobs for the Roland GX-24, GX-300, GX-400, GX-500 and GX-640: cut.machines lists them with their cutting areas, loaded media widths and USB ids, cut.export writes their jobs in CAMM-GL III (cammGx24, cammGxPro), measured from the origin set on the machine, and Send finds them over USB, named after the machine when they report no product name. Untried on a machine, and no registration marks for them. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Cut jobs for Silhouette cutters set the blade depth of an AutoBlade (toolDepth, a Blade Depth row in File › Cut…). The CAMEO 5 line takes force up to 40, the Portrait 3 and 4 speed up to 10, and the machine list adds the CAMEO Pro MK-II, the CAMEO 5 Alpha and Alpha Plus, and the Curio 2 by its USB ids, with a job for it refused. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
         "date": "2026-12-07",
         "text": "Cut jobs write DMPL too: language: \"dmpl\" and the Generic DMPL cutter in cut.machines and File › Cut… export the toolpaths in 0.001 in steps with y up from the media's bottom edge, as HP-GL export measures it, and the travel counts the closing move back to the origin. A VectorCraft addition: headline numbers unchanged."
       },
@@ -481,22 +497,6 @@
       {
         "date": "2026-11-17",
         "text": "Circle tool (after the Ellipse tool in its group): two clicks or a drag draw the circle on that diameter, and a click followed by a drag from a second point to a third draws the circle through the three; Shift keeps the diameter at 45° steps, Alt rounds a two-point circle's diameter to the rulers' ticks at the current zoom, points snap to Smart Guides, and the tool shows the circle, its center, its radii and its diameter until the release, or \"Circle too large\" for points on one line or a circle past the canvas. shape.circleThroughPoints also takes two points or two selected anchor points as the ends of a diameter. One undo step per circle. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Circle Tool Options (double-click the Circle tool): Show Center, Show Radii and Show Diameter switch what the tool shows while a circle is drawn, Color sets the color of the center cross and radius lines, Anchors at Standard Positions off puts the circle's anchors at the points it was drawn through (shape.circleThroughPoints {anchors: \"points\"}), and Third Point by Dragging off draws a three-point circle with three clicks and a two-point circle with a double-click on the second point. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Circle tool, From Center (a Control bar checkbox, tool.setOption fromCenter): the first point is the circle's center and the outline passes through the pointer, which snaps to Smart Guides and anchor points, so a circle centered on one corner of a rectangle can pass through the opposite corner; shape.circleThroughPoints {center, points: [[x, y]]} draws it. One undo step per circle. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Add Bounding Rectangle and Add Bounding Circle join the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools): a live rectangle on the selection's geometric bounding box, or the smallest live circle that holds its outlines, around the whole selection or around each object, with the current paint and one undo step; the menu items open a dialog with Offset, One per Object and Preview (addon.pathtools.boundingRectangle, addon.pathtools.boundingCircle, #6966). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Tangent Circle Tool joins the Path Precision Tools add-on (Object › Plug-ins › Path Precision Tools, and the All Tools drawer): click a path segment, then another, to draw the circle tangent to the first where it was clicked that touches the second; Shift uses the tool's radius and a drag from the second segment sets the radius (Shift in round steps, Cmd/Ctrl slowly), the circle then touching the first segment anywhere along it. The circle shows with its center and radii before the click, one undo step (tangentCircle). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 24,
+    "revisions_since": 28,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 295,
-    "revisions_7d": 20,
+    "revisions": 299,
+    "revisions_7d": 24,
     "last_revision": {
-      "ts": "2026-12-07T23:17:26Z",
+      "ts": "2026-12-08T14:08:33Z",
       "kind": "content",
-      "commit": "ff1fd28",
-      "commit_full": "ff1fd28a7c267f2270384bc1abacc6d80ab47d06",
-      "message": "Cutting: cut jobs export DMPL (#11156)"
+      "commit": "13fcfda",
+      "commit_full": "13fcfdaf33172505b8eac0f2f1e24546b0c248d2",
+      "message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)"
     },
     "last_update": {
-      "ts": "2026-12-07T23:17:26Z",
+      "ts": "2026-12-08T14:08:33Z",
       "kind": "content",
-      "commit": "ff1fd28",
-      "commit_full": "ff1fd28a7c267f2270384bc1abacc6d80ab47d06",
-      "message": "Cutting: cut jobs export DMPL (#11156)"
+      "commit": "13fcfda",
+      "commit_full": "13fcfdaf33172505b8eac0f2f1e24546b0c248d2",
+      "message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 31.6,
+    "score": 33.1,
     "active_days_7d": 7,
-    "changes_7d": 565,
-    "changes_14d": 1596,
+    "changes_7d": 595,
+    "changes_14d": 1626,
     "housekeeping_7d": 18,
     "last_code_change": {
-      "ts": "2026-12-08T04:40:37Z",
-      "commit": "175582b",
-      "commit_full": "175582b633050c838ebd315c6659654d44c695b6",
-      "subject": "Blend tool: anchor clicks reach grouped paths, compound members and later subpaths (#11270)"
+      "ts": "2026-12-08T15:07:49Z",
+      "commit": "0ef6ca6",
+      "commit_full": "0ef6ca64c79793184ddd0e5c805b32c7454af42a",
+      "subject": "HP-GL import: each page opens on its own artboard (#11166)"
     },
-    "last_commit_ts": "2026-12-08T04:40:37Z",
+    "last_commit_ts": "2026-12-08T15:07:49Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       92,
@@ -570,7 +570,7 @@
       123,
       53,
       76,
-      17
+      47
     ],
     "days": [
       {
@@ -1873,20 +1873,20 @@
       },
       {
         "d": "2026-12-08",
-        "code": 17,
+        "code": 47,
         "other": 0,
         "samples": [
           {
-            "commit": "175582b",
-            "subject": "Blend tool: anchor clicks reach grouped paths, compound members and later subpaths (#11270)"
+            "commit": "0ef6ca6",
+            "subject": "HP-GL import: each page opens on its own artboard (#11166)"
           },
           {
-            "commit": "e2f8862",
-            "subject": "Color: a gradient fill's chip opens the Gradient panel on its stops (#11271)"
+            "commit": "3952973",
+            "subject": "Agents in the open window without the AI-MCP flag; MCP setup with the CLI in the docs (#11073)"
           },
           {
-            "commit": "c53b5b1",
-            "subject": "Gradient panel: a double-clicked stop's popover stays open and recolors the stop (#11277)"
+            "commit": "b725d49",
+            "subject": "Gradient panel: an Alt-dragged stop copy keeps the other stops' colours (#10919)"
           }
         ]
       }
@@ -9914,7 +9914,111 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "0509c82",
+      "commit_full": "0509c82fb1fee2fe0e7a6ede33d4833f9cd36019",
+      "commit_date": "2026-12-07T21:34:24-08:00",
+      "ts": "2026-12-08T05:34:24Z",
+      "message": "Cutting: Silhouette jobs set the blade depth, and current models take their own ranges (#11191)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7361fac",
+      "commit_full": "7361facdf2a17c61e6f0553962bf9233fb4bf917",
+      "commit_date": "2026-12-08T01:02:03-08:00",
+      "ts": "2026-12-08T09:02:03Z",
+      "message": "Cutting: FreeBSD builds without USB cutter discovery (#11300)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5f5ad97",
+      "commit_full": "5f5ad972894d486c57744bb683e20348b1821873",
+      "commit_date": "2026-12-08T03:39:18-08:00",
+      "ts": "2026-12-08T11:39:18Z",
+      "message": "Cutting: cut jobs for the Roland GX cutters in CAMM-GL III, found over USB (#11175)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "13fcfda",
+      "commit_full": "13fcfdaf33172505b8eac0f2f1e24546b0c248d2",
+      "commit_date": "2026-12-08T06:08:33-08:00",
+      "ts": "2026-12-08T14:08:33Z",
+      "message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T04:42:23+00:00"
+  "updated_at": "2026-12-08T16:03:48+00:00"
 }

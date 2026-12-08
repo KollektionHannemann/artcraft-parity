@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3af1143",
-  "latest_commit_date": "2026-12-07T14:41:58Z",
-  "latest_message": "Tables: text wrapping options in Table Properties (#5907)",
+  "latest_commit": "3b5a952",
+  "latest_commit_date": "2026-12-08T15:59:46Z",
+  "latest_message": "Open and Save As can start in a default folder you choose (#6745)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -438,6 +438,10 @@
       },
       {
         "date": "2026-11-15",
+        "text": "File › Options › Save › Default local file location (file.options defaultFileLocation, #6721): the folder Open and Save As start in, saved with the other preferences. Document Open uses it until the chooser remembers a folder for Open. Save As, Export and Save these pages as PDF also use it as a fallback for a document that was never saved. A saved document's Save As, pictures and other pickers are unchanged. A folder that is gone or on another machine is skipped at use time. The built-in file browser follows. A Browse button needs a folder picker, which WordCraft's dialogs don't have yet. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-15",
         "text": "Native, built-in and web Insert/Change Picture choosers offer both TIFF extensions (.tif, .tiff) alongside other supported pictures; native drops, picked-file inbox dispatch and pasted picture paths recognize the same suffixes (#6704). TIFF decoding remains limited to supported compression."
       },
       {
@@ -483,19 +487,15 @@
       {
         "date": "2026-11-12",
         "text": "#5875 W6 declares bounded observation consumers, generates and gates the register, and carries auxiliary collection loss with per-part facts. The named package-registry exception and intentional global counts remain explicit; synthetic evidence only, independent endpoint review required."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "#5875 W5 activates comment-threading checks symmetrically and unifies duplicate relationship-ID binding; synthetic controls and existing optional-part policy preserved."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:53Z",
     "value_since": "2026-10-10T18:11:53Z",
-    "releases_since": 6,
+    "releases_since": 5,
     "releases_since_capped": true,
-    "revisions_since": 646,
+    "revisions_since": 647,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,39 +520,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 650,
-    "revisions_7d": 11,
+    "revisions": 651,
+    "revisions_7d": 12,
     "last_revision": {
-      "ts": "2026-12-07T14:41:58Z",
+      "ts": "2026-12-08T15:59:46Z",
       "kind": "content",
-      "commit": "3af1143",
-      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
-      "message": "Tables: text wrapping options in Table Properties (#5907)"
+      "commit": "3b5a952",
+      "commit_full": "3b5a952e475c54cbe2ffc0bb49de73de08c083eb",
+      "message": "Open and Save As can start in a default folder you choose (#6745)"
     },
     "last_update": {
-      "ts": "2026-12-07T14:41:58Z",
+      "ts": "2026-12-08T15:59:46Z",
       "kind": "content",
-      "commit": "3af1143",
-      "commit_full": "3af1143cc679436c704cc7fce4189cf66e635553",
-      "message": "Tables: text wrapping options in Table Properties (#5907)"
+      "commit": "3b5a952",
+      "commit_full": "3b5a952e475c54cbe2ffc0bb49de73de08c083eb",
+      "message": "Open and Save As can start in a default folder you choose (#6745)"
     },
     "self_reported": "2026-12-07"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 25.3,
+    "score": 28.1,
     "active_days_7d": 7,
-    "changes_7d": 533,
-    "changes_14d": 690,
+    "changes_7d": 545,
+    "changes_14d": 702,
     "housekeeping_7d": 35,
     "last_code_change": {
-      "ts": "2026-12-08T03:26:39Z",
-      "commit": "59ff5fa",
-      "commit_full": "59ff5fa44b31b4973e922a3e45a84121da14ddc3",
-      "subject": "test(ui-egui): wait for printer discovery thread in discover_printers"
+      "ts": "2026-12-08T16:00:10Z",
+      "commit": "3340675",
+      "commit_full": "334067500e1968da3edc1a0308276f6d968b0af0",
+      "subject": "#4237: Set As Default saves a Normal template (Normal.dotx) that new documents start from (#4621)"
     },
-    "last_commit_ts": "2026-12-08T03:26:39Z",
+    "last_commit_ts": "2026-12-08T16:00:10Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       40,
@@ -568,7 +568,7 @@
       154,
       116,
       36,
-      1
+      13
     ],
     "days": [
       {
@@ -1694,18 +1694,42 @@
       },
       {
         "d": "2026-12-08",
-        "code": 1,
+        "code": 13,
         "other": 0,
         "samples": [
           {
-            "commit": "59ff5fa",
-            "subject": "test(ui-egui): wait for printer discovery thread in discover_printers"
+            "commit": "3340675",
+            "subject": "#4237: Set As Default saves a Normal template (Normal.dotx) that new documents start from (#4621)"
+          },
+          {
+            "commit": "3b5a952",
+            "subject": "Open and Save As can start in a default folder you choose (#6745)"
+          },
+          {
+            "commit": "e32a8dc",
+            "subject": "Merge pull request #10143"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63",
+      "name": "wordcraft Nightly v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63",
+      "ts": "2026-12-08T14:19:30Z",
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
       "name": "wordcraft Nightly v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
@@ -1877,23 +1901,6 @@
       "url": "https://github.com/storytold/wordcraft/releases/tag/v0.18.1",
       "changes": 4,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "WordCraft v0.18.0",
-      "ts": "2026-11-11T19:12:52Z",
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.18.0",
-      "changes": 35,
-      "new_contributors": 1,
       "platforms": [
         "macOS",
         "Windows",
@@ -16874,7 +16881,30 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "3b5a952",
+      "commit_full": "3b5a952e475c54cbe2ffc0bb49de73de08c083eb",
+      "commit_date": "2026-12-08T15:59:46Z",
+      "ts": "2026-12-08T15:59:46Z",
+      "message": "Open and Save As can start in a default folder you choose (#6745)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-07",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T04:43:09+00:00"
+  "updated_at": "2026-12-08T16:04:34+00:00"
 }
