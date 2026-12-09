@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ddf7b22",
-  "latest_commit_date": "2026-12-09T00:20:13Z",
-  "latest_message": "Merge pull request #3310",
+  "latest_commit": "2449194",
+  "latest_commit_date": "2026-12-09T12:47:45Z",
+  "latest_message": "Merge main (a8720370) into the pull request",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -314,12 +314,20 @@
         "text": "· Drop shadow and outer glow: Spread grows the silhouette of what the object paints (an image's opaque pixels, a frame's glyphs), not its frame's outline, so a transparent image casts no band along its frame (#1617); a group's objects cast its drop shadow and outer glow together (#1618). No readiness percentage change."
       },
       {
+        "date": "2026-12-08",
+        "text": "· The UI tests no longer copy the installed CJK and other system UI faces for every egui context they make: each face is read once per process and shared. A machine with large CJK fonts installed kept about 200 MB per test, so the UI test suite in one process (cargo test without nextest) passed 20 GB; it now peaks near 8 GB, and the canvas tests near 2 GB instead of over 12 GB. No readiness percentage change."
+      },
+      {
         "date": "2026-12-07",
         "text": "· Tagged PDF exports bulleted, numbered and Export Tag li paragraphs as L/LI/Lbl/LBody with /ListNumbering and nested list levels inside the parent LBody (#2492). No readiness percentage change."
       },
       {
         "date": "2026-12-06",
         "text": "· Hidden characters follow type on a path (#3779): the space, tab and end-of-story marks are mapped onto the path, as the glyphs, caret and selection already were, instead of sitting where the text would be set straight. No readiness percentage change."
+      },
+      {
+        "date": "2026-12-05",
+        "text": "· Opening a deeply nested IDML no longer overflows the stack and takes the app down: more than 8 tables and footnotes, 32 page items or 96 elements inside one another are left out, and the import warning names what was dropped. No readiness percentage change."
       },
       {
         "date": "2026-12-03",
@@ -395,6 +403,10 @@
       },
       {
         "date": "2026-11-15",
+        "text": "· Equations can be edited from the menus (#2559): Type ▸ Insert Math Expression… with one equation selected opens with its LaTeX and size, and OK replaces that equation in place instead of placing a second one. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-15",
         "text": "· Removed the obsolete gap saying pull requests have no test workflow: CI runs the shared quality gate on every pull request and push to main (#1352). No readiness percentage change."
       },
       {
@@ -456,27 +468,15 @@
       {
         "date": "2026-11-12",
         "text": "· Properties › Text Frame shows the frame's inset spacing (Top, Bottom, Left and Right with a link that makes all four the same; one Inset for a non-rectangular frame) and four Vertical Justification buttons (Top, Center, Bottom, Justify), and the section also shows with the Type tool in a frame, where it changes the frame that shows the insertion point. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· An edit of a long threaded story composes the paragraphs it can change and copies the other lines from the composition before the edit; every typed character composed the whole story. In a 240-paragraph story a typed character composes 3 paragraphs (240 before). An edit that moves lines into other frames composes on until a paragraph starts in the same frame and place as before, or to the story's end, and stories with footnotes, tables, anchored objects, balanced columns or keep options that move lines are composed whole. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· Composing a story with endnotes, anchored objects or cross-references counts their marks in one pass over the story, instead of counting again from the story start for every paragraph. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· Center, Bottom and Justify vertical justification in a shaped frame test each moved line against the outline down to its baseline. The descenders of earlier lines may cross the outline, as the last line's do, so an outline that narrows under an earlier line no longer holds the text higher by that line's descent. No readiness percentage change."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:09:17Z",
     "value_since": "2026-10-10T18:09:17Z",
-    "releases_since": 3,
+    "releases_since": 2,
     "releases_since_capped": true,
-    "revisions_since": 276,
+    "revisions_since": 253,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 278,
-    "revisions_7d": 33,
+    "revisions": 255,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T12:47:45Z",
       "kind": "content",
-      "commit": "ddf7b22",
-      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
-      "message": "Merge pull request #3310"
+      "commit": "2449194",
+      "commit_full": "2449194e0ff3b68f2013dc424953e721dce0a6c7",
+      "message": "Merge main (a8720370) into the pull request"
     },
     "last_update": {
-      "ts": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T12:47:45Z",
       "kind": "content",
-      "commit": "ddf7b22",
-      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
-      "message": "Merge pull request #3310"
+      "commit": "2449194",
+      "commit_full": "2449194e0ff3b68f2013dc424953e721dce0a6c7",
+      "message": "Merge main (a8720370) into the pull request"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 20.1,
-    "active_days_7d": 7,
-    "changes_7d": 129,
-    "changes_14d": 240,
-    "housekeeping_7d": 2,
+    "level": "active",
+    "score": 12.8,
+    "active_days_7d": 6,
+    "changes_7d": 70,
+    "changes_14d": 181,
+    "housekeeping_7d": 1,
     "last_code_change": {
-      "ts": "2026-12-09T00:20:13Z",
-      "commit": "ddf7b22",
-      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
-      "subject": "Merge pull request #3310"
+      "ts": "2026-12-09T12:56:56Z",
+      "commit": "5df5b1d",
+      "commit_full": "5df5b1d734d46ed3bd6c8605d235df533680f5bd",
+      "subject": "Merge pull request #3741"
     },
-    "last_commit_ts": "2026-12-09T00:20:13Z",
+    "last_commit_ts": "2026-12-09T12:56:56Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       21,
@@ -528,11 +528,11 @@
       35,
       28,
       23,
-      22,
-      8,
-      15,
-      28,
-      5
+      12,
+      2,
+      0,
+      3,
+      2
     ],
     "days": [
       {
@@ -1683,102 +1683,91 @@
       },
       {
         "d": "2026-12-05",
-        "code": 22,
+        "code": 12,
         "other": 0,
         "samples": [
           {
-            "commit": "f64cd7e",
-            "subject": "Merge pull request #3009"
+            "commit": "c65fcc5",
+            "subject": "Compose: a shaped frame's narrow band holds the paragraph with its indents (#3734)"
           },
           {
-            "commit": "b216db5",
-            "subject": "Merge pull request #2507"
+            "commit": "dd9a760",
+            "subject": "Compose: a number in a small round frame is set instead of overset (#3734)"
           },
           {
-            "commit": "4de658a",
-            "subject": "Merge pull request #2375"
+            "commit": "5d21869",
+            "subject": "feat(automation): agents in the open window through the ArtCraft Launcher's switch (#3552)"
           }
         ]
       },
       {
         "d": "2026-12-06",
-        "code": 8,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "4a5e921",
-            "subject": "Merge pull request #2427"
+            "commit": "43f3d01",
+            "subject": "Compose: each cut of a shaped frame's rest takes its own line-end spacing (#3734)"
           },
           {
-            "commit": "b5b5019",
-            "subject": "Merge pull request #3810"
-          },
-          {
-            "commit": "747b139",
-            "subject": "Merge pull request #3807"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-07",
-        "code": 15,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "65e50cd",
-            "subject": "Merge pull request #3745"
-          },
-          {
-            "commit": "31199ec",
-            "subject": "Merge pull request #2289"
-          },
-          {
-            "commit": "89fd70f",
-            "subject": "Merge pull request #2541"
+            "commit": "a585196",
+            "subject": "Compose: a shaped frame's band holds the rest at its widest, with its edge spacing (#3734)"
           }
         ]
       },
       {
         "d": "2026-12-08",
-        "code": 28,
-        "other": 1,
+        "code": 3,
+        "other": 0,
         "samples": [
           {
-            "commit": "364f812",
-            "subject": "Merge pull request #3903"
+            "commit": "7e2b314",
+            "subject": "Compose: a space the line can't break at takes room in a shaped frame's narrow band (#3734)"
           },
           {
-            "commit": "b0257cc",
-            "subject": "Merge pull request #3087"
+            "commit": "d1251f0",
+            "subject": "Compose: a shaped frame's line beside a drop cap is the breaker's (#3734)"
           },
           {
-            "commit": "ce7e70d",
-            "subject": "Merge pull request #1912"
+            "commit": "84841bf",
+            "subject": "Compose: a shaped frame's narrow band holds the rest without its hanging spaces, and not an empty line (#3734)"
           }
         ]
       },
       {
         "d": "2026-12-09",
-        "code": 5,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "ddf7b22",
-            "subject": "Merge pull request #3310"
+            "commit": "5df5b1d",
+            "subject": "Merge pull request #3741"
           },
           {
-            "commit": "dc8592e",
-            "subject": "Merge pull request #2927"
-          },
-          {
-            "commit": "f2208c0",
-            "subject": "Merge pull request #3311"
+            "commit": "2449194",
+            "subject": "Merge main (a8720370) into the pull request"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d",
+      "name": "designcraft Nightly v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d",
+      "ts": "2026-12-09T03:00:08Z",
+      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
       "name": "designcraft Nightly v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
@@ -1947,23 +1936,6 @@
       "url": "https://github.com/storytold/designcraft/releases/tag/v0.21.1",
       "changes": 155,
       "new_contributors": 8,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.20.1",
-      "name": "DesignCraft v0.20.1",
-      "ts": "2026-11-12T00:16:10Z",
-      "url": "https://github.com/storytold/designcraft/releases/tag/v0.20.1",
-      "changes": 1,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -7820,540 +7792,11 @@
       "kind": "content"
     },
     {
-      "commit": "a0ba970",
-      "commit_full": "a0ba9706e8c4b4afbaff944e464f3dda03741b88",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #2769",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "82cd68e",
-      "commit_full": "82cd68e03b02de3853cc9ff029836cdcb52d7682",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #2776",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "8ecf001",
-      "commit_full": "8ecf001cc81471480564aab9d112bd3a45d74d8f",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #2977",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "705778f",
-      "commit_full": "705778f8a5738bbeb2556618fb82a46d6568d4aa",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #1866",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "b216db5",
-      "commit_full": "b216db5047b0161b4a3ab6830048fd4532af1727",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #2507",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f64cd7e",
-      "commit_full": "f64cd7e36966ea668aee5a0a1288653989b303db",
-      "commit_date": "2026-12-05T15:29:10Z",
-      "ts": "2026-12-05T15:29:10Z",
-      "message": "Merge pull request #3009",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "e02e95c",
-      "commit_full": "e02e95cba94c12a172b79f175b1a0e6d655848f3",
-      "commit_date": "2026-12-06T07:30:54Z",
-      "ts": "2026-12-06T07:30:54Z",
-      "message": "Merge pull request #2784",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "439ce46",
-      "commit_full": "439ce4600b34387c6652a33a422227677abef7ae",
-      "commit_date": "2026-12-07T13:53:22Z",
-      "ts": "2026-12-07T13:53:22Z",
-      "message": "Merge pull request #3793",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "9c5006e",
-      "commit_full": "9c5006e161d0fab877a733a55a7b1386a3a33050",
-      "commit_date": "2026-12-07T13:53:22Z",
-      "ts": "2026-12-07T13:53:22Z",
-      "message": "Merge pull request #3812",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "7c24d9e",
-      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
-      "commit_date": "2026-12-07T13:53:22Z",
-      "ts": "2026-12-07T13:53:22Z",
-      "message": "Merge pull request #3230",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "89fd70f",
-      "commit_full": "89fd70fbc5c1c2954f154c687eee5e19fe4e910a",
-      "commit_date": "2026-12-07T13:53:22Z",
-      "ts": "2026-12-07T13:53:22Z",
-      "message": "Merge pull request #2541",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "00e7b0e",
-      "commit_full": "00e7b0ecce23274d5d2ab8456b7e2542967f510d",
-      "commit_date": "2026-12-08T19:08:24Z",
-      "ts": "2026-12-08T19:08:24Z",
-      "message": "Merge pull request #3415",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "4197fa4",
-      "commit_full": "4197fa429ee0fe5631ba1dc62d3cf269bab406b0",
-      "commit_date": "2026-12-08T20:49:27Z",
-      "ts": "2026-12-08T20:49:27Z",
-      "message": "Merge pull request #3756",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "aa4308b",
-      "commit_full": "aa4308bfbdea6c82a3cf02c84f6bbc12fdca1efe",
-      "commit_date": "2026-12-08T22:55:25Z",
-      "ts": "2026-12-08T22:55:25Z",
-      "message": "Merge pull request #3394",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "bdab2f4",
-      "commit_full": "bdab2f482f2c6a6197336e7a0116880f6bb42ba0",
-      "commit_date": "2026-12-08T22:55:25Z",
-      "ts": "2026-12-08T22:55:25Z",
-      "message": "Merge pull request #2970",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "422bca3",
-      "commit_full": "422bca3aea240b8c9a9cbc45ef456af7b7c14a39",
-      "commit_date": "2026-12-08T22:55:25Z",
-      "ts": "2026-12-08T22:55:25Z",
-      "message": "Merge pull request #2814",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "b0257cc",
-      "commit_full": "b0257cc96b5df266d4a5b8e9082cc6b44457abc3",
-      "commit_date": "2026-12-08T23:57:08Z",
-      "ts": "2026-12-08T23:57:08Z",
-      "message": "Merge pull request #3087",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "953d852",
-      "commit_full": "953d85236a4dec87ece622f241d0eb285d5e2375",
-      "commit_date": "2026-12-08T23:59:39Z",
-      "ts": "2026-12-08T23:59:39Z",
-      "message": "Merge pull request #1146",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "364f812",
-      "commit_full": "364f8129fea0746a2be45755a18ae42e2e1946ff",
-      "commit_date": "2026-12-08T23:59:39Z",
-      "ts": "2026-12-08T23:59:39Z",
-      "message": "Merge pull request #3903",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "203ba6e",
-      "commit_full": "203ba6e19afb89d2776181028eb82e95d100d42d",
-      "commit_date": "2026-12-09T00:20:13Z",
-      "ts": "2026-12-09T00:20:13Z",
-      "message": "Merge pull request #1039",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "cd282f7",
-      "commit_full": "cd282f76bd37f3c7e4edb7c70da0ee61988cceaa",
-      "commit_date": "2026-12-09T00:20:13Z",
-      "ts": "2026-12-09T00:20:13Z",
-      "message": "Merge pull request #3309",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f2208c0",
-      "commit_full": "f2208c0c2c5e941ec493c47a350fbb55fe5d9387",
-      "commit_date": "2026-12-09T00:20:13Z",
-      "ts": "2026-12-09T00:20:13Z",
-      "message": "Merge pull request #3311",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "dc8592e",
-      "commit_full": "dc8592e03f2dfcffaac5d2cf94a7051ac408caf1",
-      "commit_date": "2026-12-09T00:20:13Z",
-      "ts": "2026-12-09T00:20:13Z",
-      "message": "Merge pull request #2927",
-      "stage": "pre-alpha",
-      "next_stage": "alpha",
-      "last_updated": "2026-11-19",
-      "full_pct": 47.0,
-      "full_range": null,
-      "full_hours": [
-        1150,
-        1950
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe InDesign 2026",
-      "mainstream_pct": 42.0,
-      "essentials_pct": 54.0,
-      "breadth_pct": 80.0,
-      "full_prev": 47.0,
-      "kind": "content"
-    },
-    {
-      "commit": "ddf7b22",
-      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
-      "commit_date": "2026-12-09T00:20:13Z",
-      "ts": "2026-12-09T00:20:13Z",
-      "message": "Merge pull request #3310",
+      "commit": "2449194",
+      "commit_full": "2449194e0ff3b68f2013dc424953e721dce0a6c7",
+      "commit_date": "2026-12-09T12:47:45Z",
+      "ts": "2026-12-09T12:47:45Z",
+      "message": "Merge main (a8720370) into the pull request",
       "stage": "pre-alpha",
       "next_stage": "alpha",
       "last_updated": "2026-11-19",
@@ -8372,5 +7815,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T01:59:26+00:00"
+  "updated_at": "2026-12-09T14:10:44+00:00"
 }

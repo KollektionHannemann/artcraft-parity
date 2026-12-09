@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "d7f9148",
-  "latest_commit_date": "2026-12-08T21:17:03Z",
-  "latest_message": "Merge pull request #2144",
+  "latest_commit": "1614494",
+  "latest_commit_date": "2026-12-09T12:13:19Z",
+  "latest_message": "Merge pull request #2345",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -323,6 +323,10 @@
         "text": "Startup: the shared craft-gpu configuration leaves indirect-call validation off on Intel Mac hardware to avoid Metal compiler failures on legacy GPUs (#2146). Apple silicon, including x8664 builds under Rosetta, keeps validation; WGPUVALIDATIONINDIRECTCALL still overrides. The obsolete app-local graphics configuration is removed."
       },
       {
+        "date": "2026-11-30",
+        "text": "Hyperlink contrast recovery rejects nonopaque automatic theme ink, including transparent text/background fallback slots; opaque highlights remain the contrast background, translucent highlights retain the theme hyperlink colour, and explicit run colours are preserved (#2345)."
+      },
+      {
         "date": "2026-11-20",
         "text": "WMF pictures that draw sub-pictures through the scale and offset mapping records (charts and clip art from older Office versions) place each one in its part of the frame (#2069)"
       },
@@ -381,6 +385,10 @@
       {
         "date": "2026-11-02",
         "text": "Whole-word Find and Replace treats Unicode combining marks as part of a word, so cafe no longer matches inside decomposed caféine"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "Changing slide size with Ensure Fit or Maximize scales table columns, row minima, cell margins and default or explicit cell text, including master/layout tables; merged cells survive undo and native save/reopen"
       },
       {
         "date": "2026-11-02",
@@ -469,23 +477,15 @@
       {
         "date": "2026-10-28",
         "text": "MCP accepts repeated --automation-read-root and --automation-write-root flags for access to multiple folders (#1154)"
-      },
-      {
-        "date": "2026-10-27",
-        "text": "Set Up Slide Show ▸ Keep mouse cursor visible: a full-screen show no longer hides a still pointer, so the choices of a branching deck stay visible and clickable; the setting is kept with the user's preferences (ui.json, showKeepCursor), off by default (#1445)"
-      },
-      {
-        "date": "2026-10-26",
-        "text": "Slide reorder: dragging one of several selected slides in the thumbnail pane or the Slide Sorter moves the whole selection, as one run in deck order and one undo step; the slides stay selected and join the section they land in. slide.move {ids, to} does the same from the control channel and MCP; dragging an unselected slide still moves only that slide"
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:09:21Z",
     "value_since": "2026-10-10T18:09:21Z",
-    "releases_since": 4,
+    "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 139,
+    "revisions_since": 141,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 143,
-    "revisions_7d": 6,
+    "revisions": 145,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-09T12:13:19Z",
       "kind": "content",
-      "commit": "d7f9148",
-      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
-      "message": "Merge pull request #2144"
+      "commit": "1614494",
+      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
+      "message": "Merge pull request #2345"
     },
     "last_update": {
-      "ts": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-09T12:13:19Z",
       "kind": "content",
-      "commit": "d7f9148",
-      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
-      "message": "Merge pull request #2144"
+      "commit": "1614494",
+      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
+      "message": "Merge pull request #2345"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 5.7,
+    "score": 3.8,
     "active_days_7d": 3,
-    "changes_7d": 19,
-    "changes_14d": 19,
-    "housekeeping_7d": 2,
+    "changes_7d": 7,
+    "changes_14d": 7,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-08T21:17:03Z",
-      "commit": "d7f9148",
-      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
-      "subject": "Merge pull request #2144"
+      "ts": "2026-12-09T12:55:10Z",
+      "commit": "ad9e8db",
+      "commit_full": "ad9e8db23544170c23a8c3706b2a651bfd87c3f8",
+      "subject": "Merge pull request #2833"
     },
-    "last_commit_ts": "2026-12-08T21:17:03Z",
+    "last_commit_ts": "2026-12-09T12:55:10Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       0,
@@ -549,10 +549,10 @@
       0,
       0,
       0,
-      2,
-      7,
-      10,
-      0
+      1,
+      1,
+      0,
+      5
     ],
     "days": [
       {
@@ -1116,79 +1116,204 @@
       },
       {
         "d": "2026-11-09",
-        "code": 4,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "5fcaad1",
+            "commit": "0623b43",
+            "subject": "Updates: take craft-update from craft-libs main at 1b34eba41 (#1985)"
+          },
+          {
+            "commit": "61423ea",
+            "subject": "Updates: the updater reports installing, ready, installed and failed, and installs at exit (#1980)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-10",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5484675",
+            "subject": "Ink: extend a stroke in place and cap a gesture's samples (#1770)"
+          },
+          {
+            "commit": "1e9c392",
+            "subject": "Spelling: remember failed compound tails (#1835)"
+          },
+          {
+            "commit": "c3fb184",
+            "subject": "engine: index font names and embedded faces instead of rescanning (#1749)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 27,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "eec4f59",
+            "subject": "AV1: decode tiles serially when parallel tile metadata copies would be huge (#1841)"
+          },
+          {
+            "commit": "988a492",
+            "subject": "PPTX: copy only used, bounded namespace declarations onto imported fragments (#1740)"
+          },
+          {
+            "commit": "2406ce4",
+            "subject": "chore: bump version to 0.18.1 for the Flatpak update fix (#2048)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-12",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "9b1fe3f",
+            "subject": "PPTX: evaluate a custom geometry's guide lists once per coordinate space"
+          },
+          {
+            "commit": "653f596",
+            "subject": "Chart render: budget category-by-series cells"
+          },
+          {
+            "commit": "129efb1",
+            "subject": "fix(pptx): bound the chartEx writer's caches and series"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-13",
+        "code": 15,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "7a24b20",
+            "subject": "Document the PPTX slide-list import limit (#2103)"
+          },
+          {
+            "commit": "ef9ac9a",
+            "subject": "PPTX: preserve large connector adjustment guides (#2062)"
+          },
+          {
+            "commit": "eebede8",
+            "subject": "PPTX: preserve empty imported master text styles (#2058)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-14",
+        "code": 2,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "b0c77eb",
+            "subject": "ui-egui: cfg `opening_generation` off wasm32 and lint the wasm set with -D warnings (#1954) (#1961)"
+          },
+          {
+            "commit": "69379cf",
+            "subject": "Naming: use Diagram and Decorative Text for own features (#1981)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-15",
+        "code": 5,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "ab466cd",
+            "subject": "End a menu paste request the window never answers"
+          },
+          {
+            "commit": "9f03e90",
+            "subject": "An expired paste request keeps pictures; textless copies paste nothing"
+          },
+          {
+            "commit": "a4f7067",
+            "subject": "Paste and Match Formatting from a menu takes text only"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-16",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "a4f21ce",
             "subject": "Apply review fixes"
           },
           {
-            "commit": "c0fb077",
-            "subject": "fix(ui-egui): allow entering numbers directly into picture adjustment slider boxes in Format Shape (fixes #1807)"
-          },
-          {
-            "commit": "0623b43",
-            "subject": "Updates: take craft-update from craft-libs main at 1b34eba41 (#1985)"
+            "commit": "e37d7e8",
+            "subject": "Merge remote-tracking branch 'origin/main' into HEAD"
           }
         ]
       },
       {
         "d": "2026-12-06",
-        "code": 2,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "68a03ba",
-            "subject": "fix: avoid unchanged picture correction undo steps"
-          },
-          {
-            "commit": "3c9d8d6",
-            "subject": "Merge main and apply picture corrections to mixed selections"
+            "commit": "036359a",
+            "subject": "Merge current main and bind menu paste to the installed clipboard"
           }
         ]
       },
       {
         "d": "2026-12-07",
-        "code": 7,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "680f2bb",
-            "subject": "Merge pull request #2466"
-          },
-          {
-            "commit": "29bf5ed",
-            "subject": "Merge pull request #2782"
-          },
-          {
-            "commit": "e1dd747",
-            "subject": "Merge pull request #2442"
+            "commit": "16c9cf1",
+            "subject": "fix(#2139): remove blank line blocking formatting gate"
           }
         ]
       },
       {
-        "d": "2026-12-08",
-        "code": 10,
-        "other": 2,
+        "d": "2026-12-09",
+        "code": 5,
+        "other": 0,
         "samples": [
           {
-            "commit": "d7f9148",
-            "subject": "Merge pull request #2144"
+            "commit": "ad9e8db",
+            "subject": "Merge pull request #2833"
           },
           {
-            "commit": "eda6c9c",
-            "subject": "Merge pull request #1524"
+            "commit": "1614494",
+            "subject": "Merge pull request #2345"
           },
           {
-            "commit": "aa4421c",
-            "subject": "Merge pull request #1708"
+            "commit": "c21f8ef",
+            "subject": "Merge main while documenting pending asynchronous text-only paste contract"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
+      "name": "deckcraft Nightly v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
+      "ts": "2026-12-09T02:30:07Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4",
       "name": "deckcraft Nightly v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4",
@@ -1357,23 +1482,6 @@
       "ts": "2026-11-12T00:07:42Z",
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1",
       "changes": 1,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "DeckCraft v0.18.0",
-      "ts": "2026-11-11T16:16:55Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.0",
-      "changes": 12,
       "new_contributors": null,
       "platforms": [
         "macOS",
@@ -4547,11 +4655,126 @@
       "kind": "content"
     },
     {
-      "commit": "3c9d8d6",
-      "commit_full": "3c9d8d619d5b58dc22ce96c63b6de9883b1e6153",
-      "commit_date": "2026-12-06T18:24:06+04:30",
-      "ts": "2026-12-06T13:54:06Z",
-      "message": "Merge main and apply picture corrections to mixed selections",
+      "commit": "35166b3",
+      "commit_full": "35166b384184199bbc8883c873e87bbca2edf62d",
+      "commit_date": "2026-11-11T14:47:18-05:00",
+      "ts": "2026-11-11T19:47:18Z",
+      "message": "Media: Opus, Ogg, MP4 and Matroska come from craft-libs (#2047)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-11",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "6166cb0",
+      "commit_full": "6166cb0870e80e9510c049653d3534bff1b8c04f",
+      "commit_date": "2026-11-13T10:36:39+01:00",
+      "ts": "2026-11-13T09:36:39Z",
+      "message": "PPTX: report missing slide relationships and refuse over-limit lists (#1951)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-11",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7a24b20",
+      "commit_full": "7a24b20c8e82fdbd3317f90f237f290e0d1c38be",
+      "commit_date": "2026-11-13T16:28:51Z",
+      "ts": "2026-11-13T16:28:51Z",
+      "message": "Document the PPTX slide-list import limit (#2103)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-11",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f3632f7",
+      "commit_full": "f3632f7c28d7c2c3c74c5335ea1d230ba58479c2",
+      "commit_date": "2026-11-15T12:11:13+04:30",
+      "ts": "2026-11-15T07:41:13Z",
+      "message": "Paste from the ribbon and menus pastes the system clipboard (#2128)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-15",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e37d7e8",
+      "commit_full": "e37d7e83687c806e7c64d1f75037f5e8d6c3598f",
+      "commit_date": "2026-11-16T14:00:19+04:30",
+      "ts": "2026-11-16T09:30:19Z",
+      "message": "Merge remote-tracking branch 'origin/main' into HEAD",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-15",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "036359a",
+      "commit_full": "036359adf487411de1326f96237a278a65432c60",
+      "commit_date": "2026-12-06T18:12:21+04:30",
+      "ts": "2026-12-06T13:42:21Z",
+      "message": "Merge current main and bind menu paste to the installed clipboard",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-20",
@@ -4570,11 +4793,11 @@
       "kind": "estimates"
     },
     {
-      "commit": "51022d4",
-      "commit_full": "51022d4e9775711dcef8dae4283304846ed3bb8d",
-      "commit_date": "2026-12-08T21:17:03Z",
-      "ts": "2026-12-08T21:17:03Z",
-      "message": "Merge pull request #2181",
+      "commit": "c21f8ef",
+      "commit_full": "c21f8ef2561b18c33326099700855ce27d32a8d0",
+      "commit_date": "2026-12-09T16:39:21+04:30",
+      "ts": "2026-12-09T12:09:21Z",
+      "message": "Merge main while documenting pending asynchronous text-only paste contract",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-06",
@@ -4593,80 +4816,11 @@
       "kind": "content"
     },
     {
-      "commit": "e6817ee",
-      "commit_full": "e6817ee12d198656208aee017078512f0d574c40",
-      "commit_date": "2026-12-08T21:17:03Z",
-      "ts": "2026-12-08T21:17:03Z",
-      "message": "Merge pull request #2140",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "aa4421c",
-      "commit_full": "aa4421c11cac226b74cfc3831a0bf9188e13dd77",
-      "commit_date": "2026-12-08T21:17:03Z",
-      "ts": "2026-12-08T21:17:03Z",
-      "message": "Merge pull request #1708",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "eda6c9c",
-      "commit_full": "eda6c9c70095525c611a6e7acced6dc68276e4c7",
-      "commit_date": "2026-12-08T21:17:03Z",
-      "ts": "2026-12-08T21:17:03Z",
-      "message": "Merge pull request #1524",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "d7f9148",
-      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
-      "commit_date": "2026-12-08T21:17:03Z",
-      "ts": "2026-12-08T21:17:03Z",
-      "message": "Merge pull request #2144",
+      "commit": "1614494",
+      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
+      "commit_date": "2026-12-09T12:13:19Z",
+      "ts": "2026-12-09T12:13:19Z",
+      "message": "Merge pull request #2345",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-06",
@@ -4685,5 +4839,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T01:59:48+00:00"
+  "updated_at": "2026-12-09T14:11:07+00:00"
 }

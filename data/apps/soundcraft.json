@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "baaa1e0",
-  "latest_commit_date": "2026-12-05T00:44:40-08:00",
-  "latest_message": "Merge main into the craft-libs pin",
+  "latest_commit": "b57b651",
+  "latest_commit_date": "2026-12-09T13:50:11+01:00",
+  "latest_message": "Docs: list the shared craft-libs UI layer under G-19 (#2161)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
     "target": "Avid Pro Tools Ultimate 2026.4.1",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-08",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -431,9 +431,9 @@
   "parity": {
     "tracked_since": "2026-10-10T18:08:49Z",
     "value_since": "2026-10-10T18:08:49Z",
-    "releases_since": 7,
+    "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 35,
+    "revisions_since": 36,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 36,
-    "revisions_7d": 1,
+    "revisions": 37,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-05T08:44:40Z",
+      "ts": "2026-12-09T12:50:11Z",
       "kind": "content",
-      "commit": "baaa1e0",
-      "commit_full": "baaa1e087443ef6068390b49f2becdfea5753fae",
-      "message": "Merge main into the craft-libs pin"
+      "commit": "b57b651",
+      "commit_full": "b57b651e0a23fbccc6e827fdad6e086a46b06077",
+      "message": "Docs: list the shared craft-libs UI layer under G-19 (#2161)"
     },
     "last_update": {
-      "ts": "2026-12-05T08:44:40Z",
+      "ts": "2026-12-09T12:50:11Z",
       "kind": "content",
-      "commit": "baaa1e0",
-      "commit_full": "baaa1e087443ef6068390b49f2becdfea5753fae",
-      "message": "Merge main into the craft-libs pin"
+      "commit": "b57b651",
+      "commit_full": "b57b651e0a23fbccc6e827fdad6e086a46b06077",
+      "message": "Docs: list the shared craft-libs UI layer under G-19 (#2161)"
     },
-    "self_reported": "2026-11-27"
+    "self_reported": "2026-12-08"
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 6.7,
+    "level": "active",
+    "score": 8.1,
     "active_days_7d": 3,
-    "changes_7d": 9,
-    "changes_14d": 68,
-    "housekeeping_7d": 2,
+    "changes_7d": 18,
+    "changes_14d": 77,
+    "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-09T01:44:33Z",
-      "commit": "7e661a9",
-      "commit_full": "7e661a9df954d9a4657b5c72f4f4ab4b0b76def3",
-      "subject": "Edit tools: F10 no longer picks Pencil, so it can open the menu bar (#2164) (#2165)"
+      "ts": "2026-12-09T13:31:40Z",
+      "commit": "8ba5d5d",
+      "commit_full": "8ba5d5da1ab6d3dba868e4e0b8a1ca445c688901",
+      "subject": "Window › Search: use the shared command palette (craft-ui CommandPalette) (#2160)"
     },
-    "last_commit_ts": "2026-12-09T01:44:33Z",
+    "last_commit_ts": "2026-12-09T13:31:40Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       9,
@@ -489,7 +489,7 @@
       0,
       0,
       4,
-      4
+      13
     ],
     "days": [
       {
@@ -1398,26 +1398,42 @@
       },
       {
         "d": "2026-12-09",
-        "code": 4,
-        "other": 0,
+        "code": 13,
+        "other": 1,
         "samples": [
           {
-            "commit": "7e661a9",
-            "subject": "Edit tools: F10 no longer picks Pencil, so it can open the menu bar (#2164) (#2165)"
+            "commit": "8ba5d5d",
+            "subject": "Window › Search: use the shared command palette (craft-ui CommandPalette) (#2160)"
           },
           {
-            "commit": "7d06433",
-            "subject": "fix(ui): say the buffer size the device runs at on Device default (#1966)"
+            "commit": "0f18f3c",
+            "subject": "build: pin craft-libs to main b90a77c6, egui c4550042, winit 3fd7ae64 (#2159)"
           },
           {
-            "commit": "2790222",
-            "subject": "fix(playback): keep recorded MIDI in the order it was played when a callback runs late (#2076)"
+            "commit": "bea7fe3",
+            "subject": "Show clip spans in collapsed folder tracks (#2100)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261209.48237271919.1.g7e661a9df954",
+      "name": "soundcraft Nightly v0.21.0-nightly.20261209.48237271919.1.g7e661a9df954",
+      "ts": "2026-12-09T06:28:03Z",
+      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261209.48237271919.1.g7e661a9df954",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261207.47757270577.1.gbaaa1e087443",
       "name": "soundcraft Nightly v0.21.0-nightly.20261207.47757270577.1.gbaaa1e087443",
@@ -1590,23 +1606,6 @@
       "url": "https://github.com/storytold/soundcraft/releases/tag/v0.17.1",
       "changes": null,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.17.0",
-      "name": "SoundCraft v0.17.0",
-      "ts": "2026-11-03T00:44:42Z",
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.17.0",
-      "changes": 6,
-      "new_contributors": 2,
       "platforms": [
         "macOS",
         "Windows",
@@ -2447,7 +2446,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "b57b651",
+      "commit_full": "b57b651e0a23fbccc6e827fdad6e086a46b06077",
+      "commit_date": "2026-12-09T13:50:11+01:00",
+      "ts": "2026-12-09T12:50:11Z",
+      "message": "Docs: list the shared craft-libs UI layer under G-19 (#2161)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-08",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T01:59:42+00:00"
+  "updated_at": "2026-12-09T14:11:01+00:00"
 }
