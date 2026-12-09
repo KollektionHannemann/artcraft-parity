@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3c9d8d6",
-  "latest_commit_date": "2026-12-06T18:24:06+04:30",
-  "latest_message": "Merge main and apply picture corrections to mixed selections",
+  "latest_commit": "d7f9148",
+  "latest_commit_date": "2026-12-08T21:17:03Z",
+  "latest_message": "Merge pull request #2144",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-12-06",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -319,12 +319,24 @@
     ],
     "progress": [
       {
+        "date": "2026-12-06",
+        "text": "Startup: the shared craft-gpu configuration leaves indirect-call validation off on Intel Mac hardware to avoid Metal compiler failures on legacy GPUs (#2146). Apple silicon, including x8664 builds under Rosetta, keeps validation; WGPUVALIDATIONINDIRECTCALL still overrides. The obsolete app-local graphics configuration is removed."
+      },
+      {
         "date": "2026-11-20",
         "text": "WMF pictures that draw sub-pictures through the scale and offset mapping records (charts and clip art from older Office versions) place each one in its part of the frame (#2069)"
       },
       {
         "date": "2026-11-16",
         "text": "Export: every slide as its own PNG or JPEG picture from File › Export › Change File Type and File › Save As; the Export… dialog adds JPEG images (all slides) (#2019)"
+      },
+      {
+        "date": "2026-11-15",
+        "text": "Interface languages (#2142): Insert › Date & Time and Design › Colors, Fonts and Effects keep their translated screen-reader names, as do the media position, GIF button, presenter, pen, rulers and title bar; dialog field labels wrap instead of being cut off in longer languages; a craft-i18n checkout made after the first build is picked up; the catalog check covers only the languages DeckCraft offers; File › Info and Save As show a file's path as it is, never through the catalogs; control-channel input queued before a language change is retracted, as the ribbon's buttons move"
+      },
+      {
+        "date": "2026-11-15",
+        "text": "Animated GIFs play every frame: their frames are scaled down so the whole animation fits the 64 MiB decode budget, instead of keeping full-size frames until the budget ran out and looping those (a 1000×560 GIF of 120 frames played its first 29). The 1000-frame cap and the decoded-pixel limit stay (#873)"
       },
       {
         "date": "2026-11-15",
@@ -365,6 +377,10 @@
       {
         "date": "2026-11-03",
         "text": "Reuse Slides brings along referenced custom table styles, including grouped tables, and remaps conflicting style ids without changing destination tables"
+      },
+      {
+        "date": "2026-11-02",
+        "text": "Whole-word Find and Replace treats Unicode combining marks as part of a word, so cafe no longer matches inside decomposed caféine"
       },
       {
         "date": "2026-11-02",
@@ -420,6 +436,10 @@
       },
       {
         "date": "2026-10-30",
+        "text": "Chart titles wrap and clip to their reserved area while leaving a positive minimum plot height; line-count checks tolerate font metrics"
+      },
+      {
+        "date": "2026-10-30",
         "text": "Print-preview tests use the URL emitted by egui and its exact file path; previews are explicitly removed before the macOS process exits"
       },
       {
@@ -457,26 +477,6 @@
       {
         "date": "2026-10-26",
         "text": "Slide reorder: dragging one of several selected slides in the thumbnail pane or the Slide Sorter moves the whole selection, as one run in deck order and one undo step; the slides stay selected and join the section they land in. slide.move {ids, to} does the same from the control channel and MCP; dragging an unselected slide still moves only that slide"
-      },
-      {
-        "date": "2026-10-26",
-        "text": "A space, digit or punctuation after a symbol-font character (a:sym, e.g. a Wingdings arrow typed in a run) draws in the run's own font, as PowerPoint does; it stayed in the symbol font, whose space is about four times as wide (synthetic probe)"
-      },
-      {
-        "date": "2026-10-26",
-        "text": "Duplicate (Ctrl+D) names the copy as PowerPoint does: a shape with an automatic name (\"Rectangle 1\") gets the next one (\"Rectangle 5\", also for the shapes inside a duplicated group), and a name you chose (\"Hero\") stays as it is instead of becoming \"Hero copy\""
-      },
-      {
-        "date": "2026-10-25",
-        "text": "A photo in a picture placeholder is cut into the shape its layout gives the placeholder, as PowerPoint draws it: a layout's round picture placeholder keeps a slide's photo in a circle with the layout's white border, where it came out as a rectangle (the reader only passed p:sp placeholders to inheritplaceholdergeometry, not p:pic)"
-      },
-      {
-        "date": "2026-10-25",
-        "text": "Windows installer: the Start menu shortcut takes the icon embedded in deckcraft.exe instead of an MSI <Icon>, so a taskbar pin keeps its icon after an update (#1114); a pin that already lost it has to be unpinned and pinned again once"
-      },
-      {
-        "date": "2026-10-25",
-        "text": "Format Shape ▸ Fill: Slide background fill shows the slide background through the shape (shape.fill {background: true}, saved as useBgFill). A shape opened from a file with this fill showed it as Automatic, and the pane offered no way to set it"
       }
     ]
   },
@@ -485,7 +485,7 @@
     "value_since": "2026-10-10T18:09:21Z",
     "releases_since": 4,
     "releases_since_capped": true,
-    "revisions_since": 134,
+    "revisions_since": 139,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 138,
-    "revisions_7d": 1,
+    "revisions": 143,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-06T13:54:06Z",
-      "kind": "estimates",
-      "commit": "3c9d8d6",
-      "commit_full": "3c9d8d619d5b58dc22ce96c63b6de9883b1e6153",
-      "message": "Merge main and apply picture corrections to mixed selections"
+      "ts": "2026-12-08T21:17:03Z",
+      "kind": "content",
+      "commit": "d7f9148",
+      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
+      "message": "Merge pull request #2144"
     },
     "last_update": {
-      "ts": "2026-12-06T13:54:06Z",
-      "kind": "estimates",
-      "commit": "3c9d8d6",
-      "commit_full": "3c9d8d619d5b58dc22ce96c63b6de9883b1e6153",
-      "message": "Merge main and apply picture corrections to mixed selections"
+      "ts": "2026-12-08T21:17:03Z",
+      "kind": "content",
+      "commit": "d7f9148",
+      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
+      "message": "Merge pull request #2144"
     },
-    "self_reported": "2026-11-20"
+    "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 3.5,
-    "active_days_7d": 2,
-    "changes_7d": 9,
-    "changes_14d": 9,
-    "housekeeping_7d": 0,
+    "score": 5.7,
+    "active_days_7d": 3,
+    "changes_7d": 19,
+    "changes_14d": 19,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-07T16:53:02Z",
-      "commit": "680f2bb",
-      "commit_full": "680f2bb980a4557024b2441359c66e34adc877c2",
-      "subject": "Merge pull request #2466"
+      "ts": "2026-12-08T21:17:03Z",
+      "commit": "d7f9148",
+      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
+      "subject": "Merge pull request #2144"
     },
-    "last_commit_ts": "2026-12-07T16:53:02Z",
+    "last_commit_ts": "2026-12-08T21:17:03Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       0,
@@ -549,9 +549,9 @@
       0,
       0,
       0,
-      0,
       2,
       7,
+      10,
       0
     ],
     "days": [
@@ -1164,6 +1164,25 @@
           {
             "commit": "e1dd747",
             "subject": "Merge pull request #2442"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 10,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "d7f9148",
+            "subject": "Merge pull request #2144"
+          },
+          {
+            "commit": "eda6c9c",
+            "subject": "Merge pull request #1524"
+          },
+          {
+            "commit": "aa4421c",
+            "subject": "Merge pull request #1708"
           }
         ]
       }
@@ -4549,7 +4568,122 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "estimates"
+    },
+    {
+      "commit": "51022d4",
+      "commit_full": "51022d4e9775711dcef8dae4283304846ed3bb8d",
+      "commit_date": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-08T21:17:03Z",
+      "message": "Merge pull request #2181",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e6817ee",
+      "commit_full": "e6817ee12d198656208aee017078512f0d574c40",
+      "commit_date": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-08T21:17:03Z",
+      "message": "Merge pull request #2140",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "aa4421c",
+      "commit_full": "aa4421c11cac226b74cfc3831a0bf9188e13dd77",
+      "commit_date": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-08T21:17:03Z",
+      "message": "Merge pull request #1708",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "eda6c9c",
+      "commit_full": "eda6c9c70095525c611a6e7acced6dc68276e4c7",
+      "commit_date": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-08T21:17:03Z",
+      "message": "Merge pull request #1524",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d7f9148",
+      "commit_full": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
+      "commit_date": "2026-12-08T21:17:03Z",
+      "ts": "2026-12-08T21:17:03Z",
+      "message": "Merge pull request #2144",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T04:43:17+00:00"
+  "updated_at": "2026-12-09T01:59:48+00:00"
 }

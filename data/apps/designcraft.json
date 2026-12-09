@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "7c24d9e",
-  "latest_commit_date": "2026-12-07T13:53:22Z",
-  "latest_message": "Merge pull request #3230",
+  "latest_commit": "ddf7b22",
+  "latest_commit_date": "2026-12-09T00:20:13Z",
+  "latest_message": "Merge pull request #3310",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -305,10 +305,18 @@
       "Basic editing on every platform: copy/paste, context menus, caret formatting (30–50 h)",
       "INDD real-file corpus: measure what .indd files keep through indd-utils (10–30 h)",
       "IDML real-file corpus and fixes (60–100 h)",
-      "Composition oracle against InDesign; optical kerning tuning; overset rule (70–125 h)",
+      "Composition oracle against InDesign; optical kerning tuning; frame-fit parity (70–125 h)",
       "Start on any GPU; find every installed font (25–50 h)"
     ],
     "progress": [
+      {
+        "date": "2026-12-08",
+        "text": "· Drop shadow and outer glow: Spread grows the silhouette of what the object paints (an image's opaque pixels, a frame's glyphs), not its frame's outline, so a transparent image casts no band along its frame (#1617); a group's objects cast its drop shadow and outer glow together (#1618). No readiness percentage change."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "· Tagged PDF exports bulleted, numbered and Export Tag li paragraphs as L/LI/Lbl/LBody with /ListNumbering and nested list levels inside the parent LBody (#2492). No readiness percentage change."
+      },
       {
         "date": "2026-12-06",
         "text": "· Hidden characters follow type on a path (#3779): the space, tab and end-of-story marks are mapped onto the path, as the glyphs, caret and selection already were, instead of sitting where the text would be set straight. No readiness percentage change."
@@ -318,8 +326,28 @@
         "text": "· preflight.run {inkLimit} reports the areas whose total ink is over the limit, such as a 400% rich black or a [Registration] fill (#2950): each spread is separated at 72 dpi as ink.separations separates it, and each area is a warning with its highest total, its size and its page. It runs only when the limit is given, not in the live Preflight panel. No readiness percentage change."
       },
       {
+        "date": "2026-12-01",
+        "text": "· The tool cursor no longer trails the pointer on a Wayland desktop: when an X display is there the window runs through XWayland, so the X11 server owns the pointer, and the canvas keeps the OS cursor faces there instead of painting the glyph itself, which could only move when a frame was presented. DESIGNCRAFTWAYLAND=1 keeps the painted glyph on a native Wayland window. No readiness percentage change."
+      },
+      {
         "date": "2026-11-30",
         "text": "· The view follows the caret (#3405): when typing, the arrow keys, undo or a command such as Insert Footnote takes the caret to where its line isn't in view, the view scrolls just enough to show the whole line, keeping zoom, as in InDesign. Scrolling away by hand, or showing another document, doesn't pull the view back. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "· A paragraph style's line styles (Nested Line Styles) are read from and written to InDesign's files (#3392): InDesign names the list AllLineStyles, with a RepeatLast per item, where the model read and wrote AllNestedLineStyles, so a style's first lines were never set in their character style and DesignCraft's own export was ignored by InDesign. Repeat entries are not modelled. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "· A justified vertical line keeps the digits of a tate-chu-yoko group level: justification no longer adds letter spacing between the glyphs of a group, which set one digit lower than the other. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "· Kinsoku Type › Push Out First pushes out with the paragraph composer too (#2104): a line whose brackets or commas could close up took the next character in, as Push In First does, where InDesign ends the line before it. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-29",
+        "text": "· Tate-chu-yoko in a paragraph with a mojikumi set sits evenly between its neighbours (#2104): mojikumi spaced the digits of a group as roman text, a quarter em from the ideograph before and after, where InDesign spaces the group as one ideograph. No readiness percentage change."
       },
       {
         "date": "2026-11-29",
@@ -339,6 +367,10 @@
       },
       {
         "date": "2026-11-19",
+        "text": "· A text frame a hair off square is composed as its rectangle, as in InDesign: a frame whose every edge lies along one side of its bounding box, to within 0.1 pt (or 0.3% of its size, with no side (its run of edges) slanting over 4% of its length), has no outline (a compound path's inner edges do not count), so its text area is the box. Frames made by scripts and plug-ins are often a few hundredths of a point off (a chart's label frame has a bottom edge 0.022 pt slanted; its axis-label frame, 239 pt tall, 0.54 pt), and DesignCraft set every line's band against the slanted edge: a one-line frame as tall as its line lost part of its width and its text wrapped out of the frame, and an axis frame's seven labels were left out of the PDF. On a real InDesign report (25 pages, the job's own fonts) the text lines identical to InDesign's rose from 97.3% to 98.7% and the chart labels and axis numbers that were missing came back. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-19",
         "text": "· A placed TIFF drawn at a half, a quarter or an eighth of its pixel size or less (or past the 1 GiB full-size RGBA cap, #2381) is decoded a band at a time (TiffBands) into that reduced size, so large print TIFFs draw on the canvas, in page thumbnails and in linked-file proxies without a full-size decode. No readiness percentage change."
       },
       {
@@ -352,6 +384,10 @@
       {
         "date": "2026-11-18",
         "text": "· View › Extras › Show/Hide Link Badge: frames showing a linked picture carry a link badge on their top edge, a warning when the file changed and a stop when it is missing; hidden in Preview. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-17",
+        "text": "· A Directional Feather is measured from the edges of what the object paints, as in InDesign, not from the frame's path: an image smaller than or offset in its frame fades at its own edge instead of keeping a hard edge with the fade in the empty part of the frame, on screen and in PDF export (#2916). No readiness percentage change."
       },
       {
         "date": "2026-11-16",
@@ -384,6 +420,10 @@
       {
         "date": "2026-11-14",
         "text": "· object.stroke refuses a tint or gap tint outside 0 to 1, a weight outside 0 to 1000 pt, a miter limit outside 1 to 500, a gap overprint that isn't true or false, and an alignment, cap, join or arrowhead name it doesn't have, instead of clamping the numbers and skipping the names. The Stroke panel's Weight and Miter Limit fields keep their values in those ranges. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-14",
+        "text": "· type.char, find.change and the character and paragraph style commands refuse a character stroke weight outside 0 to 800 pt, the range of the character style's Weight field, instead of setting any number. No readiness percentage change."
       },
       {
         "date": "2026-11-14",
@@ -428,46 +468,6 @@
       {
         "date": "2026-11-12",
         "text": "· Center, Bottom and Justify vertical justification in a shaped frame test each moved line against the outline down to its baseline. The descenders of earlier lines may cross the outline, as the last line's do, so an outline that narrows under an earlier line no longer holds the text higher by that line's descent. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· Type shortcuts: Justify All Lines ⇧⌘F, Insert White Space › Em Space ⇧⌘M and En Space ⇧⌘N (shown in the menu, enabled at an insertion point), Paragraph Rules… ⌥⌘J (shown in the Paragraph panel menu). On the Mac a menu-bar insert (Em/En Space, Current Page Number) no longer types into the document while a text field has focus, a dialog or Quick Apply is open, or an input method is composing. An alignment the paragraphs already have records no undo step (#1138). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· A placed JPEG drawn at a half, a quarter or an eighth of its pixel size or less is decoded at that size straight from its compressed blocks, so the canvas, page thumbnails and loaded-graphic thumbnails no longer decode and keep the full-size picture for it. CMYK JPEGs and the full size still decode in full. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· A decoded placed image becomes a screen pixmap in its own buffer, premultiplied in place, and opaque pixels are left as they are: 120 ms becomes 7 ms for a 24-megapixel opaque photo, with the same pixels. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· With the insertion point in footnote text, the table commands (Insert Row, Delete Column, Merge Cells, Table Options, Select Table, table styles) are disabled, as they are outside a table, instead of failing with \"no table 18446744073709551615\". A call that names a table still runs. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· The status bar's preflight count and the Preflight panel take their issues from a check on a background worker, which checks the newest state of the document and shows the issues last found meanwhile. Moving or resizing a frame and typing no longer wait for a check of the whole document on every drag step and keystroke. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· Object › Text Frame Options… (Cmd+B) opens with the Type tool in a frame, so inset spacing and vertical justification can be changed while typing; it changes the frame that shows the insertion point, or every frame that holds part of the selected text (#2396). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-12",
-        "text": "· An idle canvas frame no longer does work for the spreads out of view (part of #1343): page shadows, paper, guides, margins, frame edges and overset marks are painted for the spreads and objects in view, and only their stories are looked up. In a 400-page document with two frames a page, an idle frame painted 5,099 shapes and looked up 400 stories; it now paints 311 and looks up 1, the same as in a 4-page document. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-07",
-        "text": "· Preferences › Type › Show Right-to-Left Features (on by default in a right-to-left interface) shows the right-to-left setup controls: Paragraph Direction buttons in the Control panel, the Paragraph panel and Properties, Paragraph Direction in Paragraph Style Options › Indents and Spacing, Binding buttons in New Document (file.new {binding}), Document Setup and Properties › Document, and the Table panel's Direction; a control whose setting is already right to left (a right-to-left paragraph, style, table or binding) shows in every interface. The Paragraph panel menu keeps its direction items in every interface. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-06",
-        "text": "· Preflight warns about white or [Paper] set to overprint (#2401): a fill, stroke or stroke gap, or ruby and kenten, in [Paper] or a colour that lays down no ink (C=0 M=0 Y=0 K=0, a 0% tint; a spot ink, such as a white ink or a varnish, prints whatever colour stands in for it), is reported as whiteOverprint, since it disappears on press. Text itself has no overprint, so white text in a frame set to Overprint Fill still knocks out and prints, and is not reported. Preflight no longer says PDF export drops ruby and kenten overprint, which it writes. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-05",
-        "text": "· Document tabs that overflow the bar scroll (trackpad, wheel, arrows), keep the active tab in view and list every open document in a menu. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 262,
+    "revisions_since": 276,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,42 +484,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 264,
-    "revisions_7d": 22,
+    "revisions": 278,
+    "revisions_7d": 33,
     "last_revision": {
-      "ts": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-09T00:20:13Z",
       "kind": "content",
-      "commit": "7c24d9e",
-      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
-      "message": "Merge pull request #3230"
+      "commit": "ddf7b22",
+      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
+      "message": "Merge pull request #3310"
     },
     "last_update": {
-      "ts": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-09T00:20:13Z",
       "kind": "content",
-      "commit": "7c24d9e",
-      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
-      "message": "Merge pull request #3230"
+      "commit": "ddf7b22",
+      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
+      "message": "Merge pull request #3310"
     },
     "self_reported": "2026-11-19"
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 16.1,
-    "active_days_7d": 6,
-    "changes_7d": 125,
-    "changes_14d": 203,
-    "housekeeping_7d": 3,
+    "level": "buzzing",
+    "score": 20.1,
+    "active_days_7d": 7,
+    "changes_7d": 129,
+    "changes_14d": 240,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-07T13:53:22Z",
-      "commit": "7c24d9e",
-      "commit_full": "7c24d9ee3d40d0087d606b9fe04f8401c0561eda",
-      "subject": "Merge pull request #3230"
+      "ts": "2026-12-09T00:20:13Z",
+      "commit": "ddf7b22",
+      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
+      "subject": "Merge pull request #3310"
     },
-    "last_commit_ts": "2026-12-07T13:53:22Z",
+    "last_commit_ts": "2026-12-09T00:20:13Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
-      2,
       21,
       5,
       2,
@@ -531,8 +530,9 @@
       23,
       22,
       8,
-      9,
-      0
+      15,
+      28,
+      5
     ],
     "days": [
       {
@@ -1721,20 +1721,58 @@
       },
       {
         "d": "2026-12-07",
-        "code": 9,
+        "code": 15,
         "other": 0,
         "samples": [
           {
-            "commit": "7c24d9e",
-            "subject": "Merge pull request #3230"
+            "commit": "65e50cd",
+            "subject": "Merge pull request #3745"
           },
           {
-            "commit": "9c5006e",
-            "subject": "Merge pull request #3812"
+            "commit": "31199ec",
+            "subject": "Merge pull request #2289"
           },
           {
-            "commit": "439ce46",
-            "subject": "Merge pull request #3793"
+            "commit": "89fd70f",
+            "subject": "Merge pull request #2541"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 28,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "364f812",
+            "subject": "Merge pull request #3903"
+          },
+          {
+            "commit": "b0257cc",
+            "subject": "Merge pull request #3087"
+          },
+          {
+            "commit": "ce7e70d",
+            "subject": "Merge pull request #1912"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ddf7b22",
+            "subject": "Merge pull request #3310"
+          },
+          {
+            "commit": "dc8592e",
+            "subject": "Merge pull request #2927"
+          },
+          {
+            "commit": "f2208c0",
+            "subject": "Merge pull request #3311"
           }
         ]
       }
@@ -8010,7 +8048,329 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "89fd70f",
+      "commit_full": "89fd70fbc5c1c2954f154c687eee5e19fe4e910a",
+      "commit_date": "2026-12-07T13:53:22Z",
+      "ts": "2026-12-07T13:53:22Z",
+      "message": "Merge pull request #2541",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "00e7b0e",
+      "commit_full": "00e7b0ecce23274d5d2ab8456b7e2542967f510d",
+      "commit_date": "2026-12-08T19:08:24Z",
+      "ts": "2026-12-08T19:08:24Z",
+      "message": "Merge pull request #3415",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4197fa4",
+      "commit_full": "4197fa429ee0fe5631ba1dc62d3cf269bab406b0",
+      "commit_date": "2026-12-08T20:49:27Z",
+      "ts": "2026-12-08T20:49:27Z",
+      "message": "Merge pull request #3756",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "aa4308b",
+      "commit_full": "aa4308bfbdea6c82a3cf02c84f6bbc12fdca1efe",
+      "commit_date": "2026-12-08T22:55:25Z",
+      "ts": "2026-12-08T22:55:25Z",
+      "message": "Merge pull request #3394",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bdab2f4",
+      "commit_full": "bdab2f482f2c6a6197336e7a0116880f6bb42ba0",
+      "commit_date": "2026-12-08T22:55:25Z",
+      "ts": "2026-12-08T22:55:25Z",
+      "message": "Merge pull request #2970",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "422bca3",
+      "commit_full": "422bca3aea240b8c9a9cbc45ef456af7b7c14a39",
+      "commit_date": "2026-12-08T22:55:25Z",
+      "ts": "2026-12-08T22:55:25Z",
+      "message": "Merge pull request #2814",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b0257cc",
+      "commit_full": "b0257cc96b5df266d4a5b8e9082cc6b44457abc3",
+      "commit_date": "2026-12-08T23:57:08Z",
+      "ts": "2026-12-08T23:57:08Z",
+      "message": "Merge pull request #3087",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "953d852",
+      "commit_full": "953d85236a4dec87ece622f241d0eb285d5e2375",
+      "commit_date": "2026-12-08T23:59:39Z",
+      "ts": "2026-12-08T23:59:39Z",
+      "message": "Merge pull request #1146",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "364f812",
+      "commit_full": "364f8129fea0746a2be45755a18ae42e2e1946ff",
+      "commit_date": "2026-12-08T23:59:39Z",
+      "ts": "2026-12-08T23:59:39Z",
+      "message": "Merge pull request #3903",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "203ba6e",
+      "commit_full": "203ba6e19afb89d2776181028eb82e95d100d42d",
+      "commit_date": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T00:20:13Z",
+      "message": "Merge pull request #1039",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "cd282f7",
+      "commit_full": "cd282f76bd37f3c7e4edb7c70da0ee61988cceaa",
+      "commit_date": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T00:20:13Z",
+      "message": "Merge pull request #3309",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f2208c0",
+      "commit_full": "f2208c0c2c5e941ec493c47a350fbb55fe5d9387",
+      "commit_date": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T00:20:13Z",
+      "message": "Merge pull request #3311",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "dc8592e",
+      "commit_full": "dc8592e03f2dfcffaac5d2cf94a7051ac408caf1",
+      "commit_date": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T00:20:13Z",
+      "message": "Merge pull request #2927",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ddf7b22",
+      "commit_full": "ddf7b22df0cbaa52a8ea26bcc17acc0e374c7a4e",
+      "commit_date": "2026-12-09T00:20:13Z",
+      "ts": "2026-12-09T00:20:13Z",
+      "message": "Merge pull request #3310",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T04:42:59+00:00"
+  "updated_at": "2026-12-09T01:59:26+00:00"
 }

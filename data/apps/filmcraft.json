@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5997f09",
-  "latest_commit_date": "2026-12-06T21:53:51-08:00",
-  "latest_message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)",
+  "latest_commit": "79a0a0a",
+  "latest_commit_date": "2026-12-08T13:54:00-08:00",
+  "latest_message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -240,7 +240,7 @@
     "upcoming": [
       "No launch crashes, and finish CI on pull requests (Windows 11 start-up reports; Linux runs cargo xtask ci on every pull request, Windows part of the tests, macOS none). 40–80 h.",
       "Open Premiere's .prproj, the beta blocker. 60–120 h.",
-      "10-bit / 4:2:2 camera media without hardware (H.264 High 10 / 4:2:2, HEVC 4:2:2; #626). 30–50 h.",
+      "10-bit / 4:2:2 camera media without hardware (H.264 High 10 / 4:2:2; HEVC Main 4:2:2 10 is done, not 4:4:4 or the other range extension tools; #626). 15–25 h.",
       "Measure fidelity against Premiere and add cargo xtask parity. 50–90 h.",
       "Real-world media corpus and workflow acceptance tests. 40–70 h.",
       "Hardware acceleration, continued (#30): zero-copy upload, more effects on the GPU, Quick Sync / AMD encoders, VideoToolbox Main 10. 120–200 h.",
@@ -415,7 +415,7 @@
     "value_since": "2026-10-10T18:09:14Z",
     "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 17,
+    "revisions_since": 18,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -423,42 +423,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 19,
-    "revisions_7d": 2,
+    "revisions": 20,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-07T05:53:51Z",
+      "ts": "2026-12-08T21:54:00Z",
       "kind": "content",
-      "commit": "5997f09",
-      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
-      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)"
+      "commit": "79a0a0a",
+      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
+      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)"
     },
     "last_update": {
-      "ts": "2026-12-07T05:53:51Z",
+      "ts": "2026-12-08T21:54:00Z",
       "kind": "content",
-      "commit": "5997f09",
-      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
-      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)"
+      "commit": "79a0a0a",
+      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
+      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)"
     },
     "self_reported": "2026-11-15"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.3,
+    "score": 15.4,
     "active_days_7d": 7,
-    "changes_7d": 58,
-    "changes_14d": 94,
-    "housekeeping_7d": 4,
+    "changes_7d": 74,
+    "changes_14d": 111,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-08T15:03:43Z",
-      "commit": "6c14f36",
-      "commit_full": "6c14f364fa12f0be1e9a07e6e0c74a9768efba7c",
-      "subject": "Test playback revision scheduling without rendering frames (#5651)"
+      "ts": "2026-12-09T00:06:50Z",
+      "commit": "dbd94b4",
+      "commit_full": "dbd94b4a16b77b0d354c88ec5ceb1d6ec14f27d5",
+      "subject": "Merge pull request #5687"
     },
-    "last_commit_ts": "2026-12-08T15:03:43Z",
+    "last_commit_ts": "2026-12-09T00:06:50Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
-      3,
       16,
       2,
       3,
@@ -471,7 +470,8 @@
       6,
       3,
       18,
-      13
+      30,
+      3
     ],
     "days": [
       {
@@ -1676,20 +1676,39 @@
       },
       {
         "d": "2026-12-08",
-        "code": 13,
-        "other": 1,
+        "code": 30,
+        "other": 3,
         "samples": [
           {
-            "commit": "6c14f36",
-            "subject": "Test playback revision scheduling without rendering frames (#5651)"
+            "commit": "f8da49b",
+            "subject": "Export: captions past the last clip no longer extend the range (takes over #1557) (#5641)"
           },
           {
-            "commit": "d459bb3",
-            "subject": "Agents in the open window without the AI-MCP flag; set up MCP with the CLI (#5594)"
+            "commit": "2e09717",
+            "subject": "tts-text: read \"No. 5\" as \"number five\", not a sentence end (#5725)"
           },
           {
-            "commit": "7c4c418",
-            "subject": "Cleanup: mixer menu translations, cached command catalog, lint allows, stale attribution, dead code (#5661)"
+            "commit": "c26b9f4",
+            "subject": "tts-text: \"1990's\" reads as a decade, like \"1990s\" (#5713)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "dbd94b4",
+            "subject": "Merge pull request #5687"
+          },
+          {
+            "commit": "50e45f9",
+            "subject": "Merge pull request #5689"
+          },
+          {
+            "commit": "56ef234",
+            "subject": "#1348: a marker dragged on the Timeline ruler lands on a frame; the ruler's marker drags are tested (continues #1676) (#5669)"
           }
         ]
       }
@@ -2333,7 +2352,30 @@
       "breadth_pct": 86.0,
       "full_prev": 56.0,
       "kind": "content"
+    },
+    {
+      "commit": "79a0a0a",
+      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
+      "commit_date": "2026-12-08T13:54:00-08:00",
+      "ts": "2026-12-08T21:54:00Z",
+      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-15",
+      "full_pct": 56.0,
+      "full_range": null,
+      "full_hours": [
+        1450,
+        2600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Premiere Pro 2026 (26.5.2)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 60.0,
+      "breadth_pct": 86.0,
+      "full_prev": 56.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T16:03:55+00:00"
+  "updated_at": "2026-12-09T01:58:53+00:00"
 }

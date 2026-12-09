@@ -462,21 +462,20 @@
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.7,
+    "score": 6.7,
     "active_days_7d": 3,
-    "changes_7d": 5,
-    "changes_14d": 64,
-    "housekeeping_7d": 0,
+    "changes_7d": 9,
+    "changes_14d": 68,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-08T09:03:26Z",
-      "commit": "19565ea",
-      "commit_full": "19565eaff5ef256f4299004d12f4027f0e39d93d",
-      "subject": "Merge pull request #2081"
+      "ts": "2026-12-09T01:44:33Z",
+      "commit": "7e661a9",
+      "commit_full": "7e661a9df954d9a4657b5c72f4f4ab4b0b76def3",
+      "subject": "Edit tools: F10 no longer picks Pencil, so it can open the menu bar (#2164) (#2165)"
     },
-    "last_commit_ts": "2026-12-08T09:03:26Z",
+    "last_commit_ts": "2026-12-09T01:44:33Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
-      2,
       9,
       1,
       38,
@@ -489,7 +488,8 @@
       1,
       0,
       0,
-      2
+      4,
+      4
     ],
     "days": [
       {
@@ -1379,16 +1379,39 @@
       },
       {
         "d": "2026-12-08",
-        "code": 2,
-        "other": 0,
+        "code": 4,
+        "other": 2,
         "samples": [
+          {
+            "commit": "ae74f4c",
+            "subject": "In crates/playback/src/record.rs I removed the FreeBSD stub of Recorder:"
+          },
+          {
+            "commit": "682256c",
+            "subject": "Use PulseAudio on FreeBSD without requiring ALSA"
+          },
           {
             "commit": "19565ea",
             "subject": "Merge pull request #2081"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "7e661a9",
+            "subject": "Edit tools: F10 no longer picks Pencil, so it can open the menu bar (#2164) (#2165)"
           },
           {
-            "commit": "8eed199",
-            "subject": "MIDI Editor: trim either end of a note, with a cursor and bracket on the end (#2111) (#2122)"
+            "commit": "7d06433",
+            "subject": "fix(ui): say the buffer size the device runs at on Device default (#1966)"
+          },
+          {
+            "commit": "2790222",
+            "subject": "fix(playback): keep recorded MIDI in the order it was played when a callback runs late (#2076)"
           }
         ]
       }
@@ -2426,5 +2449,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T16:04:38+00:00"
+  "updated_at": "2026-12-09T01:59:42+00:00"
 }

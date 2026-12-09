@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "13fcfda",
-  "latest_commit_date": "2026-12-08T06:08:33-08:00",
-  "latest_message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)",
+  "latest_commit": "a271188",
+  "latest_commit_date": "2026-12-08T09:07:41-08:00",
+  "latest_message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -352,6 +352,10 @@
       },
       {
         "date": "2026-12-07",
+        "text": "Graphtec cutters in GP-GL: a cut job selects one of the machine's 8 tool conditions and sets its speed in cm/s, force and acceleration, each checked against the model's own ranges, and warns when the machine replaces a speed and acceleration pair with values it works out itself. The CE8000, FC8600 and FC9000 series join the CE6000 and CE7000 in the machine list, and the Cut dialog shows Tool Condition and Acceleration. Not yet tried on a machine. A VectorCraft addition: headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-07",
         "text": "Cut jobs for Silhouette cutters set the blade depth of an AutoBlade (toolDepth, a Blade Depth row in File › Cut…). The CAMEO 5 line takes force up to 40, the Portrait 3 and 4 speed up to 10, and the machine list adds the CAMEO Pro MK-II, the CAMEO 5 Alpha and Alpha Plus, and the Curio 2 by its USB ids, with a job for it refused. A VectorCraft addition: headline numbers unchanged."
       },
       {
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-17",
         "text": "Curvature Circle tool (after the Circle tool in its group): a click on a path draws the circle that touches it there and bends as it bends, on the side it bends toward, or with Shift on the other side; a segment that is the usual cubic of a circular arc of 90° or less gives the arc's own radius, so a click on a circle draws that circle; the tool shows the circle, its center and its radius (with an asterisk for an arc's radius) until the click, or \"Straight segment\", \"Cusp\", \"Corner\" or \"Circle too large\" where it draws none (shape.curvatureCircle). One undo step per circle. A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Circle tool (after the Ellipse tool in its group): two clicks or a drag draw the circle on that diameter, and a click followed by a drag from a second point to a third draws the circle through the three; Shift keeps the diameter at 45° steps, Alt rounds a two-point circle's diameter to the rulers' ticks at the current zoom, points snap to Smart Guides, and the tool shows the circle, its center, its radii and its diameter until the release, or \"Circle too large\" for points on one line or a circle past the canvas. shape.circleThroughPoints also takes two points or two selected anchor points as the ends of a diameter. One undo step per circle. A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 28,
+    "revisions_since": 29,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 299,
-    "revisions_7d": 24,
+    "revisions": 300,
+    "revisions_7d": 23,
     "last_revision": {
-      "ts": "2026-12-08T14:08:33Z",
+      "ts": "2026-12-08T17:07:41Z",
       "kind": "content",
-      "commit": "13fcfda",
-      "commit_full": "13fcfdaf33172505b8eac0f2f1e24546b0c248d2",
-      "message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)"
+      "commit": "a271188",
+      "commit_full": "a271188997893747fc5e530b6685dd66f4434ef5",
+      "message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)"
     },
     "last_update": {
-      "ts": "2026-12-08T14:08:33Z",
+      "ts": "2026-12-08T17:07:41Z",
       "kind": "content",
-      "commit": "13fcfda",
-      "commit_full": "13fcfdaf33172505b8eac0f2f1e24546b0c248d2",
-      "message": "Cutting: USB cutters on FreeBSD go through the system's libusb (#11303)"
+      "commit": "a271188",
+      "commit_full": "a271188997893747fc5e530b6685dd66f4434ef5",
+      "message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 33.1,
-    "active_days_7d": 7,
-    "changes_7d": 595,
-    "changes_14d": 1626,
-    "housekeeping_7d": 18,
+    "score": 27.0,
+    "active_days_7d": 6,
+    "changes_7d": 519,
+    "changes_14d": 1549,
+    "housekeeping_7d": 17,
     "last_code_change": {
-      "ts": "2026-12-08T15:07:49Z",
-      "commit": "0ef6ca6",
-      "commit_full": "0ef6ca64c79793184ddd0e5c805b32c7454af42a",
-      "subject": "HP-GL import: each page opens on its own artboard (#11166)"
+      "ts": "2026-12-08T22:08:13Z",
+      "commit": "e6a6f7b",
+      "commit_full": "e6a6f7bafdd0c1c34bc3a316bab62e57ef66298b",
+      "subject": "Placing: a read job that never starts or panics no longer stops later places (#11335)"
     },
-    "last_commit_ts": "2026-12-08T15:07:49Z",
+    "last_commit_ts": "2026-12-09T01:10:45Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      92,
       198,
       219,
       269,
@@ -570,7 +569,8 @@
       123,
       53,
       76,
-      47
+      62,
+      0
     ],
     "days": [
       {
@@ -1873,22 +1873,28 @@
       },
       {
         "d": "2026-12-08",
-        "code": 47,
+        "code": 62,
         "other": 0,
         "samples": [
           {
-            "commit": "0ef6ca6",
-            "subject": "HP-GL import: each page opens on its own artboard (#11166)"
+            "commit": "e6a6f7b",
+            "subject": "Placing: a read job that never starts or panics no longer stops later places (#11335)"
           },
           {
-            "commit": "3952973",
-            "subject": "Agents in the open window without the AI-MCP flag; MCP setup with the CLI in the docs (#11073)"
+            "commit": "e6eebc8",
+            "subject": "Fix #11320: the Stroke popover is as wide as a dock column (#11349)"
           },
           {
-            "commit": "b725d49",
-            "subject": "Gradient panel: an Alt-dragged stop copy keeps the other stops' colours (#10919)"
+            "commit": "c0f1d85",
+            "subject": "Fix #11329: Place with Replace keeps a placed document's scale and rotation (#11347)"
           }
         ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 0,
+        "other": 1,
+        "samples": []
       }
     ]
   },
@@ -10018,7 +10024,33 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "a271188",
+      "commit_full": "a271188997893747fc5e530b6685dd66f4434ef5",
+      "commit_date": "2026-12-08T09:07:41-08:00",
+      "ts": "2026-12-08T17:07:41Z",
+      "message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-08T16:03:48+00:00"
+  "updated_at": "2026-12-09T01:58:45+00:00"
 }
