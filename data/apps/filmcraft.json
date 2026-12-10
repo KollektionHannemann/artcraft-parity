@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "79a0a0a",
-  "latest_commit_date": "2026-12-08T13:54:00-08:00",
-  "latest_message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)",
+  "latest_commit": "778f8f0",
+  "latest_commit_date": "2026-12-09T08:53:33-08:00",
+  "latest_message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Adobe Premiere Pro 2026 (26.5.2)",
-    "last_updated": "2026-11-15",
+    "last_updated": "2026-12-09",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -240,7 +240,7 @@
     "upcoming": [
       "No launch crashes, and finish CI on pull requests (Windows 11 start-up reports; Linux runs cargo xtask ci on every pull request, Windows part of the tests, macOS none). 40–80 h.",
       "Open Premiere's .prproj, the beta blocker. 60–120 h.",
-      "10-bit / 4:2:2 camera media without hardware (H.264 High 10 / 4:2:2; HEVC Main 4:2:2 10 is done, not 4:4:4 or the other range extension tools; #626). 15–25 h.",
+      "Interlaced and 4:4:4 camera media without hardware (H.264 High 10 / 4:2:2 and HEVC Main 4:2:2 10 are done; interlaced H.264, H.264 and HEVC 4:4:4 and the other range extension tools are not). Not estimated yet.",
       "Measure fidelity against Premiere and add cargo xtask parity. 50–90 h.",
       "Real-world media corpus and workflow acceptance tests. 40–70 h.",
       "Hardware acceleration, continued (#30): zero-copy upload, more effects on the GPU, Quick Sync / AMD encoders, VideoToolbox Main 10. 120–200 h.",
@@ -415,7 +415,7 @@
     "value_since": "2026-10-10T18:09:14Z",
     "releases_since": 5,
     "releases_since_capped": true,
-    "revisions_since": 18,
+    "revisions_since": 20,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -423,42 +423,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 20,
-    "revisions_7d": 3,
+    "revisions": 22,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-08T21:54:00Z",
+      "ts": "2026-12-09T16:53:33Z",
       "kind": "content",
-      "commit": "79a0a0a",
-      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
-      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)"
+      "commit": "778f8f0",
+      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
+      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)"
     },
     "last_update": {
-      "ts": "2026-12-08T21:54:00Z",
+      "ts": "2026-12-09T16:53:33Z",
       "kind": "content",
-      "commit": "79a0a0a",
-      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
-      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)"
+      "commit": "778f8f0",
+      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
+      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)"
     },
-    "self_reported": "2026-11-15"
+    "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 17.2,
+    "score": 19.0,
     "active_days_7d": 7,
-    "changes_7d": 84,
-    "changes_14d": 121,
-    "housekeeping_7d": 6,
+    "changes_7d": 121,
+    "changes_14d": 144,
+    "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-09T10:35:19Z",
-      "commit": "70dbfce",
-      "commit_full": "70dbfce2df959c0be30eda55e6460a48d79874fa",
-      "subject": "Keep named effects and BananaV clip levels when importing OTIO (#5538)"
+      "ts": "2026-12-10T04:54:30Z",
+      "commit": "f3d3959",
+      "commit_full": "f3d3959e25dc5c062215414254173668520ce612",
+      "subject": "#1049: an editor can save the changed bins of a project folder (library only) (#5782)"
     },
-    "last_commit_ts": "2026-12-09T10:35:19Z",
+    "last_commit_ts": "2026-12-10T04:54:30Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
-      16,
       2,
       3,
       4,
@@ -471,7 +470,8 @@
       3,
       18,
       30,
-      13
+      37,
+      15
     ],
     "days": [
       {
@@ -1695,20 +1695,39 @@
       },
       {
         "d": "2026-12-09",
-        "code": 13,
+        "code": 37,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "20dfa84",
+            "subject": "interchange: an EDL event over part of a reversed clip keeps both pieces' source frames (#5806)"
+          },
+          {
+            "commit": "f9a40ed",
+            "subject": "#5783: auto-save works for a project on an exFAT drive (macOS) (#5784)"
+          },
+          {
+            "commit": "21f8c29",
+            "subject": "File: snapshot unsaved changes before New, Open, Demo or Import replaces the project (#5739)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 15,
         "other": 0,
         "samples": [
           {
-            "commit": "70dbfce",
-            "subject": "Keep named effects and BananaV clip levels when importing OTIO (#5538)"
+            "commit": "f3d3959",
+            "subject": "#1049: an editor can save the changed bins of a project folder (library only) (#5782)"
           },
           {
-            "commit": "4d84f50",
-            "subject": "ui: support Hindi/Indic fonts via UiFonts and SystemCandidates (#4355) (#5591)"
+            "commit": "73ae321",
+            "subject": "Merge pull request #5599"
           },
           {
-            "commit": "6085b1c",
-            "subject": "Keep FilmCraft's layer size, point picker and row count (craft-libs#7115 opt-ins) (#5746)"
+            "commit": "dab7bd2",
+            "subject": "Effect Controls: Alt-drag copies keyframes (#5822)"
           }
         ]
       }
@@ -2374,7 +2393,53 @@
       "breadth_pct": 86.0,
       "full_prev": 56.0,
       "kind": "content"
+    },
+    {
+      "commit": "c42d367",
+      "commit_full": "c42d367692554b4c399c8103063fa443f385af7f",
+      "commit_date": "2026-12-09T16:39:24+01:00",
+      "ts": "2026-12-09T15:39:24Z",
+      "message": "G14: Hindi (hi) interface catalog (#5745)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 56.0,
+      "full_range": null,
+      "full_hours": [
+        1450,
+        2600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Premiere Pro 2026 (26.5.2)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 60.0,
+      "breadth_pct": 86.0,
+      "full_prev": 56.0,
+      "kind": "content"
+    },
+    {
+      "commit": "778f8f0",
+      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
+      "commit_date": "2026-12-09T08:53:33-08:00",
+      "ts": "2026-12-09T16:53:33Z",
+      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 56.0,
+      "full_range": null,
+      "full_hours": [
+        1450,
+        2600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Premiere Pro 2026 (26.5.2)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 60.0,
+      "breadth_pct": 86.0,
+      "full_prev": 56.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T14:10:12+00:00"
+  "updated_at": "2026-12-10T05:07:35+00:00"
 }

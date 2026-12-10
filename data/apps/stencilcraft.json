@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "35194d9",
-  "latest_commit_date": "2026-12-09T08:50:44Z",
-  "latest_message": "Merge main (db2b476d) into the pull request",
+  "latest_commit": "3ff72f3",
+  "latest_commit_date": "2026-12-09T22:15:46Z",
+  "latest_message": "Merge main (274cccb8) into the pull request",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -33,7 +33,19 @@
     "progress": [
       {
         "date": "2026-12-09",
+        "text": "— --control answers a new ui.find method: it names one control of the"
+      },
+      {
+        "date": "2026-12-09",
+        "text": "— Production mats nest by outline: production.mats (and the job and print"
+      },
+      {
+        "date": "2026-12-09",
         "text": "— New Document offers seven stamp blank sizes in millimetres under Stamps."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "— Desktop setup and Make use the built-in cutter and engraver catalog. Offline"
       },
       {
         "date": "2026-12-08",
@@ -178,18 +190,6 @@
       {
         "date": "2026-11-03",
         "text": "— Transform power tools reach the desktop: shapes.shear (also a"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— Silhouette Studio documents: the reader now reads each object's"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— Reconciled the standing gaps list with merged command and desktop"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— DXF export reflects canvas Y coordinates at the board height, preserving"
       }
     ]
   },
@@ -206,42 +206,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 70,
-    "revisions_7d": 8,
+    "revisions": 73,
+    "revisions_7d": 11,
     "last_revision": {
-      "ts": "2026-12-09T08:50:44Z",
+      "ts": "2026-12-09T22:15:46Z",
       "kind": "content",
-      "commit": "35194d9",
-      "commit_full": "35194d93e9971bf0bf755cc0c51e8a1c20da4e01",
-      "message": "Merge main (db2b476d) into the pull request"
+      "commit": "3ff72f3",
+      "commit_full": "3ff72f30c66fb2667d9d4a81e5e35dd31ec650ca",
+      "message": "Merge main (274cccb8) into the pull request"
     },
     "last_update": {
-      "ts": "2026-12-09T08:50:44Z",
+      "ts": "2026-12-09T22:15:46Z",
       "kind": "content",
-      "commit": "35194d9",
-      "commit_full": "35194d93e9971bf0bf755cc0c51e8a1c20da4e01",
-      "message": "Merge main (db2b476d) into the pull request"
+      "commit": "3ff72f3",
+      "commit_full": "3ff72f30c66fb2667d9d4a81e5e35dd31ec650ca",
+      "message": "Merge main (274cccb8) into the pull request"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.7,
+    "score": 8.4,
     "active_days_7d": 6,
-    "changes_7d": 16,
-    "changes_14d": 106,
+    "changes_7d": 21,
+    "changes_14d": 66,
     "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-09T13:36:41Z",
-      "commit": "ea209bb",
-      "commit_full": "ea209bb679c6a20239f868e902567530cfb5de26",
-      "subject": "feat(nesting): pack concave pieces with voxel skyline, on craft-nest (#218)"
+      "ts": "2026-12-10T04:39:00Z",
+      "commit": "0b8b097",
+      "commit_full": "0b8b097a07ab195607e2907cd7f4c1e1041a9cac",
+      "subject": "Gate nusb USB transport off FreeBSD (#259)"
     },
-    "last_commit_ts": "2026-12-09T13:36:41Z",
+    "last_commit_ts": "2026-12-10T04:39:00Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
-      46,
       1,
       4,
       19,
@@ -254,7 +253,8 @@
       2,
       1,
       0,
-      7
+      12,
+      1
     ],
     "days": [
       {
@@ -661,20 +661,31 @@
       },
       {
         "d": "2026-12-09",
-        "code": 7,
+        "code": 12,
         "other": 0,
         "samples": [
           {
-            "commit": "ea209bb",
-            "subject": "feat(nesting): pack concave pieces with voxel skyline, on craft-nest (#218)"
+            "commit": "3ff72f3",
+            "subject": "Merge main (274cccb8) into the pull request"
           },
           {
-            "commit": "d31c837",
-            "subject": "Merge pull request #248"
+            "commit": "571e014",
+            "subject": "Part 1: ui_find is gated on window_control_request, so JSON-RPC notifica"
           },
           {
-            "commit": "35194d9",
-            "subject": "Merge main (db2b476d) into the pull request"
+            "commit": "8f01f3b",
+            "subject": "fix(control): a ui.find notification gets no reply"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0b8b097",
+            "subject": "Gate nusb USB transport off FreeBSD (#259)"
           }
         ]
       }
@@ -1236,8 +1247,29 @@
       "commit": "35194d9",
       "commit_full": "35194d93e9971bf0bf755cc0c51e8a1c20da4e01",
       "message": "Merge main (db2b476d) into the pull request"
+    },
+    {
+      "ts": "2026-12-09T13:36:41Z",
+      "kind": "content",
+      "commit": "fa014e5",
+      "commit_full": "fa014e548d2cc62523894e8cced37ef18ffdeb0b",
+      "message": "Merge pull request #244"
+    },
+    {
+      "ts": "2026-12-09T21:04:56Z",
+      "kind": "content",
+      "commit": "571e014",
+      "commit_full": "571e014ab2f5074ec3af85f870b418e599afd5e1",
+      "message": "Part 1: ui_find is gated on window_control_request, so JSON-RPC notifica"
+    },
+    {
+      "ts": "2026-12-09T22:15:46Z",
+      "kind": "content",
+      "commit": "3ff72f3",
+      "commit_full": "3ff72f30c66fb2667d9d4a81e5e35dd31ec650ca",
+      "message": "Merge main (274cccb8) into the pull request"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-09T14:13:37+00:00"
+  "updated_at": "2026-12-10T05:09:18+00:00"
 }

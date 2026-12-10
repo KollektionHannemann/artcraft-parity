@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "f9f34cb",
-  "latest_commit_date": "2026-12-09T00:17:46+07:00",
-  "latest_message": "feat: Area comments from a Comment tool drag (#3338)",
+  "latest_commit": "c54a0b4",
+  "latest_commit_date": "2026-12-10T09:19:56+07:00",
+  "latest_message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-10",
+        "text": "· Nested instances keep their constraint layout (M3, #3445): an instance nested in another component's auto layout and set to fill it kept its laid-out box when an instance of the outer component was rebuilt, but its layers came back at the geometry of its main's size, so a vector set to scale or pinned to the bottom edge no longer reached the box's edge. A rebuild now places them by their constraints from the main layer's size. Test: nestedinstancelayersfollowconstraintsafterrebuilds. Numbers unchanged."
+      },
+      {
         "date": "2026-12-01",
         "text": "· Saved-file refresh review follow-up (M1, #1392): failed automatic refreshes retry after 30 s even if the disk stamp stays unchanged, with immediate retry for an explicit file.refresh. The warning is shown once per file and failed replacement; recovery or a new replacement resets it. Busy tabs keep local work and have bounded retry deadlines. Regression tests cover same-stamp recovery, explicit retry, warning suppression and replacement changes. Numbers unchanged."
       },
@@ -493,19 +497,15 @@
       {
         "date": "2026-10-16",
         "text": "· Adobe Fonts found on macOS (M7, #298): fonts activated through Adobe Fonts rendered in the fallback font without a warning, because Creative Cloud keeps them in its own folder as hidden files named by number, which the font scan never read. The macOS scan now includes ~/Library/Application Support/Adobe/CoreSync/plugins/livetype, and files without an extension are indexed when they start with a font signature. Fonts are read in place. Regression test in the font database tests; docs/cli.md lists the folder. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-15",
-        "text": "· Auto-save (M1, #305): Preferences ▸ Save files automatically (pref.autoSave, off by default, desktop only) saves each open file that has a path 3 s after its last change, never during a gesture, a live text preview or while a version is shown; the file is encoded off the UI thread, a failed save says why and is tried again a minute later. Numbers unchanged."
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:29:24Z",
     "value_since": "2026-10-11T21:41:28Z",
-    "releases_since": 7,
+    "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 286,
+    "revisions_since": 287,
     "hours_since": {
       "from": [
         273,
@@ -560,42 +560,41 @@
     }
   },
   "roadmap": {
-    "revisions": 338,
-    "revisions_7d": 21,
+    "revisions": 339,
+    "revisions_7d": 22,
     "last_revision": {
-      "ts": "2026-12-08T17:17:46Z",
+      "ts": "2026-12-10T02:19:56Z",
       "kind": "content",
-      "commit": "f9f34cb",
-      "commit_full": "f9f34cb08806e1a67c5f01e1b61a5988743db069",
-      "message": "feat: Area comments from a Comment tool drag (#3338)"
+      "commit": "c54a0b4",
+      "commit_full": "c54a0b446f2f477524eeaa211c9940ef51d13842",
+      "message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
     },
     "last_update": {
-      "ts": "2026-12-08T17:17:46Z",
+      "ts": "2026-12-10T02:19:56Z",
       "kind": "content",
-      "commit": "f9f34cb",
-      "commit_full": "f9f34cb08806e1a67c5f01e1b61a5988743db069",
-      "message": "feat: Area comments from a Comment tool drag (#3338)"
+      "commit": "c54a0b4",
+      "commit_full": "c54a0b446f2f477524eeaa211c9940ef51d13842",
+      "message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
     },
     "self_reported": "2026-12-08"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 27.9,
+    "score": 25.0,
     "active_days_7d": 7,
-    "changes_7d": 292,
-    "changes_14d": 618,
-    "housekeeping_7d": 6,
+    "changes_7d": 275,
+    "changes_14d": 624,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-09T13:57:06Z",
-      "commit": "3a3eb01",
-      "commit_full": "3a3eb0142755780f316e6c10b6820af15ed5e134",
-      "subject": "fix: Padding grips scale with the zoom and hide on small frames (#3433)"
+      "ts": "2026-12-10T05:03:38Z",
+      "commit": "b2500be",
+      "commit_full": "b2500be8a3310a95cb72edcf838e7607c0a0a793",
+      "subject": "feat: Plugins check their team libraries for updates (#3449)"
     },
-    "last_commit_ts": "2026-12-09T13:57:06Z",
+    "last_commit_ts": "2026-12-10T05:03:38Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      6,
       98,
       54,
       34,
@@ -608,7 +607,8 @@
       32,
       65,
       85,
-      32
+      41,
+      3
     ],
     "days": [
       {
@@ -1686,26 +1686,61 @@
       },
       {
         "d": "2026-12-09",
-        "code": 32,
+        "code": 41,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "c0f739d",
+            "subject": "fix: Draw opaque layout grid columns and rows as outlines (#3442)"
+          },
+          {
+            "commit": "788d3af",
+            "subject": "feat: VP9 WebM video fills place and play (#3438)"
+          },
+          {
+            "commit": "d1095bb",
+            "subject": "feat: .jam export of board connectors, attached and styled (#3440)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "3a3eb01",
-            "subject": "fix: Padding grips scale with the zoom and hide on small frames (#3433)"
+            "commit": "b2500be",
+            "subject": "feat: Plugins check their team libraries for updates (#3449)"
           },
           {
-            "commit": "e0ffb9f",
-            "subject": "feat: Live style links and variables on .fig vector region fills (#3428)"
+            "commit": "5a58811",
+            "subject": "fix: Draw a missing family's fallback in the requested weight (#3448)"
           },
           {
-            "commit": "71b0f64",
-            "subject": "fix: Start a drag of thousands of layers without a hang (#3427)"
+            "commit": "c54a0b4",
+            "subject": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261210.48458593591.1.gc54a0b446f2f",
+      "name": "figcraft Nightly v0.20.0-nightly.20261210.48458593591.1.gc54a0b446f2f",
+      "ts": "2026-12-10T04:00:59Z",
+      "url": "https://github.com/storytold/figcraft/releases/tag/v0.20.0-nightly.20261210.48458593591.1.gc54a0b446f2f",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261208.47972192695.1.ga4085b3bd462",
       "name": "figcraft Nightly v0.20.0-nightly.20261208.47972192695.1.ga4085b3bd462",
@@ -1878,23 +1913,6 @@
       "url": "https://github.com/storytold/figcraft/releases/tag/v0.16.0",
       "changes": 49,
       "new_contributors": 3,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.15.1",
-      "name": "FigCraft v0.15.1",
-      "ts": "2026-11-05T01:48:05Z",
-      "url": "https://github.com/storytold/figcraft/releases/tag/v0.15.1",
-      "changes": null,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -9953,7 +9971,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "c54a0b4",
+      "commit_full": "c54a0b446f2f477524eeaa211c9940ef51d13842",
+      "commit_date": "2026-12-10T09:19:56+07:00",
+      "ts": "2026-12-10T02:19:56Z",
+      "message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-08",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T14:10:49+00:00"
+  "updated_at": "2026-12-10T05:07:56+00:00"
 }

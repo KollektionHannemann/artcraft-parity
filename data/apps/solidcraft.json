@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 42.6,
+    "score": 41.4,
     "active_days_7d": 7,
-    "changes_7d": 2107,
-    "changes_14d": 3989,
+    "changes_7d": 2063,
+    "changes_14d": 3990,
     "housekeeping_7d": 32,
     "last_code_change": {
-      "ts": "2026-12-09T13:28:06Z",
-      "commit": "74a6608",
-      "commit_full": "74a6608b435cedeb1b59ec698906d506a4b58364",
-      "subject": "Merge #29339: Extrude: To / From a construction point of another component ends where that component puts it"
+      "ts": "2026-12-10T04:39:05Z",
+      "commit": "32188e2",
+      "commit_full": "32188e23bd4153bc71d87da4bc659789c68a4ff6",
+      "subject": "Merge #29834: Revert Creative Mode (#20140)"
     },
-    "last_commit_ts": "2026-12-09T13:28:06Z",
+    "last_commit_ts": "2026-12-10T04:41:35Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      253,
       314,
       295,
       247,
@@ -93,7 +92,8 @@
       364,
       376,
       339,
-      223
+      402,
+      75
     ],
     "days": [
       {
@@ -1295,26 +1295,62 @@
       },
       {
         "d": "2026-12-09",
-        "code": 223,
-        "other": 8,
+        "code": 402,
+        "other": 10,
         "samples": [
           {
-            "commit": "74a6608",
-            "subject": "Merge #29339: Extrude: To / From a construction point of another component ends where that component puts it"
+            "commit": "f027ee4",
+            "subject": "Merge #29721: Release 0.60.0: version bump and format fold"
           },
           {
-            "commit": "4877c8d",
-            "subject": "Merge #29384: Chamfer: a chamfer as wide as a thin wall no longer deletes a part joined on top of it"
+            "commit": "2a02c24",
+            "subject": "Merge #29513: Sketch Mirror and pattern directions take a part's origin axis"
           },
           {
-            "commit": "210edb4",
-            "subject": "Merge #29385: Fillet: reduce to fit on a thin wall takes about 1 s instead of 8 to 13 s"
+            "commit": "6addbd8",
+            "subject": "Merge #29496: Undo: a new feature never takes the id of a feature that was undone (#28014)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 75,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "32188e2",
+            "subject": "Merge #29834: Revert Creative Mode (#20140)"
+          },
+          {
+            "commit": "a755744",
+            "subject": "Merge #29715: Loft: explain missing host face on G1/G2 ends and suggest G0"
+          },
+          {
+            "commit": "40cfdc8",
+            "subject": "Merge #29774: Combine and primitives: a cut that misses the body warns, and an empty intersect names the tools, not a profile"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.60.0",
+      "name": "SolidCraft v0.60.0",
+      "ts": "2026-12-10T01:31:23Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.60.0",
+      "changes": 502,
+      "new_contributors": 3,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.59.0",
       "name": "SolidCraft v0.59.0",
@@ -1483,7 +1519,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.55.0-nightly.20261205.190.1",
@@ -1499,23 +1535,6 @@
         "Web"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.55.0",
-      "name": "SolidCraft v0.55.0",
-      "ts": "2026-12-04T19:35:18Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.55.0",
-      "changes": 390,
-      "new_contributors": 22,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -2930,5 +2949,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-09T14:13:02+00:00"
+  "updated_at": "2026-12-10T05:09:02+00:00"
 }

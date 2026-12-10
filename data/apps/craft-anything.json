@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "4872ec9",
-  "latest_commit_date": "2026-12-07T18:12:20-07:00",
-  "latest_message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)",
+  "latest_commit": "e28f2c1",
+  "latest_commit_date": "2026-12-09T21:53:12-07:00",
+  "latest_message": "Record the decision to keep CI approval for first-time contributors (R5.2) (#2878)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 15,
+    "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-08T01:12:20Z",
+      "ts": "2026-12-10T04:53:12Z",
       "kind": "content",
-      "commit": "4872ec9",
-      "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
-      "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
+      "commit": "e28f2c1",
+      "commit_full": "e28f2c1ee16254e92029119f5697ffdd5aa2979a",
+      "message": "Record the decision to keep CI approval for first-time contributors (R5.2) (#2878)"
     },
     "last_update": {
-      "ts": "2026-12-08T01:12:20Z",
+      "ts": "2026-12-10T04:53:12Z",
       "kind": "content",
-      "commit": "4872ec9",
-      "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
-      "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
+      "commit": "e28f2c1",
+      "commit_full": "e28f2c1ee16254e92029119f5697ffdd5aa2979a",
+      "message": "Record the decision to keep CI approval for first-time contributors (R5.2) (#2878)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.1,
+    "score": 12.1,
     "active_days_7d": 5,
     "changes_7d": 32,
-    "changes_14d": 177,
-    "housekeeping_7d": 7,
+    "changes_14d": 179,
+    "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-12-09T08:41:03Z",
-      "commit": "e07ce7d",
-      "commit_full": "e07ce7d0c1f3cd12f58dff5c4696733ea1885392",
-      "subject": "Open the window on Intel Macs when indirect validation fails (#2752) (#2839)"
+      "ts": "2026-12-10T04:28:30Z",
+      "commit": "93ba699",
+      "commit_full": "93ba69948292cf8736d6386b34e3858518d2f854",
+      "subject": "Show and set both build limits in Settings and on the project page, with a command limit per project (R5.3) (#2875)"
     },
-    "last_commit_ts": "2026-12-09T08:41:03Z",
+    "last_commit_ts": "2026-12-10T04:53:12Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      6,
       8,
       6,
       91,
@@ -93,7 +92,8 @@
       0,
       13,
       3,
-      4
+      7,
+      5
     ],
     "days": [
       {
@@ -754,20 +754,39 @@
       },
       {
         "d": "2026-12-09",
-        "code": 4,
+        "code": 7,
         "other": 0,
         "samples": [
           {
-            "commit": "e07ce7d",
-            "subject": "Open the window on Intel Macs when indirect validation fails (#2752) (#2839)"
+            "commit": "f058f98",
+            "subject": "Refuse asset save paths that reach records or leave app/ by another spelling, case or link (R2.8) (#2866)"
           },
           {
-            "commit": "664838a",
-            "subject": "Decode large 16-bit PNGs within the 8-bit working-set budget (#2836) (#2843)"
+            "commit": "490f4d3",
+            "subject": "Use storytold/egui HarfRust shaping and OS system font fallback for Indic scripts (#2791)"
           },
           {
-            "commit": "46515f0",
-            "subject": "Pause the paused-turn test once its turn has started, not after a fixed delay (#2811)"
+            "commit": "ba672a8",
+            "subject": "Show Codex's native checklist in the build feed (R2.2) (#2855)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 5,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "93ba699",
+            "subject": "Show and set both build limits in Settings and on the project page, with a command limit per project (R5.3) (#2875)"
+          },
+          {
+            "commit": "b25af80",
+            "subject": "Choose how the window draws in Settings on Windows (R5.2) (#2872)"
+          },
+          {
+            "commit": "99da126",
+            "subject": "A spending limit on builds billed to an API key (R5.3, #399) (#2869)"
           }
         ]
       }
@@ -972,69 +991,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T15:29:10Z",
-      "kind": "content",
-      "commit": "489f297",
-      "commit_full": "489f2976b438ea9ec7187f1f178fd48856fc5ef4",
-      "message": "SQLite rowid alias columns show the rowid instead of NULL (#409)"
-    },
-    {
-      "ts": "2026-11-02T16:07:45Z",
-      "kind": "content",
-      "commit": "2b2e8f5",
-      "commit_full": "2b2e8f5287bcee34da312f8139b3678f4fe7bbee",
-      "message": "Maki works as a coding agent, over ACP or one message at a time (R2.2) (#393)"
-    },
-    {
-      "ts": "2026-11-02T16:08:12Z",
-      "kind": "content",
-      "commit": "ea8f4b8",
-      "commit_full": "ea8f4b82b87405dfdc746683cef078378c3d059e",
-      "message": "Claude's effort goes up to xhigh and max, chosen in Settings → AI and the CLI (R2.9) (#395)"
-    },
-    {
-      "ts": "2026-11-02T16:09:36Z",
-      "kind": "content",
-      "commit": "80cf0b8",
-      "commit_full": "80cf0b8a50eff39604c36f72ad0fe843e4a7a074",
-      "message": "A GraphQL document that begins with a comment is still read (#386)"
-    },
-    {
-      "ts": "2026-11-02T16:22:40Z",
-      "kind": "content",
-      "commit": "3861132",
-      "commit_full": "3861132c04866e97b17ba271f1e49e8bd743ab6c",
-      "message": "A remote OpenAI-compatible service gets the cloud context budget and its price, not a local model's (R2.1) (#379)"
-    },
-    {
-      "ts": "2026-11-02T16:34:47Z",
-      "kind": "content",
-      "commit": "3357daf",
-      "commit_full": "3357daf48e94fc496b550441ae0dc0b167f23366",
-      "message": "Claude Code gets its message on stdin, so a long brief starts on Windows (#430)"
-    },
-    {
-      "ts": "2026-11-02T16:35:13Z",
-      "kind": "content",
-      "commit": "6e9fc1a",
-      "commit_full": "6e9fc1a3d2b884b6a5ffd554eb562b9235f0792e",
-      "message": "External tools' stderr survives a cap inside a multibyte character (#364)"
-    },
-    {
-      "ts": "2026-11-02T16:37:59Z",
-      "kind": "content",
-      "commit": "d831423",
-      "commit_full": "d8314238aeb2df816c3d29da2f135fb3d370b0b1",
-      "message": "Files inside extended SquashFS directories are recovered (R0.5) (#434)"
-    },
-    {
-      "ts": "2026-11-02T16:41:30Z",
-      "kind": "content",
-      "commit": "0ce375b",
-      "commit_full": "0ce375bcba193266450feacd95c13d9b675e7dad",
-      "message": "Bun text assets report their stored UTF-16LE encoding (R3.11) (#435)"
-    },
     {
       "ts": "2026-11-02T16:41:56Z",
       "kind": "content",
@@ -7971,8 +7927,71 @@
       "commit": "4872ec9",
       "commit_full": "4872ec9a6cc5dafc04b696eadec487bf5479e5ad",
       "message": "Park the managed tier and point to its discussion (R4.2, #2837) (#2838)"
+    },
+    {
+      "ts": "2026-12-09T14:38:17Z",
+      "kind": "content",
+      "commit": "ba672a8",
+      "commit_full": "ba672a86283979f49f75e3f3c8d52a0ad3a056d8",
+      "message": "Show Codex's native checklist in the build feed (R2.2) (#2855)"
+    },
+    {
+      "ts": "2026-12-09T23:43:56Z",
+      "kind": "content",
+      "commit": "f058f98",
+      "commit_full": "f058f984bb3c73ba2f6293ebfff0ad2a56b7dac1",
+      "message": "Refuse asset save paths that reach records or leave app/ by another spelling, case or link (R2.8) (#2866)"
+    },
+    {
+      "ts": "2026-12-10T00:10:24Z",
+      "kind": "content",
+      "commit": "4735a61",
+      "commit_full": "4735a615221dc7a6701575ab1990dbce8fb0b4e4",
+      "message": "One time limit for a builder's own commands, with a ceiling the person sets (R5.3, #2429) (#2868)"
+    },
+    {
+      "ts": "2026-12-10T00:10:30Z",
+      "kind": "content",
+      "commit": "50f04c3",
+      "commit_full": "50f04c397e5285933c14fbf18a65b6f0f34c3f68",
+      "message": "Keep the caller's output pipes out of programs the CLI and app start on Windows (#207) (#2870)"
+    },
+    {
+      "ts": "2026-12-10T01:55:42Z",
+      "kind": "content",
+      "commit": "17c2927",
+      "commit_full": "17c292754a1ace00cc154820e25226f5d1d1d385",
+      "message": "Make the command-line tool inside the app the first macOS route (R4.1) (#2873)"
+    },
+    {
+      "ts": "2026-12-10T02:31:06Z",
+      "kind": "content",
+      "commit": "99da126",
+      "commit_full": "99da126f6514c104532f28f8d16e0dcb17ed6e7b",
+      "message": "A spending limit on builds billed to an API key (R5.3, #399) (#2869)"
+    },
+    {
+      "ts": "2026-12-10T03:28:01Z",
+      "kind": "content",
+      "commit": "b25af80",
+      "commit_full": "b25af80d4585e32a098cf7d900d57ccc75e378a6",
+      "message": "Choose how the window draws in Settings on Windows (R5.2) (#2872)"
+    },
+    {
+      "ts": "2026-12-10T04:28:30Z",
+      "kind": "content",
+      "commit": "93ba699",
+      "commit_full": "93ba69948292cf8736d6386b34e3858518d2f854",
+      "message": "Show and set both build limits in Settings and on the project page, with a command limit per project (R5.3) (#2875)"
+    },
+    {
+      "ts": "2026-12-10T04:53:12Z",
+      "kind": "content",
+      "commit": "e28f2c1",
+      "commit_full": "e28f2c1ee16254e92029119f5697ffdd5aa2979a",
+      "message": "Record the decision to keep CI approval for first-time contributors (R5.2) (#2878)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-09T14:11:38+00:00"
+  "updated_at": "2026-12-10T05:08:21+00:00"
 }

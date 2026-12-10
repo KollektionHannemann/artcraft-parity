@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "1614494",
-  "latest_commit_date": "2026-12-09T12:13:19Z",
-  "latest_message": "Merge pull request #2345",
+  "latest_commit": "0571c86",
+  "latest_commit_date": "2026-12-09T13:31:05Z",
+  "latest_message": "Merge pull request #2120",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -319,8 +319,20 @@
     ],
     "progress": [
       {
+        "date": "2026-12-09",
+        "text": "Nonblocking dialogs (#2120): transition-sound slide capture uses tovec() as required by clippy. Current main's shared ticket architecture is retained. Its pinned native service still retries Linux/BSD cancellation within 300 ms; correcting that needs an upstream shared-service fix and separate dependency revision update, not an app-only ticket test."
+      },
+      {
         "date": "2026-12-06",
         "text": "Startup: the shared craft-gpu configuration leaves indirect-call validation off on Intel Mac hardware to avoid Metal compiler failures on legacy GPUs (#2146). Apple silicon, including x8664 builds under Rosetta, keeps validation; WGPUVALIDATIONINDIRECTCALL still overrides. The obsolete app-local graphics configuration is removed."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "Nonblocking dialogs (#2120 / #2040) migrate cleanly to current main's shared host Files tickets, removing the obsolete local rfd launcher. Browser Change Picture retains its command and original shape ids; transition sounds retain selected slides. Cross-document Reuse Slides restores complete selection and viewed slide identity before reactivating the other document."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "Nonblocking dialogs (#2120 / #2040): transition sounds, Diagram pictures, Browse for Themes and Compare accept hosts with opendialog alone. Reuse Slides restores the target presentation's complete selection and viewed slide by identity even after switching to another document. A cancelled dialog stays cancelled, without elapsed-time retries. Regressions cover async-only and browser-only hosts, deferred UI theme selection, immediate cancellation and cross-document reuse; native X11/zenity smoke exercised picture insertion, Escape and reuse after switching documents; CLI save/render smoke completed"
       },
       {
         "date": "2026-11-30",
@@ -345,6 +357,10 @@
       {
         "date": "2026-11-15",
         "text": "DeckCraft v0.19.0 version preparation (#2134); the SmartArt and WordArt display names become Diagram and Decorative Text in DeckCraft's own feature labels — commands, contextual tab labels and messages — with the neutral labels guarded by tests; the wasm32 build no longer refers to the native-only opening generation (#1954); the control-protocol method reference is corrected (#2132)"
+      },
+      {
+        "date": "2026-11-14",
+        "text": "Desktop: Open, Reuse Slides, Insert Picture/Audio/Video, Change Picture, transition sounds, Browse for Themes and Compare show an rfd::AsyncFileDialog parented to the window and waited on off the UI thread, so the window keeps responding (GNOME no longer reports it as not responding) and the file lands on the slide, picture or slides selected when the dialog was opened (#2040). The pickers inside Photo Album, Format Background and Format Shape still block"
       },
       {
         "date": "2026-11-14",
@@ -461,31 +477,15 @@
       {
         "date": "2026-10-29",
         "text": "Review ▸ Accessibility checks text runs in every paragraph and nested group descendants for low contrast, reporting each affected shape once; the all-black control stays clear"
-      },
-      {
-        "date": "2026-10-29",
-        "text": "Picture Format: the Picture Styles row shows as many styles as leave room for the groups after it, and its arrow opens all 24. With every style in the row, Crop and Size sat past the ribbon's edge in any window narrower than about 2500 px, so Crop could not be seen without scrolling the ribbon (#1232). In the default 1440 px window Crop, Height and Width are now in view, and from 1600 px the whole tab fits"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "Interface languages (#15): DeckCraft reads the craft-i18n catalogs (CRAFTI18NDIR, pinned in craft-i18n.rev), follows the system language and has Preferences › Interface language and app.language. German is the first language: ribbon, menus, command palette, status bar, File tab, dialogs and panes"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "CLI run --cmd-file FILE reads UTF-8 commands in order alongside --cmd, skips blank/comment lines, and reports file/line errors before final save/export (#1098)"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "MCP accepts repeated --automation-read-root and --automation-write-root flags for access to multiple folders (#1154)"
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:09:21Z",
     "value_since": "2026-10-10T18:09:21Z",
-    "releases_since": 3,
+    "releases_since": 2,
     "releases_since_capped": true,
-    "revisions_since": 141,
+    "revisions_since": 142,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 145,
-    "revisions_7d": 3,
+    "revisions": 146,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-09T12:13:19Z",
+      "ts": "2026-12-09T13:31:05Z",
       "kind": "content",
-      "commit": "1614494",
-      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
-      "message": "Merge pull request #2345"
+      "commit": "0571c86",
+      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
+      "message": "Merge pull request #2120"
     },
     "last_update": {
-      "ts": "2026-12-09T12:13:19Z",
+      "ts": "2026-12-09T13:31:05Z",
       "kind": "content",
-      "commit": "1614494",
-      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
-      "message": "Merge pull request #2345"
+      "commit": "0571c86",
+      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
+      "message": "Merge pull request #2120"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 3.8,
+    "score": 4.0,
     "active_days_7d": 3,
-    "changes_7d": 7,
-    "changes_14d": 7,
+    "changes_7d": 14,
+    "changes_14d": 14,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-09T12:55:10Z",
-      "commit": "ad9e8db",
-      "commit_full": "ad9e8db23544170c23a8c3706b2a651bfd87c3f8",
-      "subject": "Merge pull request #2833"
+      "ts": "2026-12-09T22:35:26Z",
+      "commit": "a198bef",
+      "commit_full": "a198beff6d156595e8757d8276d3ef161e54f19a",
+      "subject": "Merge pull request #2853"
     },
-    "last_commit_ts": "2026-12-09T12:55:10Z",
+    "last_commit_ts": "2026-12-09T22:35:26Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       0,
@@ -548,11 +548,11 @@
       0,
       0,
       0,
-      0,
       1,
       1,
       0,
-      5
+      12,
+      0
     ],
     "days": [
       {
@@ -1278,26 +1278,42 @@
       },
       {
         "d": "2026-12-09",
-        "code": 5,
+        "code": 12,
         "other": 0,
         "samples": [
           {
-            "commit": "ad9e8db",
-            "subject": "Merge pull request #2833"
+            "commit": "a198bef",
+            "subject": "Merge pull request #2853"
           },
           {
-            "commit": "1614494",
-            "subject": "Merge pull request #2345"
+            "commit": "690bd33",
+            "subject": "Merge pull request #2846"
           },
           {
-            "commit": "c21f8ef",
-            "subject": "Merge main while documenting pending asynchronous text-only paste contract"
+            "commit": "bdc54ed",
+            "subject": "Merge pull request #2845"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261210.48446054534.1.ga198beff6d15",
+      "name": "deckcraft Nightly v0.20.0-nightly.20261210.48446054534.1.ga198beff6d15",
+      "ts": "2026-12-10T02:42:03Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261210.48446054534.1.ga198beff6d15",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
       "name": "deckcraft Nightly v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
@@ -1466,23 +1482,6 @@
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1",
       "changes": 85,
       "new_contributors": 10,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.18.1",
-      "name": "DeckCraft v0.18.1",
-      "ts": "2026-11-12T00:07:42Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1",
-      "changes": 1,
-      "new_contributors": null,
       "platforms": [
         "macOS",
         "Windows",
@@ -4837,7 +4836,30 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "content"
+    },
+    {
+      "commit": "0571c86",
+      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
+      "commit_date": "2026-12-09T13:31:05Z",
+      "ts": "2026-12-09T13:31:05Z",
+      "message": "Merge pull request #2120",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T14:11:07+00:00"
+  "updated_at": "2026-12-10T05:08:06+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a271188",
-  "latest_commit_date": "2026-12-08T09:07:41-08:00",
-  "latest_message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)",
+  "latest_commit": "28a9080",
+  "latest_commit_date": "2026-12-09T16:00:48-08:00",
+  "latest_message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -347,6 +347,10 @@
         "text": "The Cut dialog's Send offers USB on Linux, Windows, macOS and FreeBSD, where USB cutters go through the system's libusb. On other systems the dialog does not offer USB and sends over a serial port, the network or a file or device. A VectorCraft addition: headline numbers unchanged."
       },
       {
+        "date": "2026-12-08",
+        "text": "New Document: Print lists JIS B4 (257 × 364 mm) and JIS B5 (182 × 257 mm), and the ISO sizes are named B4 (ISO) and B5 (ISO), as in the Print dialog; scripts and saved steps that name B4 or B5 still get the ISO sizes (part of #11386). Scores and estimates unchanged."
+      },
+      {
         "date": "2026-12-07",
         "text": "Cut jobs for the Roland GX-24, GX-300, GX-400, GX-500 and GX-640: cut.machines lists them with their cutting areas, loaded media widths and USB ids, cut.export writes their jobs in CAMM-GL III (cammGx24, cammGxPro), measured from the origin set on the machine, and Send finds them over USB, named after the machine when they report no product name. Untried on a machine, and no registration marks for them. A VectorCraft addition: headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-17",
         "text": "The canvas's left edge docks a floating Tools panel whichever way Keep Tools Beside the Canvas is set: a drop there, right of panels docked on the left, turns the setting on, and a drop on the window's left edge turns it off (#7837). Headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Curvature Circle tool (after the Circle tool in its group): a click on a path draws the circle that touches it there and bends as it bends, on the side it bends toward, or with Shift on the other side; a segment that is the usual cubic of a circular arc of 90° or less gives the arc's own radius, so a click on a circle draws that circle; the tool shows the circle, its center and its radius (with an asterisk for an arc's radius) until the click, or \"Straight segment\", \"Cusp\", \"Corner\" or \"Circle too large\" where it draws none (shape.curvatureCircle). One undo step per circle. A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 29,
+    "revisions_since": 30,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,42 +522,41 @@
     }
   },
   "roadmap": {
-    "revisions": 300,
-    "revisions_7d": 23,
+    "revisions": 301,
+    "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-08T17:07:41Z",
+      "ts": "2026-12-10T00:00:48Z",
       "kind": "content",
-      "commit": "a271188",
-      "commit_full": "a271188997893747fc5e530b6685dd66f4434ef5",
-      "message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)"
+      "commit": "28a9080",
+      "commit_full": "28a9080fb8f9521e6c4534b7f2878d44691a74c5",
+      "message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)"
     },
     "last_update": {
-      "ts": "2026-12-08T17:07:41Z",
+      "ts": "2026-12-10T00:00:48Z",
       "kind": "content",
-      "commit": "a271188",
-      "commit_full": "a271188997893747fc5e530b6685dd66f4434ef5",
-      "message": "Cutting: Graphtec cutters set their tool condition, speed, force and acceleration in GP-GL (#11186)"
+      "commit": "28a9080",
+      "commit_full": "28a9080fb8f9521e6c4534b7f2878d44691a74c5",
+      "message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 31.2,
+    "score": 30.2,
     "active_days_7d": 7,
-    "changes_7d": 536,
-    "changes_14d": 1566,
-    "housekeeping_7d": 17,
+    "changes_7d": 457,
+    "changes_14d": 1409,
+    "housekeeping_7d": 19,
     "last_code_change": {
-      "ts": "2026-12-09T13:34:05Z",
-      "commit": "ef060df",
-      "commit_full": "ef060dfa3fa493ced27b693e28d89ac57a32749f",
-      "subject": "FreeBSD CI: the rustc wrapper keeps its lock in a private folder (#11341)"
+      "ts": "2026-12-10T05:05:38Z",
+      "commit": "ec62f52",
+      "commit_full": "ec62f52adca5a447b8361c1e2c83419de9fb9185",
+      "subject": "Transform: a dialog opened over another closes it and keeps its own preview (#11462)"
     },
-    "last_commit_ts": "2026-12-09T13:34:05Z",
+    "last_commit_ts": "2026-12-10T05:05:38Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      198,
       219,
       269,
       112,
@@ -570,7 +569,8 @@
       53,
       76,
       62,
-      17
+      42,
+      16
     ],
     "days": [
       {
@@ -1892,20 +1892,39 @@
       },
       {
         "d": "2026-12-09",
-        "code": 17,
-        "other": 1,
+        "code": 42,
+        "other": 4,
         "samples": [
           {
-            "commit": "ef060df",
-            "subject": "FreeBSD CI: the rustc wrapper keeps its lock in a private folder (#11341)"
+            "commit": "1ccffca",
+            "subject": "Cascade newly opened floating panels from the Window menu (#10416)"
           },
           {
-            "commit": "3b9b968",
-            "subject": "Type: lay type out again when a state from before a font change comes back, and re-flow threads and text wrap (#11364)"
+            "commit": "1a6ae50",
+            "subject": "Part of #10842: a selection gesture makes an artboard that holds the selected art active, so Paste in Place lands in place (#11076)"
           },
           {
-            "commit": "3f1624d",
-            "subject": "Tests: a Stroke link click in a discarded pass opens Stroke Options (#10950)"
+            "commit": "10cbdb7",
+            "subject": "Add Select by Path Tool (#11304)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 16,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "ec62f52",
+            "subject": "Transform: a dialog opened over another closes it and keeps its own preview (#11462)"
+          },
+          {
+            "commit": "b6a3994",
+            "subject": "Fix SonarCloud vulnerabilities blocking nightly signing (#11505)"
+          },
+          {
+            "commit": "e677298",
+            "subject": "craft-libs: pin past the FilmCraft UI port (#11455)"
           }
         ]
       }
@@ -10063,7 +10082,33 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "28a9080",
+      "commit_full": "28a9080fb8f9521e6c4534b7f2878d44691a74c5",
+      "commit_date": "2026-12-09T16:00:48-08:00",
+      "ts": "2026-12-10T00:00:48Z",
+      "message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T14:10:04+00:00"
+  "updated_at": "2026-12-10T05:07:30+00:00"
 }

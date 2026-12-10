@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "0dacaef",
-  "latest_commit_date": "2026-12-09T12:52:35Z",
-  "latest_message": "Merge pull request #4856",
+  "latest_commit": "d254a49",
+  "latest_commit_date": "2026-12-09T22:23:29Z",
+  "latest_message": "Merge pull request #5979",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -342,6 +342,10 @@
       },
       {
         "date": "2026-12-03",
+        "text": "Date pictures accept Word's A/P and a/p day-period tokens and display AM/PM, as Word does, instead of the literal token (#8384). Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-12-03",
         "text": "Command property params refuse unknown field names, with the error naming the field; a null keeps the current value (#8350). Readiness estimates unchanged."
       },
       {
@@ -383,6 +387,26 @@
       {
         "date": "2026-11-24",
         "text": "Pasting a plain table over selected cells overwrites from the selection's top-left, even when the copy is wider than the selection (#6742)."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "A double-click in a footnote or endnote selects the word, and a triple-click the paragraph, as in the body (#6290). The canvas took any story other than the body or a text box, outside the header and footer area, for a header or footer being left: the press selected nothing and the release ran Close Header and Footer, putting the caret back in the body."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "Character shading and highlight are drawn as one fill per run of letters with the same colour, not one per letter, so no hairline seams show between the letters at any zoom (#6260)."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "Insert › Table splits the text width of the section the caret is in among the new table's columns, as Word does (#6303). It took the first section's, so in a landscape section, or one with other margins, the table stopped short of the right margin or ran past it. In a section set in columns the table is as wide as the caret's column, not the whole text area. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "A formula field's \\# numeric picture reads three more of its items as ECMA-376 Part 1 §17.16.4.2 defines them (#6332). A - before the number shows the minus of a negative result and a space otherwise, and a + a plus, a minus, or a space for zero, where -## showed --10 and +## showed -+10; text in single quotes shows without its quotes, and the digits, signs, % and ; in it are text; and x drops the digits on its left (x## shows 222492 as 492) or, in the decimals, rounds at its place (.x shows 0.75 as .8)."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "Vertical text: symbols that Unicode stands upright in vertical text (vertical orientation U or Tu, UAX #50, Unicode 18.0), such as ▲ ★ ※ ① Ⅳ ℃ and emoji, stand upright in a top-to-bottom section instead of lying with the line like Latin letters (#6059). Which characters stand is now taken from VerticalOrientation.txt rather than a hand list of East Asian blocks; the Latin-1 signs (§ © × ÷) and private-use characters keep turning with the line."
       },
       {
         "date": "2026-11-22",
@@ -463,30 +487,6 @@
       {
         "date": "2026-11-18",
         "text": "trivial · Progress log: an MCP tool call with an extra top-level argument still runs (#6972)"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "Typing: a haraka (or a Hebrew point, an accent) typed after a letter of reopened right-to-left text joins the letter's run, so the font places it on the letter instead of beside it (#6766). Readiness unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "File formats, codecs and protocols now come from the shared libraries (storytold/craft-libs#778): legacy code pages (craft-codepage, #6785), plain-text encoding detection (craft-mime, #6950), the ZIP entry-count guard (craft-zip, #6948), Read Aloud's Speech Dispatcher wire format (craft-ssip, #6951), picture probes for clipboard DIBs, JPEG memory, PNG and WebP (craft-image-codecs, #6949, #6955) and the MCP stdio server (craft-mcp-server, #6956), all with craft-libs pinned at main 93dac78c (#6954, #6960). Opening documents and pictures behaves as before, except that large non-interleaved JPEGs are refused sooner (a 4:4:4 picture from about 60 Mpx, was 67 Mpx), invalid PNGs are refused more strictly, a lossless WebP's transparency is now seen, and MCP clients get tool errors for unknown or mistyped arguments and a 1,000-message batch cap (docs/mcp.md). The old code stays as test-only references the shared code is checked against."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "DOCX charts keep each series' fill, line, markers, smooth lines, data labels and number format, and each axis's title, bounds, number format, gridlines, labels and line, through an open and a save; a vertical axis title is drawn turned. Change Chart Type between a pie or doughnut chart and another type gives the value axis the new type's gridlines and axis line unless it was changed. Picture frame shapes open as rectangles, and a gutter set at the top (w:gutterAtTop) is kept on save; layout does not move the gutter to the top. Readiness unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "trivial · Progress log: file formats, codecs and protocols come from craft-libs (#778)"
-      },
-      {
-        "date": "2026-11-16",
-        "text": "Layout: a row of hyphens after a gap wraps at any hyphen, as in Word (it fills the line and its rest goes on the next), where the whole row moved to the next line."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "File › Options › Save › Default local file location (file.options defaultFileLocation, #6721): the folder Open and Save As start in, saved with the other preferences. Document Open uses it until the chooser remembers a folder for Open. Save As, Export and Save these pages as PDF also use it as a fallback for a document that was never saved. A saved document's Save As, pictures and other pickers are unchanged. A folder that is gone or on another machine is skipped at use time. The built-in file browser follows. A Browse button needs a folder picker, which WordCraft's dialogs don't have yet. Readiness estimates unchanged."
       }
     ]
   },
@@ -494,8 +494,8 @@
     "tracked_since": "2026-10-10T18:11:53Z",
     "value_since": "2026-10-10T18:11:53Z",
     "releases_since": 4,
-    "releases_since_capped": true,
-    "revisions_since": 676,
+    "releases_since_capped": false,
+    "revisions_since": 696,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,42 +520,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 680,
-    "revisions_7d": 33,
+    "revisions": 700,
+    "revisions_7d": 53,
     "last_revision": {
-      "ts": "2026-12-09T12:52:35Z",
+      "ts": "2026-12-09T22:23:29Z",
       "kind": "content",
-      "commit": "0dacaef",
-      "commit_full": "0dacaef088ba44783ea6011403ff100133088981",
-      "message": "Merge pull request #4856"
+      "commit": "d254a49",
+      "commit_full": "d254a49253f892718739590298de733139abff55",
+      "message": "Merge pull request #5979"
     },
     "last_update": {
-      "ts": "2026-12-09T12:52:35Z",
+      "ts": "2026-12-09T22:23:29Z",
       "kind": "content",
-      "commit": "0dacaef",
-      "commit_full": "0dacaef088ba44783ea6011403ff100133088981",
-      "message": "Merge pull request #4856"
+      "commit": "d254a49",
+      "commit_full": "d254a49253f892718739590298de733139abff55",
+      "message": "Merge pull request #5979"
     },
     "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 27.7,
-    "active_days_7d": 7,
-    "changes_7d": 511,
-    "changes_14d": 694,
-    "housekeeping_7d": 37,
+    "score": 23.4,
+    "active_days_7d": 6,
+    "changes_7d": 457,
+    "changes_14d": 702,
+    "housekeeping_7d": 31,
     "last_code_change": {
-      "ts": "2026-12-09T12:52:35Z",
-      "commit": "78f8a5f",
-      "commit_full": "78f8a5f4c0160e02a6a66c5bdae56db0adc81186",
-      "subject": "Merge pull request #10257"
+      "ts": "2026-12-09T23:48:32Z",
+      "commit": "ebefe3d",
+      "commit_full": "ebefe3d4831e009d07f272872e62acb05a070b22",
+      "subject": "Merge pull request #9958"
     },
-    "last_commit_ts": "2026-12-09T12:52:35Z",
+    "last_commit_ts": "2026-12-09T23:48:32Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      37,
       16,
       15,
       20,
@@ -568,7 +567,8 @@
       116,
       36,
       12,
-      33
+      78,
+      0
     ],
     "days": [
       {
@@ -1713,26 +1713,43 @@
       },
       {
         "d": "2026-12-09",
-        "code": 33,
+        "code": 78,
         "other": 2,
         "samples": [
           {
-            "commit": "78f8a5f",
-            "subject": "Merge pull request #10257"
+            "commit": "ebefe3d",
+            "subject": "Merge pull request #9958"
           },
           {
-            "commit": "0dacaef",
-            "subject": "Merge pull request #4856"
+            "commit": "dbb0f77",
+            "subject": "Merge pull request #9252"
           },
           {
-            "commit": "5fc0ce1",
-            "subject": "Merge pull request #3235"
+            "commit": "67847b1",
+            "subject": "Merge pull request #9978"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0",
+      "name": "WordCraft v0.21.0",
+      "ts": "2026-12-09T14:37:43Z",
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0",
+      "changes": 163,
+      "new_contributors": 3,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.20.2-nightly.20261209.48248825662.1.g87fd45ab8567",
       "name": "wordcraft Nightly v0.20.2-nightly.20261209.48248825662.1.g87fd45ab8567",
@@ -1846,7 +1863,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.19.1-nightly.20261204.47285989651.1.g2d9790c3743b",
@@ -1862,7 +1879,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
@@ -1878,7 +1895,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.19.1-nightly.20261129.46219246875.1.ga3b0f9835fac",
@@ -1894,7 +1911,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.19.1-nightly.20261128.46170503962.1.geeeb31d85f79",
@@ -1909,23 +1926,6 @@
         "Linux"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.19.1",
-      "name": "WordCraft v0.19.1",
-      "ts": "2026-11-25T19:29:33Z",
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.19.1",
-      "changes": 145,
-      "new_contributors": 8,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -17589,7 +17589,467 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "da94ef8",
+      "commit_full": "da94ef809ddfc31ff0700779c8666a16a0100249",
+      "commit_date": "2026-12-09T12:52:35Z",
+      "ts": "2026-12-09T12:52:35Z",
+      "message": "Merge pull request #6313",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ce37c21",
+      "commit_full": "ce37c21b52b3f4250a8089b1d1274018dbf8bdb6",
+      "commit_date": "2026-12-09T12:52:35Z",
+      "ts": "2026-12-09T12:52:35Z",
+      "message": "Merge pull request #8489",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "2f3836c",
+      "commit_full": "2f3836caebd6fa9f7e1ee63e004725b76a916817",
+      "commit_date": "2026-12-09T12:54:54Z",
+      "ts": "2026-12-09T12:54:54Z",
+      "message": "Merge pull request #3559",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "000bc0a",
+      "commit_full": "000bc0a1687701490c77551ef9a0bb3d58b862c0",
+      "commit_date": "2026-12-09T12:54:54Z",
+      "ts": "2026-12-09T12:54:54Z",
+      "message": "Merge pull request #4580",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "54ef151",
+      "commit_full": "54ef151f359ac91d4f946ac247a1df6aa4ae7c3c",
+      "commit_date": "2026-12-09T16:35:28Z",
+      "ts": "2026-12-09T16:35:28Z",
+      "message": "Merge pull request #6336",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0a241d3",
+      "commit_full": "0a241d3efc96feb36e687f7762fe26f8acc111e4",
+      "commit_date": "2026-12-09T16:35:28Z",
+      "ts": "2026-12-09T16:35:28Z",
+      "message": "Merge pull request #2552",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d1ad860",
+      "commit_full": "d1ad86083a04854978bfc21a51035221cf7fd224",
+      "commit_date": "2026-12-09T16:35:28Z",
+      "ts": "2026-12-09T16:35:28Z",
+      "message": "Merge pull request #6315",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3c1ec45",
+      "commit_full": "3c1ec45dbf0a8028308eae39fbd9bc21541e057e",
+      "commit_date": "2026-12-09T18:06:20Z",
+      "ts": "2026-12-09T18:06:20Z",
+      "message": "Merge pull request #6474",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bac9c84",
+      "commit_full": "bac9c8463498a04b358accb83a6c97db1a1b0389",
+      "commit_date": "2026-12-09T18:06:20Z",
+      "ts": "2026-12-09T18:06:20Z",
+      "message": "Merge pull request #4611",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "061c72c",
+      "commit_full": "061c72cf2df8bce9728d6d363e3f811b4895d079",
+      "commit_date": "2026-12-09T18:06:20Z",
+      "ts": "2026-12-09T18:06:20Z",
+      "message": "Merge pull request #5176",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a9d8a41",
+      "commit_full": "a9d8a41285a8e55792ec4efb5b61d03da0f0b4b6",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #4900",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4cd731e",
+      "commit_full": "4cd731e69d582c44f4585a0558ba08389bced5a9",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #6030",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4bcb078",
+      "commit_full": "4bcb078da5b174d60aba4f1d93941200447f7be9",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #6302",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "040f837",
+      "commit_full": "040f8374309c1cc13d016622172bc587732eb440",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #6921",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "98bb7fc",
+      "commit_full": "98bb7fc017923b1383dee10f875b8028d4c5ea0c",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #2709",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ff40bee",
+      "commit_full": "ff40bee69f12fe10cbc1c2931d98e0b3cabbc96f",
+      "commit_date": "2026-12-09T19:21:59Z",
+      "ts": "2026-12-09T19:21:59Z",
+      "message": "Merge pull request #4631",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0bc6ecc",
+      "commit_full": "0bc6ecc48f219b2b0b765ea4e3b5748d9b8d4bf8",
+      "commit_date": "2026-12-09T22:23:29Z",
+      "ts": "2026-12-09T22:23:29Z",
+      "message": "Merge pull request #6301",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "90477df",
+      "commit_full": "90477dfdfa829a0a50fecfaea9b42d435ebffb0f",
+      "commit_date": "2026-12-09T22:23:29Z",
+      "ts": "2026-12-09T22:23:29Z",
+      "message": "Merge pull request #5067",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "676a864",
+      "commit_full": "676a864cf32e9dbe6db5a11718eae22bc03cdb12",
+      "commit_date": "2026-12-09T22:23:29Z",
+      "ts": "2026-12-09T22:23:29Z",
+      "message": "Merge pull request #5177",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d254a49",
+      "commit_full": "d254a49253f892718739590298de733139abff55",
+      "commit_date": "2026-12-09T22:23:29Z",
+      "ts": "2026-12-09T22:23:29Z",
+      "message": "Merge pull request #5979",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-09T14:10:57+00:00"
+  "updated_at": "2026-12-10T05:08:01+00:00"
 }
