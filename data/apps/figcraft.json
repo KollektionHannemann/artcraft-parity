@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "c54a0b4",
-  "latest_commit_date": "2026-12-10T09:19:56+07:00",
-  "latest_message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)",
+  "latest_commit": "498c15a",
+  "latest_commit_date": "2026-12-11T01:56:13+07:00",
+  "latest_message": "feat: Draw interface headings in Figtree at weight 550 (#3493)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Figma Design (desktop app 126.10.7)",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-11",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -334,13 +334,18 @@
       ".fig import's tail: fixes from real files, connector labels, table cells, filled areas with their own fills (the best-effort import, editable vector networks, the other layer kinds and variable prototype actions landed 2026-10-11): 5–10 h; then checking the rest of the experimental .fig export (landed 2026-10-12; written files open and draw in other software) on effects, images, prototypes and real files: 5–15 h.",
       "Real-file corpus and measured fidelity: 15–30 h.",
       "Tool-by-tool interaction pass against Figma: 40–60 h.",
-      "Languages: native reviews of the es (with es-419), fr, de, pt-BR, ja, ko, zh-Hans, zh-Hant, id and cs drafts (people), the entries added since each catalog was written, then Hindi and Vietnamese; Arabic native review and panel mirroring (localization-parity).",
-      "Multiplayer (M9): accounts and teams on top of the live sessions and the standalone server (transport, hosting, invite links that open the app, document sync, presence with remote text carets, cursor chat and spotlight, per-user undo, reconnect with offline edits, collision-free ids for styles, variables and comments, the browser client, figcraft-server with persistence and share links to edit or view, team libraries on the server landed): 42–84 h."
+      "Languages: native reviews of the es (with es-419), fr, de, pt-BR, ja, ko, zh-Hans, zh-Hant, id and cs drafts (people), the entries added since each catalog was written, then the Hindi and Vietnamese drafts; Arabic native review and panel mirroring (localization-parity).",
+      "Multiplayer (M9): accounts and teams on top of the live sessions and the standalone server (transport, hosting, invite links that open the app, document sync, presence with remote text carets, cursor chat and spotlight, per-user undo, reconnect with offline edits, collision-free ids for styles, variables and comments, the browser client, figcraft-server with persistence and share links to edit or view, team libraries on the server landed): 42–84 h.",
+      "Features found missing in a feature-by-feature review against the reference tool's help center, release notes and developer documentation (2026-12-11): editing in bulk, typography and image details, the drawing tools' tail, accessibility and window features, the libraries' tail, motion variables, comment attachments and branch reviews, an HTTP interface and webhooks, the plugin API's tail, more board and AI tools; gaps 35–45 in docs/gaps.md: ~115–195 h."
     ],
     "progress": [
       {
         "date": "2026-12-10",
         "text": "· Nested instances keep their constraint layout (M3, #3445): an instance nested in another component's auto layout and set to fill it kept its laid-out box when an instance of the outer component was rebuilt, but its layers came back at the geometry of its main's size, so a vector set to scale or pinned to the bottom edge no longer reached the box's edge. A rebuild now places them by their constraints from the main layer's size. Test: nestedinstancelayersfollowconstraintsafterrebuilds. Numbers unchanged."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "· Home screen project library (M7): All projects, All folders, Favorites and a page for each folder (its files as cards or a table with Type and Folder columns, a filter and a type menu), folders side by side, one level deep, made, renamed and deleted (their files are kept), files put in folders from their menu or by dragging them onto a folder, folders and files in Favorites (also in the sidebar, folded away or not), the library in the home search, a missing file located again. Files never move on disk: the library is an organisation over paths, kept in projects.json next to the preferences through craft-atomic and craft-settings (replaced whole and flushed with its folder, the previous file kept as the backup; a damaged file is kept aside; one that can't be read, or a newer build's file or backup, is never written over), so a build without it leaves it alone. A window never saves over changes another window saved since it read the library: it asks which to keep. Quitting asks first when the library can't be kept. Files opened or saved join it and stay when they leave Recents. projects. commands through a FigCraft window (its control channel and MCP link); the CLI and headless MCP, which keep no library, refuse them. projectstests, projectsstoretests, homeprojectstests. Numbers unchanged."
       },
       {
         "date": "2026-12-01",
@@ -493,10 +498,6 @@
       {
         "date": "2026-10-17",
         "text": "· Frames and sections convert into each other (M1, #719): object.convertToSection turns a frame on the page or in a section into a section in place (same box, name, fill and layers, which stay where they are; what only a frame has goes: auto layout, clipping, layout grids, guides, scrolling), and object.convertToFrame now also turns a section into a frame that keeps its fill and doesn't clip, so the look stays. Nested frames, instances, main components and sections holding sections are refused with the reason; one undo step each. Both are in the canvas context menu (Convert to section / Convert to frame) and in Spanish. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-16",
-        "text": "· Adobe Fonts found on macOS (M7, #298): fonts activated through Adobe Fonts rendered in the fallback font without a warning, because Creative Cloud keeps them in its own folder as hidden files named by number, which the font scan never read. The macOS scan now includes ~/Library/Application Support/Adobe/CoreSync/plugins/livetype, and files without an extension are indexed when they start with a font signature. Fonts are read in place. Regression test in the font database tests; docs/cli.md lists the folder. Numbers unchanged."
       }
     ]
   },
@@ -505,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 287,
+    "revisions_since": 294,
     "hours_since": {
       "from": [
         273,
@@ -560,39 +561,39 @@
     }
   },
   "roadmap": {
-    "revisions": 339,
-    "revisions_7d": 22,
+    "revisions": 346,
+    "revisions_7d": 29,
     "last_revision": {
-      "ts": "2026-12-10T02:19:56Z",
+      "ts": "2026-12-10T18:56:13Z",
       "kind": "content",
-      "commit": "c54a0b4",
-      "commit_full": "c54a0b446f2f477524eeaa211c9940ef51d13842",
-      "message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
+      "commit": "498c15a",
+      "commit_full": "498c15ade04d25e64f6063fb5c23b3adbdd58969",
+      "message": "feat: Draw interface headings in Figtree at weight 550 (#3493)"
     },
     "last_update": {
-      "ts": "2026-12-10T02:19:56Z",
+      "ts": "2026-12-10T18:56:13Z",
       "kind": "content",
-      "commit": "c54a0b4",
-      "commit_full": "c54a0b446f2f477524eeaa211c9940ef51d13842",
-      "message": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
+      "commit": "498c15a",
+      "commit_full": "498c15ade04d25e64f6063fb5c23b3adbdd58969",
+      "message": "feat: Draw interface headings in Figtree at weight 550 (#3493)"
     },
-    "self_reported": "2026-12-08"
+    "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 25.0,
+    "score": 28.6,
     "active_days_7d": 7,
-    "changes_7d": 275,
-    "changes_14d": 624,
-    "housekeeping_7d": 4,
+    "changes_7d": 319,
+    "changes_14d": 668,
+    "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-10T05:03:38Z",
-      "commit": "b2500be",
-      "commit_full": "b2500be8a3310a95cb72edcf838e7607c0a0a793",
-      "subject": "feat: Plugins check their team libraries for updates (#3449)"
+      "ts": "2026-12-10T21:00:44Z",
+      "commit": "538ba4f",
+      "commit_full": "538ba4fe7a4034a6cbdb46a2f66ffc12f07ae739",
+      "subject": "fix: wake the main window for widget timers after another window draws (#3238)"
     },
-    "last_commit_ts": "2026-12-10T05:03:38Z",
+    "last_commit_ts": "2026-12-10T21:00:44Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       98,
@@ -608,7 +609,7 @@
       65,
       85,
       41,
-      3
+      47
     ],
     "days": [
       {
@@ -1705,20 +1706,20 @@
       },
       {
         "d": "2026-12-10",
-        "code": 3,
-        "other": 0,
+        "code": 47,
+        "other": 1,
         "samples": [
           {
-            "commit": "b2500be",
-            "subject": "feat: Plugins check their team libraries for updates (#3449)"
+            "commit": "538ba4f",
+            "subject": "fix: wake the main window for widget timers after another window draws (#3238)"
           },
           {
-            "commit": "5a58811",
-            "subject": "fix: Draw a missing family's fallback in the requested weight (#3448)"
+            "commit": "90fb5a1",
+            "subject": "feat: Merge offline branches that add layers in live sessions (#3507)"
           },
           {
-            "commit": "c54a0b4",
-            "subject": "fix: Nested frames sized by auto layout keep their constraints after rebuilds (#3446)"
+            "commit": "6610297",
+            "subject": "feat: Animated SVG export of the Motion timeline (#3504)"
           }
         ]
       }
@@ -9994,7 +9995,168 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "6d88536",
+      "commit_full": "6d885366dff7fe53987ecdeb71b19ca949632592",
+      "commit_date": "2026-12-10T19:44:59+07:00",
+      "ts": "2026-12-10T12:44:59Z",
+      "message": "M7: Home: project library with folders, subfolders and favorites (#1401)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-08",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "19168c1",
+      "commit_full": "19168c17941fae3230a19253a38a3728203b7cc5",
+      "commit_date": "2026-12-10T20:25:05+07:00",
+      "ts": "2026-12-10T13:25:05Z",
+      "message": "fix: Recovered copies reopen as their own file, not a second tab (#3481)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-08",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a7c324a",
+      "commit_full": "a7c324afec8d417529dea23e95274f79537bf73f",
+      "commit_date": "2026-12-10T21:24:51+07:00",
+      "ts": "2026-12-10T14:24:51Z",
+      "message": "feat: Preference to give new shapes the selected layer's color (#3482)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-08",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "35c409f",
+      "commit_full": "35c409f21f8555b65e8d7e377fb13cfb0f3037e6",
+      "commit_date": "2026-12-10T22:19:05+07:00",
+      "ts": "2026-12-10T15:19:05Z",
+      "message": "feat: Set the interface in Figtree (#3485)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-10",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "032e54f",
+      "commit_full": "032e54f25c94b003b59bbfcff66186279c14d1dc",
+      "commit_date": "2026-12-11T01:01:18+07:00",
+      "ts": "2026-12-10T18:01:18Z",
+      "message": "docs: Features found missing in a feature-by-feature review, and gaps closed since 2026-12-09 (#3489)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ca195cc",
+      "commit_full": "ca195cc4cb6e39511f531aa1e60498ba4c9e2482",
+      "commit_date": "2026-12-11T01:46:14+07:00",
+      "ts": "2026-12-10T18:46:14Z",
+      "message": "Merge pull request #3488 from storytold/ci/craft-fonts-figtree-pin",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "498c15a",
+      "commit_full": "498c15ade04d25e64f6063fb5c23b3adbdd58969",
+      "commit_date": "2026-12-11T01:56:13+07:00",
+      "ts": "2026-12-10T18:56:13Z",
+      "message": "feat: Draw interface headings in Figtree at weight 550 (#3493)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-10T05:07:56+00:00"
+  "updated_at": "2026-12-10T21:06:37+00:00"
 }
