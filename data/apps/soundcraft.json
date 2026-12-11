@@ -431,7 +431,7 @@
   "parity": {
     "tracked_since": "2026-10-10T18:08:49Z",
     "value_since": "2026-10-10T18:08:49Z",
-    "releases_since": 5,
+    "releases_since": 4,
     "releases_since_capped": true,
     "revisions_since": 36,
     "hours_since": null,
@@ -462,21 +462,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 9.9,
-    "active_days_7d": 4,
-    "changes_7d": 28,
-    "changes_14d": 78,
+    "score": 9.2,
+    "active_days_7d": 5,
+    "changes_7d": 30,
+    "changes_14d": 79,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-10T15:22:43Z",
-      "commit": "c0d8455",
-      "commit_full": "c0d845569a76e98950e6077b838ebb6ae3795055",
-      "subject": "Import selected embedded PCM edits with the shared AAF reader (#1953)"
+      "ts": "2026-12-11T08:37:57Z",
+      "commit": "289e5cb",
+      "commit_full": "289e5cb9e32daa9569d19a883b17c12fdcd1dd3b",
+      "subject": "Merge branch 'main' into deps/craft-libs-media-identity"
     },
-    "last_commit_ts": "2026-12-10T15:22:43Z",
+    "last_commit_ts": "2026-12-11T08:37:57Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
-      1,
       38,
       8,
       0,
@@ -489,7 +488,8 @@
       0,
       4,
       14,
-      9
+      10,
+      1
     ],
     "days": [
       {
@@ -1417,9 +1417,13 @@
       },
       {
         "d": "2026-12-10",
-        "code": 9,
+        "code": 10,
         "other": 0,
         "samples": [
+          {
+            "commit": "2a6b880",
+            "subject": "build: repin craft-libs to 7cdbb14a (egui c4550042 and winit 3fd7ae64 unchanged)"
+          },
           {
             "commit": "c0d8455",
             "subject": "Import selected embedded PCM edits with the shared AAF reader (#1953)"
@@ -1427,16 +1431,39 @@
           {
             "commit": "041084e",
             "subject": "build: repin craft-libs to c2c3e688 (#2258)"
-          },
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 1,
+        "other": 0,
+        "samples": [
           {
-            "commit": "31595d3",
-            "subject": "Merge pull request #2145"
+            "commit": "289e5cb",
+            "subject": "Merge branch 'main' into deps/craft-libs-media-identity"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8",
+      "name": "soundcraft Nightly v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8",
+      "ts": "2026-12-11T06:31:16Z",
+      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261210.48480895372.1.g9ffe89dfdd3b",
       "name": "soundcraft Nightly v0.21.0-nightly.20261210.48480895372.1.g9ffe89dfdd3b",
@@ -1607,23 +1634,6 @@
       "url": "https://github.com/storytold/soundcraft/releases/tag/v0.19.0",
       "changes": 12,
       "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.18.0",
-      "name": "SoundCraft v0.18.0",
-      "ts": "2026-11-06T20:22:08Z",
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.18.0",
-      "changes": 34,
-      "new_contributors": 6,
       "platforms": [
         "macOS",
         "Windows",
@@ -2489,5 +2499,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-10T21:06:46+00:00"
+  "updated_at": "2026-12-11T10:59:50+00:00"
 }

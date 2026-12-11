@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 43.4,
+    "score": 42.7,
     "active_days_7d": 7,
-    "changes_7d": 2290,
-    "changes_14d": 4217,
-    "housekeeping_7d": 37,
+    "changes_7d": 2272,
+    "changes_14d": 4150,
+    "housekeeping_7d": 38,
     "last_code_change": {
-      "ts": "2026-12-10T19:41:58Z",
-      "commit": "fc7452e",
-      "commit_full": "fc7452ef5549538d1b37c8652123437a98b7f14b",
-      "subject": "Merge #29541: Add missing French translations"
+      "ts": "2026-12-11T10:30:55Z",
+      "commit": "ba4be48",
+      "commit_full": "ba4be48beaa023ec42d86612ca23718990b42abc",
+      "subject": "Merge #29645: Configurations: a configuration that fails to rebuild opens, and the table marks what each one failed on"
     },
-    "last_commit_ts": "2026-12-10T19:41:58Z",
+    "last_commit_ts": "2026-12-11T10:30:55Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      314,
       295,
       247,
       317,
@@ -93,7 +92,8 @@
       376,
       339,
       402,
-      302
+      394,
+      155
     ],
     "days": [
       {
@@ -1314,26 +1314,79 @@
       },
       {
         "d": "2026-12-10",
-        "code": 302,
-        "other": 7,
+        "code": 394,
+        "other": 9,
         "samples": [
           {
-            "commit": "fc7452e",
-            "subject": "Merge #29541: Add missing French translations"
+            "commit": "52656b5",
+            "subject": "Merge #24936: Chamfer: a convex and a concave chamfer meeting at a corner are joined by a flat face (#23136)"
           },
           {
-            "commit": "6e9c15d",
-            "subject": "Merge #30263: Dialogs: a caption cut to the row's width shows all of it on hover (#30209)"
+            "commit": "c8d28cf",
+            "subject": "Merge #19036: Drawings: apply a drawing template, or save the open drawing as one (#19035)"
           },
           {
-            "commit": "6f3bb81",
-            "subject": "Merge #30254: perf(ui): the agent chat no longer keeps a model for each message"
+            "commit": "0b6d8a4",
+            "subject": "Merge #30341: Drawings: one side line of a cylinder or a rounded corner gives its length when the dimension is placed beside it (#23177)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 155,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "ba4be48",
+            "subject": "Merge #29645: Configurations: a configuration that fails to rebuild opens, and the table marks what each one failed on"
+          },
+          {
+            "commit": "e0ead5f",
+            "subject": "Merge #30715: Mesh export: imported bodies with sliver faces or stray seam lines export to STL and URDF"
+          },
+          {
+            "commit": "2d4d35a",
+            "subject": "Merge #30664: STEP import: a closed B-spline face bounded by a single vertex comes in as a solid"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.61.0-nightly.20261211.208.1",
+      "name": "SolidCraft v0.61.0-nightly.20261211.208.1 (nightly)",
+      "ts": "2026-12-11T06:02:57Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.61.0-nightly.20261211.208.1",
+      "changes": 13,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
+    {
+      "tag": "v0.61.0",
+      "name": "SolidCraft v0.61.0",
+      "ts": "2026-12-11T05:36:14Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.61.0",
+      "changes": 189,
+      "new_contributors": 5,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.60.2",
       "name": "SolidCraft v0.60.2",
@@ -1494,40 +1547,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.0",
       "changes": 272,
       "new_contributors": 2,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.57.0-nightly.20261207.194.1",
-      "name": "SolidCraft v0.57.0-nightly.20261207.194.1 (nightly)",
-      "ts": "2026-12-07T06:07:07Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.57.0-nightly.20261207.194.1",
-      "changes": 252,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.57.0",
-      "name": "SolidCraft v0.57.0",
-      "ts": "2026-12-06T17:15:54Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.57.0",
-      "changes": 286,
-      "new_contributors": 10,
       "platforms": [
         "macOS",
         "Windows",
@@ -2949,5 +2968,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-10T21:08:12+00:00"
+  "updated_at": "2026-12-11T11:01:59+00:00"
 }

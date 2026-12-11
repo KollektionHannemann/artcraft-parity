@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "498c15a",
-  "latest_commit_date": "2026-12-11T01:56:13+07:00",
-  "latest_message": "feat: Draw interface headings in Figtree at weight 550 (#3493)",
+  "latest_commit": "330aaee",
+  "latest_commit_date": "2026-12-11T04:54:01+07:00",
+  "latest_message": "fix: keep split pieces in place in auto layout frames (#3278)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 6,
     "releases_since_capped": true,
-    "revisions_since": 294,
+    "revisions_since": 295,
     "hours_since": {
       "from": [
         273,
@@ -561,42 +561,41 @@
     }
   },
   "roadmap": {
-    "revisions": 346,
-    "revisions_7d": 29,
+    "revisions": 347,
+    "revisions_7d": 22,
     "last_revision": {
-      "ts": "2026-12-10T18:56:13Z",
+      "ts": "2026-12-10T21:54:01Z",
       "kind": "content",
-      "commit": "498c15a",
-      "commit_full": "498c15ade04d25e64f6063fb5c23b3adbdd58969",
-      "message": "feat: Draw interface headings in Figtree at weight 550 (#3493)"
+      "commit": "330aaee",
+      "commit_full": "330aaeebdb3591edabc9ff969df481adb8a878df",
+      "message": "fix: keep split pieces in place in auto layout frames (#3278)"
     },
     "last_update": {
-      "ts": "2026-12-10T18:56:13Z",
+      "ts": "2026-12-10T21:54:01Z",
       "kind": "content",
-      "commit": "498c15a",
-      "commit_full": "498c15ade04d25e64f6063fb5c23b3adbdd58969",
-      "message": "feat: Draw interface headings in Figtree at weight 550 (#3493)"
+      "commit": "330aaee",
+      "commit_full": "330aaeebdb3591edabc9ff969df481adb8a878df",
+      "message": "fix: keep split pieces in place in auto layout frames (#3278)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 28.6,
+    "score": 28.0,
     "active_days_7d": 7,
-    "changes_7d": 319,
-    "changes_14d": 668,
+    "changes_7d": 331,
+    "changes_14d": 609,
     "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-10T21:00:44Z",
-      "commit": "538ba4f",
-      "commit_full": "538ba4fe7a4034a6cbdb46a2f66ffc12f07ae739",
-      "subject": "fix: wake the main window for widget timers after another window draws (#3238)"
+      "ts": "2026-12-11T10:57:47Z",
+      "commit": "5c28fb7",
+      "commit_full": "5c28fb7e424995cbb72ca135b7030bada1ec5a9e",
+      "subject": "feat: Alt-hover measuring from selected points in vector edit (#3550)"
     },
-    "last_commit_ts": "2026-12-10T21:00:44Z",
+    "last_commit_ts": "2026-12-11T10:57:47Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      98,
       54,
       34,
       10,
@@ -609,7 +608,8 @@
       65,
       85,
       41,
-      47
+      62,
+      24
     ],
     "days": [
       {
@@ -1706,20 +1706,39 @@
       },
       {
         "d": "2026-12-10",
-        "code": 47,
+        "code": 62,
         "other": 1,
         "samples": [
           {
-            "commit": "538ba4f",
-            "subject": "fix: wake the main window for widget timers after another window draws (#3238)"
+            "commit": "d21f82e",
+            "subject": "fix: Follow the frame's alignment in Compose and SwiftUI code (#3518)"
           },
           {
-            "commit": "90fb5a1",
-            "subject": "feat: Merge offline branches that add layers in live sessions (#3507)"
+            "commit": "a7cf435",
+            "subject": "feat: Move the selected variables to a new group (#3516)"
           },
           {
-            "commit": "6610297",
-            "subject": "feat: Animated SVG export of the Motion timeline (#3504)"
+            "commit": "2efbc6e",
+            "subject": "fix: Auto-save waits for a save in progress instead of racing it (#3522)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 24,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "5c28fb7",
+            "subject": "feat: Alt-hover measuring from selected points in vector edit (#3550)"
+          },
+          {
+            "commit": "0c60870",
+            "subject": "i18n(sv): translate 297 new strings, use the agreed terms in 3 (#3546)"
+          },
+          {
+            "commit": "f5b3648",
+            "subject": "feat: Contrast category menu and nearest passing colour fix (#3540)"
           }
         ]
       }
@@ -10156,7 +10175,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "330aaee",
+      "commit_full": "330aaeebdb3591edabc9ff969df481adb8a878df",
+      "commit_date": "2026-12-11T04:54:01+07:00",
+      "ts": "2026-12-10T21:54:01Z",
+      "message": "fix: keep split pieces in place in auto layout frames (#3278)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-10T21:06:37+00:00"
+  "updated_at": "2026-12-11T10:59:37+00:00"
 }

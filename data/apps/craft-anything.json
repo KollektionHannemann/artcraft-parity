@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "80f7dad",
-  "latest_commit_date": "2026-12-09T23:37:51-07:00",
-  "latest_message": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)",
+  "latest_commit": "8cf0c5d",
+  "latest_commit_date": "2026-12-11T01:26:55-07:00",
+  "latest_message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 3,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-10T06:37:51Z",
+      "ts": "2026-12-11T08:26:55Z",
       "kind": "content",
-      "commit": "80f7dad",
-      "commit_full": "80f7dadba594b1551d0125789210c3e136bae402",
-      "message": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)"
+      "commit": "8cf0c5d",
+      "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
+      "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
     },
     "last_update": {
-      "ts": "2026-12-10T06:37:51Z",
+      "ts": "2026-12-11T08:26:55Z",
       "kind": "content",
-      "commit": "80f7dad",
-      "commit_full": "80f7dadba594b1551d0125789210c3e136bae402",
-      "message": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)"
+      "commit": "8cf0c5d",
+      "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
+      "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.6,
-    "active_days_7d": 1,
-    "changes_7d": 3,
-    "changes_14d": 144,
-    "housekeeping_7d": 1,
+    "score": 6.6,
+    "active_days_7d": 2,
+    "changes_7d": 10,
+    "changes_14d": 143,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-10T06:37:51Z",
-      "commit": "80f7dad",
-      "commit_full": "80f7dadba594b1551d0125789210c3e136bae402",
-      "subject": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)"
+      "ts": "2026-12-11T09:35:42Z",
+      "commit": "803bc70",
+      "commit_full": "803bc7079ea25879a5472ea1188018eb50584646",
+      "subject": "The CLI rebuild prints the run's status lines, in the activity log's words (#2901)"
     },
-    "last_commit_ts": "2026-12-10T07:19:34Z",
+    "last_commit_ts": "2026-12-11T09:35:42Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      8,
       6,
       91,
       33,
@@ -93,7 +92,8 @@
       0,
       0,
       0,
-      3
+      4,
+      6
     ],
     "days": [
       {
@@ -700,9 +700,13 @@
       },
       {
         "d": "2026-12-10",
-        "code": 3,
+        "code": 4,
         "other": 1,
         "samples": [
+          {
+            "commit": "a348fd3",
+            "subject": "Keep every craft.json save under one project lock (R2.8) (#2863)"
+          },
           {
             "commit": "80f7dad",
             "subject": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)"
@@ -710,10 +714,25 @@
           {
             "commit": "57d7584",
             "subject": "Name a project's build limits before its first build, and once for projects from before them (R5.3) (#2879)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 6,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "803bc70",
+            "subject": "The CLI rebuild prints the run's status lines, in the activity log's words (#2901)"
           },
           {
-            "commit": "c389f40",
-            "subject": "Merge branch 'main' into bugfix/r3.12-squashfs-xattrs-complete"
+            "commit": "6da237f",
+            "subject": "Test temp folders: a new run folder per test process, removed by a later run (#2907)"
+          },
+          {
+            "commit": "e03b40a",
+            "subject": "Smoke tests wait for a project's background reads before clicking (#2905)"
           }
         ]
       }
@@ -917,27 +936,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T00:11:30Z",
-      "kind": "content",
-      "commit": "1dcb46b",
-      "commit_full": "1dcb46b2f8eeea58fa57aecc45fafd5a0d1a8318",
-      "message": "Unreal Engine installations and their bundled Clang are found on Linux (#191)"
-    },
-    {
-      "ts": "2026-11-02T03:07:46Z",
-      "kind": "content",
-      "commit": "fa7f1a1",
-      "commit_full": "fa7f1a114e4e62916616af9144899869071a9dfc",
-      "message": "An A32 doubleword load or store into r15 decodes as invalid instead of stopping the ARM analysis (#204)"
-    },
-    {
-      "ts": "2026-11-02T03:09:52Z",
-      "kind": "content",
-      "commit": "648fbd7",
-      "commit_full": "648fbd7bde3a683a010646bab5bee0a2778da155",
-      "message": "A Mach-O method list at the end of the address space is read without overflowing (#205)"
-    },
     {
       "ts": "2026-11-02T04:28:57Z",
       "kind": "content",
@@ -7916,8 +7914,29 @@
       "commit": "80f7dad",
       "commit_full": "80f7dadba594b1551d0125789210c3e136bae402",
       "message": "A Limits step in the first-run screens sets both build limits' defaults (R5.3) (#2883)"
+    },
+    {
+      "ts": "2026-12-10T23:46:09Z",
+      "kind": "content",
+      "commit": "a348fd3",
+      "commit_full": "a348fd398b0cfc2a3987896ce86cfa92bff91806",
+      "message": "Keep every craft.json save under one project lock (R2.8) (#2863)"
+    },
+    {
+      "ts": "2026-12-11T01:02:39Z",
+      "kind": "content",
+      "commit": "6a62449",
+      "commit_full": "6a6244959983b91cb35b32cb428e56b682a3ed0b",
+      "message": "A save never writes over a craft.json it can't read (R2.8, #2881) (#2909)"
+    },
+    {
+      "ts": "2026-12-11T08:26:55Z",
+      "kind": "content",
+      "commit": "8cf0c5d",
+      "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
+      "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-10T21:07:10+00:00"
+  "updated_at": "2026-12-11T11:00:31+00:00"
 }

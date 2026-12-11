@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/UCSLabs/mailcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/UCSLabs/mailcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "f9c9743",
-  "latest_commit_date": "2026-12-09T12:14:44Z",
-  "latest_message": "Release 0.17.0 (#2581)",
+  "latest_commit": "f29ede0",
+  "latest_commit_date": "2026-12-11T01:49:29Z",
+  "latest_message": "After v0.17.1: the published notes, the document rows joined (#2692)",
   "parsed": {
     "stage": "public beta",
     "next_stage": "leaving",
     "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-10",
     "metrics": {
       "full": {
         "label": "Full target (everything Outlook does)",
@@ -241,8 +241,20 @@
     ],
     "progress": [
       {
+        "date": "2026-12-10",
+        "text": "#2633: removing a Google account asks Google to revoke its access token as well as its refresh token (not while another account in the mailbox uses the same grant, and the account is removed whatever Google answers), and removing a Microsoft account offers Microsoft's page to end MailCraft's access there (not for a shared mailbox or an online archive, nor while another account signs in as the same Microsoft user); an access token is trusted for at most 24 hours after it was issued"
+      },
+      {
         "date": "2026-12-08",
         "text": "#2478: iCloud accounts read the checks iCloud writes (one Authentication-Results per check, under five ids) as one server's word, only through its whole block in iCloud's order, so sender pictures and the warning for mail that failed its checks work there; a lone or partial block a sender could have written vouches for nothing. Behaviour change: iCloud mail split by an earlier version no longer vouches for its sender (no sender picture, no remembered-sender picture download) until it is downloaded again, as where its block ended wasn't kept; the same for a message whose block is followed by a line read into the message (Subject, From…)"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Message windows: Archive and Move to Folder file the open message and close on success; the toolbar works at narrow widths (#2342)"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "#2326: Account Settings lets an IMAP account leave sent copies to a provider that saves SMTP messages automatically"
       },
       {
         "date": "2026-12-07",
@@ -322,6 +334,10 @@
       },
       {
         "date": "2026-12-04",
+        "text": "Exchange server (EWS) accounts: the folder on screen comes up to date by itself, about a second and a half after it is selected (the Inbox and that folder, quietly, at most once a minute for each folder, not offline, with automatic Send/Receive off or without a password at hand), and a Send/Receive reads it right after the Inbox, a folder selected meanwhile next; the read by itself gives way to a Send/Receive the owner starts and to a change going up, and a folder a Send/Receive didn't reach is read after it, as Outlook's cached mode gives the selected folder priority"
+      },
+      {
+        "date": "2026-12-04",
         "text": "Exchange server accounts hear of new mail as it arrives: apps/mailcraft/src/ewswatch.rs keeps a subscription to the Inbox (mailcraftews::events: Subscribe, GetStreamingEvents, and GetEvents every minute on a server without streaming; Unsubscribe at the end), the streamed answer is read piece by piece by mailcraftnet::https::Connection::sendstreaming, and a NewMailEvent queues the account's Send/Receive as IDLE does for IMAP (idlewatch.rs)."
       },
       {
@@ -383,22 +399,6 @@
       {
         "date": "2026-12-02",
         "text": "#2276: rules with an Exchange server account's online archive: a rule made from its mail is the mailbox's, one made for it before is given to the mailbox, Run Rules Now over it runs the mailbox's rules, and an agent's question names its folders with the archive"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "#2264: printing a message prints its pictures from the web as the reading pane has them: those the window already downloaded for a message whose pictures the owner let show print, the others are left out with one plain line saying so instead of each one's alt text; nothing is fetched to print, and a print without the window (CLI, MCP) always gives the line. Engine and window tests."
-      },
-      {
-        "date": "2026-12-02",
-        "text": "#2263: a print job on its way belongs to the window, not the Print dialog: when another dialog takes the dialog's place, the job's report (printed, or why not) goes to the status bar. Window test."
-      },
-      {
-        "date": "2026-12-02",
-        "text": "#2199: a folder holding unread mail has its name in bold in the folder pane, selected or not, as do All Accounts rows and Gmail categories; a total in brackets (Drafts, Outbox, Junk Email) alone does not (nav::namefont)"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "#992: rules.edit changes a rule's name, conditions, exceptions, actions and where it is kept; a rule kept on the server sends only the parts that changed, and the agent gate asks about what the edit does"
       }
     ]
   },
@@ -407,7 +407,7 @@
     "value_since": "2026-10-12T18:17:00Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 279,
+    "revisions_since": 280,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -415,42 +415,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 284,
-    "revisions_7d": 5,
+    "revisions": 285,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-09T12:14:44Z",
+      "ts": "2026-12-11T01:49:29Z",
       "kind": "content",
-      "commit": "f9c9743",
-      "commit_full": "f9c9743b404ebac056d6f3ee79d1efcdcffe3d32",
-      "message": "Release 0.17.0 (#2581)"
+      "commit": "f29ede0",
+      "commit_full": "f29ede088fa8af920ccdb7de0131dc9f1c25f8a5",
+      "message": "After v0.17.1: the published notes, the document rows joined (#2692)"
     },
     "last_update": {
-      "ts": "2026-12-09T12:14:44Z",
+      "ts": "2026-12-11T01:49:29Z",
       "kind": "content",
-      "commit": "f9c9743",
-      "commit_full": "f9c9743b404ebac056d6f3ee79d1efcdcffe3d32",
-      "message": "Release 0.17.0 (#2581)"
+      "commit": "f29ede0",
+      "commit_full": "f29ede088fa8af920ccdb7de0131dc9f1c25f8a5",
+      "message": "After v0.17.1: the published notes, the document rows joined (#2692)"
     },
-    "self_reported": "2026-12-08"
+    "self_reported": "2026-12-10"
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 20.6,
+    "level": "active",
+    "score": 19.5,
     "active_days_7d": 7,
-    "changes_7d": 132,
-    "changes_14d": 252,
-    "housekeeping_7d": 12,
+    "changes_7d": 133,
+    "changes_14d": 250,
+    "housekeeping_7d": 14,
     "last_code_change": {
-      "ts": "2026-12-10T19:51:52Z",
-      "commit": "10e115a",
-      "commit_full": "10e115a212f6a78799ac8a3efb09e7bd76cfb140",
-      "subject": "#2633: revoke Google access tokens on removal; Microsoft removal page; 24 h token cap (#2636)"
+      "ts": "2026-12-11T09:40:34Z",
+      "commit": "ea7569a",
+      "commit_full": "ea7569a44d3efe88b705a7fe6633a6825a43b69d",
+      "subject": "#2140: Check mailbox confirmation before running waiting rules (#2669)"
     },
-    "last_commit_ts": "2026-12-10T19:51:52Z",
+    "last_commit_ts": "2026-12-11T10:56:17Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
-      9,
       48,
       9,
       3,
@@ -463,7 +462,8 @@
       34,
       47,
       9,
-      11
+      13,
+      5
     ],
     "days": [
       {
@@ -1581,26 +1581,62 @@
       },
       {
         "d": "2026-12-10",
-        "code": 11,
-        "other": 0,
+        "code": 13,
+        "other": 1,
         "samples": [
+          {
+            "commit": "6fb3439",
+            "subject": "Unsubscribe from many senders at once: Folder › Clean Up › Senders (#1207 part 3) (#2625)"
+          },
+          {
+            "commit": "3dac910",
+            "subject": "#2633: token-life comment says a day, not a week (#2687)"
+          },
           {
             "commit": "10e115a",
             "subject": "#2633: revoke Google access tokens on removal; Microsoft removal page; 24 h token cap (#2636)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 5,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "ea7569a",
+            "subject": "#2140: Check mailbox confirmation before running waiting rules (#2669)"
           },
           {
-            "commit": "027a491",
-            "subject": "#2342: Archive and Move to Folder in message windows (#2510)"
+            "commit": "43a7530",
+            "subject": "#2146: Count saved body reads against the waiting rules budget (#2673)"
           },
           {
-            "commit": "d63defa",
-            "subject": "#1604: File › Options › Mail › After moving or deleting: the message below or above (#2074)"
+            "commit": "4f43ddc",
+            "subject": "#2497: Keep confirmation links visible in zero-max-width table cells (#2565)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.17.1",
+      "name": "MailCraft v0.17.1",
+      "ts": "2026-12-11T01:04:56Z",
+      "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.17.1",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.17.0",
       "name": "MailCraft v0.17.0",
@@ -1776,23 +1812,6 @@
       "name": "MailCraft v0.8.2",
       "ts": "2026-10-27T22:36:38Z",
       "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.8.2",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.8.1",
-      "name": "MailCraft v0.8.1",
-      "ts": "2026-10-26T08:50:48Z",
-      "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.8.1",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -7574,7 +7593,30 @@
       "breadth_pct": 79.4,
       "full_prev": 25.0,
       "kind": "content"
+    },
+    {
+      "commit": "f29ede0",
+      "commit_full": "f29ede088fa8af920ccdb7de0131dc9f1c25f8a5",
+      "commit_date": "2026-12-11T01:49:29Z",
+      "ts": "2026-12-11T01:49:29Z",
+      "message": "After v0.17.1: the published notes, the document rows joined (#2692)",
+      "stage": "public beta",
+      "next_stage": "leaving",
+      "last_updated": "2026-12-10",
+      "full_pct": 25.0,
+      "full_range": null,
+      "full_hours": [
+        410,
+        800
+      ],
+      "full_label": "Full target (everything Outlook does)",
+      "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
+      "mainstream_pct": 35.0,
+      "essentials_pct": 50.0,
+      "breadth_pct": 79.4,
+      "full_prev": 25.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-10T21:08:20+00:00"
+  "updated_at": "2026-12-11T11:02:11+00:00"
 }

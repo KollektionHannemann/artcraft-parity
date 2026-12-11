@@ -318,7 +318,7 @@
     "tracked_since": "2026-10-10T18:13:04Z",
     "value_since": "2026-10-10T18:13:04Z",
     "releases_since": 1,
-    "releases_since_capped": false,
+    "releases_since_capped": true,
     "revisions_since": 16,
     "hours_since": null,
     "areas_since": null,
@@ -348,21 +348,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.1,
+    "score": 15.8,
     "active_days_7d": 5,
-    "changes_7d": 74,
-    "changes_14d": 155,
-    "housekeeping_7d": 4,
+    "changes_7d": 83,
+    "changes_14d": 165,
+    "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-10T08:44:13Z",
-      "commit": "451f847",
-      "commit_full": "451f8477974a2019cc66e16d7375fcc7abdd5007",
-      "subject": "RECTANG: keep the rubber band while Dimensions asks for the length and width (#3185) (#3256)"
+      "ts": "2026-12-11T05:42:43Z",
+      "commit": "aed4156",
+      "commit_full": "aed41565a843ab6fe80c670c8a36ec4d1748e108",
+      "subject": "chore: release 0.22.0 (bump craft-libs, version) (#4006)"
     },
-    "last_commit_ts": "2026-12-10T08:44:13Z",
+    "last_commit_ts": "2026-12-11T05:42:43Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
-      11,
       18,
       3,
       11,
@@ -375,7 +374,8 @@
       39,
       17,
       2,
-      4
+      4,
+      21
     ],
     "days": [
       {
@@ -1397,10 +1397,45 @@
             "subject": "fix(ui): open the Array window when the command is repeated (#3579)"
           }
         ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 21,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "aed4156",
+            "subject": "chore: release 0.22.0 (bump craft-libs, version) (#4006)"
+          },
+          {
+            "commit": "1da523d",
+            "subject": "fix(io/pdf): cull text glyphs outside plot clip bounds (#3264)"
+          },
+          {
+            "commit": "f110a29",
+            "subject": "MOVE, ROTATE, SCALE and the other transforms name the objects they cannot transform (#3945) (#3956)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
+      "name": "cadcraft Nightly v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
+      "ts": "2026-12-11T02:05:56Z",
+      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
       "name": "cadcraft Nightly v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
@@ -1575,22 +1610,6 @@
         "Web"
       ],
       "prerelease": false,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c",
-      "name": "cadcraft Nightly v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c",
-      "ts": "2026-11-28T18:14:17Z",
-      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
       "source": "release",
       "kind": null
     }
@@ -1989,5 +2008,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-10T21:06:54+00:00"
+  "updated_at": "2026-12-11T11:00:03+00:00"
 }
