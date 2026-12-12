@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "28a9080",
-  "latest_commit_date": "2026-12-09T16:00:48-08:00",
-  "latest_message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)",
+  "latest_commit": "9c624c5",
+  "latest_commit_date": "2026-12-12T00:11:07-08:00",
+  "latest_message": "Speed up PDF saves with small raster effects (#11827)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,14 @@
     ],
     "progress": [
       {
+        "date": "2026-12-11",
+        "text": "vectorcraft-cli convert --compress writes smaller native .vectorcraft and .drawcraft files that open normally in VectorCraft. Omit the flag for text diffs (#3628). Headline numbers unchanged."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "PDF export and PDF-compatible saves write small raster effect images faster. The PDF keeps the same effect pixels (#9218). Headline numbers unchanged."
+      },
+      {
         "date": "2026-12-08",
         "text": "The Cut dialog's Send offers USB on Linux, Windows and macOS. On FreeBSD, the app builds without USB cutter discovery and sends over a serial port, the network or a file or device. A VectorCraft addition: headline numbers unchanged."
       },
@@ -489,14 +497,6 @@
       {
         "date": "2026-11-18",
         "text": "Common Tangents also takes a point (a path of one anchor) and a convex closed path: the lines from the point that touch the path, and the line from the point to the path's center if asked; a point on the outline gets the one tangent there, and a point inside gets none, with a message (#7846). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "Smooth Bridge also joins three or more circles: every two whose outlines are within Reach (10 pt by default) are joined, the bridges that connect become one shape each, and a circle bridged to no other stays as it is (at most 2000 circles); with Constant Gap the arcs' radius is the smaller circle's radius plus a gap (#8030). A VectorCraft addition: headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "The canvas's left edge docks a floating Tools panel whichever way Keep Tools Beside the Canvas is set: a drop there, right of panels docked on the left, turns the setting on, and a drop on the window's left edge turns it off (#7837). Headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 30,
+    "revisions_since": 32,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 301,
-    "revisions_7d": 13,
+    "revisions": 303,
+    "revisions_7d": 15,
     "last_revision": {
-      "ts": "2026-12-10T00:00:48Z",
+      "ts": "2026-12-12T08:11:07Z",
       "kind": "content",
-      "commit": "28a9080",
-      "commit_full": "28a9080fb8f9521e6c4534b7f2878d44691a74c5",
-      "message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)"
+      "commit": "9c624c5",
+      "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
+      "message": "Speed up PDF saves with small raster effects (#11827)"
     },
     "last_update": {
-      "ts": "2026-12-10T00:00:48Z",
+      "ts": "2026-12-12T08:11:07Z",
       "kind": "content",
-      "commit": "28a9080",
-      "commit_full": "28a9080fb8f9521e6c4534b7f2878d44691a74c5",
-      "message": "New Document: Print lists JIS B4 and B5 beside the ISO sizes (#11465)"
+      "commit": "9c624c5",
+      "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
+      "message": "Speed up PDF saves with small raster effects (#11827)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 31.5,
+    "score": 33.2,
     "active_days_7d": 7,
-    "changes_7d": 435,
-    "changes_14d": 1107,
-    "housekeeping_7d": 16,
+    "changes_7d": 527,
+    "changes_14d": 1199,
+    "housekeeping_7d": 17,
     "last_code_change": {
-      "ts": "2026-12-12T03:52:34Z",
-      "commit": "5970897",
-      "commit_full": "597089719dda7ea8427b0b5e68728db02453c8d4",
-      "subject": "File Info: fields start at one left edge above and in each box (#11792)"
+      "ts": "2026-12-12T18:55:40Z",
+      "commit": "7238abe",
+      "commit_full": "7238abe32274523b2bcf90cabb73dc8e87e98ed9",
+      "subject": "Live Paint: Gap Options leaves the canvas undimmed while it previews (#11868)"
     },
-    "last_commit_ts": "2026-12-12T03:52:34Z",
+    "last_commit_ts": "2026-12-12T18:55:40Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       112,
@@ -570,7 +570,7 @@
       42,
       81,
       83,
-      38
+      130
     ],
     "days": [
       {
@@ -1949,20 +1949,20 @@
       },
       {
         "d": "2026-12-12",
-        "code": 38,
-        "other": 2,
+        "code": 130,
+        "other": 3,
         "samples": [
           {
-            "commit": "5970897",
-            "subject": "File Info: fields start at one left edge above and in each box (#11792)"
+            "commit": "7238abe",
+            "subject": "Live Paint: Gap Options leaves the canvas undimmed while it previews (#11868)"
           },
           {
-            "commit": "b70bcb1",
-            "subject": "Place: say how to edit art placed in a clip group, and word Link's tooltip for PDF, .ai and EPS (#11774)"
+            "commit": "3949d81",
+            "subject": "Plug-ins: under a read scope, a folder load checks the file it opened (#11867)"
           },
           {
-            "commit": "15d5870",
-            "subject": "Add an editable EPS option (#11564)"
+            "commit": "fecf71c",
+            "subject": "Color: a double click right of an R, G or B field switches the RGB units (#11666)"
           }
         ]
       }
@@ -10145,7 +10145,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "cb7fc43",
+      "commit_full": "cb7fc4390c40ff7de4ad84005237b197ad5412c3",
+      "commit_date": "2026-12-11T23:58:19-08:00",
+      "ts": "2026-12-12T07:58:19Z",
+      "message": "Add optional gzip compression for native CLI conversions (#11826)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9c624c5",
+      "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
+      "commit_date": "2026-12-12T00:11:07-08:00",
+      "ts": "2026-12-12T08:11:07Z",
+      "message": "Speed up PDF saves with small raster effects (#11827)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-12T03:55:52+00:00"
+  "updated_at": "2026-12-12T19:04:53+00:00"
 }
