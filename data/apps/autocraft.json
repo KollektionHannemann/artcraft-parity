@@ -36,35 +36,35 @@
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 16.0,
-    "active_days_7d": 6,
-    "changes_7d": 89,
-    "changes_14d": 139,
-    "housekeeping_7d": 2,
+    "level": "quiet",
+    "score": 3.8,
+    "active_days_7d": 2,
+    "changes_7d": 14,
+    "changes_14d": 14,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-11T10:36:53Z",
-      "commit": "caadd73",
-      "commit_full": "caadd73c9a7550ee265ee874260b2130a0e61828",
-      "subject": "Start each compared sweep in the sweep-cost test from a fresh write-settings cache (#1840)"
+      "ts": "2026-12-11T20:59:39Z",
+      "commit": "7ea1576",
+      "commit_full": "7ea1576e0940acd68cb6b49886170c04df2e61b5",
+      "subject": "Merge pull request #1844"
     },
-    "last_commit_ts": "2026-12-11T10:36:53Z",
+    "last_commit_ts": "2026-12-11T20:59:39Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
       0,
       0,
       0,
-      45,
-      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       1,
-      0,
-      7,
-      7,
-      0,
-      20,
-      22,
-      24,
-      9
+      13,
+      0
     ],
     "days": [
       {
@@ -411,198 +411,50 @@
       },
       {
         "d": "2026-11-23",
-        "code": 42,
+        "code": 64,
         "other": 0,
         "samples": [
           {
-            "commit": "f769684",
-            "subject": "Merge remote-tracking branch 'origin/main' into mcp-remote-builds"
+            "commit": "61482bd",
+            "subject": "Task Runner service: skip relative PATH entries when choosing node"
           },
           {
-            "commit": "04b487a",
-            "subject": "Merge main into mcp-remote-builds"
+            "commit": "e7ac123",
+            "subject": "Task Runner service runs node through its PATH link, so a Homebrew upgrade does not strand it"
           },
           {
-            "commit": "e5b0c5f",
-            "subject": "MCP builds and workspaces: /mcp takes a body with a 1 MiB patch, a workspace whose patch failed refuses its other calls, results of a session that cannot settle"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-24",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "18cedac",
-            "subject": "MCP builds test: on a build pod, a line that prints nothing is running once its container starts"
-          },
-          {
-            "commit": "0164115",
-            "subject": "Merge origin/main into mcp-remote-builds"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-01",
-        "code": 45,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "fb730f6",
-            "subject": "Merge pull request #122"
-          },
-          {
-            "commit": "ccb9589",
-            "subject": "Merge pull request #128"
-          },
-          {
-            "commit": "1e3e4f7",
-            "subject": "Merge pull request #130"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-02",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "6f9bec3",
-            "subject": "Wait for a running seed fetch before reseeding a workspace"
-          },
-          {
-            "commit": "607c5ea",
-            "subject": "Merge pull request #187"
-          },
-          {
-            "commit": "2b6fa58",
-            "subject": "Merge pull request #123"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-03",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "d8bdf64",
-            "subject": "Merge main (79ca36d2) into the pull request"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-05",
-        "code": 7,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "8cb7d2e",
-            "subject": "Say the label guard runs just before each batch's write, not right before each item's"
-          },
-          {
-            "commit": "e02cc55",
-            "subject": "A pass that added a priority label once blocks every other priority label, and each label a pass added stays off after a person removes it"
-          },
-          {
-            "commit": "6481688",
-            "subject": "Labels a person removed stay off across label passes, and a label write whose planned labels are no longer all due is refused"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-06",
-        "code": 7,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "01545a4",
-            "subject": "The priority label also waits when Jev's classify request failed"
-          },
-          {
-            "commit": "d025d32",
-            "subject": "labels apply says skipped items are closed or no longer due"
-          },
-          {
-            "commit": "d6e8b3e",
-            "subject": "The step description and docs say the Label stage also writes priority labels"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-08",
-        "code": 20,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "20bf6e3",
-            "subject": "Run comment commands on their own loop and recheck failed deliveries soo"
-          },
-          {
-            "commit": "218c87a",
-            "subject": "Merge pull request #1679"
-          },
-          {
-            "commit": "196cbe9",
-            "subject": "ROADMAP.md is an ordinary file, not a protected path (#1680)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-09",
-        "code": 22,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "dc8f7d8",
-            "subject": "Merge pull request #1596"
-          },
-          {
-            "commit": "4d4685d",
-            "subject": "Merge pull request #1594"
-          },
-          {
-            "commit": "fbfa39e",
-            "subject": "Merge pull request #1739"
+            "commit": "6d9ce5c",
+            "subject": "Merge branch 'runner-login-gap'"
           }
         ]
       },
       {
         "d": "2026-12-10",
-        "code": 24,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "f74d57b",
-            "subject": "Merge pull request #1614"
-          },
-          {
-            "commit": "4ecbd3c",
-            "subject": "Merge pull request #972"
-          },
-          {
-            "commit": "e1447df",
-            "subject": "Classify: write a chunk's runs, usage and verdicts in one row batch (#1803)"
+            "commit": "14f1e91",
+            "subject": "Merge main (502a269d) into the pull request"
           }
         ]
       },
       {
         "d": "2026-12-11",
-        "code": 9,
+        "code": 13,
         "other": 0,
         "samples": [
           {
-            "commit": "caadd73",
-            "subject": "Start each compared sweep in the sweep-cost test from a fresh write-settings cache (#1840)"
+            "commit": "7ea1576",
+            "subject": "Merge pull request #1844"
           },
           {
-            "commit": "87c33c3",
-            "subject": "Merge pull request #1621"
+            "commit": "7f1fd48",
+            "subject": "Bound the GitHub checks of adding a repo to 20 s, and log slow dashboard requests (#1861)"
           },
           {
-            "commit": "1dbac08",
-            "subject": "Make the Postgres CI run green: end a cut job's call wait at once, measure budgets on a warm handle (#1837)"
+            "commit": "36fb0b6",
+            "subject": "Say in a dry run that answer: <words> runs the asking task again with those words (#1860)"
           }
         ]
       }
@@ -611,5 +463,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-11T11:02:24+00:00"
+  "updated_at": "2026-12-12T03:57:23+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "8cf0c5d",
-  "latest_commit_date": "2026-12-11T01:26:55-07:00",
-  "latest_message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)",
+  "latest_commit": "46ed827",
+  "latest_commit_date": "2026-12-11T19:11:00-07:00",
+  "latest_message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 6,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-11T08:26:55Z",
+      "ts": "2026-12-12T02:11:00Z",
       "kind": "content",
-      "commit": "8cf0c5d",
-      "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
-      "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
+      "commit": "46ed827",
+      "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
+      "message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
     },
     "last_update": {
-      "ts": "2026-12-11T08:26:55Z",
+      "ts": "2026-12-12T02:11:00Z",
       "kind": "content",
-      "commit": "8cf0c5d",
-      "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
-      "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
+      "commit": "46ed827",
+      "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
+      "message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 6.6,
-    "active_days_7d": 2,
-    "changes_7d": 10,
-    "changes_14d": 143,
-    "housekeeping_7d": 2,
+    "score": 7.2,
+    "active_days_7d": 3,
+    "changes_7d": 19,
+    "changes_14d": 146,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-11T09:35:42Z",
-      "commit": "803bc70",
-      "commit_full": "803bc7079ea25879a5472ea1188018eb50584646",
-      "subject": "The CLI rebuild prints the run's status lines, in the activity log's words (#2901)"
+      "ts": "2026-12-12T02:11:00Z",
+      "commit": "46ed827",
+      "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
+      "subject": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
     },
-    "last_commit_ts": "2026-12-11T09:35:42Z",
+    "last_commit_ts": "2026-12-12T02:11:00Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      6,
       91,
       33,
       1,
@@ -93,7 +92,8 @@
       0,
       0,
       4,
-      6
+      14,
+      1
     ],
     "days": [
       {
@@ -719,20 +719,31 @@
       },
       {
         "d": "2026-12-11",
-        "code": 6,
+        "code": 14,
         "other": 1,
         "samples": [
           {
-            "commit": "803bc70",
-            "subject": "The CLI rebuild prints the run's status lines, in the activity log's words (#2901)"
+            "commit": "58695f1",
+            "subject": "Use native Intel and Apple silicon macOS updates (#2916)"
           },
           {
-            "commit": "6da237f",
-            "subject": "Test temp folders: a new run folder per test process, removed by a later run (#2907)"
+            "commit": "f86416a",
+            "subject": "Say on Home when a newer Craft Anything is out (#1774)"
           },
           {
-            "commit": "e03b40a",
-            "subject": "Smoke tests wait for a project's background reads before clicking (#2905)"
+            "commit": "25f4dc1",
+            "subject": "Save a portable copy's window state beside its settings (#2893) (#2897)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 1,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "46ed827",
+            "subject": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
           }
         ]
       }
@@ -936,34 +947,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T04:28:57Z",
-      "kind": "content",
-      "commit": "fff225d",
-      "commit_full": "fff225d31962d77581cac5008fe6c61f6c241942",
-      "message": "The Windows pipe gap in project_play is noted in its tool help and kept as an ignored test (#212)"
-    },
-    {
-      "ts": "2026-11-02T04:51:58Z",
-      "kind": "content",
-      "commit": "4419c67",
-      "commit_full": "4419c674cf246c7a0380e697c8548e9ae50c5d02",
-      "message": "\"It's done\" keeps a build as it is and stops offering to carry on (#221)"
-    },
-    {
-      "ts": "2026-11-02T06:26:37Z",
-      "kind": "content",
-      "commit": "35d7694",
-      "commit_full": "35d76945caaf41d41a016d2c13ac9c3f575eb72f",
-      "message": "ELF files with no section headers show their dynamic symbols and functions (#233)"
-    },
-    {
-      "ts": "2026-11-02T06:34:50Z",
-      "kind": "content",
-      "commit": "e935ba5",
-      "commit_full": "e935ba5758b9807eff8a8a5bd1d8cc0f837b09d7",
-      "message": "The roadmap and status say how approvals differ between agents (#244)"
-    },
     {
       "ts": "2026-11-02T06:45:29Z",
       "kind": "content",
@@ -7935,8 +7918,36 @@
       "commit": "8cf0c5d",
       "commit_full": "8cf0c5ddc598547eb0b0c4f37af1c9faa9aa9bce",
       "message": "Hold the spending limit request by request, and on coding agents billed to a key (R5.3) (#2908)"
+    },
+    {
+      "ts": "2026-12-11T17:29:59Z",
+      "kind": "content",
+      "commit": "e4c7a63",
+      "commit_full": "e4c7a63235d910d3de75d9e7a432e5e2177eec33",
+      "message": "List all of OpenCode 2.4+'s models: wait for the catalogue to settle (#2876) (#2889)"
+    },
+    {
+      "ts": "2026-12-11T17:30:12Z",
+      "kind": "content",
+      "commit": "3efa32a",
+      "commit_full": "3efa32afc11aff50adc6eff8f739556d3796998c",
+      "message": "Tell macroquad builds how to save the --screenshot picture (#2888) (#2894)"
+    },
+    {
+      "ts": "2026-12-11T17:30:25Z",
+      "kind": "content",
+      "commit": "25f4dc1",
+      "commit_full": "25f4dc1c3fa86d2e541aa57c402df87dadfed6a0",
+      "message": "Save a portable copy's window state beside its settings (#2893) (#2897)"
+    },
+    {
+      "ts": "2026-12-12T02:11:00Z",
+      "kind": "content",
+      "commit": "46ed827",
+      "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
+      "message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-11T11:00:31+00:00"
+  "updated_at": "2026-12-12T03:56:35+00:00"
 }

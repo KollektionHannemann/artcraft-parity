@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "0571c86",
-  "latest_commit_date": "2026-12-09T13:31:05Z",
-  "latest_message": "Merge pull request #2120",
+  "latest_commit": "13bed93",
+  "latest_commit_date": "2026-12-11T11:41:01-03:00",
+  "latest_message": "Merge origin/main into fix/macos-default-app-1305",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -483,9 +483,9 @@
   "parity": {
     "tracked_since": "2026-10-10T18:09:21Z",
     "value_since": "2026-10-10T18:09:21Z",
-    "releases_since": 2,
-    "releases_since_capped": true,
-    "revisions_since": 142,
+    "releases_since": 1,
+    "releases_since_capped": false,
+    "revisions_since": 107,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 146,
-    "revisions_7d": 4,
+    "revisions": 110,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-09T13:31:05Z",
-      "kind": "content",
-      "commit": "0571c86",
-      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
-      "message": "Merge pull request #2120"
+      "ts": "2026-12-11T14:41:01Z",
+      "kind": "estimates",
+      "commit": "13bed93",
+      "commit_full": "13bed934dd9f2cc86a992f8b392746996674075c",
+      "message": "Merge origin/main into fix/macos-default-app-1305"
     },
     "last_update": {
-      "ts": "2026-12-09T13:31:05Z",
-      "kind": "content",
-      "commit": "0571c86",
-      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
-      "message": "Merge pull request #2120"
+      "ts": "2026-12-11T14:41:01Z",
+      "kind": "estimates",
+      "commit": "13bed93",
+      "commit_full": "13bed934dd9f2cc86a992f8b392746996674075c",
+      "message": "Merge origin/main into fix/macos-default-app-1305"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 7.8,
-    "active_days_7d": 5,
-    "changes_7d": 23,
-    "changes_14d": 23,
-    "housekeeping_7d": 1,
+    "score": 1.9,
+    "active_days_7d": 1,
+    "changes_7d": 4,
+    "changes_14d": 4,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-11T05:49:18Z",
-      "commit": "463487f",
-      "commit_full": "463487f03a420816f4add2f60741a9f4be4a2a9d",
-      "subject": "Merge pull request #2910"
+      "ts": "2026-12-11T21:12:20Z",
+      "commit": "6a5abac",
+      "commit_full": "6a5abac89cb7ec44100d6bb33f6a7e2dd36a429e",
+      "subject": "Use native Intel and Apple silicon macOS updates (#2933)"
     },
-    "last_commit_ts": "2026-12-11T05:49:18Z",
+    "last_commit_ts": "2026-12-12T00:16:24Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       0,
@@ -547,12 +547,12 @@
       0,
       0,
       0,
-      1,
-      1,
       0,
-      12,
-      3,
-      6
+      0,
+      0,
+      0,
+      4,
+      0
     ],
     "days": [
       {
@@ -863,479 +863,104 @@
       },
       {
         "d": "2026-10-25",
-        "code": 52,
-        "other": 4,
+        "code": 47,
+        "other": 2,
         "samples": [
           {
-            "commit": "3418dec",
-            "subject": "refactor(h264): Sonar S3776 dpb helpers (#1275)"
+            "commit": "b40c6b2",
+            "subject": "fix(macos): don't call every /Volumes path a disk image (#1305)"
           },
           {
-            "commit": "a78d9a9",
-            "subject": "refactor(av1): split film grain synthesis into stages (S3776) (#1276)"
+            "commit": "decd6ea",
+            "subject": "fix(macos): say why Finder can't make DeckCraft the default app (#1305)"
           },
           {
-            "commit": "560f80a",
-            "subject": "refactor(h264): split derive_inter_motion and residual_cavlc (S3776) (#1272)"
+            "commit": "222ef36",
+            "subject": "refactor(hevc): Sonar S3776 slicedec helpers (#1273)"
           }
         ]
       },
       {
         "d": "2026-10-26",
-        "code": 10,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "27009cd",
-            "subject": "refactor: reduce cognitive complexity in five more functions (S3776)"
-          },
-          {
-            "commit": "4bb73d5",
-            "subject": "refactor: reduce cognitive complexity in five functions (S3776)"
-          },
-          {
-            "commit": "aaf6c1c",
-            "subject": "refactor(show): split the key handler into grid, navigation and tool keys (S3776) (#1402)"
-          }
-        ]
-      },
-      {
-        "d": "2026-10-27",
-        "code": 4,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "55e5ee5",
-            "subject": "Windows installation policy: DeckCraft (#1434)"
+            "commit": "7180af2",
+            "subject": "fix(macos): keep the install-location hint when a file opens (#1305)"
           },
           {
-            "commit": "88c2cef",
-            "subject": "Speed up PDF export by reusing equal slide backdrops (#1461)"
-          },
-          {
-            "commit": "2c9edcc",
-            "subject": "refactor(ui): use craft-ui's ComboBox for every dropdown (#1457)"
+            "commit": "a6b677e",
+            "subject": "Merge origin/main into fix/macos-default-app-1305"
           }
         ]
       },
       {
         "d": "2026-10-28",
-        "code": 4,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "f893f6a",
-            "subject": "Honor CARGO_BUILD_TARGET in FreeBSD packaging for aarch64 release builds (#1507)"
-          },
-          {
-            "commit": "c2f3397",
-            "subject": "Grant network access so update checks can reach GitHub (#1502)"
-          },
-          {
-            "commit": "d97a596",
-            "subject": "macOS packaging: retry stapler when Apple's CloudKit drops the connection"
-          }
-        ]
-      },
-      {
-        "d": "2026-10-30",
-        "code": 60,
-        "other": 3,
-        "samples": [
-          {
-            "commit": "c4221b1",
-            "subject": "Merge pull request #1371"
-          },
-          {
-            "commit": "46f2322",
-            "subject": "Merge pull request #1510"
-          },
-          {
-            "commit": "ae08bbe",
-            "subject": "Merge pull request #1546"
-          }
-        ]
-      },
-      {
-        "d": "2026-10-31",
-        "code": 23,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "8257333",
-            "subject": "packaging(flatpak): add OCI image build and GHCR publishing helper (#1625)"
-          },
-          {
-            "commit": "a3fbf02",
-            "subject": "docs: tidy agent, contributor and roadmap docs (#1592)"
-          },
-          {
-            "commit": "92bf7fc",
-            "subject": "fix(xtask): update SHARED_REV for craft-libs update"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-01",
-        "code": 3,
-        "other": 4,
-        "samples": [
-          {
-            "commit": "9005839",
-            "subject": "WASM: open presenter view in a separate browser window (#729) (#730)"
-          },
-          {
-            "commit": "bbd5798",
-            "subject": "packaging(flatpak): flatpak-oci.sh sources common.sh, not the absent env.sh"
-          },
-          {
-            "commit": "5fb694d",
-            "subject": "Text: a word doesn't break after ?, !, } or + (URLs wrap as in PowerPoint) (#924)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-02",
-        "code": 15,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "0d45a64",
-            "subject": "Merge pull request #1645"
-          },
-          {
-            "commit": "e832a37",
-            "subject": "Merge pull request #1639"
-          },
-          {
-            "commit": "6c63345",
-            "subject": "Merge pull request #1667"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-03",
-        "code": 31,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "19dceff",
-            "subject": "pptx: index media, layouts, sections and table styles on export (#1761)"
-          },
-          {
-            "commit": "1eec8b2",
-            "subject": "model: group box charts and stack sums in one pass, share hierarchy labels, cap number formats (#1760)"
-          },
-          {
-            "commit": "32f069e",
-            "subject": "AV1, HEVC: count repeated-frame outputs incrementally and drop inherited entry-point storage (#1763)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-04",
-        "code": 27,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "85de6ca",
-            "subject": "Shape Fill: the gradient help says which kinds rotateWithShape keeps upright (#1843)"
-          },
-          {
-            "commit": "fc18a78",
-            "subject": "comment: reject malformed navigation indices (#1547)"
-          },
-          {
-            "commit": "144fd28",
-            "subject": "Use evaluated field values in the placed text so the PDF text layer shows the slide number (#1153) (#1192)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-05",
-        "code": 13,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "daeedd5",
-            "subject": "deckcraft-web: host messages through craft-web-host, and page host mode (#1895)"
-          },
-          {
-            "commit": "73de990",
-            "subject": "Show: Presenter View only with a second display (#1156)"
-          },
-          {
-            "commit": "2b6d27d",
-            "subject": "Fix Copying Images, Ctrl-C/Ctrl-V and within Deckcraft (#1658)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-06",
-        "code": 0,
-        "other": 1,
-        "samples": []
-      },
-      {
-        "d": "2026-11-07",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "fc35ad6",
-            "subject": "Fix format.paragraph silently left-aligning known align names (#1950)"
-          },
-          {
-            "commit": "0627fb2",
-            "subject": "deckcraft-web: window.deckcraft, the page command API from craft-web-api (#1932)"
-          },
-          {
-            "commit": "170c559",
-            "subject": "Reject invalid index in shape.adjust and shape.quickStyle (#1934)"
+            "commit": "d0711d8",
+            "subject": "Merge upstream/main into fix/macos-default-app-1305"
           }
         ]
       },
       {
         "d": "2026-11-08",
-        "code": 5,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "c4674f2",
-            "subject": "Make polynomial trendline fits independent of x scale and offset (#1982)"
-          },
-          {
-            "commit": "48e2203",
-            "subject": "Don't capitalize the word after a decimal point in sentence case (#1969)"
-          },
-          {
-            "commit": "02fbb6a",
-            "subject": "Notes: pin that Paste reaches the focused speaker-notes field, bare and inside the ⌘V batch (refs #1855) (#1856)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-09",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "0623b43",
-            "subject": "Updates: take craft-update from craft-libs main at 1b34eba41 (#1985)"
-          },
-          {
-            "commit": "61423ea",
-            "subject": "Updates: the updater reports installing, ready, installed and failed, and installs at exit (#1980)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-10",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "5484675",
-            "subject": "Ink: extend a stroke in place and cap a gesture's samples (#1770)"
-          },
-          {
-            "commit": "1e9c392",
-            "subject": "Spelling: remember failed compound tails (#1835)"
-          },
-          {
-            "commit": "c3fb184",
-            "subject": "engine: index font names and embedded faces instead of rescanning (#1749)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-11",
-        "code": 27,
-        "other": 3,
-        "samples": [
-          {
-            "commit": "eec4f59",
-            "subject": "AV1: decode tiles serially when parallel tile metadata copies would be huge (#1841)"
-          },
-          {
-            "commit": "988a492",
-            "subject": "PPTX: copy only used, bounded namespace declarations onto imported fragments (#1740)"
-          },
-          {
-            "commit": "2406ce4",
-            "subject": "chore: bump version to 0.18.1 for the Flatpak update fix (#2048)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-12",
-        "code": 7,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "9b1fe3f",
-            "subject": "PPTX: evaluate a custom geometry's guide lists once per coordinate space"
-          },
-          {
-            "commit": "653f596",
-            "subject": "Chart render: budget category-by-series cells"
-          },
-          {
-            "commit": "129efb1",
-            "subject": "fix(pptx): bound the chartEx writer's caches and series"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-13",
-        "code": 15,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "7a24b20",
-            "subject": "Document the PPTX slide-list import limit (#2103)"
-          },
-          {
-            "commit": "ef9ac9a",
-            "subject": "PPTX: preserve large connector adjustment guides (#2062)"
-          },
-          {
-            "commit": "eebede8",
-            "subject": "PPTX: preserve empty imported master text styles (#2058)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-14",
-        "code": 2,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "b0c77eb",
-            "subject": "ui-egui: cfg `opening_generation` off wasm32 and lint the wasm set with -D warnings (#1954) (#1961)"
-          },
-          {
-            "commit": "69379cf",
-            "subject": "Naming: use Diagram and Decorative Text for own features (#1981)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-15",
-        "code": 5,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "ab466cd",
-            "subject": "End a menu paste request the window never answers"
-          },
-          {
-            "commit": "9f03e90",
-            "subject": "An expired paste request keeps pictures; textless copies paste nothing"
-          },
-          {
-            "commit": "a4f7067",
-            "subject": "Paste and Match Formatting from a menu takes text only"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-16",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "a4f21ce",
-            "subject": "Apply review fixes"
-          },
-          {
-            "commit": "e37d7e8",
-            "subject": "Merge remote-tracking branch 'origin/main' into HEAD"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-06",
         "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "036359a",
-            "subject": "Merge current main and bind menu paste to the installed clipboard"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-07",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "16c9cf1",
-            "subject": "fix(#2139): remove blank line blocking formatting gate"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-09",
-        "code": 12,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "a198bef",
-            "subject": "Merge pull request #2853"
-          },
-          {
-            "commit": "690bd33",
-            "subject": "Merge pull request #2846"
-          },
-          {
-            "commit": "bdc54ed",
-            "subject": "Merge pull request #2845"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-10",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "d35f2a8",
-            "subject": "Merge pull request #2886"
-          },
-          {
-            "commit": "ba61029",
-            "subject": "Merge pull request #2885"
-          },
-          {
-            "commit": "2a1e9a5",
-            "subject": "text: do not draw Symbol code 0x60 as a grave accent in the fallback"
+            "commit": "e361a82",
+            "subject": "Merge upstream/main into fix/macos-default-app-1305"
           }
         ]
       },
       {
         "d": "2026-12-11",
-        "code": 6,
-        "other": 1,
+        "code": 4,
+        "other": 0,
         "samples": [
           {
-            "commit": "463487f",
-            "subject": "Merge pull request #2910"
+            "commit": "6a5abac",
+            "subject": "Use native Intel and Apple silicon macOS updates (#2933)"
           },
           {
-            "commit": "5d1d817",
-            "subject": "Merge pull request #2908"
+            "commit": "bc78433",
+            "subject": "Package and verify Intel and Apple silicon macOS nightlies (#2931)"
           },
           {
-            "commit": "f90e760",
-            "subject": "Keep GUI saves in presentation formats"
+            "commit": "5920836",
+            "subject": "packaging(macos): guard cross-arch CLI execution (#2756)"
           }
         ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 0,
+        "other": 2,
+        "samples": []
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.20.0-nightly.20261212.48910772078.1.g720c81d951b5",
+      "name": "deckcraft Nightly v0.20.0-nightly.20261212.48910772078.1.g720c81d951b5",
+      "ts": "2026-12-12T02:48:49Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261212.48910772078.1.g720c81d951b5",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.20.0-nightly.20261210.48446054534.1.ga198beff6d15",
       "name": "deckcraft Nightly v0.20.0-nightly.20261210.48446054534.1.ga198beff6d15",
@@ -1495,7 +1120,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.19.1-nightly.20261128.46170252267.1.g274ec864ec71",
@@ -1510,23 +1135,6 @@
         "Linux"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.19.1",
-      "name": "DeckCraft v0.19.1",
-      "ts": "2026-11-25T19:29:37Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1",
-      "changes": 85,
-      "new_contributors": 10,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -3956,11 +3564,11 @@
       "kind": "content"
     },
     {
-      "commit": "230b648",
-      "commit_full": "230b6485d91a8fc5e171082ed4dd9e7d8ea39ac1",
-      "commit_date": "2026-10-25T20:23:43-04:00",
-      "ts": "2026-10-26T00:23:43Z",
-      "message": "fix(windows): keep the shortcut icon after an update (#1114) (#1391)",
+      "commit": "decd6ea",
+      "commit_full": "decd6eaa14c91a59ad9d1d8eff901bd9646674ae",
+      "commit_date": "2026-10-25T18:12:08-03:00",
+      "ts": "2026-10-25T21:12:08Z",
+      "message": "fix(macos): say why Finder can't make DeckCraft the default app (#1305)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-24",
@@ -3979,11 +3587,11 @@
       "kind": "content"
     },
     {
-      "commit": "9cb5139",
-      "commit_full": "9cb51393b366049e93961b08fd7a47dfb1a56356",
-      "commit_date": "2026-10-30T15:42:30-04:00",
-      "ts": "2026-10-30T19:42:30Z",
-      "message": "Merge pull request #1533",
+      "commit": "b40c6b2",
+      "commit_full": "b40c6b22a7b888ac5f77ebc01ce191e8170b99a9",
+      "commit_date": "2026-10-25T18:25:40-03:00",
+      "ts": "2026-10-25T21:25:40Z",
+      "message": "fix(macos): don't call every /Volumes path a disk image (#1305)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-24",
@@ -4002,14 +3610,14 @@
       "kind": "content"
     },
     {
-      "commit": "8d278d7",
-      "commit_full": "8d278d71cb16c07544eee86ed3c397473839d714",
-      "commit_date": "2026-10-30T15:42:42-04:00",
-      "ts": "2026-10-30T19:42:42Z",
-      "message": "Merge pull request #1456",
+      "commit": "a6b677e",
+      "commit_full": "a6b677eea458e7739b3d1dfe18c03632d0821ddc",
+      "commit_date": "2026-10-26T07:08:03-03:00",
+      "ts": "2026-10-26T10:08:03Z",
+      "message": "Merge origin/main into fix/macos-default-app-1305",
       "stage": "alpha",
       "next_stage": "beta",
-      "last_updated": "2026-10-27",
+      "last_updated": "2026-10-24",
       "full_pct": 55.0,
       "full_range": null,
       "full_hours": [
@@ -4025,586 +3633,11 @@
       "kind": "content"
     },
     {
-      "commit": "5e85f73",
-      "commit_full": "5e85f73c5e32ae8fa1ff4a301665bf8dd9988608",
-      "commit_date": "2026-10-30T15:48:04-04:00",
-      "ts": "2026-10-30T19:48:04Z",
-      "message": "Merge pull request #1397",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-27",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "b3c36e8",
-      "commit_full": "b3c36e816aba35f175d4c67c0c45ec849a220f2a",
-      "commit_date": "2026-10-30T15:48:31-04:00",
-      "ts": "2026-10-30T19:48:31Z",
-      "message": "Merge pull request #1560",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f08e5f8",
-      "commit_full": "f08e5f86914dd2eb1c9b0e6e50cbf703a33d33de",
-      "commit_date": "2026-10-30T15:48:35-04:00",
-      "ts": "2026-10-30T19:48:35Z",
-      "message": "Merge pull request #1384",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f61b7a3",
-      "commit_full": "f61b7a34dd918e83f50c22b43519546786698ae6",
-      "commit_date": "2026-10-30T15:58:52-04:00",
-      "ts": "2026-10-30T19:58:52Z",
-      "message": "Merge pull request #1560",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "e279461",
-      "commit_full": "e279461ca7647c6e14c26fde40a9293da11ddf0e",
-      "commit_date": "2026-10-30T15:58:53-04:00",
-      "ts": "2026-10-30T19:58:53Z",
-      "message": "Merge pull request #1493",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "34cfc5b",
-      "commit_full": "34cfc5b20bf556a42b2b219f47ab29ee01f97f3a",
-      "commit_date": "2026-10-30T15:58:54-04:00",
-      "ts": "2026-10-30T19:58:54Z",
-      "message": "Merge pull request #1500",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "28756fc",
-      "commit_full": "28756fc75528a95476721487b10fc4f096dfe73c",
-      "commit_date": "2026-10-30T15:59:10-04:00",
-      "ts": "2026-10-30T19:59:10Z",
-      "message": "Merge pull request #1462",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "dc1fc8d",
-      "commit_full": "dc1fc8d83b48ae1c7d7c75ee2fcc73984bbb7a3b",
-      "commit_date": "2026-10-30T16:05:27-04:00",
-      "ts": "2026-10-30T20:05:27Z",
-      "message": "Merge pull request #1418",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "3dc66ac",
-      "commit_full": "3dc66ac1a5cebf8ee65d0bba7c613540f232257a",
-      "commit_date": "2026-10-30T16:05:36-04:00",
-      "ts": "2026-10-30T20:05:36Z",
-      "message": "Merge pull request #1417",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "81eff03",
-      "commit_full": "81eff036d2f75dc324b09fcfd5837d777cd603e9",
-      "commit_date": "2026-10-30T16:08:18-04:00",
-      "ts": "2026-10-30T20:08:18Z",
-      "message": "Merge pull request #1439",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "ae08bbe",
-      "commit_full": "ae08bbe62d29844324170087224c124ea143839b",
-      "commit_date": "2026-10-30T16:08:20-04:00",
-      "ts": "2026-10-30T20:08:20Z",
-      "message": "Merge pull request #1546",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-29",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "861879f",
-      "commit_full": "861879f8ee23bd0f6a41c56ded99a859ccd30f87",
-      "commit_date": "2026-10-31T00:51:49-04:00",
-      "ts": "2026-10-31T04:51:49Z",
-      "message": "Merge pull request #1519",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-30",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "d92874f",
-      "commit_full": "d92874f5414a262df545c6c6b3a2ec6cddd71740",
-      "commit_date": "2026-10-31T00:56:17-04:00",
-      "ts": "2026-10-31T04:56:17Z",
-      "message": "Merge pull request #1574",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-30",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "a3fbf02",
-      "commit_full": "a3fbf02952839c223df600dc33106a2dbc65be1b",
-      "commit_date": "2026-10-31T01:06:52-04:00",
-      "ts": "2026-10-31T05:06:52Z",
-      "message": "docs: tidy agent, contributor and roadmap docs (#1592)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-30",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f4fcac9",
-      "commit_full": "f4fcac9f2d49f7fb642c62abf271d585381a3668",
-      "commit_date": "2026-11-02T04:51:18-05:00",
-      "ts": "2026-11-02T09:51:18Z",
-      "message": "Merge pull request #1623",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-01",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f68150e",
-      "commit_full": "f68150ee10966d71f187869a1c2e40f06aa2f047",
-      "commit_date": "2026-11-02T19:02:14-05:00",
-      "ts": "2026-11-03T00:02:14Z",
-      "message": "Replace the Account page with About (#1697)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "3c8dc6b",
-      "commit_full": "3c8dc6bc982996e310a0dd452f02c2da1d09c394",
-      "commit_date": "2026-11-02T23:07:49-05:00",
-      "ts": "2026-11-03T04:07:49Z",
-      "message": "Merge pull request #1693",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "6c1170a",
-      "commit_full": "6c1170af628ffdfa224e6b686d8e72e60fc6d8ef",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1721",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "996ca4d",
-      "commit_full": "996ca4dd65f0e77d0fda90fa783d7716ec1b31ec",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1722",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "1d18101",
-      "commit_full": "1d181017f6e2eb544d30d0a252f31837bfd2d322",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1723",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "9f01f2e",
-      "commit_full": "9f01f2ebdb3d5181da50af114f951890c6f73ff5",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1707",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "3f29dcc",
-      "commit_full": "3f29dccc0a27198971c83c454d7689a5708d571d",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1717",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-02",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "ef55104",
-      "commit_full": "ef55104799c0768841cec4a7cc06e5fd0bfa0b1e",
-      "commit_date": "2026-11-03T08:52:49-05:00",
-      "ts": "2026-11-03T13:52:49Z",
-      "message": "Merge pull request #1719",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-03",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "50e0249",
-      "commit_full": "50e02490b36f167d907c2672b1072b77c37a0b91",
-      "commit_date": "2026-11-03T08:53:01-05:00",
-      "ts": "2026-11-03T13:53:01Z",
-      "message": "Merge pull request #1720",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-03",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "aa13eeb",
-      "commit_full": "aa13eeb45e0f84afc8ee7dc803fe2c4471def478",
-      "commit_date": "2026-11-03T08:54:48-05:00",
-      "ts": "2026-11-03T13:54:48Z",
-      "message": "Integration: community PR wave 10 (one bodyPr attribute chain, reuse imports, doc headers folded)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-03",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "editorial"
-    },
-    {
-      "commit": "9d36b59",
-      "commit_full": "9d36b5931cf93b36605eb5c8173260a2a346ccf5",
-      "commit_date": "2026-11-04T15:15:59-05:00",
-      "ts": "2026-11-04T20:15:59Z",
-      "message": "Ogg: include recovered tail packets in Opus duration (#1862)",
+      "commit": "e361a82",
+      "commit_full": "e361a827a6d5868734797719563f8223a2f29f70",
+      "commit_date": "2026-11-07T22:10:06-03:00",
+      "ts": "2026-11-08T01:10:06Z",
+      "message": "Merge upstream/main into fix/macos-default-app-1305",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-04",
@@ -4623,198 +3656,14 @@
       "kind": "content"
     },
     {
-      "commit": "9998ee5",
-      "commit_full": "9998ee5e07a7821cf7a6577a2f2d98125bc90b57",
-      "commit_date": "2026-11-05T05:59:44+01:00",
-      "ts": "2026-11-05T04:59:44Z",
-      "message": "Web: open and save through a framing page (?host=parent) (#1809)",
+      "commit": "13bed93",
+      "commit_full": "13bed934dd9f2cc86a992f8b392746996674075c",
+      "commit_date": "2026-12-11T11:41:01-03:00",
+      "ts": "2026-12-11T14:41:01Z",
+      "message": "Merge origin/main into fix/macos-default-app-1305",
       "stage": "alpha",
       "next_stage": "beta",
-      "last_updated": "2026-11-04",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "2b6d27d",
-      "commit_full": "2b6d27d52575aa283df65dcab754e9e22307b094",
-      "commit_date": "2026-11-05T05:59:48+01:00",
-      "ts": "2026-11-05T04:59:48Z",
-      "message": "Fix Copying Images, Ctrl-C/Ctrl-V and within Deckcraft (#1658)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-04",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "73de990",
-      "commit_full": "73de9900a7105340bec8505c14f322a9037990ad",
-      "commit_date": "2026-11-05T12:51:16+01:00",
-      "ts": "2026-11-05T11:51:16Z",
-      "message": "Show: Presenter View only with a second display (#1156)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-04",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "35166b3",
-      "commit_full": "35166b384184199bbc8883c873e87bbca2edf62d",
-      "commit_date": "2026-11-11T14:47:18-05:00",
-      "ts": "2026-11-11T19:47:18Z",
-      "message": "Media: Opus, Ogg, MP4 and Matroska come from craft-libs (#2047)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-11",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "6166cb0",
-      "commit_full": "6166cb0870e80e9510c049653d3534bff1b8c04f",
-      "commit_date": "2026-11-13T10:36:39+01:00",
-      "ts": "2026-11-13T09:36:39Z",
-      "message": "PPTX: report missing slide relationships and refuse over-limit lists (#1951)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-11",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "7a24b20",
-      "commit_full": "7a24b20c8e82fdbd3317f90f237f290e0d1c38be",
-      "commit_date": "2026-11-13T16:28:51Z",
-      "ts": "2026-11-13T16:28:51Z",
-      "message": "Document the PPTX slide-list import limit (#2103)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-11",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "f3632f7",
-      "commit_full": "f3632f7c28d7c2c3c74c5335ea1d230ba58479c2",
-      "commit_date": "2026-11-15T12:11:13+04:30",
-      "ts": "2026-11-15T07:41:13Z",
-      "message": "Paste from the ribbon and menus pastes the system clipboard (#2128)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "e37d7e8",
-      "commit_full": "e37d7e83687c806e7c64d1f75037f5e8d6c3598f",
-      "commit_date": "2026-11-16T14:00:19+04:30",
-      "ts": "2026-11-16T09:30:19Z",
-      "message": "Merge remote-tracking branch 'origin/main' into HEAD",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "036359a",
-      "commit_full": "036359adf487411de1326f96237a278a65432c60",
-      "commit_date": "2026-12-06T18:12:21+04:30",
-      "ts": "2026-12-06T13:42:21Z",
-      "message": "Merge current main and bind menu paste to the installed clipboard",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-06",
       "full_pct": 55.0,
       "full_range": null,
       "full_hours": [
@@ -4828,76 +3677,7 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "estimates"
-    },
-    {
-      "commit": "c21f8ef",
-      "commit_full": "c21f8ef2561b18c33326099700855ce27d32a8d0",
-      "commit_date": "2026-12-09T16:39:21+04:30",
-      "ts": "2026-12-09T12:09:21Z",
-      "message": "Merge main while documenting pending asynchronous text-only paste contract",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "1614494",
-      "commit_full": "16144944f62151f477f4be0293972282adbb820c",
-      "commit_date": "2026-12-09T12:13:19Z",
-      "ts": "2026-12-09T12:13:19Z",
-      "message": "Merge pull request #2345",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
-    },
-    {
-      "commit": "0571c86",
-      "commit_full": "0571c861c8cbeb7643167b953bd9e212f22ebed7",
-      "commit_date": "2026-12-09T13:31:05Z",
-      "ts": "2026-12-09T13:31:05Z",
-      "message": "Merge pull request #2120",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-06",
-      "full_pct": 55.0,
-      "full_range": null,
-      "full_hours": [
-        340,
-        600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
-      "mainstream_pct": 53.0,
-      "essentials_pct": 62.0,
-      "breadth_pct": 62.0,
-      "full_prev": 55.0,
-      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-11T10:59:56+00:00"
+  "updated_at": "2026-12-12T03:56:23+00:00"
 }

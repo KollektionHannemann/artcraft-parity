@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "778f8f0",
-  "latest_commit_date": "2026-12-09T08:53:33-08:00",
-  "latest_message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)",
+  "latest_commit": "e6fbf01",
+  "latest_commit_date": "2026-12-11T19:21:11-08:00",
+  "latest_message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -423,14 +423,14 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 22,
+    "revisions": 23,
     "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-09T16:53:33Z",
-      "kind": "content",
-      "commit": "778f8f0",
-      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
-      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)"
+      "ts": "2026-12-12T03:21:11Z",
+      "kind": "editorial",
+      "commit": "e6fbf01",
+      "commit_full": "e6fbf01f1cfc8b74373a011bf9a046249edc49ce",
+      "message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)"
     },
     "last_update": {
       "ts": "2026-12-09T16:53:33Z",
@@ -443,22 +443,21 @@
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 21.5,
+    "level": "active",
+    "score": 19.9,
     "active_days_7d": 7,
-    "changes_7d": 171,
-    "changes_14d": 204,
-    "housekeeping_7d": 8,
+    "changes_7d": 189,
+    "changes_14d": 225,
+    "housekeeping_7d": 10,
     "last_code_change": {
-      "ts": "2026-12-11T08:35:38Z",
-      "commit": "649f276",
-      "commit_full": "649f2768dcfa3dfd41bbff4d8b8321d9b7393ab0",
-      "subject": "engine: write voice-over and preview WAVs through craft-audio (#5932)"
+      "ts": "2026-12-12T03:32:47Z",
+      "commit": "f348f0f",
+      "commit_full": "f348f0f09769d7fba1c21ae7e20db03ce4260c08",
+      "subject": "#5033: Proxy queue test waits for progress, not for a fixed minute (#5975)"
     },
-    "last_commit_ts": "2026-12-11T08:35:38Z",
+    "last_commit_ts": "2026-12-12T03:32:47Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
-      3,
       4,
       0,
       8,
@@ -471,7 +470,8 @@
       30,
       37,
       56,
-      21
+      43,
+      2
     ],
     "days": [
       {
@@ -1733,20 +1733,35 @@
       },
       {
         "d": "2026-12-11",
-        "code": 21,
+        "code": 43,
         "other": 1,
         "samples": [
           {
-            "commit": "649f276",
-            "subject": "engine: write voice-over and preview WAVs through craft-audio (#5932)"
+            "commit": "c04952a",
+            "subject": "render: a masked Auto Reframe zooms inside its layer again (#5951)"
           },
           {
-            "commit": "afd8d5e",
-            "subject": "Merge pull request #5902"
+            "commit": "ff02256",
+            "subject": "render: Auto Reframe's cover scales about the clip's centre (#5949)"
           },
           {
-            "commit": "25d534e",
-            "subject": "Merge pull request #5884"
+            "commit": "2a0877f",
+            "subject": "import: take the Tape Name from a MOV's timecode track reel (#4092) (#4097)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 2,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "f348f0f",
+            "subject": "#5033: Proxy queue test waits for progress, not for a fixed minute (#5975)"
+          },
+          {
+            "commit": "e6fbf01",
+            "subject": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)"
           }
         ]
       }
@@ -2456,7 +2471,30 @@
       "breadth_pct": 86.0,
       "full_prev": 56.0,
       "kind": "content"
+    },
+    {
+      "commit": "e6fbf01",
+      "commit_full": "e6fbf01f1cfc8b74373a011bf9a046249edc49ce",
+      "commit_date": "2026-12-11T19:21:11-08:00",
+      "ts": "2026-12-12T03:21:11Z",
+      "message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-09",
+      "full_pct": 56.0,
+      "full_range": null,
+      "full_hours": [
+        1450,
+        2600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Premiere Pro 2026 (26.5.2)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 60.0,
+      "breadth_pct": 86.0,
+      "full_prev": 56.0,
+      "kind": "editorial"
     }
   ],
-  "updated_at": "2026-12-11T10:58:54+00:00"
+  "updated_at": "2026-12-12T03:55:56+00:00"
 }

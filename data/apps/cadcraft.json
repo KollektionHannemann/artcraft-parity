@@ -317,8 +317,8 @@
   "parity": {
     "tracked_since": "2026-10-10T18:13:04Z",
     "value_since": "2026-10-10T18:13:04Z",
-    "releases_since": 1,
-    "releases_since_capped": true,
+    "releases_since": 0,
+    "releases_since_capped": false,
     "revisions_since": 16,
     "hours_since": null,
     "areas_since": null,
@@ -348,21 +348,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.8,
+    "score": 12.9,
     "active_days_7d": 5,
-    "changes_7d": 83,
-    "changes_14d": 165,
-    "housekeeping_7d": 3,
+    "changes_7d": 86,
+    "changes_14d": 150,
+    "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-11T05:42:43Z",
-      "commit": "aed4156",
-      "commit_full": "aed41565a843ab6fe80c670c8a36ec4d1748e108",
-      "subject": "chore: release 0.22.0 (bump craft-libs, version) (#4006)"
+      "ts": "2026-12-11T21:12:11Z",
+      "commit": "db5d847",
+      "commit_full": "db5d8474e2d3caa26ea6800838f17ea78b27038e",
+      "subject": "Use native Intel and Apple silicon macOS updates (#4041)"
     },
-    "last_commit_ts": "2026-12-11T05:42:43Z",
+    "last_commit_ts": "2026-12-12T00:16:14Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
-      18,
       3,
       11,
       15,
@@ -375,7 +374,8 @@
       17,
       2,
       4,
-      21
+      24,
+      0
     ],
     "days": [
       {
@@ -1400,26 +1400,48 @@
       },
       {
         "d": "2026-12-11",
-        "code": 21,
+        "code": 24,
         "other": 1,
         "samples": [
           {
-            "commit": "aed4156",
-            "subject": "chore: release 0.22.0 (bump craft-libs, version) (#4006)"
+            "commit": "db5d847",
+            "subject": "Use native Intel and Apple silicon macOS updates (#4041)"
           },
           {
-            "commit": "1da523d",
-            "subject": "fix(io/pdf): cull text glyphs outside plot clip bounds (#3264)"
+            "commit": "629fd10",
+            "subject": "Package and verify Intel and Apple silicon macOS nightlies (#4037)"
           },
           {
-            "commit": "f110a29",
-            "subject": "MOVE, ROTATE, SCALE and the other transforms name the objects they cannot transform (#3945) (#3956)"
+            "commit": "6d585ee",
+            "subject": "packaging(macos): guard cross-arch CLI execution (#3884)"
           }
         ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 0,
+        "other": 2,
+        "samples": []
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261212.48909035299.1.g47d9d01f98f5",
+      "name": "cadcraft Nightly v0.21.0-nightly.20261212.48909035299.1.g47d9d01f98f5",
+      "ts": "2026-12-12T01:58:39Z",
+      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261212.48909035299.1.g47d9d01f98f5",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
     {
       "tag": "v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
       "name": "cadcraft Nightly v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
@@ -1434,7 +1456,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
@@ -1450,7 +1472,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261209.48198970437.1.g6619368abd30",
@@ -1466,7 +1488,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261207.47724773395.1.g787864e05626",
@@ -1482,7 +1504,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261205.47456618767.1.g0fcbe92a4544",
@@ -1498,7 +1520,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261204.47284584254.1.ge3feeacabbe6",
@@ -1514,7 +1536,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261202.46783602376.1.g5f751ee30d04",
@@ -1530,7 +1552,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261201.46550361959.1.ga1927ea8974c",
@@ -1546,7 +1568,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
@@ -1562,7 +1584,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
@@ -1578,7 +1600,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.21.0-nightly.20261129.46215226342.1.g4118ce9a8f7e",
@@ -1593,23 +1615,6 @@
         "Linux"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.21.0",
-      "name": "CADCraft v0.21.0",
-      "ts": "2026-11-28T21:31:59Z",
-      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0",
-      "changes": 283,
-      "new_contributors": 38,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -2008,5 +2013,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-11T11:00:03+00:00"
+  "updated_at": "2026-12-12T03:56:25+00:00"
 }

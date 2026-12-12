@@ -99,21 +99,20 @@
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.1,
-    "active_days_7d": 3,
-    "changes_7d": 9,
-    "changes_14d": 25,
-    "housekeeping_7d": 5,
+    "score": 5.8,
+    "active_days_7d": 5,
+    "changes_7d": 13,
+    "changes_14d": 22,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-10T13:52:15Z",
-      "commit": "3922f9d",
-      "commit_full": "3922f9dc425de9b642ae774699ac64c298090143",
-      "subject": "test(ui): give the cancelled-preview recook wait a 60 s deadline (#407)"
+      "ts": "2026-12-12T01:12:26Z",
+      "commit": "66008fc",
+      "commit_full": "66008fcf601feea8c2913f68875b58180c5b115a",
+      "subject": "Speed up material cooking, previews and graph editing (#400)"
     },
-    "last_commit_ts": "2026-12-11T03:29:46Z",
+    "last_commit_ts": "2026-12-12T01:12:26Z",
     "repo_since": "2026-11-01T19:58:46Z",
     "window": [
-      7,
       3,
       0,
       1,
@@ -126,7 +125,8 @@
       0,
       0,
       1,
-      0
+      3,
+      1
     ],
     "days": [
       {
@@ -680,9 +680,33 @@
       },
       {
         "d": "2026-12-11",
-        "code": 0,
+        "code": 3,
         "other": 1,
-        "samples": []
+        "samples": [
+          {
+            "commit": "fe096f7",
+            "subject": "Use native Intel and Apple silicon macOS updates (#413)"
+          },
+          {
+            "commit": "193288b",
+            "subject": "Package and verify Intel and Apple silicon macOS nightlies (#411)"
+          },
+          {
+            "commit": "30f5ff4",
+            "subject": "packaging(macos): guard cross-arch CLI execution and enforce exact lipo archs (#382)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 1,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "66008fc",
+            "subject": "Speed up material cooking, previews and graph editing (#400)"
+          }
+        ]
       }
     ]
   },
@@ -943,5 +967,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-11T11:00:27+00:00"
+  "updated_at": "2026-12-12T03:56:33+00:00"
 }
