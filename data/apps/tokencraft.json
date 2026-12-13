@@ -36,22 +36,21 @@
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 6.8,
-    "active_days_7d": 4,
-    "changes_7d": 16,
-    "changes_14d": 206,
-    "housekeeping_7d": 0,
+    "level": "active",
+    "score": 9.8,
+    "active_days_7d": 5,
+    "changes_7d": 20,
+    "changes_14d": 170,
+    "housekeeping_7d": 1,
     "last_code_change": {
-      "ts": "2026-12-10T06:07:55Z",
-      "commit": "2190340",
-      "commit_full": "2190340b80cb117790301d2a0620d579127bbfd6",
-      "subject": "Reorganize the TokenCraft dashboard"
+      "ts": "2026-12-13T02:32:14Z",
+      "commit": "235af3e",
+      "commit_full": "235af3e3f002d5172822eaf77fc0d618ff88ff9c",
+      "subject": "Coordinate the shared wallet and Craft ID schema rollout"
     },
-    "last_commit_ts": "2026-12-10T06:07:55Z",
+    "last_commit_ts": "2026-12-13T02:32:14Z",
     "repo_since": "2026-07-04T17:45:50Z",
     "window": [
-      47,
       107,
       0,
       5,
@@ -62,9 +61,10 @@
       4,
       4,
       0,
-      1,
+      3,
       0,
-      0
+      7,
+      2
     ],
     "days": [
       {
@@ -415,12 +415,54 @@
       },
       {
         "d": "2026-12-10",
-        "code": 1,
+        "code": 3,
         "other": 0,
         "samples": [
           {
+            "commit": "b1a9f34",
+            "subject": "Verify shared-wallet holds at TokenCraft provider dispatch"
+          },
+          {
+            "commit": "89ef410",
+            "subject": "Integrate TokenCraft billing and jobs with the Craft Wallet sandbox"
+          },
+          {
             "commit": "2190340",
             "subject": "Reorganize the TokenCraft dashboard"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 7,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "7f9c1ed",
+            "subject": "Keep hosted TokenCraft fixture connector ports stable"
+          },
+          {
+            "commit": "0bb42f2",
+            "subject": "Show shared wallet funding limits and confirmed checkout closure"
+          },
+          {
+            "commit": "45fe220",
+            "subject": "Decline reservations for closed Craft Wallet accounts"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "235af3e",
+            "subject": "Coordinate the shared wallet and Craft ID schema rollout"
+          },
+          {
+            "commit": "226a742",
+            "subject": "Accept opaque Craft Wallet receipt IDs"
           }
         ]
       }
@@ -429,5 +471,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-12T03:57:27+00:00"
+  "updated_at": "2026-12-13T08:02:20+00:00"
 }

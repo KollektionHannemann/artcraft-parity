@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 42.8,
+    "score": 41.6,
     "active_days_7d": 7,
-    "changes_7d": 2377,
-    "changes_14d": 4202,
-    "housekeeping_7d": 51,
+    "changes_7d": 2169,
+    "changes_14d": 4111,
+    "housekeeping_7d": 52,
     "last_code_change": {
-      "ts": "2026-12-12T18:24:32Z",
-      "commit": "2429a1f",
-      "commit_full": "2429a1f94fd57411738f708cd5a09ff802f48192",
-      "subject": "Merge #31376: Parameters: a value a sketch cannot take names only the constraints it conflicts with"
+      "ts": "2026-12-13T07:20:04Z",
+      "commit": "89152f5",
+      "commit_full": "89152f5173e76051b5783b9c28ba5cf85283446b",
+      "subject": "Merge #31747: Kernel loopback: answer a held body's mass with solidcore's own integration"
     },
-    "last_commit_ts": "2026-12-12T18:24:32Z",
+    "last_commit_ts": "2026-12-13T07:20:04Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      247,
       317,
       258,
       198,
@@ -93,7 +92,8 @@
       402,
       394,
       329,
-      173
+      232,
+      97
     ],
     "days": [
       {
@@ -1352,26 +1352,79 @@
       },
       {
         "d": "2026-12-12",
-        "code": 173,
-        "other": 11,
+        "code": 232,
+        "other": 12,
         "samples": [
           {
-            "commit": "2429a1f",
-            "subject": "Merge #31376: Parameters: a value a sketch cannot take names only the constraints it conflicts with"
+            "commit": "b7360a2",
+            "subject": "Merge #31565: Release 0.63.0: version bump and format fold"
           },
           {
-            "commit": "d2fb9af",
-            "subject": "Merge #31351: Delete: refusing a sketch region says what to do instead (#31346)"
+            "commit": "e508845",
+            "subject": "Merge #31263: Sheet metal: Measure Sheet Metal Body gives the surface point where a moved or copied body is shown"
           },
           {
-            "commit": "e008c21",
-            "subject": "Merge #31301: Appearance: Paste Look on a face of a moved part pastes onto that face, instead of saying no face is there"
+            "commit": "5106529",
+            "subject": "Merge #31210: Minimum Radius Analysis: hidden bodies are left out of the list and the picks, instead of answering a radius nobody can see"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "code": 97,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "89152f5",
+            "subject": "Merge #31747: Kernel loopback: answer a held body's mass with solidcore's own integration"
+          },
+          {
+            "commit": "da87966",
+            "subject": "Merge #31679: Preferences: choose the kernel the designs are built on, switched while the app runs"
+          },
+          {
+            "commit": "6fa3c16",
+            "subject": "Merge #31560: geom: tess is solidcore-nurbs' plan evaluator; the identity conversions go"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.63.0-nightly.20261213.212.1",
+      "name": "SolidCraft v0.63.0-nightly.20261213.212.1 (nightly)",
+      "ts": "2026-12-13T06:08:36Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.63.0-nightly.20261213.212.1",
+      "changes": 102,
+      "new_contributors": 1,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
+    {
+      "tag": "v0.63.0",
+      "name": "SolidCraft v0.63.0",
+      "ts": "2026-12-13T01:44:30Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.63.0",
+      "changes": 185,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.62.0-nightly.20261212.210.1",
       "name": "SolidCraft v0.62.0-nightly.20261212.210.1 (nightly)",
@@ -1532,40 +1585,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.3",
       "changes": 38,
       "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.58.2-nightly.20261208.198.1",
-      "name": "SolidCraft v0.58.2-nightly.20261208.198.1 (nightly)",
-      "ts": "2026-12-08T06:00:55Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.2-nightly.20261208.198.1",
-      "changes": 18,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.58.2",
-      "name": "SolidCraft v0.58.2",
-      "ts": "2026-12-08T05:38:38Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.58.2",
-      "changes": 107,
-      "new_contributors": 2,
       "platforms": [
         "macOS",
         "Windows",
@@ -2987,5 +3006,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-12T19:07:18+00:00"
+  "updated_at": "2026-12-13T08:02:05+00:00"
 }
