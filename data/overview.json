@@ -31,6 +31,28 @@
   ],
   "latest_events": [
     {
+      "id": "lightcraft",
+      "name": "LightCraft",
+      "type": "release",
+      "ts": "2026-12-13T22:58:14Z",
+      "tag": "v0.23.0",
+      "kind": "minor",
+      "changes": 355,
+      "url": "https://github.com/storytold/lightcraft/releases/tag/v0.23.0",
+      "prerelease": false
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "type": "release",
+      "ts": "2026-12-13T08:34:59Z",
+      "tag": "v0.21.0-nightly.20261213.49079712089.1.g7374341f4754",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261213.49079712089.1.g7374341f4754",
+      "prerelease": true
+    },
+    {
       "id": "texturecraft",
       "name": "TextureCraft",
       "type": "release",
@@ -443,40 +465,18 @@
       "changes": null,
       "url": "https://github.com/UCSLabs/mailcraft/releases/tag/v0.17.1",
       "prerelease": false
-    },
-    {
-      "id": "photocraft",
-      "name": "PhotoCraft",
-      "type": "release",
-      "ts": "2026-12-10T22:33:27Z",
-      "tag": "v0.24.6",
-      "kind": "patch",
-      "changes": 59,
-      "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6",
-      "prerelease": false
-    },
-    {
-      "id": "vectorcraft",
-      "name": "VectorCraft",
-      "type": "release",
-      "ts": "2026-12-10T14:23:01Z",
-      "tag": "v0.25.3-nightly.20261210.48490319672.1.gf6f77a6eaf75",
-      "kind": "patch",
-      "changes": null,
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.3-nightly.20261210.48490319672.1.gf6f77a6eaf75",
-      "prerelease": true
     }
   ],
   "release_waves": [
     {
       "day": "2026-12-13",
-      "apps": 1,
-      "changes": 185,
+      "apps": 2,
+      "changes": 540,
       "largest": {
-        "id": "solidcraft",
-        "name": "SolidCraft",
-        "tag": "v0.63.0",
-        "changes": 185
+        "id": "lightcraft",
+        "name": "LightCraft",
+        "tag": "v0.23.0",
+        "changes": 355
       }
     },
     {
@@ -603,18 +603,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 5.8,
+        "score": 6.3,
         "active_days_7d": 5,
-        "changes_7d": 12,
-        "changes_14d": 16,
+        "changes_7d": 14,
+        "changes_14d": 18,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-13T03:41:24Z",
-          "commit": "9c352ba",
-          "commit_full": "9c352ba017d4df61ca84df8524c4e1855bb18dff",
-          "subject": "Part 23 is made for discard and project switches only. Some claim files"
+          "ts": "2026-12-13T22:49:21Z",
+          "commit": "1094347",
+          "commit_full": "1094347abec19d0af8f654c193f55a2d8173dbc3",
+          "subject": "Open Import Resources for dropped images (#1083)"
         },
-        "last_commit_ts": "2026-12-13T03:41:24Z",
+        "last_commit_ts": "2026-12-13T22:49:21Z",
         "repo_since": "2026-10-14T18:33:13Z",
         "window": [
           2,
@@ -630,7 +630,7 @@
           0,
           0,
           4,
-          4
+          6
         ]
       },
       "release": {
@@ -701,7 +701,7 @@
         "value_since": "2026-11-30T23:11:50Z",
         "releases_since": 2,
         "releases_since_capped": false,
-        "revisions_since": 32,
+        "revisions_since": 34,
         "hours_since": null,
         "areas_since": null,
         "changes": 1,
@@ -718,39 +718,39 @@
         }
       },
       "roadmap": {
-        "revisions": 303,
-        "revisions_7d": 14,
+        "revisions": 305,
+        "revisions_7d": 16,
         "last_revision": {
-          "ts": "2026-12-12T08:11:07Z",
+          "ts": "2026-12-13T10:04:40Z",
           "kind": "content",
-          "commit": "9c624c5",
-          "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
-          "message": "Speed up PDF saves with small raster effects (#11827)"
+          "commit": "fa726d6",
+          "commit_full": "fa726d6948c264896946b45e607c172154d1ec2d",
+          "message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)"
         },
         "last_update": {
-          "ts": "2026-12-12T08:11:07Z",
+          "ts": "2026-12-13T10:04:40Z",
           "kind": "content",
-          "commit": "9c624c5",
-          "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
-          "message": "Speed up PDF saves with small raster effects (#11827)"
+          "commit": "fa726d6",
+          "commit_full": "fa726d6948c264896946b45e607c172154d1ec2d",
+          "message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)"
         },
         "self_reported": "2026-11-22"
       },
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 32.4,
+        "score": 34.1,
         "active_days_7d": 7,
-        "changes_7d": 534,
-        "changes_14d": 1147,
+        "changes_7d": 628,
+        "changes_14d": 1241,
         "housekeeping_7d": 14,
         "last_code_change": {
-          "ts": "2026-12-13T08:00:22Z",
-          "commit": "28f462b",
-          "commit_full": "28f462b4509a1d821944a0952b48f65c6edfa630",
-          "subject": "Scripting: point writes leave the same selection when an action plays them again (#11944)"
+          "ts": "2026-12-13T23:45:12Z",
+          "commit": "e1e2af2",
+          "commit_full": "e1e2af21f4cc5f825b1a44df4eb914c0ad4165de",
+          "subject": "Pan the canvas with pointer motion while holding Space (#12012)"
         },
-        "last_commit_ts": "2026-12-13T08:00:22Z",
+        "last_commit_ts": "2026-12-13T23:45:12Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           74,
@@ -766,7 +766,7 @@
           81,
           83,
           149,
-          41
+          135
         ]
       },
       "release": {
@@ -796,11 +796,11 @@
           "v": 67.0
         },
         {
-          "t": "2026-12-12T08:11:07Z",
+          "t": "2026-12-13T10:04:40Z",
           "v": 67.0
         }
       ],
-      "history_len": 303
+      "history_len": 305
     },
     {
       "repo_url": "https://github.com/storytold/lightcraft",
@@ -832,7 +832,7 @@
       "parity": {
         "tracked_since": "2026-10-10T18:25:15Z",
         "value_since": "2026-12-06T18:02:22Z",
-        "releases_since": 0,
+        "releases_since": 1,
         "releases_since_capped": false,
         "revisions_since": 1,
         "hours_since": null,
@@ -871,19 +871,19 @@
       },
       "milestone": null,
       "activity": {
-        "level": "active",
-        "score": 19.1,
+        "level": "buzzing",
+        "score": 20.4,
         "active_days_7d": 7,
-        "changes_7d": 209,
-        "changes_14d": 214,
+        "changes_7d": 217,
+        "changes_14d": 222,
         "housekeeping_7d": 12,
         "last_code_change": {
-          "ts": "2026-12-13T07:28:10Z",
-          "commit": "d23b973",
-          "commit_full": "d23b973dc1d5350a2c1f1b22f5b7e13d4988cb24",
-          "subject": "Crop & Rotate: let the system move the rotation pointer between redraws (#1643) (#5565)"
+          "ts": "2026-12-13T19:36:38Z",
+          "commit": "a309623",
+          "commit_full": "a30962386a800cd5a6fe6d1f27b0a8b8c04291b9",
+          "subject": "Merge pull request #3939"
         },
-        "last_commit_ts": "2026-12-13T07:28:10Z",
+        "last_commit_ts": "2026-12-13T19:36:38Z",
         "repo_since": "2026-09-30T14:04:12Z",
         "window": [
           0,
@@ -899,16 +899,16 @@
           39,
           31,
           25,
-          5
+          13
         ]
       },
       "release": {
-        "tag": "v0.22.0",
-        "name": "LightCraft v0.22.0",
-        "ts": "2026-11-28T21:39:38Z",
-        "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
-        "changes": 212,
-        "new_contributors": 6,
+        "tag": "v0.23.0",
+        "name": "LightCraft v0.23.0",
+        "ts": "2026-12-13T22:58:14Z",
+        "url": "https://github.com/storytold/lightcraft/releases/tag/v0.23.0",
+        "changes": 355,
+        "new_contributors": 38,
         "platforms": [
           "macOS",
           "Windows",
@@ -1012,19 +1012,19 @@
       },
       "milestone": null,
       "activity": {
-        "level": "active",
-        "score": 18.5,
-        "active_days_7d": 6,
-        "changes_7d": 152,
-        "changes_14d": 677,
+        "level": "buzzing",
+        "score": 21.7,
+        "active_days_7d": 7,
+        "changes_7d": 160,
+        "changes_14d": 685,
         "housekeeping_7d": 7,
         "last_code_change": {
-          "ts": "2026-12-12T20:55:17Z",
-          "commit": "7374341",
-          "commit_full": "7374341f4754ab27e21ed29d8810944c40e3990b",
-          "subject": "Move egui to dab3e05b and winit to 60d49bec: a minimized window isn't painted (#10719)"
+          "ts": "2026-12-13T23:43:00Z",
+          "commit": "128fbb0",
+          "commit_full": "128fbb0b1cd41a6f2d0e6061dfc55f0a174a2551",
+          "subject": "Land 12 approved PRs (2026-12-13) (#10825)"
         },
-        "last_commit_ts": "2026-12-12T20:55:17Z",
+        "last_commit_ts": "2026-12-13T23:43:00Z",
         "repo_since": "2026-10-06T00:23:39Z",
         "window": [
           6,
@@ -1040,7 +1040,7 @@
           14,
           3,
           9,
-          0
+          8
         ]
       },
       "release": {
@@ -1133,18 +1133,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 23.3,
+        "score": 24.4,
         "active_days_7d": 7,
-        "changes_7d": 233,
-        "changes_14d": 268,
+        "changes_7d": 258,
+        "changes_14d": 293,
         "housekeeping_7d": 11,
         "last_code_change": {
-          "ts": "2026-12-13T07:24:29Z",
-          "commit": "d2c3768",
-          "commit_full": "d2c37689714b4f960edc811808f2b5e996c28d56",
-          "subject": "codecs: bound raw MPEG Layer I/II decoding by the decode budget (#5277)"
+          "ts": "2026-12-13T22:22:16Z",
+          "commit": "ef5188a",
+          "commit_full": "ef5188a6285f5876c938edba0f9f2ab270e996fb",
+          "subject": "web: serve Indic and script fallback fonts on demand via served_faces (#6177)"
         },
-        "last_commit_ts": "2026-12-13T07:24:29Z",
+        "last_commit_ts": "2026-12-13T22:22:16Z",
         "repo_since": "2026-09-30T09:22:00Z",
         "window": [
           0,
@@ -1160,7 +1160,7 @@
           56,
           43,
           29,
-          20
+          45
         ]
       },
       "release": {
@@ -1431,18 +1431,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 23.8,
+        "score": 25.2,
         "active_days_7d": 7,
-        "changes_7d": 313,
-        "changes_14d": 557,
+        "changes_7d": 319,
+        "changes_14d": 563,
         "housekeeping_7d": 7,
         "last_code_change": {
-          "ts": "2026-12-13T05:34:06Z",
-          "commit": "57e5e6a",
-          "commit_full": "57e5e6af8f0fa7e73bed73584b2902f0c6be7212",
-          "subject": "feat: VP8 WebM video fills (#3641)"
+          "ts": "2026-12-13T23:35:45Z",
+          "commit": "9155397",
+          "commit_full": "91553977ed826e669490f1c37175c3f9b33ec111",
+          "subject": "plugins: add Theme Studio name checker example (#3599)"
         },
-        "last_commit_ts": "2026-12-13T05:34:06Z",
+        "last_commit_ts": "2026-12-13T23:35:45Z",
         "repo_since": "2026-10-09T15:38:50Z",
         "window": [
           10,
@@ -1458,7 +1458,7 @@
           62,
           45,
           12,
-          3
+          9
         ]
       },
       "release": {
@@ -1576,18 +1576,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 2.0,
+        "score": 3.5,
         "active_days_7d": 1,
-        "changes_7d": 3,
-        "changes_14d": 3,
+        "changes_7d": 10,
+        "changes_14d": 10,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-13T06:19:36Z",
-          "commit": "80acbd0",
-          "commit_full": "80acbd07015bf99c396e170c260bbf323f1605fe",
-          "subject": "Part 2: the Watermark Text row keeps its caption beside the field again."
+          "ts": "2026-12-13T22:09:37Z",
+          "commit": "7bc01b5",
+          "commit_full": "7bc01b501de0f1719289979a3a6bf6725154608d",
+          "subject": "Merge pull request #6050"
         },
-        "last_commit_ts": "2026-12-13T06:19:36Z",
+        "last_commit_ts": "2026-12-13T22:09:37Z",
         "repo_since": "2026-09-30T09:17:08Z",
         "window": [
           0,
@@ -1603,7 +1603,7 @@
           0,
           0,
           0,
-          3
+          10
         ]
       },
       "release": {
@@ -1700,18 +1700,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.2,
-        "active_days_7d": 5,
-        "changes_7d": 38,
-        "changes_14d": 72,
+        "score": 11.7,
+        "active_days_7d": 6,
+        "changes_7d": 40,
+        "changes_14d": 74,
         "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-12T23:33:13Z",
-          "commit": "607466f",
-          "commit_full": "607466faeaf4303b6c1f81481f7290665e64154d",
-          "subject": "Land 8 reviewed PRs (2026-12-12) (#5391)"
+          "ts": "2026-12-13T20:13:18Z",
+          "commit": "4e8fe95",
+          "commit_full": "4e8fe95d3d3bc2d2fce7e0d885d0035d6e4d200b",
+          "subject": "Fill from a spilled value instead of leaving blanks (#5404)"
         },
-        "last_commit_ts": "2026-12-12T23:33:13Z",
+        "last_commit_ts": "2026-12-13T20:13:18Z",
         "repo_since": "2026-10-06T02:09:42Z",
         "window": [
           0,
@@ -1727,7 +1727,7 @@
           11,
           3,
           4,
-          0
+          2
         ]
       },
       "release": {
@@ -1939,18 +1939,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 0.8,
-        "active_days_7d": 1,
-        "changes_7d": 1,
-        "changes_14d": 1,
-        "housekeeping_7d": 0,
+        "score": 4.5,
+        "active_days_7d": 2,
+        "changes_7d": 13,
+        "changes_14d": 13,
+        "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-12T18:52:23Z",
-          "commit": "f58d30c",
-          "commit_full": "f58d30c04719237d61e2cfd0c93938de957e1221",
-          "subject": "Merge main and preserve document sizing at first floating placement"
+          "ts": "2026-12-13T19:32:58Z",
+          "commit": "85bd4c8",
+          "commit_full": "85bd4c8947ae0dcaa06496c4905567deff99a659",
+          "subject": "Merge pull request #21948"
         },
-        "last_commit_ts": "2026-12-12T18:52:23Z",
+        "last_commit_ts": "2026-12-13T19:32:58Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
           0,
@@ -1966,7 +1966,7 @@
           0,
           0,
           1,
-          0
+          12
         ]
       },
       "release": {
@@ -2059,18 +2059,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 13.6,
-        "active_days_7d": 6,
-        "changes_7d": 127,
-        "changes_14d": 172,
+        "score": 14.6,
+        "active_days_7d": 7,
+        "changes_7d": 128,
+        "changes_14d": 173,
         "housekeeping_7d": 30,
         "last_code_change": {
-          "ts": "2026-12-12T23:55:17Z",
-          "commit": "416adf6",
-          "commit_full": "416adf66d7a424137be2fdcc94058d1df90d65ff",
-          "subject": "Merge pull request #4805"
+          "ts": "2026-12-13T17:39:38Z",
+          "commit": "2fed98c",
+          "commit_full": "2fed98c30dcfdd2f89a0891a60c9f2655403adf9",
+          "subject": "#3845: every pane of a 2- or 4-view layout takes the pointer; side panes render in the background (#3850)"
         },
-        "last_commit_ts": "2026-12-12T23:55:17Z",
+        "last_commit_ts": "2026-12-13T17:39:38Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
           0,
@@ -2086,7 +2086,7 @@
           7,
           5,
           6,
-          0
+          1
         ]
       },
       "release": {
@@ -2179,18 +2179,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 6.4,
-        "active_days_7d": 5,
-        "changes_7d": 28,
-        "changes_14d": 32,
+        "score": 7.4,
+        "active_days_7d": 6,
+        "changes_7d": 29,
+        "changes_14d": 33,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-12T20:19:37Z",
-          "commit": "6e38482",
-          "commit_full": "6e3848225d3b61f6ffe892042f491aebc6be5719",
-          "subject": "Merge SoundCraft main into the clip drag preview branch"
+          "ts": "2026-12-13T07:31:50Z",
+          "commit": "ccb07e4",
+          "commit_full": "ccb07e4539fa38a63793b11e21ced3a2f914e5fe",
+          "subject": "Merge pull request #2322"
         },
-        "last_commit_ts": "2026-12-12T20:19:37Z",
+        "last_commit_ts": "2026-12-13T07:31:50Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
           0,
@@ -2206,7 +2206,7 @@
           8,
           1,
           1,
-          0
+          1
         ]
       },
       "release": {
@@ -2418,18 +2418,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 16.7,
-        "active_days_7d": 6,
-        "changes_7d": 130,
-        "changes_14d": 215,
+        "score": 19.8,
+        "active_days_7d": 7,
+        "changes_7d": 138,
+        "changes_14d": 223,
         "housekeeping_7d": 11,
         "last_code_change": {
-          "ts": "2026-12-12T21:52:37Z",
-          "commit": "fc28011",
-          "commit_full": "fc280110faa7f90a5a6ac06c86db90378c9c1445",
-          "subject": "#2689: sign in to iCloud's calendars when its 401 leaves Basic out; say when an address holds no calendars (#2768)"
+          "ts": "2026-12-13T23:23:23Z",
+          "commit": "1a02bd1",
+          "commit_full": "1a02bd1716636722463ed4d9bfbfb1c919490c57",
+          "subject": "#1524: pictures through the JMAP server that offers to fetch them (#2814)"
         },
-        "last_commit_ts": "2026-12-12T21:52:37Z",
+        "last_commit_ts": "2026-12-13T23:23:23Z",
         "repo_since": "2026-10-12T18:17:00Z",
         "window": [
           3,
@@ -2445,7 +2445,7 @@
           13,
           12,
           15,
-          0
+          8
         ]
       },
       "release": {
@@ -2535,18 +2535,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 5.1,
-        "active_days_7d": 4,
-        "changes_7d": 10,
-        "changes_14d": 20,
+        "score": 7.1,
+        "active_days_7d": 5,
+        "changes_7d": 13,
+        "changes_14d": 23,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-12T13:55:54Z",
-          "commit": "98c6be8",
-          "commit_full": "98c6be8ff8aaae700fe711faaeb692cb6be31082",
-          "subject": "Fix the headless thumbnail test panic in debug CI (#419)"
+          "ts": "2026-12-13T22:49:09Z",
+          "commit": "7463468",
+          "commit_full": "7463468723c77514e39db8664b21426da2f879fd",
+          "subject": "Recover unsaved materials before closing on display GPU loss (#428)"
         },
-        "last_commit_ts": "2026-12-12T13:55:54Z",
+        "last_commit_ts": "2026-12-13T22:49:09Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
           0,
@@ -2562,7 +2562,7 @@
           1,
           3,
           2,
-          0
+          3
         ]
       },
       "release": {
@@ -2623,38 +2623,38 @@
       },
       "roadmap": {
         "revisions": 1000,
-        "revisions_7d": 10,
+        "revisions_7d": 15,
         "last_revision": {
-          "ts": "2026-12-12T02:11:00Z",
+          "ts": "2026-12-13T13:45:52Z",
           "kind": "content",
-          "commit": "46ed827",
-          "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
-          "message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
+          "commit": "bdcc204",
+          "commit_full": "bdcc2043042892490465a7cda93fd262db1201a4",
+          "message": "Close the Check for Updates window with Esc (#2957) (#2958)"
         },
         "last_update": {
-          "ts": "2026-12-12T02:11:00Z",
+          "ts": "2026-12-13T13:45:52Z",
           "kind": "content",
-          "commit": "46ed827",
-          "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
-          "message": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
+          "commit": "bdcc204",
+          "commit_full": "bdcc2043042892490465a7cda93fd262db1201a4",
+          "message": "Close the Check for Updates window with Esc (#2957) (#2958)"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
-        "level": "quiet",
-        "score": 5.5,
-        "active_days_7d": 3,
-        "changes_7d": 19,
-        "changes_14d": 55,
+        "level": "active",
+        "score": 8.3,
+        "active_days_7d": 4,
+        "changes_7d": 25,
+        "changes_14d": 61,
         "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-12T02:11:00Z",
-          "commit": "46ed827",
-          "commit_full": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
-          "subject": "Send an output bound to remote OpenAI-compatible services (R5.3) (#2929)"
+          "ts": "2026-12-13T16:32:32Z",
+          "commit": "44e20e7",
+          "commit_full": "44e20e77260cdfd717e6b3e070876cf05fb4c7dd",
+          "subject": "Wait for the launcher-pin startup check instead of expecting its worker (#2960) (#2961)"
         },
-        "last_commit_ts": "2026-12-12T02:11:00Z",
+        "last_commit_ts": "2026-12-13T16:32:32Z",
         "repo_since": "2026-10-31T14:52:14Z",
         "window": [
           33,
@@ -2670,7 +2670,7 @@
           4,
           14,
           1,
-          0
+          6
         ]
       },
       "release": {
@@ -2751,18 +2751,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 41.6,
+        "score": 43.4,
         "active_days_7d": 7,
-        "changes_7d": 2169,
-        "changes_14d": 4111,
-        "housekeeping_7d": 52,
+        "changes_7d": 2417,
+        "changes_14d": 4359,
+        "housekeeping_7d": 53,
         "last_code_change": {
-          "ts": "2026-12-13T07:20:04Z",
-          "commit": "89152f5",
-          "commit_full": "89152f5173e76051b5783b9c28ba5cf85283446b",
-          "subject": "Merge #31747: Kernel loopback: answer a held body's mass with solidcore's own integration"
+          "ts": "2026-12-13T23:18:42Z",
+          "commit": "6d32047",
+          "commit_full": "6d32047623f57f0768e3ef3750fa64cf50948367",
+          "subject": "Merge #32065: Shell: a box with a rounded bottom edge and a step is no longer refused where the hollow's ceiling meets the round's top (#31610)"
         },
-        "last_commit_ts": "2026-12-13T07:20:04Z",
+        "last_commit_ts": "2026-12-13T23:18:42Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           317,
@@ -2778,7 +2778,7 @@
           394,
           329,
           232,
-          97
+          345
         ]
       },
       "release": {
@@ -2942,18 +2942,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 5.0,
-        "active_days_7d": 3,
-        "changes_7d": 18,
-        "changes_14d": 18,
+        "score": 6.0,
+        "active_days_7d": 4,
+        "changes_7d": 19,
+        "changes_14d": 19,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-12T07:16:44Z",
-          "commit": "0b35a2a",
-          "commit_full": "0b35a2addb0d8c242887dfbd6574f0a33437df39",
-          "subject": "Merge pull request #1879"
+          "ts": "2026-12-13T16:35:53Z",
+          "commit": "4713fb2",
+          "commit_full": "4713fb262a6109389ded20a237c4747200979e48",
+          "subject": "Toolchain image: cargo-nextest and a passwd entry for the pods' uid"
         },
-        "last_commit_ts": "2026-12-12T07:16:44Z",
+        "last_commit_ts": "2026-12-13T16:35:53Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
           0,
@@ -2969,7 +2969,7 @@
           1,
           13,
           4,
-          0
+          1
         ]
       },
       "release": null,
@@ -3022,18 +3022,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 9.8,
+        "score": 10.2,
         "active_days_7d": 5,
-        "changes_7d": 20,
-        "changes_14d": 170,
+        "changes_7d": 21,
+        "changes_14d": 171,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-13T02:32:14Z",
-          "commit": "235af3e",
-          "commit_full": "235af3e3f002d5172822eaf77fc0d618ff88ff9c",
-          "subject": "Coordinate the shared wallet and Craft ID schema rollout"
+          "ts": "2026-12-13T14:51:50Z",
+          "commit": "1168304",
+          "commit_full": "11683048652d8ae893eb1f09640e6036f51235d4",
+          "subject": "Keep overlapping TokenCraft sign-ins independent (#32)"
         },
-        "last_commit_ts": "2026-12-13T02:32:14Z",
+        "last_commit_ts": "2026-12-13T14:51:50Z",
         "repo_since": "2026-07-04T17:45:50Z",
         "window": [
           107,
@@ -3049,7 +3049,7 @@
           3,
           0,
           7,
-          2
+          3
         ]
       },
       "release": null,
@@ -3221,18 +3221,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 7.0,
+        "score": 7.8,
         "active_days_7d": 5,
-        "changes_7d": 14,
-        "changes_14d": 19,
+        "changes_7d": 18,
+        "changes_14d": 23,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-13T04:47:02Z",
-          "commit": "689f07f",
-          "commit_full": "689f07ff111a00104c752f757e8406a288e009d7",
-          "subject": "feat: Rebindable piano roll grid keys for keyboard note editing (#109)"
+          "ts": "2026-12-13T16:04:51Z",
+          "commit": "ae3ff76",
+          "commit_full": "ae3ff760d064685cc78bef96d6270af982f1c8ea",
+          "subject": "fix: Keep the project's tempo when adding a MIDI file with none (#117)"
         },
-        "last_commit_ts": "2026-12-13T04:47:02Z",
+        "last_commit_ts": "2026-12-13T16:04:51Z",
         "repo_since": "2026-10-13T08:33:11Z",
         "window": [
           0,
@@ -3248,7 +3248,7 @@
           0,
           2,
           4,
-          4
+          8
         ]
       },
       "release": {
@@ -3327,19 +3327,19 @@
       },
       "milestone": null,
       "activity": {
-        "level": "active",
-        "score": 19.1,
+        "level": "buzzing",
+        "score": 20.3,
         "active_days_7d": 7,
-        "changes_7d": 105,
-        "changes_14d": 176,
-        "housekeeping_7d": 14,
+        "changes_7d": 112,
+        "changes_14d": 183,
+        "housekeeping_7d": 20,
         "last_code_change": {
-          "ts": "2026-12-13T04:25:46Z",
-          "commit": "f6ca01c",
-          "commit_full": "f6ca01cd3227fbfae420083b7047e3ee494f3c10",
-          "subject": "fix(import): match Obsidian dry-run destination lookup to import (#965)"
+          "ts": "2026-12-13T22:54:03Z",
+          "commit": "b43785e",
+          "commit_full": "b43785e789e3f6b278c9e9c179e8eddc337fb112",
+          "subject": "Fix notebook navigation, controls and web demo usability (P2/P3) (#981)"
         },
-        "last_commit_ts": "2026-12-13T05:51:53Z",
+        "last_commit_ts": "2026-12-13T23:24:24Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
           9,
@@ -3355,7 +3355,7 @@
           26,
           29,
           14,
-          4
+          11
         ]
       },
       "release": {
@@ -3471,15 +3471,12 @@
       "history_len": 0
     }
   ],
-  "errors": [
-    "pdfcraft: 1 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events",
-    "texturecraft: 1 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events"
-  ],
+  "errors": [],
   "discovery": {
     "catalog_count": 22,
     "tracked_from_catalog": 22,
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-13T08:02:26+00:00"
+  "generated_at": "2026-12-13T23:59:47+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/vectorcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/vectorcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "9c624c5",
-  "latest_commit_date": "2026-12-12T00:11:07-08:00",
-  "latest_message": "Speed up PDF saves with small raster effects (#11827)",
+  "latest_commit": "fa726d6",
+  "latest_commit_date": "2026-12-13T02:04:40-08:00",
+  "latest_message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -339,6 +339,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-12",
+        "text": "Type > Create Font maps artboards to Unicode characters, fits margins to visible outlines, suggests kerning pairs from sample text, previews spacing and kerning, and exports TTF, OTF, WOFF, WOFF2, SVG and UFOZ files."
+      },
+      {
         "date": "2026-12-11",
         "text": "vectorcraft-cli convert --compress writes smaller native .vectorcraft and .drawcraft files that open normally in VectorCraft. Omit the flag for text diffs (#3628). Headline numbers unchanged."
       },
@@ -493,10 +497,6 @@
       {
         "date": "2026-11-18",
         "text": "Built-in Paint brush library: Flat Sweep, Dry Drag, Loaded Stroke and Fan Sweep, original art brushes generated in code that take the stroke color as tints. Thirteen built-in brush libraries; headline numbers unchanged."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "Common Tangents also takes a point (a path of one anchor) and a convex closed path: the lines from the point that touch the path, and the line from the point to the path's center if asked; a point on the outline gets the one tangent there, and a point inside gets none, with a message (#7846). A VectorCraft addition: headline numbers unchanged."
       }
     ]
   },
@@ -505,7 +505,7 @@
     "value_since": "2026-11-30T23:11:50Z",
     "releases_since": 2,
     "releases_since_capped": false,
-    "revisions_since": 32,
+    "revisions_since": 34,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -522,39 +522,39 @@
     }
   },
   "roadmap": {
-    "revisions": 303,
-    "revisions_7d": 14,
+    "revisions": 305,
+    "revisions_7d": 16,
     "last_revision": {
-      "ts": "2026-12-12T08:11:07Z",
+      "ts": "2026-12-13T10:04:40Z",
       "kind": "content",
-      "commit": "9c624c5",
-      "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
-      "message": "Speed up PDF saves with small raster effects (#11827)"
+      "commit": "fa726d6",
+      "commit_full": "fa726d6948c264896946b45e607c172154d1ec2d",
+      "message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)"
     },
     "last_update": {
-      "ts": "2026-12-12T08:11:07Z",
+      "ts": "2026-12-13T10:04:40Z",
       "kind": "content",
-      "commit": "9c624c5",
-      "commit_full": "9c624c5b10370dab4d874f772a19da5b2af28775",
-      "message": "Speed up PDF saves with small raster effects (#11827)"
+      "commit": "fa726d6",
+      "commit_full": "fa726d6948c264896946b45e607c172154d1ec2d",
+      "message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)"
     },
     "self_reported": "2026-11-22"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 32.4,
+    "score": 34.1,
     "active_days_7d": 7,
-    "changes_7d": 534,
-    "changes_14d": 1147,
+    "changes_7d": 628,
+    "changes_14d": 1241,
     "housekeeping_7d": 14,
     "last_code_change": {
-      "ts": "2026-12-13T08:00:22Z",
-      "commit": "28f462b",
-      "commit_full": "28f462b4509a1d821944a0952b48f65c6edfa630",
-      "subject": "Scripting: point writes leave the same selection when an action plays them again (#11944)"
+      "ts": "2026-12-13T23:45:12Z",
+      "commit": "e1e2af2",
+      "commit_full": "e1e2af21f4cc5f825b1a44df4eb914c0ad4165de",
+      "subject": "Pan the canvas with pointer motion while holding Space (#12012)"
     },
-    "last_commit_ts": "2026-12-13T08:00:22Z",
+    "last_commit_ts": "2026-12-13T23:45:12Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
       74,
@@ -570,7 +570,7 @@
       81,
       83,
       149,
-      41
+      135
     ],
     "days": [
       {
@@ -1968,20 +1968,20 @@
       },
       {
         "d": "2026-12-13",
-        "code": 41,
+        "code": 135,
         "other": 1,
         "samples": [
           {
-            "commit": "28f462b",
-            "subject": "Scripting: point writes leave the same selection when an action plays them again (#11944)"
+            "commit": "e1e2af2",
+            "subject": "Pan the canvas with pointer motion while holding Space (#12012)"
           },
           {
-            "commit": "1c97893",
-            "subject": "Gradient: Color Wheel stop edits keep to the stop a Location scrub moved (#11942)"
+            "commit": "06c33eb",
+            "subject": "Blend: the Make menu item reads Make… since it opens Blend Options (#12058)"
           },
           {
-            "commit": "2d0d8b0",
-            "subject": "Reflow neighboring curves while dragging a Curvature anchor (#11940)"
+            "commit": "acf30be",
+            "subject": "Circle tool: type the exact diameter and angle after the first point (#11964)"
           }
         ]
       }
@@ -10216,7 +10216,59 @@
       "breadth_pct": 96.0,
       "full_prev": 67.0,
       "kind": "content"
+    },
+    {
+      "commit": "4a561fe",
+      "commit_full": "4a561fe0e350cb142e59cdbbbcee8a1b15538475",
+      "commit_date": "2026-12-13T02:02:14-08:00",
+      "ts": "2026-12-13T10:02:14Z",
+      "message": "Type: Create Font exports character artboards as fonts (#11932)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
+    },
+    {
+      "commit": "fa726d6",
+      "commit_full": "fa726d6948c264896946b45e607c172154d1ec2d",
+      "commit_date": "2026-12-13T02:04:40-08:00",
+      "ts": "2026-12-13T10:04:40Z",
+      "message": "Create Font: spacing fits visible outlines and kerning suggestions use sample text (#11948)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-22",
+      "full_pct": 67.0,
+      "full_range": [
+        62.0,
+        72.0
+      ],
+      "full_hours": [
+        340,
+        560
+      ],
+      "full_label": "Full Illustrator (ready for real work; decides the stage)",
+      "target": "Adobe Illustrator 2026 (30.x)",
+      "mainstream_pct": 65.0,
+      "essentials_pct": 77.0,
+      "breadth_pct": 96.0,
+      "full_prev": 67.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-13T08:00:40+00:00"
+  "updated_at": "2026-12-13T23:57:03+00:00"
 }
