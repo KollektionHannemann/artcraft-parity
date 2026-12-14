@@ -431,8 +431,8 @@
   "parity": {
     "tracked_since": "2026-10-10T18:08:49Z",
     "value_since": "2026-10-10T18:08:49Z",
-    "releases_since": 2,
-    "releases_since_capped": true,
+    "releases_since": 1,
+    "releases_since_capped": false,
     "revisions_since": 36,
     "hours_since": null,
     "areas_since": null,
@@ -462,21 +462,20 @@
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 7.4,
+    "score": 6.9,
     "active_days_7d": 6,
-    "changes_7d": 29,
-    "changes_14d": 33,
-    "housekeeping_7d": 3,
+    "changes_7d": 31,
+    "changes_14d": 35,
+    "housekeeping_7d": 4,
     "last_code_change": {
       "ts": "2026-12-13T07:31:50Z",
-      "commit": "ccb07e4",
-      "commit_full": "ccb07e4539fa38a63793b11e21ced3a2f914e5fe",
-      "subject": "Merge pull request #2322"
+      "commit": "45d8436",
+      "commit_full": "45d843623d88d95358c0bb0b533a6f0d0296bc4a",
+      "subject": "Merge pull request #2405"
     },
     "last_commit_ts": "2026-12-13T07:31:50Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
-      0,
       1,
       2,
       0,
@@ -489,7 +488,8 @@
       8,
       1,
       1,
-      1
+      3,
+      0
     ],
     "days": [
       {
@@ -1458,9 +1458,17 @@
       },
       {
         "d": "2026-12-13",
-        "code": 1,
-        "other": 0,
+        "code": 3,
+        "other": 1,
         "samples": [
+          {
+            "commit": "45d8436",
+            "subject": "Merge pull request #2405"
+          },
+          {
+            "commit": "04c6ae4",
+            "subject": "Merge pull request #2364"
+          },
           {
             "commit": "ccb07e4",
             "subject": "Merge pull request #2322"
@@ -1470,6 +1478,22 @@
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f",
+      "name": "soundcraft Nightly v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f",
+      "ts": "2026-12-14T06:36:58Z",
+      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261213.49072292290.1.g6e3848225d3b",
       "name": "soundcraft Nightly v0.21.0-nightly.20261213.49072292290.1.g6e3848225d3b",
@@ -1613,7 +1637,7 @@
       ],
       "prerelease": false,
       "source": "release",
-      "kind": "minor"
+      "kind": null
     },
     {
       "tag": "v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
@@ -1629,7 +1653,7 @@
       ],
       "prerelease": true,
       "source": "release",
-      "kind": "patch"
+      "kind": null
     },
     {
       "tag": "v0.20.1-nightly.20261128.46170257643.1.g865baa99f193",
@@ -1644,23 +1668,6 @@
         "Linux"
       ],
       "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.20.1",
-      "name": "SoundCraft v0.20.1",
-      "ts": "2026-11-12T00:57:13Z",
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1",
-      "changes": 4,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
       "source": "release",
       "kind": null
     }
@@ -2519,5 +2526,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-13T23:57:47+00:00"
+  "updated_at": "2026-12-14T11:47:09+00:00"
 }
