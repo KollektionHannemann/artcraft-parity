@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/tangency-labs/solidcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/tangency-labs/solidcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "defcf38",
-  "latest_commit_date": "2026-11-22T18:27:37Z",
-  "latest_message": "Drawings: tests check a test plate's drawing from start to finish (#4894) (#10881)",
+  "latest_commit": "dfaa8e3",
+  "latest_commit_date": "2026-12-14T19:50:56Z",
+  "latest_message": "Merge #32402: Docs: point the roadmaps to live milestones and released features",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -45,42 +45,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 201,
-    "revisions_7d": 0,
+    "revisions": 202,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-11-22T18:27:37Z",
+      "ts": "2026-12-14T19:50:56Z",
       "kind": "content",
-      "commit": "defcf38",
-      "commit_full": "defcf38dd156ed0f4f57d8743bdea72e4f1dec1c",
-      "message": "Drawings: tests check a test plate's drawing from start to finish (#4894) (#10881)"
+      "commit": "dfaa8e3",
+      "commit_full": "dfaa8e354aec697c8ae60bf431213b18a220499b",
+      "message": "Merge #32402: Docs: point the roadmaps to live milestones and released features"
     },
     "last_update": {
-      "ts": "2026-11-22T18:27:37Z",
+      "ts": "2026-12-14T19:50:56Z",
       "kind": "content",
-      "commit": "defcf38",
-      "commit_full": "defcf38dd156ed0f4f57d8743bdea72e4f1dec1c",
-      "message": "Drawings: tests check a test plate's drawing from start to finish (#4894) (#10881)"
+      "commit": "dfaa8e3",
+      "commit_full": "dfaa8e354aec697c8ae60bf431213b18a220499b",
+      "message": "Merge #32402: Docs: point the roadmaps to live milestones and released features"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 42.6,
+    "score": 42.0,
     "active_days_7d": 7,
-    "changes_7d": 2216,
-    "changes_14d": 4217,
-    "housekeeping_7d": 51,
+    "changes_7d": 2159,
+    "changes_14d": 4241,
+    "housekeeping_7d": 56,
     "last_code_change": {
-      "ts": "2026-12-14T11:01:48Z",
-      "commit": "5253048",
-      "commit_full": "5253048a8b7c84eb0c9359abba65e0bcaf21831b",
-      "subject": "Merge #32083: Split Body: a surface body picked whole in the browser is the splitting tool and cuts with all its faces"
+      "ts": "2026-12-15T08:00:18Z",
+      "commit": "8732c29",
+      "commit_full": "8732c29bd0219f25d84d545a03c240f4c8d6c450",
+      "subject": "Merge #33015: Parameters: a new size no longer takes a deleted one's comment or favourite mark"
     },
-    "last_commit_ts": "2026-12-14T11:01:48Z",
+    "last_commit_ts": "2026-12-15T08:00:18Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
-      258,
       198,
       298,
       265,
@@ -93,7 +92,8 @@
       329,
       232,
       345,
-      175
+      349,
+      108
     ],
     "days": [
       {
@@ -1390,26 +1390,79 @@
       },
       {
         "d": "2026-12-14",
-        "code": 175,
-        "other": 0,
+        "code": 349,
+        "other": 7,
         "samples": [
           {
-            "commit": "5253048",
-            "subject": "Merge #32083: Split Body: a surface body picked whole in the browser is the splitting tool and cuts with all its faces"
+            "commit": "52815c8",
+            "subject": "Merge #27913: Thickness Analysis: add rolling-ball method and clipped out-of-range colours"
           },
           {
-            "commit": "19624b8",
-            "subject": "Merge #26827: Start-up: a graphics driver that refuses the interface no longer crashes SolidCraft"
+            "commit": "6a707c9",
+            "subject": "Merge #31515: kernel-api: loft, sweep, bridge, fill and blend values move to kernel-api"
           },
           {
-            "commit": "11a01b4",
-            "subject": "Merge #32421: Fillet: a round past a hole's rim no longer depends on the cutting cylinder's length (#31932)"
+            "commit": "8e35fd5",
+            "subject": "Merge #32771: Joint: Between Two Faces on the two ends of an extrusion puts the origin at their centre"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 108,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "8732c29",
+            "subject": "Merge #33015: Parameters: a new size no longer takes a deleted one's comment or favourite mark"
+          },
+          {
+            "commit": "16b68cb",
+            "subject": "Merge #32731: Undo: entering a value the design already has no longer drops Redo"
+          },
+          {
+            "commit": "329bf08",
+            "subject": "Merge #29871: Sheet metal: a Hem beside a bend no longer runs past it (#29606)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.65.0-nightly.20261215.217.1",
+      "name": "SolidCraft v0.65.0-nightly.20261215.217.1 (nightly)",
+      "ts": "2026-12-15T06:14:43Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.65.0-nightly.20261215.217.1",
+      "changes": 64,
+      "new_contributors": 2,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
+    {
+      "tag": "v0.65.0",
+      "name": "SolidCraft v0.65.0",
+      "ts": "2026-12-15T00:54:41Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.65.0",
+      "changes": 257,
+      "new_contributors": 3,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": false,
+      "source": "release",
+      "kind": "minor"
+    },
     {
       "tag": "v0.64.0-nightly.20261214.215.1",
       "name": "SolidCraft v0.64.0-nightly.20261214.215.1 (nightly)",
@@ -1570,40 +1623,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.60.1",
       "changes": 79,
       "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.60.0-nightly.20261210.204.1",
-      "name": "SolidCraft v0.60.0-nightly.20261210.204.1 (nightly)",
-      "ts": "2026-12-10T06:04:33Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.60.0-nightly.20261210.204.1",
-      "changes": 75,
-      "new_contributors": 1,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.60.0",
-      "name": "SolidCraft v0.60.0",
-      "ts": "2026-12-10T01:31:23Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.60.0",
-      "changes": 502,
-      "new_contributors": 3,
       "platforms": [
         "macOS",
         "Windows",
@@ -3022,8 +3041,15 @@
       "commit": "defcf38",
       "commit_full": "defcf38dd156ed0f4f57d8743bdea72e4f1dec1c",
       "message": "Drawings: tests check a test plate's drawing from start to finish (#4894) (#10881)"
+    },
+    {
+      "ts": "2026-12-14T19:50:56Z",
+      "kind": "content",
+      "commit": "dfaa8e3",
+      "commit_full": "dfaa8e354aec697c8ae60bf431213b18a220499b",
+      "message": "Merge #32402: Docs: point the roadmaps to live milestones and released features"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-14T11:48:03+00:00"
+  "updated_at": "2026-12-15T09:05:08+00:00"
 }

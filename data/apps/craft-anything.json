@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "bdcc204",
-  "latest_commit_date": "2026-12-13T19:15:52+05:30",
-  "latest_message": "Close the Check for Updates window with Esc (#2957) (#2958)",
+  "latest_commit": "ad20226",
+  "latest_commit_date": "2026-12-14T21:34:05+05:30",
+  "latest_message": "Say the command limit reaches what a builder runs through Craft Anything (#2973) (#2974)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 15,
+    "revisions_7d": 16,
     "last_revision": {
-      "ts": "2026-12-13T13:45:52Z",
+      "ts": "2026-12-14T16:04:05Z",
       "kind": "content",
-      "commit": "bdcc204",
-      "commit_full": "bdcc2043042892490465a7cda93fd262db1201a4",
-      "message": "Close the Check for Updates window with Esc (#2957) (#2958)"
+      "commit": "ad20226",
+      "commit_full": "ad20226ceb151c5d43390d03b6dbf214de514845",
+      "message": "Say the command limit reaches what a builder runs through Craft Anything (#2973) (#2974)"
     },
     "last_update": {
-      "ts": "2026-12-13T13:45:52Z",
+      "ts": "2026-12-14T16:04:05Z",
       "kind": "content",
-      "commit": "bdcc204",
-      "commit_full": "bdcc2043042892490465a7cda93fd262db1201a4",
-      "message": "Close the Check for Updates window with Esc (#2957) (#2958)"
+      "commit": "ad20226",
+      "commit_full": "ad20226ceb151c5d43390d03b6dbf214de514845",
+      "message": "Say the command limit reaches what a builder runs through Craft Anything (#2973) (#2974)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 6.5,
-    "active_days_7d": 4,
-    "changes_7d": 25,
-    "changes_14d": 28,
+    "level": "active",
+    "score": 8.9,
+    "active_days_7d": 6,
+    "changes_7d": 31,
+    "changes_14d": 33,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-13T16:32:32Z",
-      "commit": "44e20e7",
-      "commit_full": "44e20e77260cdfd717e6b3e070876cf05fb4c7dd",
-      "subject": "Wait for the launcher-pin startup check instead of expecting its worker (#2960) (#2961)"
+      "ts": "2026-12-15T05:05:32Z",
+      "commit": "d03b11f",
+      "commit_full": "d03b11f1a7361717001bfb235e186ab22a7fb4e8",
+      "subject": "Name the controls a screen reader couldn't, and make links real links (#2813) (#2972)"
     },
-    "last_commit_ts": "2026-12-13T16:32:32Z",
+    "last_commit_ts": "2026-12-15T05:05:32Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      1,
       1,
       1,
       0,
@@ -93,7 +92,8 @@
       14,
       1,
       6,
-      0
+      2,
+      4
     ],
     "days": [
       {
@@ -765,10 +765,60 @@
             "subject": "Keep the failed run's usage after a restart (R5.3) (#2820)"
           }
         ]
+      },
+      {
+        "d": "2026-12-14",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ad20226",
+            "subject": "Say the command limit reaches what a builder runs through Craft Anything (#2973) (#2974)"
+          },
+          {
+            "commit": "9620aa8",
+            "subject": "Keep the project page's side panel within its width in every language (#2952)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d03b11f",
+            "subject": "Name the controls a screen reader couldn't, and make links real links (#2813) (#2972)"
+          },
+          {
+            "commit": "9e08189",
+            "subject": "Give each check card its own number (#2814) (#2964)"
+          },
+          {
+            "commit": "91b3905",
+            "subject": "fix(craft-anything-cli): log a failed Ctrl-C watcher spawn (#2796)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.7.0-nightly.20261215.49489812526.1.gd03b11f1a736",
+      "name": "craft-anything Nightly v0.7.0-nightly.20261215.49489812526.1.gd03b11f1a736",
+      "ts": "2026-12-15T08:46:25Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0-nightly.20261215.49489812526.1.gd03b11f1a736",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.7.0-nightly.20261214.49237897745.1.g44e20e77260c",
       "name": "craft-anything Nightly v0.7.0-nightly.20261214.49237897745.1.g44e20e77260c",
@@ -945,32 +995,9 @@
       "prerelease": true,
       "source": "release",
       "kind": null
-    },
-    {
-      "tag": "v0.6.1-nightly.20261129.46222435809.1.g4efd3c60411c",
-      "name": "craft-anything Nightly v0.6.1-nightly.20261129.46222435809.1.g4efd3c60411c",
-      "ts": "2026-11-29T04:48:57Z",
-      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1-nightly.20261129.46222435809.1.g4efd3c60411c",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T16:07:45Z",
-      "kind": "content",
-      "commit": "2b2e8f5",
-      "commit_full": "2b2e8f5287bcee34da312f8139b3678f4fe7bbee",
-      "message": "Maki works as a coding agent, over ACP or one message at a time (R2.2) (#393)"
-    },
     {
       "ts": "2026-11-02T16:08:12Z",
       "kind": "content",
@@ -7963,8 +7990,15 @@
       "commit": "bdcc204",
       "commit_full": "bdcc2043042892490465a7cda93fd262db1201a4",
       "message": "Close the Check for Updates window with Esc (#2957) (#2958)"
+    },
+    {
+      "ts": "2026-12-14T16:04:05Z",
+      "kind": "content",
+      "commit": "ad20226",
+      "commit_full": "ad20226ceb151c5d43390d03b6dbf214de514845",
+      "message": "Say the command limit reaches what a builder runs through Craft Anything (#2973) (#2974)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-14T11:47:28+00:00"
+  "updated_at": "2026-12-15T09:03:57+00:00"
 }

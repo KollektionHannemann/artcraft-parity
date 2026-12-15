@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5d9000f",
-  "latest_commit_date": "2026-12-12T02:55:18+07:00",
-  "latest_message": "feat: Draw the bottom toolbar over the sidebars (#3600)",
+  "latest_commit": "9667f1b",
+  "latest_commit_date": "2026-12-14T22:31:30+07:00",
+  "latest_message": "feat: keep canvas readouts and state marks visible with any accent (#3308)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 4,
     "releases_since_capped": true,
-    "revisions_since": 296,
+    "revisions_since": 297,
     "hours_since": {
       "from": [
         273,
@@ -561,42 +561,41 @@
     }
   },
   "roadmap": {
-    "revisions": 348,
-    "revisions_7d": 18,
+    "revisions": 349,
+    "revisions_7d": 11,
     "last_revision": {
-      "ts": "2026-12-11T19:55:18Z",
+      "ts": "2026-12-14T15:31:30Z",
       "kind": "content",
-      "commit": "5d9000f",
-      "commit_full": "5d9000fb51f9f57c79f9e705cb4f5b2bf853c428",
-      "message": "feat: Draw the bottom toolbar over the sidebars (#3600)"
+      "commit": "9667f1b",
+      "commit_full": "9667f1bba2e1f026ad79449a8f0e3ddb2f983d2c",
+      "message": "feat: keep canvas readouts and state marks visible with any accent (#3308)"
     },
     "last_update": {
-      "ts": "2026-12-11T19:55:18Z",
+      "ts": "2026-12-14T15:31:30Z",
       "kind": "content",
-      "commit": "5d9000f",
-      "commit_full": "5d9000fb51f9f57c79f9e705cb4f5b2bf853c428",
-      "message": "feat: Draw the bottom toolbar over the sidebars (#3600)"
+      "commit": "9667f1b",
+      "commit_full": "9667f1bba2e1f026ad79449a8f0e3ddb2f983d2c",
+      "message": "feat: keep canvas readouts and state marks visible with any accent (#3308)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 24.4,
+    "score": 22.8,
     "active_days_7d": 7,
-    "changes_7d": 269,
-    "changes_14d": 568,
-    "housekeeping_7d": 7,
+    "changes_7d": 200,
+    "changes_14d": 493,
+    "housekeeping_7d": 9,
     "last_code_change": {
-      "ts": "2026-12-14T11:25:46Z",
-      "commit": "cdb0cd4",
-      "commit_full": "cdb0cd4d50e540b0d8ac4fc5167c11d9aef8ce62",
-      "subject": "fix: Rename unnamed Markdown documents and survive cut-off joins (#3681)"
+      "ts": "2026-12-15T08:58:21Z",
+      "commit": "23f209a",
+      "commit_full": "23f209a0d0ed12b7d51c03ab4b0595f184e98164",
+      "subject": "feat: Search component descriptions in the Assets panel (#3705)"
     },
-    "last_commit_ts": "2026-12-14T11:25:46Z",
+    "last_commit_ts": "2026-12-15T08:58:21Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      91,
       33,
       29,
       27,
@@ -609,7 +608,8 @@
       45,
       12,
       9,
-      15
+      26,
+      5
     ],
     "days": [
       {
@@ -1782,20 +1782,39 @@
       },
       {
         "d": "2026-12-14",
-        "code": 15,
-        "other": 1,
+        "code": 26,
+        "other": 3,
         "samples": [
           {
-            "commit": "cdb0cd4",
-            "subject": "fix: Rename unnamed Markdown documents and survive cut-off joins (#3681)"
+            "commit": "b4e890b",
+            "subject": "feat: Generate editable icons from a description (#3696)"
           },
           {
-            "commit": "f3bbfa7",
-            "subject": "M9: macOS opens figcraft:// invite links from the GetURL Apple event (#960) (#2584)"
+            "commit": "43018c6",
+            "subject": "fix: Encode a video's sound only once a track's file opens (#3693)"
           },
           {
-            "commit": "8e6a9b8",
-            "subject": "fix(collab): explain oversized public file uploads (#3654) (#3669)"
+            "commit": "f874967",
+            "subject": "feat: Audio tracks in Motion MP4 and WebM exports (#3643)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "23f209a",
+            "subject": "feat: Search component descriptions in the Assets panel (#3705)"
+          },
+          {
+            "commit": "8d48f53",
+            "subject": "fix: Leave comments out of a duplicated file version (#3702)"
+          },
+          {
+            "commit": "ea7ee98",
+            "subject": "fix: Reject generated vectors missing a requested stroke (#3701)"
           }
         ]
       }
@@ -10276,7 +10295,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "9667f1b",
+      "commit_full": "9667f1bba2e1f026ad79449a8f0e3ddb2f983d2c",
+      "commit_date": "2026-12-14T22:31:30+07:00",
+      "ts": "2026-12-14T15:31:30Z",
+      "message": "feat: keep canvas readouts and state marks visible with any accent (#3308)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-14T11:47:03+00:00"
+  "updated_at": "2026-12-15T09:03:12+00:00"
 }

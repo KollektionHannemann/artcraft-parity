@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ba0ff68",
-  "latest_commit_date": "2026-12-13T03:40:34Z",
-  "latest_message": "Merge main (8d72729c) into the pull request",
+  "latest_commit": "ca434ba",
+  "latest_commit_date": "2026-12-15T05:43:07Z",
+  "latest_message": "Merge pull request #6118",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -338,6 +338,10 @@
       },
       {
         "date": "2026-11-04",
+        "text": "(M5, #6116): The measuring tools show the snap marker (Endpoint, Midpoint, Intersection, Path) for the first point too, before it is placed, as they did for the following ones."
+      },
+      {
+        "date": "2026-11-04",
         "text": "(M7, paragraph boundaries): Editable paragraphs separate across large row-size changes, font-family changes and filled rectangular panel boundaries, while compatible multiline text and inline style runs stay together. Panel identity is page-wide across content streams and transformed form invocations; rectangle construction/fill splits retain their transforms and path semantics. Synthetic regressions cover isolated-panel edits through save/reopen and preserve the delayed-background rewrite checks for #2377. Estimates unchanged."
       },
       {
@@ -447,10 +451,6 @@
       {
         "date": "2026-10-29",
         "text": "(M2): Scanned pages look like the paper again. An image that doesn't ask for /Interpolate was shrunk by nearest-neighbour (since #635), which kept one sample in N per axis, so the text of a 300 dpi scan at 100% lost most of its strokes; it is now area-averaged to whole device pixels (on a 13-page 300 dpi scan every sample at 96–192 dpi is within 1 of the exact area average; it was up to 255 off). Enlarged, an image of page-scan size is smoothed bilinearly, so a zoomed scan has no staircases; icons, QR codes and pixel art keep hard pixels. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-28",
-        "text": "(M10, #4119 partial): Scan & OCR ▸ Enhance scanned file cleans scanned pages in place: background removal (level 0–100, as the camera clean-up), edge shadow removal (book gutters, copier borders) and despeckle. Each scan image is decoded, cleaned and written back into its own object at the same size and colour space (JPEG stays JPEG, others lossless, 1-bit stays 1-bit), so the OCR text layer, comments and links stay; one undo step, shared images once, unsupported images (CMYK, indexed, JPEG 2000, JBIG2, CCITT, broken data) reported. pageenhancescan drives it headlessly. Not yet an option of Recognize text. Estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 161,
+    "revisions_since": 166,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 251,
-    "revisions_7d": 1,
+    "revisions": 256,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-13T03:40:34Z",
+      "ts": "2026-12-15T05:43:07Z",
       "kind": "content",
-      "commit": "ba0ff68",
-      "commit_full": "ba0ff684e638dec7026cc60a55529fbe2e54d0c7",
-      "message": "Merge main (8d72729c) into the pull request"
+      "commit": "ca434ba",
+      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
+      "message": "Merge pull request #6118"
     },
     "last_update": {
-      "ts": "2026-12-13T03:40:34Z",
+      "ts": "2026-12-15T05:43:07Z",
       "kind": "content",
-      "commit": "ba0ff68",
-      "commit_full": "ba0ff684e638dec7026cc60a55529fbe2e54d0c7",
-      "message": "Merge main (8d72729c) into the pull request"
+      "commit": "ca434ba",
+      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
+      "message": "Merge pull request #6118"
     },
     "self_reported": "2026-11-16"
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 4.1,
-    "active_days_7d": 1,
-    "changes_7d": 31,
-    "changes_14d": 31,
-    "housekeeping_7d": 1,
+    "level": "active",
+    "score": 13.2,
+    "active_days_7d": 3,
+    "changes_7d": 145,
+    "changes_14d": 145,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-13T23:07:13Z",
-      "commit": "6cc2ebb",
-      "commit_full": "6cc2ebb4ee056b2e614bbfbfa18cf9e9b0882634",
-      "subject": "Merge pull request #5449"
+      "ts": "2026-12-15T05:43:07Z",
+      "commit": "ca434ba",
+      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
+      "subject": "Merge pull request #6118"
     },
-    "last_commit_ts": "2026-12-13T23:07:13Z",
+    "last_commit_ts": "2026-12-15T05:43:07Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -522,9 +522,9 @@
       0,
       0,
       0,
-      0,
-      31,
-      0
+      56,
+      71,
+      18
     ],
     "days": [
       {
@@ -1602,20 +1602,58 @@
       },
       {
         "d": "2026-12-13",
-        "code": 31,
+        "code": 56,
         "other": 1,
         "samples": [
           {
-            "commit": "6cc2ebb",
-            "subject": "Merge pull request #5449"
+            "commit": "eb7b06f",
+            "subject": "Merge pull request #9678"
           },
           {
-            "commit": "b6c4917",
-            "subject": "Merge pull request #4905"
+            "commit": "3dcab10",
+            "subject": "Merge pull request #9673"
           },
           {
-            "commit": "c066cea",
-            "subject": "Merge pull request #4903"
+            "commit": "e933031",
+            "subject": "Merge pull request #9651"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-14",
+        "code": 71,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "11a8239",
+            "subject": "Merge pull request #7245"
+          },
+          {
+            "commit": "60b3b09",
+            "subject": "Merge pull request #5554"
+          },
+          {
+            "commit": "284a95e",
+            "subject": "Merge pull request #4854"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 18,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ca434ba",
+            "subject": "Merge pull request #6118"
+          },
+          {
+            "commit": "0cde74f",
+            "subject": "Merge pull request #8295"
+          },
+          {
+            "commit": "cb90c64",
+            "subject": "Merge pull request #9415"
           }
         ]
       }
@@ -7592,7 +7630,122 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "e26e39f",
+      "commit_full": "e26e39ff811cb8c0c354a55d8010350660defe72",
+      "commit_date": "2026-12-13T23:07:13Z",
+      "ts": "2026-12-13T23:07:13Z",
+      "message": "Merge pull request #3049",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b0f9708",
+      "commit_full": "b0f97088f154f274d42094bcb904acf152880450",
+      "commit_date": "2026-12-14T18:27:23Z",
+      "ts": "2026-12-14T18:27:23Z",
+      "message": "Merge pull request #2694",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "49143de",
+      "commit_full": "49143dee9ff31d258fea0d7285083fa138f0dbbe",
+      "commit_date": "2026-12-14T20:30:12Z",
+      "ts": "2026-12-14T20:30:12Z",
+      "message": "Merge pull request #4904",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "342fe2e",
+      "commit_full": "342fe2ec0ad85fdad4f0da15a1031029145ba20a",
+      "commit_date": "2026-12-14T20:30:12Z",
+      "ts": "2026-12-14T20:30:12Z",
+      "message": "Merge pull request #5138",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ca434ba",
+      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
+      "commit_date": "2026-12-15T05:43:07Z",
+      "ts": "2026-12-15T05:43:07Z",
+      "message": "Merge pull request #6118",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-14T11:46:54+00:00"
+  "updated_at": "2026-12-15T09:02:56+00:00"
 }

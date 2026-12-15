@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a1b2573",
-  "latest_commit_date": "2026-12-13T23:44:17Z",
-  "latest_message": "Merge pull request #5526",
+  "latest_commit": "868adca",
+  "latest_commit_date": "2026-12-15T03:30:39Z",
+  "latest_message": "Merge pull request #5458",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-13",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -329,6 +329,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-13",
+        "text": "Page breaks (#3403): Ctrl+Enter, Insert › Page Break and Blank Page put the break in a paragraph of its own and the caret goes on after it, on the new page, so the first Enter adds a line there. Backspace and Delete by the break join paragraphs as usual. Follows Word for Mac and Windows (user-checked on Mac); Word for the web differs. In a table cell or a one-line content control the break stays in the paragraph"
+      },
+      {
         "date": "2026-12-08",
         "text": "New documents use Inter, not Aptos, for body text and headings (#10115). Inter is bundled in every build (Regular, Medium, SemiBold, plus the new Bold, Italic and Bold Italic, all Inter 4.001 from rsms/inter), so a new document shows no missing-font warning and bold and italic text use the real faces. Sizes and spacing are unchanged. A document that names Aptos is not rewritten: where Aptos is missing it is drawn in Inter and still reported missing, since Inter is not a metric twin; before, it was drawn in Carlito, which is narrower, so such documents now wrap differently. Readiness estimates unchanged. See docs/adr/0002-inter-default-font.md."
       },
@@ -483,19 +487,15 @@
       {
         "date": "2026-11-18",
         "text": "At-least line spacing, off the document grid: a line of only pictures without a list label is as tall as the largest of the pictures, the font's height and the spacing, as in Word, instead of adding the paragraph mark's descent below them, which pushed everything after each such picture 2.4 pt lower in an 11 pt Georgia document. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "trivial · Progress log: an MCP tool call with an extra top-level argument still runs (#6972)"
       }
     ]
   },
   "parity": {
     "tracked_since": "2026-10-10T18:11:53Z",
     "value_since": "2026-10-10T18:11:53Z",
-    "releases_since": 4,
+    "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 698,
+    "revisions_since": 703,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,42 +520,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 702,
-    "revisions_7d": 52,
+    "revisions": 707,
+    "revisions_7d": 50,
     "last_revision": {
-      "ts": "2026-12-13T23:44:17Z",
+      "ts": "2026-12-15T03:30:39Z",
       "kind": "content",
-      "commit": "a1b2573",
-      "commit_full": "a1b25731430d8d0fcec483b4a86e2e024c0bce0d",
-      "message": "Merge pull request #5526"
+      "commit": "868adca",
+      "commit_full": "868adca5d5ab1e953db303013ba72280f3dcde21",
+      "message": "Merge pull request #5458"
     },
     "last_update": {
-      "ts": "2026-12-13T23:44:17Z",
+      "ts": "2026-12-15T03:30:39Z",
       "kind": "content",
-      "commit": "a1b2573",
-      "commit_full": "a1b25731430d8d0fcec483b4a86e2e024c0bce0d",
-      "message": "Merge pull request #5526"
+      "commit": "868adca",
+      "commit_full": "868adca5d5ab1e953db303013ba72280f3dcde21",
+      "message": "Merge pull request #5458"
     },
-    "self_reported": "2026-12-09"
+    "self_reported": "2026-12-13"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.3,
+    "score": 22.9,
     "active_days_7d": 7,
-    "changes_7d": 148,
-    "changes_14d": 703,
-    "housekeeping_7d": 6,
+    "changes_7d": 175,
+    "changes_14d": 719,
+    "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-14T04:59:42Z",
-      "commit": "6098dbd",
-      "commit_full": "6098dbd252fc007f304f9e645cdd38c92eb6434e",
-      "subject": "Merge pull request #10530"
+      "ts": "2026-12-15T03:50:41Z",
+      "commit": "61b6c1e",
+      "commit_full": "61b6c1eaeda0bc1718e6f34d38266fe1f087c437",
+      "subject": "Merge pull request #9946"
     },
-    "last_commit_ts": "2026-12-14T04:59:42Z",
+    "last_commit_ts": "2026-12-15T03:50:41Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      23,
       66,
       99,
       61,
@@ -568,7 +567,8 @@
       3,
       9,
       20,
-      12
+      41,
+      10
     ],
     "days": [
       {
@@ -1808,26 +1808,61 @@
       },
       {
         "d": "2026-12-14",
-        "code": 12,
+        "code": 41,
         "other": 0,
         "samples": [
           {
-            "commit": "6098dbd",
-            "subject": "Merge pull request #10530"
+            "commit": "a205ed0",
+            "subject": "Merge pull request #4730"
           },
           {
-            "commit": "944e9cb",
-            "subject": "Merge pull request #10524"
+            "commit": "5be69a2",
+            "subject": "Merge pull request #10534"
           },
           {
-            "commit": "6b25228",
-            "subject": "Merge pull request #10745"
+            "commit": "3780f0c",
+            "subject": "Merge pull request #10533"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 10,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "61b6c1e",
+            "subject": "Merge pull request #9946"
+          },
+          {
+            "commit": "366d672",
+            "subject": "Merge pull request #10488"
+          },
+          {
+            "commit": "868adca",
+            "subject": "Merge pull request #5458"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3",
+      "name": "wordcraft Nightly v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3",
+      "ts": "2026-12-15T08:57:34Z",
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261214.49233494091.1.gdf6492c19d0f",
       "name": "wordcraft Nightly v0.21.0-nightly.20261214.49233494091.1.gdf6492c19d0f",
@@ -1996,23 +2031,6 @@
       "ts": "2026-12-04T20:49:51Z",
       "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1",
       "changes": 1,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "patch"
-    },
-    {
-      "tag": "v0.20.0",
-      "name": "WordCraft v0.20.0",
-      "ts": "2026-12-04T09:30:20Z",
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.0",
-      "changes": null,
       "new_contributors": null,
       "platforms": [
         "macOS",
@@ -18190,7 +18208,122 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "4ce282e",
+      "commit_full": "4ce282e688b9595d0c25ac0e96a5b5d14b773593",
+      "commit_date": "2026-12-14T08:01:59Z",
+      "ts": "2026-12-14T08:01:59Z",
+      "message": "Merge pull request #3404",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "fad5d00",
+      "commit_full": "fad5d002103c5ab2d3b03d3d00ed60acbf78b94a",
+      "commit_date": "2026-12-14T15:22:54Z",
+      "ts": "2026-12-14T15:22:54Z",
+      "message": "Merge pull request #6957",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a205ed0",
+      "commit_full": "a205ed0e2d006a45bffe43be1d5d4755372e8ee4",
+      "commit_date": "2026-12-14T20:07:17Z",
+      "ts": "2026-12-14T20:07:17Z",
+      "message": "Merge pull request #4730",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "26fd912",
+      "commit_full": "26fd9123a6e36f00681118770cd5338443d9837e",
+      "commit_date": "2026-12-15T03:30:39Z",
+      "ts": "2026-12-15T03:30:39Z",
+      "message": "Merge pull request #3821",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "868adca",
+      "commit_full": "868adca5d5ab1e953db303013ba72280f3dcde21",
+      "commit_date": "2026-12-15T03:30:39Z",
+      "ts": "2026-12-15T03:30:39Z",
+      "message": "Merge pull request #5458",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-14T11:47:07+00:00"
+  "updated_at": "2026-12-15T09:03:19+00:00"
 }
