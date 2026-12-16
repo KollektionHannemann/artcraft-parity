@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "de98160",
-  "latest_commit_date": "2026-12-15T03:44:42Z",
-  "latest_message": "Merge pull request #2109",
+  "latest_commit": "92476e1",
+  "latest_commit_date": "2026-12-16T20:26:20Z",
+  "latest_message": "Merge pull request #2759",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -128,7 +128,7 @@
       },
       {
         "label": "Localization",
-        "pct": 15.0
+        "pct": 21.0
       },
       {
         "label": "Performance (unmeasured)",
@@ -313,7 +313,7 @@
     "upcoming": [
       "No data loss, no startup crashes: Close's save prompt (#60), Windows GPU crashes (#40, #59),",
       "PPTX on real decks: the owned corpus now round-trips comments, links and actions, custom",
-      "Localization: catalog, system language (#15), zh-Hans, es, fr, de, ja with IME. 27–46 h.",
+      "Localization: zh-Hans and ja with IME (the catalog, system language #15, German, French and Spanish have shipped). 10–17 h.",
       "Output: vector PDF, printing. 10–16 h.",
       "Depth that users hit: font weights (#69), chart data and elements, Animation Pane timeline,"
     ],
@@ -329,6 +329,10 @@
       {
         "date": "2026-12-06",
         "text": "Nonblocking dialogs (#2120 / #2040) migrate cleanly to current main's shared host Files tickets, removing the obsolete local rfd launcher. Browser Change Picture retains its command and original shape ids; transition sounds retain selected slides. Cross-document Reuse Slides restores complete selection and viewed slide identity before reactivating the other document."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "Spanish interface (#2607, #1086): Preferences › Interface language and app.language offer es, from the Spanish DeckCraft catalog in craft-i18n (already in the pinned commit). One catalog for Spain and Latin America: es-ES, es-MX, es-419 … follow it"
       },
       {
         "date": "2026-11-30",
@@ -368,7 +372,11 @@
       },
       {
         "date": "2026-11-13",
-        "text": "Interface languages (#2107): the placeholder prompts on slides (Click to add title, Click icon to add picture …) and the empty canvas's Click to add first slide follow the interface language where the catalog translates them (coverage at the pinned catalog: the lookup is wired for every generated prompt, but only Click to add text has a German row; Click to add title, Click to add subtitle, the icon prompts and Click to add first slide show English until craft-i18n has their rows, so the placeholder catalog is not complete; French is not offered in this branch); the renderer takes the UI's lookup through RenderOpts::prompt, exports and the CLI stay as before, and a language switch redraws the canvas"
+        "text": "French interface (#1492): Preferences › Interface language and app.language offer fr, from the French DeckCraft catalog in craft-i18n (craft-i18n.rev moves to a commit that has it). A catalog craft-i18n has for a language DeckCraft doesn't offer yet is embedded but not shown"
+      },
+      {
+        "date": "2026-11-13",
+        "text": "Interface languages (#2107): the placeholder prompts on slides (Click to add title, Click icon to add picture …) and the empty canvas's Click to add first slide follow the interface language where the catalog translates them (coverage at the pinned catalog: the lookup is wired for every generated prompt, but only Click to add text has a German row; Click to add title, Click to add subtitle, the icon prompts and Click to add first slide show English until craft-i18n has their rows, so the placeholder catalog is not complete); the renderer takes the UI's lookup through RenderOpts::prompt, exports and the CLI stay as before, and a language switch redraws the canvas"
       },
       {
         "date": "2026-11-11",
@@ -469,14 +477,6 @@
       {
         "date": "2026-10-30",
         "text": "Print-preview tests use the URL emitted by egui and its exact file path; previews are explicitly removed before the macOS process exits"
-      },
-      {
-        "date": "2026-10-30",
-        "text": "slide.actions lists shape click and hover actions and text-run hyperlinks (including table cells and grouped shapes) for audit; listing never runs an action. The UI pane is a follow-up"
-      },
-      {
-        "date": "2026-10-29",
-        "text": "Slide Show: going back to the previous slide plays the transition of the slide being left, reversed, as PowerPoint does, instead of the previous slide's own entrance transition (#1531); a jump (Go to Slide, links) still plays the target slide's transition"
       }
     ]
   },
@@ -485,7 +485,7 @@
     "value_since": "2026-10-10T18:09:21Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 108,
+    "revisions_since": 110,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 111,
-    "revisions_7d": 2,
+    "revisions": 113,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-15T03:44:42Z",
-      "kind": "content",
-      "commit": "de98160",
-      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
-      "message": "Merge pull request #2109"
+      "ts": "2026-12-16T20:26:20Z",
+      "kind": "estimates",
+      "commit": "92476e1",
+      "commit_full": "92476e1c4eb05a5f6a1424f7d1fd01b460ee9114",
+      "message": "Merge pull request #2759"
     },
     "last_update": {
-      "ts": "2026-12-15T03:44:42Z",
-      "kind": "content",
-      "commit": "de98160",
-      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
-      "message": "Merge pull request #2109"
+      "ts": "2026-12-16T20:26:20Z",
+      "kind": "estimates",
+      "commit": "92476e1",
+      "commit_full": "92476e1c4eb05a5f6a1424f7d1fd01b460ee9114",
+      "message": "Merge pull request #2759"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 9.0,
-    "active_days_7d": 5,
-    "changes_7d": 38,
-    "changes_14d": 38,
+    "score": 11.0,
+    "active_days_7d": 6,
+    "changes_7d": 41,
+    "changes_14d": 41,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-15T03:44:42Z",
-      "commit": "de98160",
-      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
-      "subject": "Merge pull request #2109"
+      "ts": "2026-12-16T20:26:20Z",
+      "commit": "92476e1",
+      "commit_full": "92476e1c4eb05a5f6a1424f7d1fd01b460ee9114",
+      "subject": "Merge pull request #2759"
     },
-    "last_commit_ts": "2026-12-15T03:44:42Z",
+    "last_commit_ts": "2026-12-16T20:26:20Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       0,
@@ -552,7 +552,7 @@
       7,
       13,
       8,
-      0
+      3
     ],
     "days": [
       {
@@ -1009,6 +1009,25 @@
           {
             "commit": "e330d6e",
             "subject": "Fix off-screen connector rerouting"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "92476e1",
+            "subject": "Merge pull request #2759"
+          },
+          {
+            "commit": "7d05ec7",
+            "subject": "Flatpak: read the shared Craft font store"
+          },
+          {
+            "commit": "e72cd8f",
+            "subject": "Merge pull request #2106"
           }
         ]
       }
@@ -3769,7 +3788,53 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "content"
+    },
+    {
+      "commit": "e72cd8f",
+      "commit_full": "e72cd8fc5fa1a6078c427fbf1b252de374e58825",
+      "commit_date": "2026-12-16T13:08:49Z",
+      "ts": "2026-12-16T13:08:49Z",
+      "message": "Merge pull request #2106",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "estimates"
+    },
+    {
+      "commit": "92476e1",
+      "commit_full": "92476e1c4eb05a5f6a1424f7d1fd01b460ee9114",
+      "commit_date": "2026-12-16T20:26:20Z",
+      "ts": "2026-12-16T20:26:20Z",
+      "message": "Merge pull request #2759",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "estimates"
     }
   ],
-  "updated_at": "2026-12-16T15:33:22+00:00"
+  "updated_at": "2026-12-16T22:49:29+00:00"
 }

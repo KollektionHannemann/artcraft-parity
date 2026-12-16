@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "8b1ac98",
-  "latest_commit_date": "2026-12-15T12:42:40-05:00",
-  "latest_message": "feat(gcode): per-operation laser output, with its tool and strategy (#200)",
+  "latest_commit": "75d3f93",
+  "latest_commit_date": "2026-12-16T14:44:13-05:00",
+  "latest_message": "Add read-only Web Bluetooth probes for supported Silhouette cutters (#275)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -31,6 +31,14 @@
     "features": [],
     "upcoming": [],
     "progress": [
+      {
+        "date": "2026-12-16",
+        "text": "— M5: browser cutter check"
+      },
+      {
+        "date": "2026-12-16",
+        "text": "— M5: opt-in WebUSB claims an exact cutter profile and releases late claims after cancellation. Physical USB validation is pending."
+      },
       {
         "date": "2026-12-15",
         "text": "— Saved profiles: the profilelimit preference (default 1000) guards the"
@@ -182,14 +190,6 @@
       {
         "date": "2026-11-03",
         "text": "— Canvas: wheel zoom no longer throws the canvas off screen once the view has"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— Weld on cut and cut by layer in the machine job layer: cut --weld /"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— SVG import remainder (M1): CSS Color 4 colours in crates/color (148"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 74,
-    "revisions_7d": 1,
+    "revisions": 77,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-15T17:42:40Z",
+      "ts": "2026-12-16T19:44:13Z",
       "kind": "content",
-      "commit": "8b1ac98",
-      "commit_full": "8b1ac987e767aa7160dc283f420c2366b27e37bc",
-      "message": "feat(gcode): per-operation laser output, with its tool and strategy (#200)"
+      "commit": "75d3f93",
+      "commit_full": "75d3f9334ac39cc2c8a60b99ecaac428c6487749",
+      "message": "Add read-only Web Bluetooth probes for supported Silhouette cutters (#275)"
     },
     "last_update": {
-      "ts": "2026-12-15T17:42:40Z",
+      "ts": "2026-12-16T19:44:13Z",
       "kind": "content",
-      "commit": "8b1ac98",
-      "commit_full": "8b1ac987e767aa7160dc283f420c2366b27e37bc",
-      "message": "feat(gcode): per-operation laser output, with its tool and strategy (#200)"
+      "commit": "75d3f93",
+      "commit_full": "75d3f9334ac39cc2c8a60b99ecaac428c6487749",
+      "message": "Add read-only Web Bluetooth probes for supported Silhouette cutters (#275)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 7.5,
-    "active_days_7d": 5,
-    "changes_7d": 18,
-    "changes_14d": 39,
+    "level": "active",
+    "score": 10.3,
+    "active_days_7d": 6,
+    "changes_7d": 24,
+    "changes_14d": 45,
     "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-15T17:42:40Z",
-      "commit": "8b1ac98",
-      "commit_full": "8b1ac987e767aa7160dc283f420c2366b27e37bc",
-      "subject": "feat(gcode): per-operation laser output, with its tool and strategy (#200)"
+      "ts": "2026-12-16T22:00:16Z",
+      "commit": "2559c90",
+      "commit_full": "2559c90501b630bb5fd9f1bd82d6b9146aedfd36",
+      "subject": "Part 1: I added `--filesystem=xdg-data/craft-fonts:ro` to the fallback `"
     },
-    "last_commit_ts": "2026-12-16T02:18:01Z",
+    "last_commit_ts": "2026-12-16T22:00:16Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       1,
@@ -254,7 +254,7 @@
       0,
       2,
       7,
-      0
+      6
     ],
     "days": [
       {
@@ -767,9 +767,22 @@
       },
       {
         "d": "2026-12-16",
-        "code": 0,
+        "code": 6,
         "other": 1,
-        "samples": []
+        "samples": [
+          {
+            "commit": "2559c90",
+            "subject": "Part 1: I added `--filesystem=xdg-data/craft-fonts:ro` to the fallback `"
+          },
+          {
+            "commit": "f51859d",
+            "subject": "Flatpak: read the shared Craft font store"
+          },
+          {
+            "commit": "75d3f93",
+            "subject": "Add read-only Web Bluetooth probes for supported Silhouette cutters (#275)"
+          }
+        ]
       }
     ]
   },
@@ -1437,8 +1450,29 @@
       "commit": "8b1ac98",
       "commit_full": "8b1ac987e767aa7160dc283f420c2366b27e37bc",
       "message": "feat(gcode): per-operation laser output, with its tool and strategy (#200)"
+    },
+    {
+      "ts": "2026-12-16T19:23:34Z",
+      "kind": "content",
+      "commit": "ca84a23",
+      "commit_full": "ca84a23d75689d75c2376afbc119c318fa5a3c1e",
+      "message": "Add an opt-in WebUSB transport for browser cutter sessions (#273)"
+    },
+    {
+      "ts": "2026-12-16T19:40:15Z",
+      "kind": "content",
+      "commit": "e1a0cc5",
+      "commit_full": "e1a0cc58ffeaea6a3818c91332128e4b437c8fd8",
+      "message": "Run the StencilCraft editor in a browser preview (#274)"
+    },
+    {
+      "ts": "2026-12-16T19:44:13Z",
+      "kind": "content",
+      "commit": "75d3f93",
+      "commit_full": "75d3f9334ac39cc2c8a60b99ecaac428c6487749",
+      "message": "Add read-only Web Bluetooth probes for supported Silhouette cutters (#275)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-16T15:36:07+00:00"
+  "updated_at": "2026-12-16T22:50:49+00:00"
 }

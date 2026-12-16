@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "b5314c5",
-  "latest_commit_date": "2026-12-15T20:31:02Z",
-  "latest_message": "Merge pull request #8307",
+  "latest_commit": "43318ef",
+  "latest_commit_date": "2026-12-16T14:32:57Z",
+  "latest_message": "Merge pull request #9395",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -293,6 +293,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-16",
+        "text": "(M3, #9227, #9220): File > Exit no longer shows or binds Ctrl+Q on Windows, matching v0.22.0; macOS keeps Cmd+Q and Linux keeps Ctrl+Q. The tab strip's button reads \"Open\" (the translated File > Open label without its ellipsis); the File menu item keeps \"Open…\". Unit and UI regressions cover each platform's quit shortcut and the strip label; estimates unchanged."
+      },
+      {
         "date": "2026-12-01",
         "text": "(M10, #2001 follow-up): The Print dialog remembers Reverse pages for each printer, across restarts, with its paper, page sizing and two-sided choice: a printer that stacks its output face up keeps it on, and the others stay in order. It comes back when the printer is chosen and when the dialog opens on it; settings saved before keep every setup, in order. Odd/even pages, copies and the pages to print still start fresh for each job. Estimates unchanged."
       },
@@ -447,10 +451,6 @@
       {
         "date": "2026-10-30",
         "text": "(M6): Button scripts can read and change the normal push-button caption with buttonGetCaption and buttonSetCaption. The caption is drawn and retained through undo/redo and save/reopen; unsupported face indices are refused. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-29",
-        "text": "(M10, #5029): Vector printing also honours the implicit NoRotate behavior of existing Text appearances when the flag is clear."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 170,
+    "revisions_since": 171,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 260,
-    "revisions_7d": 10,
+    "revisions": 261,
+    "revisions_7d": 11,
     "last_revision": {
-      "ts": "2026-12-15T20:31:02Z",
+      "ts": "2026-12-16T14:32:57Z",
       "kind": "content",
-      "commit": "b5314c5",
-      "commit_full": "b5314c5b9a8f1f7e615a2488a3531fbf6faf26c1",
-      "message": "Merge pull request #8307"
+      "commit": "43318ef",
+      "commit_full": "43318ef9e1235167fb2711bbafac5e0694f303c3",
+      "message": "Merge pull request #9395"
     },
     "last_update": {
-      "ts": "2026-12-15T20:31:02Z",
+      "ts": "2026-12-16T14:32:57Z",
       "kind": "content",
-      "commit": "b5314c5",
-      "commit_full": "b5314c5b9a8f1f7e615a2488a3531fbf6faf26c1",
-      "message": "Merge pull request #8307"
+      "commit": "43318ef",
+      "commit_full": "43318ef9e1235167fb2711bbafac5e0694f303c3",
+      "message": "Merge pull request #9395"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 12.6,
-    "active_days_7d": 3,
-    "changes_7d": 208,
-    "changes_14d": 208,
-    "housekeeping_7d": 3,
+    "score": 14.9,
+    "active_days_7d": 4,
+    "changes_7d": 213,
+    "changes_14d": 213,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-15T20:31:02Z",
-      "commit": "0c240f8",
-      "commit_full": "0c240f8fa4b1396c47195dd1af946029cfc97277",
-      "subject": "Merge pull request #8970"
+      "ts": "2026-12-16T17:35:28Z",
+      "commit": "2117774",
+      "commit_full": "21177744a21209e0c44ae4020914f0ebd9fed7da",
+      "subject": "Merge pull request #9338"
     },
-    "last_commit_ts": "2026-12-15T20:31:02Z",
+    "last_commit_ts": "2026-12-16T18:48:47Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -523,8 +523,8 @@
       0,
       56,
       71,
-      81,
-      0
+      82,
+      4
     ],
     "days": [
       {
@@ -1640,9 +1640,13 @@
       },
       {
         "d": "2026-12-15",
-        "code": 81,
+        "code": 82,
         "other": 1,
         "samples": [
+          {
+            "commit": "eaaec5a",
+            "subject": "Merge pull request #9412"
+          },
           {
             "commit": "0c240f8",
             "subject": "Merge pull request #8970"
@@ -1650,10 +1654,25 @@
           {
             "commit": "cec31e5",
             "subject": "Merge pull request #9070"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 4,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "2117774",
+            "subject": "Merge pull request #9338"
           },
           {
-            "commit": "f011075",
-            "subject": "Merge pull request #7548"
+            "commit": "ed4874e",
+            "subject": "Merge pull request #2287"
+          },
+          {
+            "commit": "76e0c87",
+            "subject": "Merge pull request #4547"
           }
         ]
       }
@@ -7837,7 +7856,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "43318ef",
+      "commit_full": "43318ef9e1235167fb2711bbafac5e0694f303c3",
+      "commit_date": "2026-12-16T14:32:57Z",
+      "ts": "2026-12-16T14:32:57Z",
+      "message": "Merge pull request #9395",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-16T15:32:44+00:00"
+  "updated_at": "2026-12-16T22:49:09+00:00"
 }
