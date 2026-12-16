@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ca434ba",
-  "latest_commit_date": "2026-12-15T05:43:07Z",
-  "latest_message": "Merge pull request #6118",
+  "latest_commit": "b5314c5",
+  "latest_commit_date": "2026-12-15T20:31:02Z",
+  "latest_message": "Merge pull request #8307",
   "parsed": {
     "stage": null,
     "next_stage": null,
     "target": null,
-    "last_updated": "2026-11-16",
+    "last_updated": "2026-11-25",
     "metrics": {
       "full": {
         "label": "Full Acrobat Pro (ready for real work)",
@@ -297,12 +297,24 @@
         "text": "(M10, #2001 follow-up): The Print dialog remembers Reverse pages for each printer, across restarts, with its paper, page sizing and two-sided choice: a printer that stacks its output face up keeps it on, and the others stay in order. It comes back when the printer is chosen and when the dialog opens on it; settings saved before keep every setup, in order. Odd/even pages, copies and the pages to print still start fresh for each job. Estimates unchanged."
       },
       {
+        "date": "2026-11-25",
+        "text": "(M7, #7190): Edit text keeps both rows of a paragraph together when a rounded text position slightly overlaps an attached raised footnote marker. The synthetic tool and Edit double-click regressions cover the same two rows. Estimates unchanged."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "(M12, #7459): Tag listings read table Summary and header-cell Scope from direct attributes first, then from classes in their declared order. A headless regression covers both properties and direct-attribute precedence."
+      },
+      {
         "date": "2026-11-18",
         "text": "(M7, #7687): PDF-page watermarks clip the source CropBox to MediaBox before sizing and rotating the imported form. Synthetic geometry and save/reopen render regressions cover oversized and partially overlapping crops; estimates unchanged."
       },
       {
         "date": "2026-11-16",
         "text": "(M5, #3741): Ctrl+M opens Comments on Windows/Linux and repeated activation keeps it open. macOS leaves Command+M unbound for Minimize. Dispatch, menus, palette, shortcut help and control/headless metadata resolve the platform-specific registry binding. Mapping and real-input regressions are retained through the rebase; estimates unchanged."
+      },
+      {
+        "date": "2026-11-15",
+        "text": "(M1, core.password-prompt): CLI render (and every page-renderer user) reports a missing or incorrect password in the words info and docopen use, not \"the document could not be parsed\" (ISO 32000-2 §7.6.4.1). Synthetic RC4/AES regressions in the renderer and the CLI. Estimates unchanged."
       },
       {
         "date": "2026-11-10",
@@ -439,18 +451,6 @@
       {
         "date": "2026-10-29",
         "text": "(M10, #5029): Vector printing also honours the implicit NoRotate behavior of existing Text appearances when the flag is clear."
-      },
-      {
-        "date": "2026-10-29",
-        "text": "(M6, PR #4166/#4088 integration): Retained automatic-field Print suppression, ShowPanel/SaveAs filtering, explicit button/console printing and document-error provenance while integrating upstream 0.15. All three engine regressions and the headless regression remain in their current test modules, with matching parity evidence. Dependency manifests retain main's integrated craft-libs revision, which includes #366. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-29",
-        "text": "(M7, #2517): Widening a paragraph rejoins a wrap with the number of spaces that wrap consumed, including a typed run and none for a Chinese or Japanese word split. The count survives an incremental save and a full rewrite, and a width-only textedit uses it. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-29",
-        "text": "(M2): Scanned pages look like the paper again. An image that doesn't ask for /Interpolate was shrunk by nearest-neighbour (since #635), which kept one sample in N per axis, so the text of a 300 dpi scan at 100% lost most of its strokes; it is now area-averaged to whole device pixels (on a 13-page 300 dpi scan every sample at 96–192 dpi is within 1 of the exact area average; it was up to 255 off). Enlarged, an image of page-scan size is smoothed bilinearly, so a zoomed scan has no staircases; icons, QR codes and pixel art keep hard pixels. Estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 166,
+    "revisions_since": 170,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 256,
-    "revisions_7d": 6,
+    "revisions": 260,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-15T05:43:07Z",
+      "ts": "2026-12-15T20:31:02Z",
       "kind": "content",
-      "commit": "ca434ba",
-      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
-      "message": "Merge pull request #6118"
+      "commit": "b5314c5",
+      "commit_full": "b5314c5b9a8f1f7e615a2488a3531fbf6faf26c1",
+      "message": "Merge pull request #8307"
     },
     "last_update": {
-      "ts": "2026-12-15T05:43:07Z",
+      "ts": "2026-12-15T20:31:02Z",
       "kind": "content",
-      "commit": "ca434ba",
-      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
-      "message": "Merge pull request #6118"
+      "commit": "b5314c5",
+      "commit_full": "b5314c5b9a8f1f7e615a2488a3531fbf6faf26c1",
+      "message": "Merge pull request #8307"
     },
-    "self_reported": "2026-11-16"
+    "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.2,
+    "score": 12.6,
     "active_days_7d": 3,
-    "changes_7d": 145,
-    "changes_14d": 145,
-    "housekeeping_7d": 2,
+    "changes_7d": 206,
+    "changes_14d": 206,
+    "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-15T05:43:07Z",
-      "commit": "ca434ba",
-      "commit_full": "ca434ba90502276bed94cd8a7996fd10053b9eda",
-      "subject": "Merge pull request #6118"
+      "ts": "2026-12-15T20:31:02Z",
+      "commit": "f011075",
+      "commit_full": "f011075313f596862085764cbcdf9438df7f3ae2",
+      "subject": "Merge pull request #7548"
     },
-    "last_commit_ts": "2026-12-15T05:43:07Z",
+    "last_commit_ts": "2026-12-15T20:31:02Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -521,10 +521,10 @@
       0,
       0,
       0,
-      0,
       56,
       71,
-      18
+      79,
+      0
     ],
     "days": [
       {
@@ -1640,20 +1640,20 @@
       },
       {
         "d": "2026-12-15",
-        "code": 18,
-        "other": 0,
+        "code": 79,
+        "other": 1,
         "samples": [
           {
-            "commit": "ca434ba",
-            "subject": "Merge pull request #6118"
+            "commit": "f011075",
+            "subject": "Merge pull request #7548"
           },
           {
-            "commit": "0cde74f",
-            "subject": "Merge pull request #8295"
+            "commit": "dbb497f",
+            "subject": "Merge pull request #7738"
           },
           {
-            "commit": "cb90c64",
-            "subject": "Merge pull request #9415"
+            "commit": "801dbaf",
+            "subject": "Merge pull request #7728"
           }
         ]
       }
@@ -7745,7 +7745,99 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "7340f04",
+      "commit_full": "7340f04a73c2d0e9836c5f9bbe717fdc16f7d8df",
+      "commit_date": "2026-12-15T08:30:43Z",
+      "ts": "2026-12-15T08:30:43Z",
+      "message": "Merge pull request #7441",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-16",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "550f264",
+      "commit_full": "550f264a34540529b6bbe2ba491f104928f067c3",
+      "commit_date": "2026-12-15T16:24:32Z",
+      "ts": "2026-12-15T16:24:32Z",
+      "message": "Merge pull request #8117",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "627ce5c",
+      "commit_full": "627ce5cfcebe826fdcb628c0d38d7c857300e29d",
+      "commit_date": "2026-12-15T16:24:32Z",
+      "ts": "2026-12-15T16:24:32Z",
+      "message": "Merge pull request #5161",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b5314c5",
+      "commit_full": "b5314c5b9a8f1f7e615a2488a3531fbf6faf26c1",
+      "commit_date": "2026-12-15T20:31:02Z",
+      "ts": "2026-12-15T20:31:02Z",
+      "message": "Merge pull request #8307",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-15T09:02:56+00:00"
+  "updated_at": "2026-12-16T04:28:59+00:00"
 }

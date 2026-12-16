@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/loopcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/loopcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "1521b20",
-  "latest_commit_date": "2026-12-15T10:39:44+07:00",
-  "latest_message": "Show plugin editors on macOS; offer installed instruments in the Add menus (#155)",
+  "latest_commit": "6e02689",
+  "latest_commit_date": "2026-12-16T05:24:53+07:00",
+  "latest_message": "feat(playlist): group tracks under a header row that folds and mutes them (#172) (#178)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -45,21 +45,21 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 51,
-    "revisions_7d": 2,
+    "revisions": 55,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-15T03:39:44Z",
+      "ts": "2026-12-15T22:24:53Z",
       "kind": "content",
-      "commit": "1521b20",
-      "commit_full": "1521b20944214cc24455a74a2240fffc7433b88e",
-      "message": "Show plugin editors on macOS; offer installed instruments in the Add menus (#155)"
+      "commit": "6e02689",
+      "commit_full": "6e026891168e77edb5d7f4d5d866f2511e979385",
+      "message": "feat(playlist): group tracks under a header row that folds and mutes them (#172) (#178)"
     },
     "last_update": {
-      "ts": "2026-12-15T03:39:44Z",
+      "ts": "2026-12-15T22:24:53Z",
       "kind": "content",
-      "commit": "1521b20",
-      "commit_full": "1521b20944214cc24455a74a2240fffc7433b88e",
-      "message": "Show plugin editors on macOS; offer installed instruments in the Add menus (#155)"
+      "commit": "6e02689",
+      "commit_full": "6e026891168e77edb5d7f4d5d866f2511e979385",
+      "message": "feat(playlist): group tracks under a header row that folds and mutes them (#172) (#178)"
     },
     "self_reported": null
   },
@@ -68,19 +68,18 @@
     "level": "active",
     "score": 11.9,
     "active_days_7d": 6,
-    "changes_7d": 44,
-    "changes_14d": 51,
-    "housekeeping_7d": 4,
+    "changes_7d": 56,
+    "changes_14d": 65,
+    "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-15T04:20:00Z",
-      "commit": "0af1bfc",
-      "commit_full": "0af1bfcd1e28567f1970bfdafb92eea58a83d032",
-      "subject": "feat(plugins): read a hosted plugin's parameters and send it parameter changes at their frames (#162) (#164)"
+      "ts": "2026-12-16T00:12:21Z",
+      "commit": "eab09b7",
+      "commit_full": "eab09b7145ce4a3bab6ed1948611419db3d61b79",
+      "subject": "feat(plugins): tell hosted CLAP and VST3 plugins the loop region (#197)"
     },
-    "last_commit_ts": "2026-12-15T04:20:00Z",
+    "last_commit_ts": "2026-12-16T00:12:21Z",
     "repo_since": "2026-10-13T08:33:11Z",
     "window": [
-      0,
       5,
       0,
       0,
@@ -93,7 +92,8 @@
       4,
       8,
       21,
-      7
+      20,
+      1
     ],
     "days": [
       {
@@ -417,20 +417,31 @@
       },
       {
         "d": "2026-12-15",
-        "code": 7,
+        "code": 20,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "0790b7e",
+            "subject": "feat: Own snap setting in the piano roll and the playlist (#190)"
+          },
+          {
+            "commit": "6e02689",
+            "subject": "feat(playlist): group tracks under a header row that folds and mutes them (#172) (#178)"
+          },
+          {
+            "commit": "af8ba6c",
+            "subject": "feat: Reverse polarity switch on mixer tracks (#191)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "0af1bfc",
-            "subject": "feat(plugins): read a hosted plugin's parameters and send it parameter changes at their frames (#162) (#164)"
-          },
-          {
-            "commit": "43e3d0f",
-            "subject": "chore(deps): bump the cargo-dependencies group across 1 directory with 9 updates (#113)"
-          },
-          {
-            "commit": "1521b20",
-            "subject": "Show plugin editors on macOS; offer installed instruments in the Add menus (#155)"
+            "commit": "eab09b7",
+            "subject": "feat(plugins): tell hosted CLAP and VST3 plugins the loop region (#197)"
           }
         ]
       }
@@ -891,8 +902,36 @@
       "commit": "1521b20",
       "commit_full": "1521b20944214cc24455a74a2240fffc7433b88e",
       "message": "Show plugin editors on macOS; offer installed instruments in the Add menus (#155)"
+    },
+    {
+      "ts": "2026-12-15T15:30:06Z",
+      "kind": "content",
+      "commit": "5ba3685",
+      "commit_full": "5ba3685fa16db9fbe5cce5663c9cf6943f13da29",
+      "message": "feat(automation): automate an installed plugin's parameters (#162) (#169)"
+    },
+    {
+      "ts": "2026-12-15T17:27:38Z",
+      "kind": "content",
+      "commit": "4a76c12",
+      "commit_full": "4a76c12a38c620eda4a9ca7a4291ccc207759997",
+      "message": "docs: list Ogg Vorbis export and what packages hold (#174) (#179)"
+    },
+    {
+      "ts": "2026-12-15T17:28:35Z",
+      "kind": "content",
+      "commit": "710b6fc",
+      "commit_full": "710b6fcf9d3765a517ad777bcb478babc0a12235",
+      "message": "feat(piano-roll): a release per note (#173) (#175)"
+    },
+    {
+      "ts": "2026-12-15T22:24:53Z",
+      "kind": "content",
+      "commit": "6e02689",
+      "commit_full": "6e026891168e77edb5d7f4d5d866f2511e979385",
+      "message": "feat(playlist): group tracks under a header row that folds and mutes them (#172) (#178)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-15T09:05:41+00:00"
+  "updated_at": "2026-12-16T04:32:34+00:00"
 }

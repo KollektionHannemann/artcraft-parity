@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "868adca",
-  "latest_commit_date": "2026-12-15T03:30:39Z",
-  "latest_message": "Merge pull request #5458",
+  "latest_commit": "444c69e",
+  "latest_commit_date": "2026-12-15T19:15:42Z",
+  "latest_message": "Merge pull request #6937",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -486,7 +486,7 @@
       },
       {
         "date": "2026-11-18",
-        "text": "At-least line spacing, off the document grid: a line of only pictures without a list label is as tall as the largest of the pictures, the font's height and the spacing, as in Word, instead of adding the paragraph mark's descent below them, which pushed everything after each such picture 2.4 pt lower in an 11 pt Georgia document. Readiness estimates unchanged."
+        "text": "Line numbers no longer run one ahead of Word after each page break that ends a paragraph: the paragraph mark kept with such a break takes no number, as Word draws it on the break's line. Readiness estimates unchanged."
       }
     ]
   },
@@ -495,7 +495,7 @@
     "value_since": "2026-10-10T18:11:53Z",
     "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 703,
+    "revisions_since": 709,
     "hours_since": null,
     "areas_since": {
       "up": 2,
@@ -520,42 +520,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 707,
-    "revisions_7d": 50,
+    "revisions": 713,
+    "revisions_7d": 13,
     "last_revision": {
-      "ts": "2026-12-15T03:30:39Z",
+      "ts": "2026-12-15T19:15:42Z",
       "kind": "content",
-      "commit": "868adca",
-      "commit_full": "868adca5d5ab1e953db303013ba72280f3dcde21",
-      "message": "Merge pull request #5458"
+      "commit": "444c69e",
+      "commit_full": "444c69e1fba97c2670147b7fd7bd0559532eac27",
+      "message": "Merge pull request #6937"
     },
     "last_update": {
-      "ts": "2026-12-15T03:30:39Z",
+      "ts": "2026-12-15T19:15:42Z",
       "kind": "content",
-      "commit": "868adca",
-      "commit_full": "868adca5d5ab1e953db303013ba72280f3dcde21",
-      "message": "Merge pull request #5458"
+      "commit": "444c69e",
+      "commit_full": "444c69e1fba97c2670147b7fd7bd0559532eac27",
+      "message": "Merge pull request #6937"
     },
     "self_reported": "2026-12-13"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.9,
-    "active_days_7d": 7,
-    "changes_7d": 175,
-    "changes_14d": 719,
-    "housekeeping_7d": 5,
+    "score": 20.4,
+    "active_days_7d": 6,
+    "changes_7d": 149,
+    "changes_14d": 705,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-15T03:50:41Z",
-      "commit": "61b6c1e",
-      "commit_full": "61b6c1eaeda0bc1718e6f34d38266fe1f087c437",
-      "subject": "Merge pull request #9946"
+      "ts": "2026-12-15T21:50:53Z",
+      "commit": "2082c62",
+      "commit_full": "2082c6265a5bad3c2cf3db4d6f3678a48c75c9a5",
+      "subject": "Merge pull request #10678"
     },
-    "last_commit_ts": "2026-12-15T03:50:41Z",
+    "last_commit_ts": "2026-12-15T21:50:53Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      66,
       99,
       61,
       154,
@@ -568,7 +567,8 @@
       9,
       20,
       41,
-      10
+      62,
+      0
     ],
     "days": [
       {
@@ -1827,20 +1827,20 @@
       },
       {
         "d": "2026-12-15",
-        "code": 10,
-        "other": 0,
+        "code": 62,
+        "other": 4,
         "samples": [
           {
-            "commit": "61b6c1e",
-            "subject": "Merge pull request #9946"
+            "commit": "2082c62",
+            "subject": "Merge pull request #10678"
           },
           {
-            "commit": "366d672",
-            "subject": "Merge pull request #10488"
+            "commit": "d71adea",
+            "subject": "Merge pull request #10675"
           },
           {
-            "commit": "868adca",
-            "subject": "Merge pull request #5458"
+            "commit": "d4ac646",
+            "subject": "Merge pull request #10666"
           }
         ]
       }
@@ -18323,7 +18323,145 @@
       "breadth_pct": 80.0,
       "full_prev": 60.0,
       "kind": "content"
+    },
+    {
+      "commit": "60d5a3e",
+      "commit_full": "60d5a3e70a4dd5d9d06554b88a4399a7efb7b56a",
+      "commit_date": "2026-12-15T03:50:41Z",
+      "ts": "2026-12-15T03:50:41Z",
+      "message": "Merge pull request #6003",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d18d9a3",
+      "commit_full": "d18d9a376b9cac67905a27723d1aa07edbe02f49",
+      "commit_date": "2026-12-15T03:50:41Z",
+      "ts": "2026-12-15T03:50:41Z",
+      "message": "Merge pull request #5159",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a91511a",
+      "commit_full": "a91511a5d085c9c4412a65d7753b62d92edbb0a1",
+      "commit_date": "2026-12-15T13:45:13Z",
+      "ts": "2026-12-15T13:45:13Z",
+      "message": "Merge pull request #6881",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9def882",
+      "commit_full": "9def882b476da45b9249206c243c2a4e923d0647",
+      "commit_date": "2026-12-15T19:15:42Z",
+      "ts": "2026-12-15T19:15:42Z",
+      "message": "Merge pull request #7007",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3abc2f4",
+      "commit_full": "3abc2f4da68466cedd8f49964f037c1580c60d79",
+      "commit_date": "2026-12-15T19:15:42Z",
+      "ts": "2026-12-15T19:15:42Z",
+      "message": "Merge pull request #7008",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
+    },
+    {
+      "commit": "444c69e",
+      "commit_full": "444c69e1fba97c2670147b7fd7bd0559532eac27",
+      "commit_date": "2026-12-15T19:15:42Z",
+      "ts": "2026-12-15T19:15:42Z",
+      "message": "Merge pull request #6937",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-13",
+      "full_pct": 60.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1100
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 80.0,
+      "full_prev": 60.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-15T09:03:19+00:00"
+  "updated_at": "2026-12-16T04:29:31+00:00"
 }

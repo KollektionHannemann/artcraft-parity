@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "1a699fd",
-  "latest_commit_date": "2026-12-15T08:26:14Z",
-  "latest_message": "Merge pull request #4193",
+  "latest_commit": "f65bf0f",
+  "latest_commit_date": "2026-12-16T01:22:00Z",
+  "latest_message": "Merge pull request #4291",
   "parsed": {
-    "stage": "pre-alpha",
-    "next_stage": "alpha",
-    "target": "Adobe InDesign 2026",
-    "last_updated": "2026-11-19",
+    "stage": null,
+    "next_stage": null,
+    "target": null,
+    "last_updated": null,
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -459,15 +459,15 @@
       },
       {
         "date": "2026-11-13",
+        "text": "· Export PDF › Output: Color Conversion to a CMYK destination (Convert to Destination converts RGB, and working-space CMYK when the destination is another profile; Preserve Numbers keeps CMYK numbers, except where an effect such as Basic Feather rasterizes a CMYK object, which then goes out as an RGB image converted as RGB); the destination is the blending space and, in PDF/X, the output intent. Placed PDF and SVG content and images that can't be decoded keep their own colours, with a warning. CMYK rasters go in as CMYK JPEG when the colour class's compression is JPEG and they are opaque, else lossless; a CMYK JPEG neither downsampled nor converted is passed through, and a CMYK Photoshop file keeps its inks (file.exportPdf {output: {conversion, destination}}, craft-pdf's Output settings through craft-cms transforms). No readiness percentage change."
+      },
+      {
+        "date": "2026-11-13",
+        "text": "· Export PDF › Compression per image class as in the reference app: colour, greyscale and monochrome images are downsampled (bicubic, average or subsample) above a resolution (pixel width over the narrowest placed width) and written as JPEG at an Image Quality or as ZIP, through craft-pdf's settings model; the presets fill it in (file.exportPdf {compression: {color, gray: {downsample, ppi, abovePpi, compression, quality}, mono: {downsample, ppi, abovePpi, compression}}}). No readiness percentage change."
+      },
+      {
+        "date": "2026-11-13",
         "text": "· A placed Photoshop file comes in at its own resolution (ResolutionInfo), as other rasters do since #1991: a 300 ppi PSD was placed four times too large at 72 ppi. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "· Bottom and Justify vertical justification keep the last line's descenders inside the frame: above its bottom edge, and in a shaped frame inside its outline. When the bottom inset is smaller than the descent, the last baseline stays above the inset; before, it sat on the inset and the descenders hung past the frame's edge. A last line that cannot move down keeps the descenders where Top sets them, even past the edge, and a column's last line that already hangs past the edge holds the other columns' last baselines no lower than its own. Center is unchanged. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "· PDF exports outside PDF/X-1a and PDF/A-2b attach the CMYK working space's ICC profile as /DefaultCMYK ([/ICCBased …]) on every page, inherited /Pages resource dict, Form XObject, SMask form, tiling pattern, and Type3 font resource scope (#2743). Plain print exports and booklets embed one shared Flate-compressed /N 4 profile stream without adding /OutputIntents or /Trapped; PDF/X-4 reuses its catalog /DestOutputProfile; RGB-blend documents attach /DefaultCMYK when they draw in DeviceCMYK and skip it for pure RGB. Viewers that honor /DefaultCMYK instead of /OutputIntents (including Apple Quartz and MuPDF) now render CMYK colors consistently with the working space across both plain and PDF/X-4 exports. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 201,
+    "revisions_since": 240,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,42 +484,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 202,
-    "revisions_7d": 11,
+    "revisions": 241,
+    "revisions_7d": 50,
     "last_revision": {
-      "ts": "2026-12-15T08:26:14Z",
+      "ts": "2026-12-16T01:22:00Z",
       "kind": "content",
-      "commit": "1a699fd",
-      "commit_full": "1a699fd314dda4d9dbf59c150581d136b952b5d2",
-      "message": "Merge pull request #4193"
+      "commit": "f65bf0f",
+      "commit_full": "f65bf0ff47e706325ba4c77a7de6ed34341f0c58",
+      "message": "Merge pull request #4291"
     },
     "last_update": {
-      "ts": "2026-12-15T08:26:14Z",
+      "ts": "2026-12-16T01:22:00Z",
       "kind": "content",
-      "commit": "1a699fd",
-      "commit_full": "1a699fd314dda4d9dbf59c150581d136b952b5d2",
-      "message": "Merge pull request #4193"
+      "commit": "f65bf0f",
+      "commit_full": "f65bf0ff47e706325ba4c77a7de6ed34341f0c58",
+      "message": "Merge pull request #4291"
     },
-    "self_reported": "2026-11-19"
+    "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 6.5,
-    "active_days_7d": 4,
-    "changes_7d": 16,
-    "changes_14d": 16,
+    "level": "active",
+    "score": 8.5,
+    "active_days_7d": 5,
+    "changes_7d": 71,
+    "changes_14d": 71,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-15T08:26:14Z",
-      "commit": "6cc7093",
-      "commit_full": "6cc70932e362e0c0ffc4df328297078f7210d1e5",
-      "subject": "Merge pull request #4205"
+      "ts": "2026-12-16T01:22:00Z",
+      "commit": "f65bf0f",
+      "commit_full": "f65bf0ff47e706325ba4c77a7de6ed34341f0c58",
+      "subject": "Merge pull request #4291"
     },
-    "last_commit_ts": "2026-12-15T08:26:14Z",
+    "last_commit_ts": "2026-12-16T01:22:00Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -532,7 +531,8 @@
       3,
       1,
       2,
-      10
+      64,
+      1
     ],
     "days": [
       {
@@ -1246,26 +1246,53 @@
       },
       {
         "d": "2026-12-15",
-        "code": 10,
+        "code": 64,
         "other": 0,
         "samples": [
           {
-            "commit": "6cc7093",
-            "subject": "Merge pull request #4205"
+            "commit": "68a13f9",
+            "subject": "Merge pull request #4264"
           },
           {
-            "commit": "1a699fd",
-            "subject": "Merge pull request #4193"
+            "commit": "536421d",
+            "subject": "Merge pull request #4203"
           },
           {
-            "commit": "b8f1c16",
-            "subject": "Merge pull request #4197"
+            "commit": "eea79d3",
+            "subject": "Merge pull request #4325"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "f65bf0f",
+            "subject": "Merge pull request #4291"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.0-nightly.20261216.49694461114.1.g68a13f93a57b",
+      "name": "designcraft Nightly v0.22.0-nightly.20261216.49694461114.1.g68a13f93a57b",
+      "ts": "2026-12-16T03:50:03Z",
+      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261216.49694461114.1.g68a13f93a57b",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
     {
       "tag": "v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
       "name": "designcraft Nightly v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
@@ -1431,22 +1458,6 @@
       "name": "designcraft Nightly v0.22.0-nightly.20261130.46336193885.1.g83317aa5ae66",
       "ts": "2026-11-30T02:27:20Z",
       "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261130.46336193885.1.g83317aa5ae66",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.22.0-nightly.20261129.46221595809.1.g336b66837751",
-      "name": "designcraft Nightly v0.22.0-nightly.20261129.46221595809.1.g336b66837751",
-      "ts": "2026-11-29T04:24:50Z",
-      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261129.46221595809.1.g336b66837751",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -6085,11 +6096,11 @@
       "kind": "content"
     },
     {
-      "commit": "1a699fd",
-      "commit_full": "1a699fd314dda4d9dbf59c150581d136b952b5d2",
-      "commit_date": "2026-12-15T08:26:14Z",
-      "ts": "2026-12-15T08:26:14Z",
-      "message": "Merge pull request #4193",
+      "commit": "1923adb",
+      "commit_full": "1923adb7ae9b9c24448bb2407e6a3f41b1da8717",
+      "commit_date": "2026-12-15T08:56:28Z",
+      "ts": "2026-12-15T08:56:28Z",
+      "message": "Tables: Table › Table Options › Alternating Fills… sets row and column fill patterns",
       "stage": "pre-alpha",
       "next_stage": "alpha",
       "last_updated": "2026-11-19",
@@ -6106,7 +6117,904 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "41dbffe",
+      "commit_full": "41dbffea940e1a23c6a6f37063ba713e14933c15",
+      "commit_date": "2026-12-15T09:15:54Z",
+      "ts": "2026-12-15T09:15:54Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into table-alternating-fills-dialog",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1d1bde5",
+      "commit_full": "1d1bde585e509a5972e670bb88555be1fc2b3209",
+      "commit_date": "2026-12-15T09:48:02Z",
+      "ts": "2026-12-15T09:48:02Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into table-alternating-fills-dialog",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c8491d0",
+      "commit_full": "c8491d09588d7b573f8fae28b284a450d220f900",
+      "commit_date": "2026-12-15T11:02:07Z",
+      "ts": "2026-12-15T11:02:07Z",
+      "message": "Merge pull request #4244",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4df7929",
+      "commit_full": "4df792988e00ea49830425eca7b3b50f5fe9a9d6",
+      "commit_date": "2026-12-15T11:02:07Z",
+      "ts": "2026-12-15T11:02:07Z",
+      "message": "Merge pull request #4209",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b44982d",
+      "commit_full": "b44982d68e47afefe353faa578a3c9de41681d53",
+      "commit_date": "2026-12-15T11:02:07Z",
+      "ts": "2026-12-15T11:02:07Z",
+      "message": "Merge pull request #4219",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a855c13",
+      "commit_full": "a855c13616b46b9079f09386f064ba0a0fb9d04c",
+      "commit_date": "2026-12-15T14:29:04Z",
+      "ts": "2026-12-15T14:29:04Z",
+      "message": "Merge pull request #4249",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7138461",
+      "commit_full": "7138461f88fedc57b6bfb4563b7ca24766225c3f",
+      "commit_date": "2026-12-15T14:46:55Z",
+      "ts": "2026-12-15T14:46:55Z",
+      "message": "Merge pull request #4216",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c0067b0",
+      "commit_full": "c0067b048534f59b848cb3bbf5b396fc25420276",
+      "commit_date": "2026-12-15T14:57:01Z",
+      "ts": "2026-12-15T14:57:01Z",
+      "message": "Merge pull request #4225",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3d8a7f7",
+      "commit_full": "3d8a7f7b140993f50d34c73679a3a7d2bac468c0",
+      "commit_date": "2026-12-15T14:57:05Z",
+      "ts": "2026-12-15T14:57:05Z",
+      "message": "Merge pull request #4217",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b3f3074",
+      "commit_full": "b3f30740ce316b8bb63f05b00b3fccc5184a824a",
+      "commit_date": "2026-12-15T15:42:22Z",
+      "ts": "2026-12-15T15:42:22Z",
+      "message": "Merge pull request #4202",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-11-19",
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe InDesign 2026",
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "40cba7f",
+      "commit_full": "40cba7fc54f13a62cdb18c4bf0d696acbc77e8bf",
+      "commit_date": "2026-12-15T15:42:22Z",
+      "ts": "2026-12-15T15:42:22Z",
+      "message": "Merge pull request #4214",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c52cebf",
+      "commit_full": "c52cebff661ffff3e965fdd2cc8e9ed85be4166e",
+      "commit_date": "2026-12-15T16:13:40Z",
+      "ts": "2026-12-15T16:13:40Z",
+      "message": "Merge pull request #4201",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f3a3536",
+      "commit_full": "f3a35364b43616a01e5ee2662d63729b268d2bf3",
+      "commit_date": "2026-12-15T16:13:40Z",
+      "ts": "2026-12-15T16:13:40Z",
+      "message": "Merge pull request #4241",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4d481cd",
+      "commit_full": "4d481cd3c8abe8eec777182812abc31fa63ce624",
+      "commit_date": "2026-12-15T16:13:40Z",
+      "ts": "2026-12-15T16:13:40Z",
+      "message": "Merge pull request #4298",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "45cad46",
+      "commit_full": "45cad462f5f71ec03a27173a45c77f447eb38aae",
+      "commit_date": "2026-12-15T16:54:35Z",
+      "ts": "2026-12-15T16:54:35Z",
+      "message": "Merge pull request #4232",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a7f9bc9",
+      "commit_full": "a7f9bc92f04d5144ae1f403eddf3f01138bf5a3b",
+      "commit_date": "2026-12-15T16:54:35Z",
+      "ts": "2026-12-15T16:54:35Z",
+      "message": "Merge pull request #2552",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1de9a2f",
+      "commit_full": "1de9a2f47ddb2ecc9214f8fdfc547caadaff6d8e",
+      "commit_date": "2026-12-15T17:22:42Z",
+      "ts": "2026-12-15T17:22:42Z",
+      "message": "Merge pull request #4212",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "estimates"
+    },
+    {
+      "commit": "abe3130",
+      "commit_full": "abe31306151a83d81353940e7baba6ba97ed95fe",
+      "commit_date": "2026-12-15T17:22:42Z",
+      "ts": "2026-12-15T17:22:42Z",
+      "message": "Merge pull request #4206",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5501b68",
+      "commit_full": "5501b6827fc97a9c781857fcc475d28dd8f6c10e",
+      "commit_date": "2026-12-15T17:56:31Z",
+      "ts": "2026-12-15T17:56:31Z",
+      "message": "Merge pull request #4245",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e9f463f",
+      "commit_full": "e9f463f1d4fe6a289ea7ba1be2eef88469318e96",
+      "commit_date": "2026-12-15T17:56:31Z",
+      "ts": "2026-12-15T17:56:31Z",
+      "message": "Merge pull request #2556",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "83795c5",
+      "commit_full": "83795c59636076e88ea70eba75d8df3ded2487be",
+      "commit_date": "2026-12-15T18:40:18Z",
+      "ts": "2026-12-15T18:40:18Z",
+      "message": "Merge pull request #4235",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a26822c",
+      "commit_full": "a26822c0f467c6b27b2b75efe96292c9cfb12a6d",
+      "commit_date": "2026-12-15T19:49:45Z",
+      "ts": "2026-12-15T19:49:45Z",
+      "message": "Merge pull request #4281",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "658c5a7",
+      "commit_full": "658c5a75100a334f734e4493a2146707331c3f12",
+      "commit_date": "2026-12-15T19:49:45Z",
+      "ts": "2026-12-15T19:49:45Z",
+      "message": "Merge pull request #4323",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0b93bc4",
+      "commit_full": "0b93bc45133a4fba87939c035742723fe144a733",
+      "commit_date": "2026-12-15T20:01:57Z",
+      "ts": "2026-12-15T20:01:57Z",
+      "message": "Merge pull request #4227",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "12ac3e2",
+      "commit_full": "12ac3e207ae729241b13e2e68d6c4c4a1808495f",
+      "commit_date": "2026-12-15T20:01:57Z",
+      "ts": "2026-12-15T20:01:57Z",
+      "message": "Merge pull request #4328",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b7d8c16",
+      "commit_full": "b7d8c16ddea3e08681d44abe4ad3f44039989e5a",
+      "commit_date": "2026-12-15T20:22:33Z",
+      "ts": "2026-12-15T20:22:33Z",
+      "message": "Merge pull request #4243",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "84aefcb",
+      "commit_full": "84aefcbce107a496540002242d5dd908b4aae3eb",
+      "commit_date": "2026-12-15T20:23:55Z",
+      "ts": "2026-12-15T20:23:55Z",
+      "message": "Merge pull request #4107",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c48b9b2",
+      "commit_full": "c48b9b206b828b92d796442f6be4de4711841820",
+      "commit_date": "2026-12-15T20:36:35Z",
+      "ts": "2026-12-15T20:36:35Z",
+      "message": "Merge pull request #4233",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c1cf093",
+      "commit_full": "c1cf0931e6fea2809bf67c3e4c50042231df922e",
+      "commit_date": "2026-12-15T20:36:35Z",
+      "ts": "2026-12-15T20:36:35Z",
+      "message": "Merge pull request #4283",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ea387db",
+      "commit_full": "ea387db6d259e66da08c6a9ca8795501d23aefaf",
+      "commit_date": "2026-12-15T21:52:05Z",
+      "ts": "2026-12-15T21:52:05Z",
+      "message": "Merge pull request #4199",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5b89daf",
+      "commit_full": "5b89daf93a4d1e907e4db31fac8fd9b0be9ecfef",
+      "commit_date": "2026-12-15T21:52:05Z",
+      "ts": "2026-12-15T21:52:05Z",
+      "message": "Merge pull request #2772",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "eb1fb48",
+      "commit_full": "eb1fb48ceab38ccce38f460a5af2f62d9a023f46",
+      "commit_date": "2026-12-15T21:52:05Z",
+      "ts": "2026-12-15T21:52:05Z",
+      "message": "Merge pull request #4211",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "26ef546",
+      "commit_full": "26ef546022dd0a8ec778b5784028ba82986d87a3",
+      "commit_date": "2026-12-15T22:34:31Z",
+      "ts": "2026-12-15T22:34:31Z",
+      "message": "Merge pull request #4224",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e24ae61",
+      "commit_full": "e24ae619df73a58f12497db2dd910430629d5887",
+      "commit_date": "2026-12-15T22:34:31Z",
+      "ts": "2026-12-15T22:34:31Z",
+      "message": "Merge pull request #4237",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "462d9d0",
+      "commit_full": "462d9d01d83b9204a865ac0bd66de2e7aa7e40c7",
+      "commit_date": "2026-12-15T22:34:31Z",
+      "ts": "2026-12-15T22:34:31Z",
+      "message": "Merge pull request #4240",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "2d0ee8c",
+      "commit_full": "2d0ee8c6ca587abe54c9fa1b0354f1faf83f66d9",
+      "commit_date": "2026-12-15T22:34:31Z",
+      "ts": "2026-12-15T22:34:31Z",
+      "message": "Merge pull request #4239",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "eea79d3",
+      "commit_full": "eea79d3f289ebd34681cc27234e42949a5771142",
+      "commit_date": "2026-12-15T23:37:18Z",
+      "ts": "2026-12-15T23:37:18Z",
+      "message": "Merge pull request #4325",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "536421d",
+      "commit_full": "536421d9003619c431561ca10c84a40148eb2052",
+      "commit_date": "2026-12-15T23:38:26Z",
+      "ts": "2026-12-15T23:38:26Z",
+      "message": "Merge pull request #4203",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f65bf0f",
+      "commit_full": "f65bf0ff47e706325ba4c77a7de6ed34341f0c58",
+      "commit_date": "2026-12-16T01:22:00Z",
+      "ts": "2026-12-16T01:22:00Z",
+      "message": "Merge pull request #4291",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-15T09:03:08+00:00"
+  "updated_at": "2026-12-16T04:29:17+00:00"
 }
