@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "13bed93",
-  "latest_commit_date": "2026-12-11T11:41:01-03:00",
-  "latest_message": "Merge origin/main into fix/macos-default-app-1305",
+  "latest_commit": "de98160",
+  "latest_commit_date": "2026-12-15T03:44:42Z",
+  "latest_message": "Merge pull request #2109",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -367,6 +367,10 @@
         "text": "Slide show: a slide the show advances to again (click, →, Space, automatic advance or a loop) starts over, so its animations play again, as in PowerPoint. Back and links still show it as it was left (#2090)"
       },
       {
+        "date": "2026-11-13",
+        "text": "Interface languages (#2107): the placeholder prompts on slides (Click to add title, Click icon to add picture …) and the empty canvas's Click to add first slide follow the interface language where the catalog translates them (coverage at the pinned catalog: the lookup is wired for every generated prompt, but only Click to add text has a German row; Click to add title, Click to add subtitle, the icon prompts and Click to add first slide show English until craft-i18n has their rows, so the placeholder catalog is not complete; French is not offered in this branch); the renderer takes the UI's lookup through RenderOpts::prompt, exports and the CLI stay as before, and a language switch redraws the canvas"
+      },
+      {
         "date": "2026-11-11",
         "text": "PPTX: a slide whose notes slide has empty text retains its notesSlide part and relationship on save and reopen (#2025); empty notes slides survive native round trips"
       },
@@ -473,10 +477,6 @@
       {
         "date": "2026-10-29",
         "text": "Slide Show: going back to the previous slide plays the transition of the slide being left, reversed, as PowerPoint does, instead of the previous slide's own entrance transition (#1531); a jump (Go to Slide, links) still plays the target slide's transition"
-      },
-      {
-        "date": "2026-10-29",
-        "text": "Review ▸ Accessibility checks text runs in every paragraph and nested group descendants for low contrast, reporting each affected shape once; the all-black control stays clear"
       }
     ]
   },
@@ -485,7 +485,7 @@
     "value_since": "2026-10-10T18:09:21Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 107,
+    "revisions_since": 108,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,37 +504,37 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 110,
-    "revisions_7d": 1,
+    "revisions": 111,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-11T14:41:01Z",
-      "kind": "estimates",
-      "commit": "13bed93",
-      "commit_full": "13bed934dd9f2cc86a992f8b392746996674075c",
-      "message": "Merge origin/main into fix/macos-default-app-1305"
+      "ts": "2026-12-15T03:44:42Z",
+      "kind": "content",
+      "commit": "de98160",
+      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
+      "message": "Merge pull request #2109"
     },
     "last_update": {
-      "ts": "2026-12-11T14:41:01Z",
-      "kind": "estimates",
-      "commit": "13bed93",
-      "commit_full": "13bed934dd9f2cc86a992f8b392746996674075c",
-      "message": "Merge origin/main into fix/macos-default-app-1305"
+      "ts": "2026-12-15T03:44:42Z",
+      "kind": "content",
+      "commit": "de98160",
+      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
+      "message": "Merge pull request #2109"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.8,
+    "score": 9.0,
     "active_days_7d": 5,
-    "changes_7d": 37,
-    "changes_14d": 37,
+    "changes_7d": 38,
+    "changes_14d": 38,
     "housekeeping_7d": 2,
     "last_code_change": {
       "ts": "2026-12-15T03:44:42Z",
-      "commit": "9e31bf1",
-      "commit_full": "9e31bf18f971707d0b64b0c6495b9134cb032041",
-      "subject": "Merge pull request #2935"
+      "commit": "de98160",
+      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
+      "subject": "Merge pull request #2109"
     },
     "last_commit_ts": "2026-12-15T03:44:42Z",
     "repo_since": "2026-10-06T02:13:02Z",
@@ -551,7 +551,7 @@
       6,
       7,
       13,
-      7,
+      8,
       0
     ],
     "days": [
@@ -995,9 +995,13 @@
       },
       {
         "d": "2026-12-15",
-        "code": 7,
+        "code": 8,
         "other": 0,
         "samples": [
+          {
+            "commit": "de98160",
+            "subject": "Merge pull request #2109"
+          },
           {
             "commit": "9e31bf1",
             "subject": "Merge pull request #2935"
@@ -1005,10 +1009,6 @@
           {
             "commit": "e330d6e",
             "subject": "Fix off-screen connector rerouting"
-          },
-          {
-            "commit": "53c176b",
-            "subject": "Merge pull request #2995"
           }
         ]
       }
@@ -3746,7 +3746,30 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "estimates"
+    },
+    {
+      "commit": "de98160",
+      "commit_full": "de981602e384317a20e5e4b86930853e8356ef6f",
+      "commit_date": "2026-12-15T03:44:42Z",
+      "ts": "2026-12-15T03:44:42Z",
+      "message": "Merge pull request #2109",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-16T04:29:41+00:00"
+  "updated_at": "2026-12-16T15:33:22+00:00"
 }

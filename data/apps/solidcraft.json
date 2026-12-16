@@ -66,18 +66,18 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 39.0,
+    "score": 40.6,
     "active_days_7d": 7,
-    "changes_7d": 1888,
-    "changes_14d": 4174,
+    "changes_7d": 1924,
+    "changes_14d": 4210,
     "housekeeping_7d": 48,
     "last_code_change": {
-      "ts": "2026-12-16T03:25:06Z",
-      "commit": "517508d",
-      "commit_full": "517508dcf36e29e7834c5feecb8cd1eeafb90601",
-      "subject": "Merge #30471: Opening an old sheet metal design reattaches a sketch on a flange panel's verified face instead of reporting it lost"
+      "ts": "2026-12-16T14:21:12Z",
+      "commit": "22d4cd3",
+      "commit_full": "22d4cd3e4c5a460d921f9ead2114ed3548bf7f84",
+      "subject": "Merge #33406: Fillet setbacks: `corner_vertices` finds each corner's vertex in the B-rep, not a mesh"
     },
-    "last_commit_ts": "2026-12-16T03:25:06Z",
+    "last_commit_ts": "2026-12-16T14:21:12Z",
     "repo_since": "2026-10-07T17:01:29Z",
     "window": [
       298,
@@ -93,7 +93,7 @@
       345,
       349,
       222,
-      17
+      53
     ],
     "days": [
       {
@@ -1428,26 +1428,43 @@
       },
       {
         "d": "2026-12-16",
-        "code": 17,
+        "code": 53,
         "other": 0,
         "samples": [
           {
-            "commit": "517508d",
-            "subject": "Merge #30471: Opening an old sheet metal design reattaches a sketch on a flange panel's verified face instead of reporting it lost"
+            "commit": "22d4cd3",
+            "subject": "Merge #33406: Fillet setbacks: `corner_vertices` finds each corner's vertex in the B-rep, not a mesh"
           },
           {
-            "commit": "a0ef970",
-            "subject": "Merge #30048: STEP import: faces that run a little past their spline patch are kept"
+            "commit": "2bacf88",
+            "subject": "Merge #33670: Drawing views: hidden lines use every core, not at most 8"
           },
           {
-            "commit": "b65f28d",
-            "subject": "Merge #33527: Rib: finding the wall casts its rays through each body's triangle index"
+            "commit": "e00bfae",
+            "subject": "Merge #33649: Shell, Thicken: a fold refusal names the thinnest wall the whole body allows, not the first folding face's"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.66.0-nightly.20261216.219.1",
+      "name": "SolidCraft v0.66.0-nightly.20261216.219.1 (nightly)",
+      "ts": "2026-12-16T06:09:05Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.66.0-nightly.20261216.219.1",
+      "changes": 31,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.66.0",
       "name": "SolidCraft v0.66.0",
@@ -1625,23 +1642,6 @@
       "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.61.0",
       "changes": 189,
       "new_contributors": 5,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.60.2",
-      "name": "SolidCraft v0.60.2",
-      "ts": "2026-12-10T19:20:52Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.60.2",
-      "changes": 181,
-      "new_contributors": 1,
       "platforms": [
         "macOS",
         "Windows",
@@ -3070,5 +3070,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-16T04:31:51+00:00"
+  "updated_at": "2026-12-16T15:35:31+00:00"
 }
