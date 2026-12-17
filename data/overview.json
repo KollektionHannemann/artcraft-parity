@@ -25,6 +25,17 @@
   ],
   "latest_events": [
     {
+      "id": "solidcraft",
+      "name": "SolidCraft",
+      "type": "release",
+      "ts": "2026-12-17T21:52:42Z",
+      "tag": "v0.67.1",
+      "kind": "patch",
+      "changes": 38,
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.67.1",
+      "prerelease": false
+    },
+    {
       "id": "fontcraft",
       "name": "FontCraft",
       "type": "release",
@@ -111,6 +122,17 @@
       "changes": null,
       "url": "https://github.com/storytold/lightcraft/releases/tag/v0.23.0-nightly.20261217.49973865393.1.g2a3e7b9714f3",
       "prerelease": true
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "type": "parity",
+      "ts": "2026-12-17T04:54:37Z",
+      "from": 60.0,
+      "to": 63.0,
+      "delta": 3.0,
+      "commit": "24a8f99",
+      "message": "Merge pull request #10950"
     },
     {
       "id": "filmcraft",
@@ -344,17 +366,6 @@
       "prerelease": true
     },
     {
-      "id": "solidcraft",
-      "name": "SolidCraft",
-      "type": "release",
-      "ts": "2026-12-16T01:01:50Z",
-      "tag": "v0.66.0",
-      "kind": "minor",
-      "changes": 179,
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.66.0",
-      "prerelease": false
-    },
-    {
       "id": "notecraft",
       "name": "NoteCraft",
       "type": "release",
@@ -452,24 +463,13 @@
       "changes": null,
       "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af",
       "prerelease": true
-    },
-    {
-      "id": "designcraft",
-      "name": "DesignCraft",
-      "type": "release",
-      "ts": "2026-12-15T03:06:59Z",
-      "tag": "v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
-      "kind": null,
-      "changes": null,
-      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
-      "prerelease": true
     }
   ],
   "release_waves": [
     {
       "day": "2026-12-17",
       "apps": 3,
-      "changes": 379,
+      "changes": 417,
       "largest": {
         "id": "cadcraft",
         "name": "CADCraft",
@@ -682,18 +682,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 33.2,
+        "score": 33.3,
         "active_days_7d": 7,
-        "changes_7d": 686,
-        "changes_14d": 1208,
+        "changes_7d": 690,
+        "changes_14d": 1212,
         "housekeeping_7d": 12,
         "last_code_change": {
-          "ts": "2026-12-17T19:18:36Z",
-          "commit": "8d66a3e",
-          "commit_full": "8d66a3eb43931f8d2da88bcde21b2d34fb66d418",
-          "subject": "Journal: keep the commands run inside a dialog's preview when an outside edit rebases it (#12616)"
+          "ts": "2026-12-17T22:33:54Z",
+          "commit": "8bf8917",
+          "commit_full": "8bf8917cdb2ba7fa2c919f3f0297abdfab5e2ffd",
+          "subject": "Blob Brush: say when a Pressure option gets no pen pressure, and when its Variation of 0 changes nothing (#12633)"
         },
-        "last_commit_ts": "2026-12-17T19:18:36Z",
+        "last_commit_ts": "2026-12-17T22:33:54Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           85,
@@ -709,7 +709,7 @@
           110,
           75,
           68,
-          66
+          70
         ]
       },
       "release": {
@@ -744,6 +744,135 @@
         }
       ],
       "history_len": 305
+    },
+    {
+      "repo_url": "https://github.com/storytold/wordcraft",
+      "branch": "main",
+      "kind": "official",
+      "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
+      "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
+      "metric_status": "available",
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "adobe": "Word",
+      "category": "Text",
+      "color": "#3f63e8",
+      "added": null,
+      "is_new": false,
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "order": 9,
+      "stage": "alpha",
+      "next_stage": "beta",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "parity": {
+        "tracked_since": "2026-10-10T18:11:53Z",
+        "value_since": "2026-12-17T04:54:37Z",
+        "releases_since": 0,
+        "releases_since_capped": false,
+        "revisions_since": 0,
+        "hours_since": null,
+        "areas_since": null,
+        "changes": 1,
+        "truncated": false,
+        "last_change": {
+          "ts": "2026-12-17T04:54:37Z",
+          "from": 60.0,
+          "to": 63.0,
+          "delta": 3.0,
+          "commit": "24a8f99",
+          "commit_full": "24a8f99b1b6402b2d771094ed9dbdf903bc20342",
+          "message": "Merge pull request #10950",
+          "label_changed": true
+        }
+      },
+      "roadmap": {
+        "revisions": 717,
+        "revisions_7d": 16,
+        "last_revision": {
+          "ts": "2026-12-17T04:54:37Z",
+          "kind": "parity",
+          "commit": "24a8f99",
+          "commit_full": "24a8f99b1b6402b2d771094ed9dbdf903bc20342",
+          "message": "Merge pull request #10950"
+        },
+        "last_update": {
+          "ts": "2026-12-17T04:54:37Z",
+          "kind": "parity",
+          "commit": "24a8f99",
+          "commit_full": "24a8f99b1b6402b2d771094ed9dbdf903bc20342",
+          "message": "Merge pull request #10950"
+        },
+        "self_reported": "2026-12-14"
+      },
+      "milestone": null,
+      "activity": {
+        "level": "buzzing",
+        "score": 24.1,
+        "active_days_7d": 7,
+        "changes_7d": 181,
+        "changes_14d": 652,
+        "housekeeping_7d": 8,
+        "last_code_change": {
+          "ts": "2026-12-17T20:39:40Z",
+          "commit": "ffdeeb2",
+          "commit_full": "ffdeeb235e4be1e6bf7cad5f838c85493a7dfef7",
+          "subject": "Merge pull request #11139"
+        },
+        "last_commit_ts": "2026-12-17T20:39:40Z",
+        "repo_since": "2026-10-06T00:23:39Z",
+        "window": [
+          61,
+          154,
+          116,
+          36,
+          12,
+          78,
+          14,
+          3,
+          9,
+          20,
+          41,
+          63,
+          7,
+          38
+        ]
+      },
+      "release": {
+        "tag": "v0.21.0",
+        "name": "WordCraft v0.21.0",
+        "ts": "2026-12-09T14:37:43Z",
+        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0",
+        "changes": 163,
+        "new_contributors": 3,
+        "platforms": [
+          "macOS",
+          "Windows",
+          "Linux",
+          "Web"
+        ],
+        "prerelease": false,
+        "source": "release",
+        "kind": "minor"
+      },
+      "series": [
+        {
+          "t": "2026-10-10T18:11:53Z",
+          "v": 60.0
+        },
+        {
+          "t": "2026-12-17T04:54:37Z",
+          "v": 63.0
+        }
+      ],
+      "history_len": 717
     },
     {
       "repo_url": "https://github.com/storytold/lightcraft",
@@ -879,143 +1008,6 @@
       "history_len": 17
     },
     {
-      "repo_url": "https://github.com/storytold/wordcraft",
-      "branch": "main",
-      "kind": "official",
-      "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
-      "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
-      "metric_status": "available",
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "adobe": "Word",
-      "category": "Text",
-      "color": "#3f63e8",
-      "added": null,
-      "is_new": false,
-      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-      "order": 9,
-      "stage": "alpha",
-      "next_stage": "beta",
-      "full_pct": 60.0,
-      "full_range": null,
-      "full_hours": [
-        650,
-        1100
-      ],
-      "mainstream_pct": 55.0,
-      "essentials_pct": 63.0,
-      "breadth_pct": 80.0,
-      "parity": {
-        "tracked_since": "2026-10-10T18:11:53Z",
-        "value_since": "2026-10-10T18:11:53Z",
-        "releases_since": 2,
-        "releases_since_capped": true,
-        "revisions_since": 709,
-        "hours_since": null,
-        "areas_since": {
-          "up": 2,
-          "down": 0,
-          "moves": [
-            {
-              "label": "Proofing (spelling, grammar, thesaurus, languages)",
-              "from": 35.0,
-              "to": 40.0,
-              "ts": "2026-10-12T08:04:03Z"
-            },
-            {
-              "label": "East Asian typography",
-              "from": 15.0,
-              "to": 25.0,
-              "ts": "2026-10-11T19:29:13Z"
-            }
-          ]
-        },
-        "changes": 0,
-        "truncated": false,
-        "last_change": null
-      },
-      "roadmap": {
-        "revisions": 713,
-        "revisions_7d": 12,
-        "last_revision": {
-          "ts": "2026-12-15T19:15:42Z",
-          "kind": "content",
-          "commit": "444c69e",
-          "commit_full": "444c69e1fba97c2670147b7fd7bd0559532eac27",
-          "message": "Merge pull request #6937"
-        },
-        "last_update": {
-          "ts": "2026-12-15T19:15:42Z",
-          "kind": "content",
-          "commit": "444c69e",
-          "commit_full": "444c69e1fba97c2670147b7fd7bd0559532eac27",
-          "message": "Merge pull request #6937"
-        },
-        "self_reported": "2026-12-13"
-      },
-      "milestone": null,
-      "activity": {
-        "level": "buzzing",
-        "score": 22.5,
-        "active_days_7d": 7,
-        "changes_7d": 155,
-        "changes_14d": 626,
-        "housekeeping_7d": 7,
-        "last_code_change": {
-          "ts": "2026-12-17T04:54:37Z",
-          "commit": "daf0a59",
-          "commit_full": "daf0a5970a6759194ca12696b5c96b60790d9be4",
-          "subject": "Merge pull request #10783"
-        },
-        "last_commit_ts": "2026-12-17T04:54:37Z",
-        "repo_since": "2026-10-06T00:23:39Z",
-        "window": [
-          61,
-          154,
-          116,
-          36,
-          12,
-          78,
-          14,
-          3,
-          9,
-          20,
-          41,
-          63,
-          7,
-          12
-        ]
-      },
-      "release": {
-        "tag": "v0.21.0",
-        "name": "WordCraft v0.21.0",
-        "ts": "2026-12-09T14:37:43Z",
-        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0",
-        "changes": 163,
-        "new_contributors": 3,
-        "platforms": [
-          "macOS",
-          "Windows",
-          "Linux",
-          "Web"
-        ],
-        "prerelease": false,
-        "source": "release",
-        "kind": "minor"
-      },
-      "series": [
-        {
-          "t": "2026-10-10T18:11:53Z",
-          "v": 60.0
-        },
-        {
-          "t": "2026-12-15T19:15:42Z",
-          "v": 60.0
-        }
-      ],
-      "history_len": 713
-    },
-    {
       "repo_url": "https://github.com/storytold/filmcraft",
       "branch": "main",
       "kind": "official",
@@ -1047,7 +1039,7 @@
         "value_since": "2026-10-10T18:09:14Z",
         "releases_since": 1,
         "releases_since_capped": false,
-        "revisions_since": 20,
+        "revisions_since": 16,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -1055,55 +1047,55 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 23,
-        "revisions_7d": 0,
+        "revisions": 17,
+        "revisions_7d": 1,
         "last_revision": {
-          "ts": "2026-12-12T03:21:11Z",
-          "kind": "editorial",
-          "commit": "e6fbf01",
-          "commit_full": "e6fbf01f1cfc8b74373a011bf9a046249edc49ce",
-          "message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)"
+          "ts": "2026-12-17T19:54:18Z",
+          "kind": "content",
+          "commit": "5791b2f",
+          "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
+          "message": "Merge branch 'upstream-main' into agy/5001"
         },
         "last_update": {
-          "ts": "2026-12-09T16:53:33Z",
+          "ts": "2026-12-17T19:54:18Z",
           "kind": "content",
-          "commit": "778f8f0",
-          "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
-          "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)"
+          "commit": "5791b2f",
+          "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
+          "message": "Merge branch 'upstream-main' into agy/5001"
         },
         "self_reported": "2026-12-09"
       },
       "milestone": null,
       "activity": {
-        "level": "buzzing",
-        "score": 24.1,
-        "active_days_7d": 7,
-        "changes_7d": 224,
-        "changes_14d": 386,
-        "housekeeping_7d": 6,
+        "level": "quiet",
+        "score": 2.2,
+        "active_days_7d": 2,
+        "changes_7d": 3,
+        "changes_14d": 4,
+        "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-17T11:23:49Z",
-          "commit": "0b5bcb0",
-          "commit_full": "0b5bcb0c69209a7e224a3752d76fe932ae82191e",
-          "subject": "Load web language fonts on demand (#4747)"
+          "ts": "2026-12-17T20:17:05Z",
+          "commit": "cc68f98",
+          "commit_full": "cc68f986edf723a445ca20a762f0c9fe6a422c6b",
+          "subject": "engine: remove unused collapse_history helper (#4825)"
         },
-        "last_commit_ts": "2026-12-17T11:23:49Z",
+        "last_commit_ts": "2026-12-17T20:17:05Z",
         "repo_since": "2026-09-30T09:22:00Z",
         "window": [
-          12,
-          6,
-          3,
-          18,
-          30,
-          37,
-          56,
-          43,
-          29,
-          47,
-          33,
-          37,
-          28,
-          7
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2
         ]
       },
       "release": {
@@ -1129,11 +1121,11 @@
           "v": 56.0
         },
         {
-          "t": "2026-12-12T03:21:11Z",
+          "t": "2026-12-17T19:54:18Z",
           "v": 56.0
         }
       ],
-      "history_len": 23
+      "history_len": 17
     },
     {
       "repo_url": "https://github.com/storytold/deckcraft",
@@ -1207,18 +1199,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.3,
+        "score": 12.6,
         "active_days_7d": 7,
-        "changes_7d": 45,
-        "changes_14d": 45,
+        "changes_7d": 52,
+        "changes_14d": 52,
         "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-17T17:42:51Z",
-          "commit": "71ffc45",
-          "commit_full": "71ffc45a1960afbfa667e0d93da26c193e793723",
-          "subject": "Merge pull request #3088"
+          "ts": "2026-12-17T20:28:44Z",
+          "commit": "06a698e",
+          "commit_full": "06a698e8c9b333757ca7f4b82659a26e069308f9",
+          "subject": "Merge pull request #3107"
         },
-        "last_commit_ts": "2026-12-17T17:42:51Z",
+        "last_commit_ts": "2026-12-17T20:28:44Z",
         "repo_since": "2026-10-06T02:13:02Z",
         "window": [
           0,
@@ -1234,7 +1226,7 @@
           13,
           8,
           3,
-          4
+          11
         ]
       },
       "release": {
@@ -1480,7 +1472,7 @@
         "value_since": "2026-10-15T06:21:11Z",
         "releases_since": 3,
         "releases_since_capped": false,
-        "revisions_since": 173,
+        "revisions_since": 176,
         "hours_since": null,
         "areas_since": null,
         "changes": 1,
@@ -1497,37 +1489,37 @@
         }
       },
       "roadmap": {
-        "revisions": 263,
-        "revisions_7d": 13,
+        "revisions": 266,
+        "revisions_7d": 16,
         "last_revision": {
           "ts": "2026-12-17T13:09:41Z",
           "kind": "content",
-          "commit": "45bd122",
-          "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
-          "message": "Merge pull request #6284"
+          "commit": "1d44322",
+          "commit_full": "1d443228be6572d8ee1e13ce50d088e9d33ec47f",
+          "message": "Merge pull request #7970"
         },
         "last_update": {
           "ts": "2026-12-17T13:09:41Z",
           "kind": "content",
-          "commit": "45bd122",
-          "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
-          "message": "Merge pull request #6284"
+          "commit": "1d44322",
+          "commit_full": "1d443228be6572d8ee1e13ce50d088e9d33ec47f",
+          "message": "Merge pull request #7970"
         },
         "self_reported": "2026-11-25"
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 16.4,
+        "score": 17.6,
         "active_days_7d": 5,
-        "changes_7d": 227,
-        "changes_14d": 227,
+        "changes_7d": 241,
+        "changes_14d": 241,
         "housekeeping_7d": 4,
         "last_code_change": {
           "ts": "2026-12-17T13:09:41Z",
-          "commit": "3008afb",
-          "commit_full": "3008afbd7254dd2851bf19ab20fba9d5178e016f",
-          "subject": "Merge pull request #7803"
+          "commit": "6ef3918",
+          "commit_full": "6ef3918cf87fc4616308055065b7c013421683bd",
+          "subject": "Merge pull request #9900"
         },
         "last_commit_ts": "2026-12-17T13:09:41Z",
         "repo_since": "2026-09-30T09:17:08Z",
@@ -1545,7 +1537,7 @@
           71,
           82,
           9,
-          9
+          23
         ]
       },
       "release": {
@@ -1579,7 +1571,7 @@
           "v": 50.0
         }
       ],
-      "history_len": 263
+      "history_len": 266
     },
     {
       "repo_url": "https://github.com/storytold/gridcraft",
@@ -1732,7 +1724,7 @@
         "value_since": "2026-10-10T18:09:17Z",
         "releases_since": 0,
         "releases_since_capped": false,
-        "revisions_since": 219,
+        "revisions_since": 220,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -1740,39 +1732,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 220,
-        "revisions_7d": 29,
+        "revisions": 221,
+        "revisions_7d": 30,
         "last_revision": {
-          "ts": "2026-12-17T14:01:31Z",
+          "ts": "2026-12-17T20:18:50Z",
           "kind": "content",
-          "commit": "8397d8f",
-          "commit_full": "8397d8f2b51c06d7221c580e89e3f38e313e045e",
-          "message": "Merge pull request #4427"
+          "commit": "919ef60",
+          "commit_full": "919ef60a0c147121710042e84f0c83fc0184f42d",
+          "message": "Merge pull request #4418"
         },
         "last_update": {
-          "ts": "2026-12-17T14:01:31Z",
+          "ts": "2026-12-17T20:18:50Z",
           "kind": "content",
-          "commit": "8397d8f",
-          "commit_full": "8397d8f2b51c06d7221c580e89e3f38e313e045e",
-          "message": "Merge pull request #4427"
+          "commit": "919ef60",
+          "commit_full": "919ef60a0c147121710042e84f0c83fc0184f42d",
+          "message": "Merge pull request #4418"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.8,
+        "score": 13.0,
         "active_days_7d": 6,
-        "changes_7d": 65,
-        "changes_14d": 65,
+        "changes_7d": 68,
+        "changes_14d": 68,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-17T18:17:20Z",
-          "commit": "95c113e",
-          "commit_full": "95c113e9411bcd49859c4d0552586abd778f60cd",
-          "subject": "Merge pull request #4402"
+          "ts": "2026-12-17T20:30:15Z",
+          "commit": "017baaa",
+          "commit_full": "017baaa827ee3b1b9df0668f988a6758d42712fe",
+          "subject": "Merge pull request #4420"
         },
-        "last_commit_ts": "2026-12-17T18:17:20Z",
+        "last_commit_ts": "2026-12-17T20:30:15Z",
         "repo_since": "2026-10-01T13:00:02Z",
         "window": [
           0,
@@ -1788,7 +1780,7 @@
           2,
           26,
           18,
-          15
+          18
         ]
       },
       "release": {
@@ -1813,11 +1805,11 @@
           "v": 47.0
         },
         {
-          "t": "2026-12-17T14:01:31Z",
+          "t": "2026-12-17T20:18:50Z",
           "v": 47.0
         }
       ],
-      "history_len": 220
+      "history_len": 221
     },
     {
       "repo_url": "https://github.com/storytold/photocraft",
@@ -1880,18 +1872,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 20.9,
+        "score": 21.7,
         "active_days_7d": 6,
-        "changes_7d": 324,
-        "changes_14d": 324,
+        "changes_7d": 361,
+        "changes_14d": 361,
         "housekeeping_7d": 8,
         "last_code_change": {
-          "ts": "2026-12-17T16:59:17Z",
-          "commit": "37e15b5",
-          "commit_full": "37e15b59e2d6c3852e9891e8ae824cb918ef4ee4",
-          "subject": "Merge pull request #24565"
+          "ts": "2026-12-17T21:28:44Z",
+          "commit": "4e8c36a",
+          "commit_full": "4e8c36ad600b1d362024c5079ffa221ab8f2e1ea",
+          "subject": "Merge pull request #23372"
         },
-        "last_commit_ts": "2026-12-17T16:59:17Z",
+        "last_commit_ts": "2026-12-17T21:28:44Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
           0,
@@ -1907,7 +1899,7 @@
           73,
           111,
           81,
-          44
+          81
         ]
       },
       "release": {
@@ -2000,18 +1992,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.8,
+        "score": 16.8,
         "active_days_7d": 6,
-        "changes_7d": 54,
-        "changes_14d": 192,
+        "changes_7d": 62,
+        "changes_14d": 200,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-17T19:25:01Z",
-          "commit": "f10a092",
-          "commit_full": "f10a0929e408e2d791271d3861d2e5d086a58416",
-          "subject": "Merge pull request #5041"
+          "ts": "2026-12-17T22:19:30Z",
+          "commit": "eabfa17",
+          "commit_full": "eabfa177d6ea3ad6916aff4bbc9d3a48963e930b",
+          "subject": "Merge pull request #5050"
         },
-        "last_commit_ts": "2026-12-17T19:25:01Z",
+        "last_commit_ts": "2026-12-17T22:19:30Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
           11,
@@ -2027,7 +2019,7 @@
           0,
           15,
           18,
-          8
+          16
         ]
       },
       "release": {
@@ -2119,18 +2111,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.9,
+        "score": 12.1,
         "active_days_7d": 5,
-        "changes_7d": 40,
-        "changes_14d": 68,
+        "changes_7d": 41,
+        "changes_14d": 69,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-17T04:56:54Z",
-          "commit": "76c0a0c",
-          "commit_full": "76c0a0cfd2d4d60ca0cd232e9bc2808d8d13b0e1",
-          "subject": "Merge pull request #2357"
+          "ts": "2026-12-17T20:12:33Z",
+          "commit": "caf8029",
+          "commit_full": "caf80296648c79ccf6f2677909c037622fb63c9f",
+          "subject": "Backups: keep the ten most recent versions, and don't let planted names or a linked folder turn them off"
         },
-        "last_commit_ts": "2026-12-17T04:56:54Z",
+        "last_commit_ts": "2026-12-17T20:12:33Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
           0,
@@ -2146,7 +2138,7 @@
           0,
           19,
           7,
-          6
+          7
         ]
       },
       "release": {
@@ -2475,18 +2467,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 8.2,
+        "score": 8.6,
         "active_days_7d": 6,
-        "changes_7d": 20,
-        "changes_14d": 31,
+        "changes_7d": 21,
+        "changes_14d": 32,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-17T06:07:58Z",
-          "commit": "b8edad2",
-          "commit_full": "b8edad215828a4a10f500c1e25280ebcdbdfff83",
-          "subject": "3D view draws about 2.5x as fast with relief and opens with darker, evenly textured defaults (#467)"
+          "ts": "2026-12-17T20:29:06Z",
+          "commit": "d6ead55",
+          "commit_full": "d6ead550aeba39454caabe13d9af558739ed3476",
+          "subject": "Fix viewport rendering on Windows software D3D12"
         },
-        "last_commit_ts": "2026-12-17T06:07:58Z",
+        "last_commit_ts": "2026-12-17T20:29:06Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
           2,
@@ -2502,7 +2494,7 @@
           3,
           0,
           7,
-          2
+          3
         ]
       },
       "release": {
@@ -2691,18 +2683,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 39.4,
+        "score": 39.9,
         "active_days_7d": 7,
-        "changes_7d": 1626,
-        "changes_14d": 4008,
-        "housekeeping_7d": 40,
+        "changes_7d": 1658,
+        "changes_14d": 4040,
+        "housekeeping_7d": 43,
         "last_code_change": {
-          "ts": "2026-12-17T19:31:50Z",
-          "commit": "1092c14",
-          "commit_full": "1092c14d25c67d5bf7ccb17c0d4b6f0025be6a23",
-          "subject": "Merge #34461: Release 0.67.1: version bump and format fold"
+          "ts": "2026-12-17T21:30:01Z",
+          "commit": "3c52d2d",
+          "commit_full": "3c52d2d4a397daf406d27df648416417adf64d81",
+          "subject": "Merge #33585: Drawings: a large assembly's view no longer fails on a very short edge"
         },
-        "last_commit_ts": "2026-12-17T19:31:50Z",
+        "last_commit_ts": "2026-12-17T21:30:01Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           265,
@@ -2718,16 +2710,16 @@
           349,
           222,
           71,
-          78
+          110
         ]
       },
       "release": {
-        "tag": "v0.67.0",
-        "name": "SolidCraft v0.67.0",
-        "ts": "2026-12-17T15:56:11Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.67.0",
-        "changes": 117,
-        "new_contributors": 4,
+        "tag": "v0.67.1",
+        "name": "SolidCraft v0.67.1",
+        "ts": "2026-12-17T21:52:42Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.67.1",
+        "changes": 38,
+        "new_contributors": 2,
         "platforms": [
           "macOS",
           "Windows",
@@ -2736,7 +2728,7 @@
         ],
         "prerelease": false,
         "source": "release",
-        "kind": "minor"
+        "kind": "patch"
       },
       "series": [],
       "history_len": 0
@@ -2882,18 +2874,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.6,
+        "score": 11.8,
         "active_days_7d": 7,
-        "changes_7d": 44,
-        "changes_14d": 45,
+        "changes_7d": 45,
+        "changes_14d": 46,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-17T16:07:50Z",
-          "commit": "062c7b4",
-          "commit_full": "062c7b48e35ad42222646ff5c059d58db819f667",
-          "subject": "Give a review session with reviewers room to share, read-only restart notes and its cost across restarts"
+          "ts": "2026-12-17T19:57:02Z",
+          "commit": "7179020",
+          "commit_full": "71790208f6491e72f27df841cb46071333da0f76",
+          "subject": "Merge pull request #2027"
         },
-        "last_commit_ts": "2026-12-17T16:07:50Z",
+        "last_commit_ts": "2026-12-17T19:57:02Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
           0,
@@ -2909,7 +2901,7 @@
           7,
           3,
           6,
-          9
+          10
         ]
       },
       "release": null,
@@ -3161,18 +3153,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.3,
+        "score": 17.4,
         "active_days_7d": 7,
-        "changes_7d": 105,
-        "changes_14d": 109,
+        "changes_7d": 107,
+        "changes_14d": 111,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-17T18:22:42Z",
-          "commit": "169f4eb",
-          "commit_full": "169f4eb19232cc3defe9add0e6cbcf2f8f31a6f7",
-          "subject": "feat: Choose source MIDI channels for Into pattern imports (#273)"
+          "ts": "2026-12-17T23:43:50Z",
+          "commit": "26dad08",
+          "commit_full": "26dad0825376faf691ce2933dc5b3f8455ed61de",
+          "subject": "test: Test that both plays start from the Playlist ruler (#275)"
         },
-        "last_commit_ts": "2026-12-17T18:22:42Z",
+        "last_commit_ts": "2026-12-17T23:43:50Z",
         "repo_since": "2026-10-13T08:33:11Z",
         "window": [
           0,
@@ -3188,7 +3180,7 @@
           21,
           20,
           17,
-          33
+          35
         ]
       },
       "release": {
@@ -3426,12 +3418,14 @@
       "history_len": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    "filmcraft: 7 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events"
+  ],
   "discovery": {
     "catalog_count": 22,
     "tracked_from_catalog": 22,
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-17T20:10:19+00:00"
+  "generated_at": "2026-12-17T23:44:34+00:00"
 }

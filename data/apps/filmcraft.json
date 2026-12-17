@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "e6fbf01",
-  "latest_commit_date": "2026-12-11T19:21:11-08:00",
-  "latest_message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)",
+  "latest_commit": "5791b2f",
+  "latest_commit_date": "2026-12-17T19:54:18Z",
+  "latest_message": "Merge branch 'upstream-main' into agy/5001",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -415,7 +415,7 @@
     "value_since": "2026-10-10T18:09:14Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 20,
+    "revisions_since": 16,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -423,55 +423,55 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 23,
-    "revisions_7d": 0,
+    "revisions": 17,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-12T03:21:11Z",
-      "kind": "editorial",
-      "commit": "e6fbf01",
-      "commit_full": "e6fbf01f1cfc8b74373a011bf9a046249edc49ce",
-      "message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)"
+      "ts": "2026-12-17T19:54:18Z",
+      "kind": "content",
+      "commit": "5791b2f",
+      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
+      "message": "Merge branch 'upstream-main' into agy/5001"
     },
     "last_update": {
-      "ts": "2026-12-09T16:53:33Z",
+      "ts": "2026-12-17T19:54:18Z",
       "kind": "content",
-      "commit": "778f8f0",
-      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
-      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)"
+      "commit": "5791b2f",
+      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
+      "message": "Merge branch 'upstream-main' into agy/5001"
     },
     "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 24.1,
-    "active_days_7d": 7,
-    "changes_7d": 224,
-    "changes_14d": 386,
-    "housekeeping_7d": 6,
+    "level": "quiet",
+    "score": 2.2,
+    "active_days_7d": 2,
+    "changes_7d": 3,
+    "changes_14d": 4,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-17T11:23:49Z",
-      "commit": "0b5bcb0",
-      "commit_full": "0b5bcb0c69209a7e224a3752d76fe932ae82191e",
-      "subject": "Load web language fonts on demand (#4747)"
+      "ts": "2026-12-17T20:17:05Z",
+      "commit": "cc68f98",
+      "commit_full": "cc68f986edf723a445ca20a762f0c9fe6a422c6b",
+      "subject": "engine: remove unused collapse_history helper (#4825)"
     },
-    "last_commit_ts": "2026-12-17T11:23:49Z",
+    "last_commit_ts": "2026-12-17T20:17:05Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
-      12,
-      6,
-      3,
-      18,
-      30,
-      37,
-      56,
-      43,
-      29,
-      47,
-      33,
-      37,
-      28,
-      7
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2
     ],
     "days": [
       {
@@ -1285,582 +1285,57 @@
       },
       {
         "d": "2026-11-15",
-        "code": 9,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "892126c",
-            "subject": "dng: use shared lossless JPEG decoder (#4865)"
-          },
-          {
-            "commit": "e854190",
-            "subject": "codecs: HE-AAC through craft-audio's SBR decoder; drop local upsampler, ADTS and LATM glue (craft-libs #778) (#4849)"
-          },
-          {
-            "commit": "937a2f9",
-            "subject": "media: DPX stills from craft-dpx (craft-libs #778) (#4848)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-16",
-        "code": 35,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "3f137a7",
-            "subject": "Preserve tolerant optional OTIO marker color imports (#4900)"
-          },
-          {
-            "commit": "d6e7889",
-            "subject": "dng: pin craft-raw to the bounded lossy-tile allocation (craft-libs #1884) (#4906)"
-          },
-          {
-            "commit": "1bfa480",
-            "subject": "Use shared typed DNG opcode parameters (#4871)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-17",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "93a88a8",
-            "subject": "Stills: share strict PSD PackBits rows without allocation overhead (#4926)"
-          },
-          {
-            "commit": "a04c021",
-            "subject": "Stills: bound YCbCr TIFF metadata before typed array allocation (#4927)"
-          },
-          {
-            "commit": "d896af6",
-            "subject": "Stills: integrate shared YCbCr TIFF decoder and contributor orientation work (#4925)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-18",
-        "code": 14,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "6aa6768",
-            "subject": "Stills: replace local Radiance HDR decoder with craft-hdr (#4924)"
-          },
-          {
-            "commit": "688444e",
-            "subject": "fix(interchange): report unusable FCPXML lanes on the live import path (#5029)"
-          },
-          {
-            "commit": "176d072",
-            "subject": "Read a hyphen as minus only at the start of a number"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-19",
         "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "ae0a71d",
-            "subject": "Fix PSD merged row decoding and memory use (#778) (#5074)"
+            "commit": "6451f54",
+            "subject": "engine: ⌘D on many clips undoes in one step with a full history (#4825)"
           },
           {
-            "commit": "2c2570f",
-            "subject": "Pin craft-libs crates to craft-libs main dc6adc3f (#4917)"
+            "commit": "01a36c1",
+            "subject": "bs: Add Bosnian (bs) to the interface languages (#3714)"
           },
           {
-            "commit": "a8ed9e8",
-            "subject": "still: decode PSD composite via craft-psd Merged (#5069)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-20",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "960a661",
-            "subject": "Slip Monitor: a live four-up in the Program monitor while slipping (#2351)"
-          },
-          {
-            "commit": "15b9187",
-            "subject": "perf(ui): Trim Monitor pictures at a cut inside one take stop cancelling each other (#2366)"
-          },
-          {
-            "commit": "0afb2cf",
-            "subject": "Adopt the shared AGENTS.md (RFC-0072) (#5090)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-21",
-        "code": 5,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "f778150",
-            "subject": "deps: align the shared media cancellation context (#5149)"
-          },
-          {
-            "commit": "3d74651",
-            "subject": "media: use shared OpenEXR scanline inflation (#5132)"
-          },
-          {
-            "commit": "176f639",
-            "subject": "Delegate FilmCraft media cancellation to the shared request context (#5134)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-22",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "e7345f6",
-            "subject": "chore(deps): update shared pins without changing FilmCraft schema v17 (#5191)"
-          },
-          {
-            "commit": "2a4c3ea",
-            "subject": "media: use shared animated-image signature detection (#5159)"
-          },
-          {
-            "commit": "009b72c",
-            "subject": "export: use shared craft-png writer for 16-bit PNG stills (#5174)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-23",
-        "code": 3,
-        "other": 3,
-        "samples": [
-          {
-            "commit": "ba6fe10",
-            "subject": "export: GPU-rendered SDR exports read back the finished sRGB RGBA8 frame (1.6x faster NVENC export) (#2119)"
-          },
-          {
-            "commit": "17221b5",
-            "subject": "778: use the shared writer for 16-bit RGBA TIFF stills (#5192)"
-          },
-          {
-            "commit": "117876b",
-            "subject": "project: resolve pin target indices once per layout (#4904)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-25",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "7303127",
-            "subject": "Use the shared nightly launcher template (#5251)"
-          },
-          {
-            "commit": "2d1d1b6",
-            "subject": "packaging(linux): support co-installable nightly packages (#5225)"
-          },
-          {
-            "commit": "740adb3",
-            "subject": "FilmCraft: move to craft-libs next (minimal port) (#5214)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-26",
-        "code": 16,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "7b8e522",
-            "subject": "ui: Lumetri Scopes computed off the UI thread (#3232)"
-          },
-          {
-            "commit": "63d01d5",
-            "subject": "ui: playback on a slow source - short queue, newest picture (#3218)"
-          },
-          {
-            "commit": "50e2461",
-            "subject": "Store media paths relative to the project file (#3070)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-27",
-        "code": 2,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "a9429d8",
-            "subject": "test: keep the pin-chain time bound out of coverage runs (#5194)"
-          },
-          {
-            "commit": "8173ba3",
-            "subject": "Move craft-fcproj-format to craft-libs 33fb95c7 and use its shared schema v19 (#5319)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-28",
-        "code": 3,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "5423fa8",
-            "subject": "ui: rename the Graphics and Titles menu to Graphics (#5350)"
-          },
-          {
-            "commit": "86ac361",
-            "subject": "ci: pin storytold/craft-common-actions to @main universally (#5352)"
-          },
-          {
-            "commit": "d409bd8",
-            "subject": "Roll out nightly signing pin, macOS Resources/docs layout, and profile reopen fix (#5340)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-29",
-        "code": 4,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "431d5df",
-            "subject": "Enable automated scheduled nightly builds and Stage 2 signer dispatch (#5345)"
-          },
-          {
-            "commit": "0930f28",
-            "subject": "test(nightly): preserve startup failure without stable fallback (#5387)"
-          },
-          {
-            "commit": "8706109",
-            "subject": "feat(nightly): wire craft-nightly for self-isolating direct nightly launches (#5382)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-01",
-        "code": 8,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "0b4de50",
-            "subject": "project: save changed project-folder records as one revision (#1049) (#5428)"
-          },
-          {
-            "commit": "f7b1d04",
-            "subject": "#1065: CinemaDNG in MXF and camera raw Source Settings (#1078)"
-          },
-          {
-            "commit": "58a0490",
-            "subject": "test(ui-egui): wait for queued scope job destruction on shutdown (#5425)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-02",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "1c2616f",
-            "subject": "feat(platform): AMD AMF hardware encoding for Windows (#880)"
-          },
-          {
-            "commit": "6f5be3c",
-            "subject": "fix(macos): colour-match the window on wide-gamut displays (part of #2115) (#2146)"
-          },
-          {
-            "commit": "d9b1a9c",
-            "subject": "Snap the Effect Controls playhead to keyframes while Shift is held (#2441) (#2463)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-03",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "98d72eb",
-            "subject": "markers: Add Marker on a marker opens its Edit Marker dialog instead of stacking a second marker there (#3950)"
-          },
-          {
-            "commit": "8f6514c",
-            "subject": "color: tone-map iPhone HLG footage consistently to SDR (#3312)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-04",
-        "code": 12,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "bce68b7",
-            "subject": "feat(automation): agents in the open window through the ArtCraft Launcher's switch (#5461)"
-          },
-          {
-            "commit": "3020020",
-            "subject": "Fix nightly signing fixture source identity (#5497)"
-          },
-          {
-            "commit": "1c66277",
-            "subject": "chore: add contributor credit for AnarchByte0 (#5472)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-05",
-        "code": 6,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "8a88f54",
-            "subject": "Merge pull request #4461"
-          },
-          {
-            "commit": "c048788",
-            "subject": "Merge pull request #1197"
-          },
-          {
-            "commit": "38d0da1",
-            "subject": "Merge pull request #5440"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-06",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "f14976f",
-            "subject": "Testkit: compute the p99 rank without overflow and check bless size before writing (#4826)"
-          },
-          {
-            "commit": "6060367",
-            "subject": "codecs: the stall timeout test runs on a test clock (#4262)"
-          },
-          {
-            "commit": "6156f75",
-            "subject": "ui: Devanagari fallback font for file, clip and font names (#5509)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-07",
-        "code": 18,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "5b86109",
-            "subject": "FilmCraft UI on the craft framework (#5581)"
-          },
-          {
-            "commit": "01528aa",
-            "subject": "codecs: start an edited MP4 at its first presented picture (#1276) (#1289)"
-          },
-          {
-            "commit": "9b88c53",
-            "subject": "Merge pull request #5543"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-08",
-        "code": 30,
-        "other": 3,
-        "samples": [
-          {
-            "commit": "f8da49b",
-            "subject": "Export: captions past the last clip no longer extend the range (takes over #1557) (#5641)"
-          },
-          {
-            "commit": "2e09717",
-            "subject": "tts-text: read \"No. 5\" as \"number five\", not a sentence end (#5725)"
-          },
-          {
-            "commit": "c26b9f4",
-            "subject": "tts-text: \"1990's\" reads as a decade, like \"1990s\" (#5713)"
+            "commit": "e63e1d7",
+            "subject": "cfb: use shared craft-cfb without changing AAF mapping (#4815)"
           }
         ]
       },
       {
         "d": "2026-12-09",
-        "code": 37,
-        "other": 2,
+        "code": 1,
+        "other": 0,
         "samples": [
           {
-            "commit": "20dfa84",
-            "subject": "interchange: an EDL event over part of a reversed clip keeps both pieces' source frames (#5806)"
-          },
-          {
-            "commit": "f9a40ed",
-            "subject": "#5783: auto-save works for a project on an exFAT drive (macOS) (#5784)"
-          },
-          {
-            "commit": "21f8c29",
-            "subject": "File: snapshot unsaved changes before New, Open, Demo or Import replaces the project (#5739)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-10",
-        "code": 56,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "af25b92",
-            "subject": "#3621: Ask to save before File ▸ New replaces the project (#5872)"
-          },
-          {
-            "commit": "8005a6c",
-            "subject": "Full Screen on Monitor: the display chooser is a form dialog (#5874)"
-          },
-          {
-            "commit": "092ee8c",
-            "subject": "#736: Files from Finder wait for Quit, and land in the project just opened (#5868)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-11",
-        "code": 43,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "c04952a",
-            "subject": "render: a masked Auto Reframe zooms inside its layer again (#5951)"
-          },
-          {
-            "commit": "ff02256",
-            "subject": "render: Auto Reframe's cover scales about the clip's centre (#5949)"
-          },
-          {
-            "commit": "2a0877f",
-            "subject": "import: take the Tape Name from a MOV's timecode track reel (#4092) (#4097)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-12",
-        "code": 29,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "8209227",
-            "subject": "#5895: Proxies: reads after a project opens land in order, a proxy job's copy counts as one, and the browser checks every saved proxy (#5896)"
-          },
-          {
-            "commit": "862e322",
-            "subject": "Use virtual time for the paused mixer meter test (#5877) (#5894)"
-          },
-          {
-            "commit": "789b9d6",
-            "subject": "#5603: Use craft-color tags and mark the matrix 10 approximation as assumed (#6035)"
+            "commit": "be744b5",
+            "subject": "engine: commit bulk selection transitions in one edit (#4825)"
           }
         ]
       },
       {
         "d": "2026-12-13",
-        "code": 47,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "112b89e",
-            "subject": "Merge pull request #6227"
-          },
-          {
-            "commit": "bcc3b30",
-            "subject": "#6203: allow zero attack and release on tube and multiband compressors"
-          },
-          {
-            "commit": "ef5188a",
-            "subject": "web: serve Indic and script fallback fonts on demand via served_faces (#6177)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-14",
-        "code": 33,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "e012fe0",
-            "subject": "timeline: a Shift drag of a volume line moves every selected audio clip (#6157) (#6164)"
-          },
-          {
-            "commit": "4bc6d8a",
-            "subject": "#3524: Match the monitor display format in Export Frame (#5912)"
-          },
-          {
-            "commit": "0694c3a",
-            "subject": "#6302: keep timing when replacing a transition from Effects (#6305)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-15",
-        "code": 37,
-        "other": 1,
-        "samples": [
-          {
-            "commit": "6daa203",
-            "subject": "Merge pull request #6511"
-          },
-          {
-            "commit": "46d59f2",
-            "subject": "Merge pull request #6486"
-          },
-          {
-            "commit": "52d62d2",
-            "subject": "Merge pull request #6451"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-16",
-        "code": 28,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "9d7b78d",
-            "subject": "Merge pull request #5464"
-          },
-          {
-            "commit": "c8df241",
-            "subject": "Merge pull request #5521"
-          },
-          {
-            "commit": "c4bae9c",
-            "subject": "Merge pull request #5522"
+            "commit": "b6c4692",
+            "subject": "Part 1: reworded the apply_at_edges comment in crates/engine/src/sequenc"
           }
         ]
       },
       {
         "d": "2026-12-17",
-        "code": 7,
-        "other": 1,
+        "code": 2,
+        "other": 0,
         "samples": [
           {
-            "commit": "0b5bcb0",
-            "subject": "Load web language fonts on demand (#4747)"
+            "commit": "cc68f98",
+            "subject": "engine: remove unused collapse_history helper (#4825)"
           },
           {
-            "commit": "a8cbd32",
-            "subject": "Fix flaky perf_ui drag test: wait for frame workers (#6760)"
-          },
-          {
-            "commit": "a676024",
-            "subject": "Merge pull request #5584"
+            "commit": "5791b2f",
+            "subject": "Merge branch 'upstream-main' into agy/5001"
           }
         ]
       }
@@ -2432,103 +1907,11 @@
       "kind": "content"
     },
     {
-      "commit": "a7dcaa2",
-      "commit_full": "a7dcaa22fba3e8849e5eeb2432581f3063d6d593",
-      "commit_date": "2026-11-26T14:54:21+01:00",
-      "ts": "2026-11-26T13:54:21Z",
-      "message": "docs: bring ROADMAP.md and parity assessment current through 2026-11-15 (#4816)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "editorial"
-    },
-    {
-      "commit": "8f6514c",
-      "commit_full": "8f6514c47114243a64eff5850ad9809413f6e850",
-      "commit_date": "2026-12-03T04:27:28+01:00",
-      "ts": "2026-12-03T03:27:28Z",
-      "message": "color: tone-map iPhone HLG footage consistently to SDR (#3312)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "content"
-    },
-    {
-      "commit": "5997f09",
-      "commit_full": "5997f09e0f45bd8b94a382194bcfebe0537d5206",
-      "commit_date": "2026-12-06T21:53:51-08:00",
-      "ts": "2026-12-07T05:53:51Z",
-      "message": "G4: bring start-up fallbacks and pull-request CI up to date (#5523)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "content"
-    },
-    {
-      "commit": "79a0a0a",
-      "commit_full": "79a0a0af2fae779c63119375b162c3dbb0890bb3",
-      "commit_date": "2026-12-08T13:54:00-08:00",
-      "ts": "2026-12-08T21:54:00Z",
-      "message": "G3: HEVC 4:2:2 10 decodes in software; only H.264 High 10 / 4:2:2 is left (#5632)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-15",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "content"
-    },
-    {
-      "commit": "c42d367",
-      "commit_full": "c42d367692554b4c399c8103063fa443f385af7f",
-      "commit_date": "2026-12-09T16:39:24+01:00",
-      "ts": "2026-12-09T15:39:24Z",
-      "message": "G14: Hindi (hi) interface catalog (#5745)",
+      "commit": "5791b2f",
+      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
+      "commit_date": "2026-12-17T19:54:18Z",
+      "ts": "2026-12-17T19:54:18Z",
+      "message": "Merge branch 'upstream-main' into agy/5001",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-09",
@@ -2545,53 +1928,7 @@
       "breadth_pct": 86.0,
       "full_prev": 56.0,
       "kind": "content"
-    },
-    {
-      "commit": "778f8f0",
-      "commit_full": "778f8f0f96ae1306a20d0eddc15f0bc89994af89",
-      "commit_date": "2026-12-09T08:53:33-08:00",
-      "ts": "2026-12-09T16:53:33Z",
-      "message": "codecs: decode H.264 High 4:2:2 and High 10 (4:2:0 and 4:2:2, 8 to 10 bits) (#5761)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-09",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "content"
-    },
-    {
-      "commit": "e6fbf01",
-      "commit_full": "e6fbf01f1cfc8b74373a011bf9a046249edc49ce",
-      "commit_date": "2026-12-11T19:21:11-08:00",
-      "ts": "2026-12-12T03:21:11Z",
-      "message": "NVENC H.265 export on Linux, and NVENC export at all (#1624) (#1648)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-12-09",
-      "full_pct": 56.0,
-      "full_range": null,
-      "full_hours": [
-        1450,
-        2600
-      ],
-      "full_label": "Full target (ready for real work)",
-      "target": "Adobe Premiere Pro 2026 (26.5.2)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 60.0,
-      "breadth_pct": 86.0,
-      "full_prev": 56.0,
-      "kind": "editorial"
     }
   ],
-  "updated_at": "2026-12-17T15:39:07+00:00"
+  "updated_at": "2026-12-17T23:42:59+00:00"
 }

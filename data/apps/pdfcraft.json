@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "45bd122",
+  "latest_commit": "1d44322",
   "latest_commit_date": "2026-12-17T13:09:41Z",
-  "latest_message": "Merge pull request #6284",
+  "latest_message": "Merge pull request #7970",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -313,6 +313,14 @@
         "text": "(M12, #7459): Tag listings read table Summary and header-cell Scope from direct attributes first, then from classes in their declared order. A headless regression covers both properties and direct-attribute precedence."
       },
       {
+        "date": "2026-11-20",
+        "text": "(M2, #7867): The headless text extraction tool reads the displayed copy, including generated field and comment appearances and signature status layers when shown. Search and edits continue to use the stored glyphs."
+      },
+      {
+        "date": "2026-11-20",
+        "text": "(M3, #7951): Pinned folders update while Home is idle. Home schedules its next refresh at the existing rescan deadline, and scans still run on a worker thread."
+      },
+      {
         "date": "2026-11-18",
         "text": "(M7, #7687): PDF-page watermarks clip the source CropBox to MediaBox before sizing and rotating the imported form. Synthetic geometry and save/reopen render regressions cover oversized and partially overlapping crops; estimates unchanged."
       },
@@ -359,6 +367,10 @@
       {
         "date": "2026-11-05",
         "text": "(M2, #5889): A non-embedded Arial set as a TrueType CID font (CIDFontType2, Identity-H, as Word and PDFMaker write it) draws the glyphs its codes name. Those codes are glyph indexes in the author's Arial, whose first 258 glyphs follow the standard Macintosh order, so the standard substitute now draws each glyph by name (vendored hayro-interpret patch 76). Before, it took each code as one of its own glyph indexes, and \"Low Power\" drew as \"@ck 'Dck Yf\". Arial Narrow, Black and Unicode MS, and CIDFontType0 fonts, are not read this way. Copying or searching those runs still needs a /ToUnicode."
+      },
+      {
+        "date": "2026-11-04",
+        "text": "(M7, #6145): Form artwork whose /BBox gives its top first ([0 842 595 0], the same rectangle under ISO 32000-2 §7.9.5) is listed and picked in Edit text & images, so a logo, rules and text drawn through such a Form can be selected, moved and deleted. It used to be skipped as an empty box."
       },
       {
         "date": "2026-11-04",
@@ -439,18 +451,6 @@
       {
         "date": "2026-11-01",
         "text": "PR #2155 maintainer edits remove redundant image/text helpers and add regressions for crop ownership, arrange scope/state fidelity, clipboard precedence, crop-drag bounds, and font scanning. Transform and Unicode-script tools complete the headless paths."
-      },
-      {
-        "date": "2026-10-31",
-        "text": "(M6, PR #4166/#4088 integration): Integrated main f137a289 (0.16.1), preserving upstream progress entries and automatic-field Print suppression with its console diagnostic. ShowPanel/SaveAs filtering, explicit button/console printing, field effects and document-error provenance remain intact, together with all three engine regressions and the headless automation regression. Manifests, lockfile and CI match incoming main. Windows x64 / Rust 1.95 validation: 761 engine/automation tests passed, zero failed and four existing ignored; formatting, scoped all-target Clippy with -D warnings, layers/assets/parity and the engine/automation WebAssembly check passed. A fresh CLI build and the 13-step synthetic form exercise passed; the inspected render shows Qty=4 and Total=8, and explicit button/console Print requests are retained. Main's 100 headless parity notices, five renderer WebAssembly warnings and three optional egui patch notices remain. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-31",
-        "text": "(M3/M4, #5330): The document quick toolbar offers Crop pages directly through the existing page.crop command, with the command’s assembly-permission check and an active-tool highlight. The existing crop, undo and headless pagesetbox paths are unchanged. No toolbar customization or new shortcut. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-31",
-        "text": "(M2, PR #4172 review): Added same-machine pixel oracles for GBK Song, Hei, Kai and FangSong, including all four subset-prefixed Founder aliases. Reference PDFs use explicit Unicode mappings and independently selected installed faces; font data and rasters remain in memory. All eight cases ran; wrong-glyph and wrong-family production mutations each failed the new assertion and were restored. Validation: 422 renderer unit tests, renderer all-target Clippy with -D warnings, formatting, layers/assets/parity and renderer WASM checks passed; existing optional-patch/WASM warnings and parity notes remain. Estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 173,
+    "revisions_since": 176,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,37 +476,37 @@
     }
   },
   "roadmap": {
-    "revisions": 263,
-    "revisions_7d": 13,
+    "revisions": 266,
+    "revisions_7d": 16,
     "last_revision": {
       "ts": "2026-12-17T13:09:41Z",
       "kind": "content",
-      "commit": "45bd122",
-      "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
-      "message": "Merge pull request #6284"
+      "commit": "1d44322",
+      "commit_full": "1d443228be6572d8ee1e13ce50d088e9d33ec47f",
+      "message": "Merge pull request #7970"
     },
     "last_update": {
       "ts": "2026-12-17T13:09:41Z",
       "kind": "content",
-      "commit": "45bd122",
-      "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
-      "message": "Merge pull request #6284"
+      "commit": "1d44322",
+      "commit_full": "1d443228be6572d8ee1e13ce50d088e9d33ec47f",
+      "message": "Merge pull request #7970"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.4,
+    "score": 17.6,
     "active_days_7d": 5,
-    "changes_7d": 227,
-    "changes_14d": 227,
+    "changes_7d": 241,
+    "changes_14d": 241,
     "housekeeping_7d": 4,
     "last_code_change": {
       "ts": "2026-12-17T13:09:41Z",
-      "commit": "3008afb",
-      "commit_full": "3008afbd7254dd2851bf19ab20fba9d5178e016f",
-      "subject": "Merge pull request #7803"
+      "commit": "6ef3918",
+      "commit_full": "6ef3918cf87fc4616308055065b7c013421683bd",
+      "subject": "Merge pull request #9900"
     },
     "last_commit_ts": "2026-12-17T13:09:41Z",
     "repo_since": "2026-09-30T09:17:08Z",
@@ -524,7 +524,7 @@
       71,
       82,
       9,
-      9
+      23
     ],
     "days": [
       {
@@ -1678,20 +1678,20 @@
       },
       {
         "d": "2026-12-17",
-        "code": 9,
+        "code": 23,
         "other": 0,
         "samples": [
           {
-            "commit": "3008afb",
-            "subject": "Merge pull request #7803"
+            "commit": "6ef3918",
+            "subject": "Merge pull request #9900"
           },
           {
-            "commit": "45bd122",
-            "subject": "Merge pull request #6284"
+            "commit": "ef05a34",
+            "subject": "Merge pull request #9887"
           },
           {
-            "commit": "e23c976",
-            "subject": "Merge pull request #7798"
+            "commit": "1d44322",
+            "subject": "Merge pull request #7970"
           }
         ]
       }
@@ -7944,7 +7944,76 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "b2bface",
+      "commit_full": "b2bface1cc9b9d75523c8f31823b6528258187d7",
+      "commit_date": "2026-12-17T13:09:41Z",
+      "ts": "2026-12-17T13:09:41Z",
+      "message": "Merge pull request #6151",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3adc682",
+      "commit_full": "3adc6829cd305ba7912a28b46a9c60e5a0800101",
+      "commit_date": "2026-12-17T13:09:41Z",
+      "ts": "2026-12-17T13:09:41Z",
+      "message": "Merge pull request #7975",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1d44322",
+      "commit_full": "1d443228be6572d8ee1e13ce50d088e9d33ec47f",
+      "commit_date": "2026-12-17T13:09:41Z",
+      "ts": "2026-12-17T13:09:41Z",
+      "message": "Merge pull request #7970",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-17T20:07:11+00:00"
+  "updated_at": "2026-12-17T23:43:08+00:00"
 }
