@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "c4f59c6",
-  "latest_commit_date": "2026-12-16T20:06:55Z",
-  "latest_message": "Merge main (afa6ed11) into the pull request",
+  "latest_commit": "9b44066",
+  "latest_commit_date": "2026-12-17T01:43:04-07:00",
+  "latest_message": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,38 +46,38 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 18,
+    "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-16T20:06:55Z",
+      "ts": "2026-12-17T08:43:04Z",
       "kind": "content",
-      "commit": "c4f59c6",
-      "commit_full": "c4f59c62e779f008b9733d60fbd321079e73b34a",
-      "message": "Merge main (afa6ed11) into the pull request"
+      "commit": "9b44066",
+      "commit_full": "9b440668806596c0663308fed37d09a613167770",
+      "message": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)"
     },
     "last_update": {
-      "ts": "2026-12-16T20:06:55Z",
+      "ts": "2026-12-17T08:43:04Z",
       "kind": "content",
-      "commit": "c4f59c6",
-      "commit_full": "c4f59c62e779f008b9733d60fbd321079e73b34a",
-      "message": "Merge main (afa6ed11) into the pull request"
+      "commit": "9b44066",
+      "commit_full": "9b440668806596c0663308fed37d09a613167770",
+      "message": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.4,
+    "score": 12.2,
     "active_days_7d": 7,
-    "changes_7d": 45,
-    "changes_14d": 49,
+    "changes_7d": 50,
+    "changes_14d": 54,
     "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-17T01:19:40Z",
-      "commit": "aa1e775",
-      "commit_full": "aa1e775e20ccd618ba176ff62dddbe74534615c4",
-      "subject": "Merge pull request #2797"
+      "ts": "2026-12-17T08:43:04Z",
+      "commit": "9b44066",
+      "commit_full": "9b440668806596c0663308fed37d09a613167770",
+      "subject": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)"
     },
-    "last_commit_ts": "2026-12-17T01:19:40Z",
+    "last_commit_ts": "2026-12-17T08:43:04Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
       0,
@@ -93,7 +93,7 @@
       2,
       5,
       16,
-      1
+      6
     ],
     "days": [
       {
@@ -821,18 +821,42 @@
       },
       {
         "d": "2026-12-17",
-        "code": 1,
+        "code": 6,
         "other": 1,
         "samples": [
           {
-            "commit": "aa1e775",
-            "subject": "Merge pull request #2797"
+            "commit": "9b44066",
+            "subject": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)"
+          },
+          {
+            "commit": "7a2ac8c",
+            "subject": "feat(cli): craft-anything-cli tool options are strict; --json after a tool name has one meaning (#2481)"
+          },
+          {
+            "commit": "ef709b5",
+            "subject": "refactor(cli): craft-anything-cli follows RFC-0018: run(args, out, err), typed errors, log variable on its flag (#2480)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.7.0-nightly.20261217.50001727041.1.g7a2ac8cf5cd2",
+      "name": "craft-anything Nightly v0.7.0-nightly.20261217.50001727041.1.g7a2ac8cf5cd2",
+      "ts": "2026-12-17T08:55:31Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0-nightly.20261217.50001727041.1.g7a2ac8cf5cd2",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.7.0-nightly.20261215.49489812526.1.gd03b11f1a736",
       "name": "craft-anything Nightly v0.7.0-nightly.20261215.49489812526.1.gd03b11f1a736",
@@ -1009,32 +1033,9 @@
       "prerelease": true,
       "source": "release",
       "kind": null
-    },
-    {
-      "tag": "v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
-      "name": "craft-anything Nightly v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
-      "ts": "2026-11-29T16:21:46Z",
-      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1-nightly.20261129.46276751651.1.gff0e46157859",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-02T16:41:30Z",
-      "kind": "content",
-      "commit": "0ce375b",
-      "commit_full": "0ce375bcba193266450feacd95c13d9b675e7dad",
-      "message": "Bun text assets report their stored UTF-16LE encoding (R3.11) (#435)"
-    },
     {
       "ts": "2026-11-02T16:41:56Z",
       "kind": "content",
@@ -8027,8 +8028,15 @@
       "commit": "c4f59c6",
       "commit_full": "c4f59c62e779f008b9733d60fbd321079e73b34a",
       "message": "Merge main (afa6ed11) into the pull request"
+    },
+    {
+      "ts": "2026-12-17T08:43:04Z",
+      "kind": "content",
+      "commit": "9b44066",
+      "commit_full": "9b440668806596c0663308fed37d09a613167770",
+      "message": "Say to check the key when Gemini rejects it with a 400 (R5.5, #872) (#3044)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-17T02:56:45+00:00"
+  "updated_at": "2026-12-17T09:01:23+00:00"
 }
