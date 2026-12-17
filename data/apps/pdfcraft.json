@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "43318ef",
-  "latest_commit_date": "2026-12-16T14:32:57Z",
-  "latest_message": "Merge pull request #9395",
+  "latest_commit": "e68c8c3",
+  "latest_commit_date": "2026-12-16T21:55:03Z",
+  "latest_message": "Merge pull request #4656",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -297,6 +297,10 @@
         "text": "(M3, #9227, #9220): File > Exit no longer shows or binds Ctrl+Q on Windows, matching v0.22.0; macOS keeps Cmd+Q and Linux keeps Ctrl+Q. The tab strip's button reads \"Open\" (the translated File > Open label without its ellipsis); the File menu item keeps \"Open…\". Unit and UI regressions cover each platform's quit shortcut and the strip label; estimates unchanged."
       },
       {
+        "date": "2026-12-04",
+        "text": "(M8, #3123): Redacting the last clipping glyph preserves an empty clip. Synthetic regressions cover clipping modes and saved-page rendering. Estimates unchanged."
+      },
+      {
         "date": "2026-12-01",
         "text": "(M10, #2001 follow-up): The Print dialog remembers Reverse pages for each printer, across restarts, with its paper, page sizing and two-sided choice: a printer that stacks its output face up keeps it on, and the others stay in order. It comes back when the printer is chosen and when the dialog opens on it; settings saved before keep every setup, in order. Odd/even pages, copies and the pages to print still start fresh for each job. Estimates unchanged."
       },
@@ -447,10 +451,6 @@
       {
         "date": "2026-10-31",
         "text": "(M2, PR #4172): Integrated main fa5f9f8c, retaining both roadmap histories and raster regression groups. Restored displayconfig and thumbnailconfig imports after the upstream explicit-import migration. Validation: 422 renderer unit tests, engine/UI all-target checks, scoped all-target Clippy with -D warnings, formatting, layers, assets, parity and renderer/engine WASM checks passed. Existing optional-patch/WASM warnings and parity notes remain; no full engine/UI runtime test rerun. Display-only font policy and estimates unchanged."
-      },
-      {
-        "date": "2026-10-30",
-        "text": "(M6): Button scripts can read and change the normal push-button caption with buttonGetCaption and buttonSetCaption. The caption is drawn and retained through undo/redo and save/reopen; unsupported face indices are refused. Estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 171,
+    "revisions_since": 172,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,42 +476,41 @@
     }
   },
   "roadmap": {
-    "revisions": 261,
-    "revisions_7d": 11,
+    "revisions": 262,
+    "revisions_7d": 12,
     "last_revision": {
-      "ts": "2026-12-16T14:32:57Z",
+      "ts": "2026-12-16T21:55:03Z",
       "kind": "content",
-      "commit": "43318ef",
-      "commit_full": "43318ef9e1235167fb2711bbafac5e0694f303c3",
-      "message": "Merge pull request #9395"
+      "commit": "e68c8c3",
+      "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
+      "message": "Merge pull request #4656"
     },
     "last_update": {
-      "ts": "2026-12-16T14:32:57Z",
+      "ts": "2026-12-16T21:55:03Z",
       "kind": "content",
-      "commit": "43318ef",
-      "commit_full": "43318ef9e1235167fb2711bbafac5e0694f303c3",
-      "message": "Merge pull request #9395"
+      "commit": "e68c8c3",
+      "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
+      "message": "Merge pull request #4656"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.9,
-    "active_days_7d": 4,
-    "changes_7d": 213,
-    "changes_14d": 213,
+    "score": 14.1,
+    "active_days_7d": 5,
+    "changes_7d": 219,
+    "changes_14d": 219,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-16T17:35:28Z",
-      "commit": "2117774",
-      "commit_full": "21177744a21209e0c44ae4020914f0ebd9fed7da",
-      "subject": "Merge pull request #9338"
+      "ts": "2026-12-17T01:03:37Z",
+      "commit": "22e88a9",
+      "commit_full": "22e88a9c8551bf352d2b988c9be1111e41180107",
+      "subject": "Merge pull request #10285"
     },
-    "last_commit_ts": "2026-12-16T18:48:47Z",
+    "last_commit_ts": "2026-12-17T01:03:37Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -524,7 +523,8 @@
       56,
       71,
       82,
-      4
+      9,
+      1
     ],
     "days": [
       {
@@ -1659,20 +1659,31 @@
       },
       {
         "d": "2026-12-16",
-        "code": 4,
+        "code": 9,
         "other": 1,
         "samples": [
           {
-            "commit": "2117774",
-            "subject": "Merge pull request #9338"
+            "commit": "8542a5d",
+            "subject": "Merge pull request #7802"
           },
           {
-            "commit": "ed4874e",
-            "subject": "Merge pull request #2287"
+            "commit": "397079c",
+            "subject": "Merge pull request #7944"
           },
           {
-            "commit": "76e0c87",
-            "subject": "Merge pull request #4547"
+            "commit": "065eb85",
+            "subject": "Merge pull request #4497"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-17",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "22e88a9",
+            "subject": "Merge pull request #10285"
           }
         ]
       }
@@ -7879,7 +7890,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "e68c8c3",
+      "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
+      "commit_date": "2026-12-16T21:55:03Z",
+      "ts": "2026-12-16T21:55:03Z",
+      "message": "Merge pull request #4656",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-16T22:49:09+00:00"
+  "updated_at": "2026-12-17T02:55:49+00:00"
 }

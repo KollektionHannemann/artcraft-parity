@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/gridcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/gridcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "44e40fd",
-  "latest_commit_date": "2026-12-05T02:37:01-05:00",
-  "latest_message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)",
+  "latest_commit": "710ab8d",
+  "latest_commit_date": "2026-12-16T22:39:07Z",
+  "latest_message": "Merge pull request #1499",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Excel (Microsoft 365)",
-    "last_updated": "2026-11-16",
+    "last_updated": "2026-12-10",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -269,6 +269,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-10",
+        "text": "Recalc: defined names are static precedents (a range name contributes its range, a LAMBDA name the references in its body; parameters and LET variables are bound names), so a column of LAMBDA calls is no longer re-evaluated on every edit, and neither is a formula using LET variables or LAMBDA parameters, which also made a formula dynamic before, unless the formula falls under the cases that stay dynamic, listed on the precedent walk (precedents in crates/calc/src/eval/special.rs); with iterative calculation on, a formula holding a name, a LET variable, a LAMBDA parameter or a call to a function not built in stays dynamic, as before, so loops through or fed by one move at every calculation as before, and a formula calling a database function or reading a spill inside a range operand (B2:(B1#)) is dynamic now without any name, so a loop through or fed by one moves at each unrelated edit, where it previously stayed still and Excel moves it at every calculation; a name's definition is parsed when it is written, as a cell's formula is, and the evaluator and the precedent walk read that tree, so neither parses it again. The auditing commands (Trace Precedents, Trace Dependents, Select Precedents, Trace Error) follow defined names through these static areas, closer to Excel: F1 =Spot2 with Spot naming Sheet1!$B$3 traces B3, where previously nothing was traced. About 8× faster on a LAMBDA-heavy workbook of 51,014 formulas (release build, 2011 four-core i5-2500S iMac, Linux): open, three edits and save ~1,292 s → ~165 s, open alone about 2×, ~312 s → ~164 s (one run each; the other figures are medians of three runs); on a lookup-heavy workbook of 41,232 formulas about 7×: open, three edits and save ~145 s → ~21 s, open alone about 2×, ~36 s → ~17 s (measured 2026-12-09 and 10 on this change against main as of eef35f26). The saved values are hash-equal to main's on both edit runs"
+      },
+      {
         "date": "2026-12-02",
         "text": "Agents in the open window: while the ArtCraft Launcher's AI agents switch names GridCraft, plain gridcraft-cli mcp reaches the open window by itself (no port or token in the client's configuration; the window proves it holds the token first), confined to the agent folders; File › Options › Agents shows the link and the folders, the agentfolders tool names them, and --headless / --when-closed choose a session without a window; --connect is deprecated (#5012)"
       },
@@ -423,10 +427,6 @@
       {
         "date": "2026-10-23",
         "text": "File › Print › Settings offers Print Selection next to Print Active Sheets and Print Entire Workbook; several selected areas print one after the other, as in Excel"
-      },
-      {
-        "date": "2026-10-23",
-        "text": "Accounting negatives in text: $(1,234), $ (5) and (5)% read as negative numbers when typed, coerced by arithmetic or passed to VALUE, like Excel 365; (-5), ((5)), $5% and dates or times in parentheses stay text"
       }
     ]
   },
@@ -435,7 +435,7 @@
     "value_since": "2026-10-10T18:09:06Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 126,
+    "revisions_since": 127,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -443,42 +443,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 129,
-    "revisions_7d": 0,
+    "revisions": 130,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-05T07:37:01Z",
+      "ts": "2026-12-16T22:39:07Z",
       "kind": "content",
-      "commit": "44e40fd",
-      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
-      "message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
+      "commit": "710ab8d",
+      "commit_full": "710ab8d0e9698622349d91fd55b0312d06526b12",
+      "message": "Merge pull request #1499"
     },
     "last_update": {
-      "ts": "2026-12-05T07:37:01Z",
+      "ts": "2026-12-16T22:39:07Z",
       "kind": "content",
-      "commit": "44e40fd",
-      "commit_full": "44e40fd606f821a810d902dae104b74cb99406e0",
-      "message": "feat(automation): agents, control channel and confinement the same as in every Craft app (MCP batch) (#5013)"
+      "commit": "710ab8d",
+      "commit_full": "710ab8d0e9698622349d91fd55b0312d06526b12",
+      "message": "Merge pull request #1499"
     },
-    "self_reported": "2026-11-16"
+    "self_reported": "2026-12-10"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.5,
+    "score": 12.7,
     "active_days_7d": 6,
-    "changes_7d": 72,
-    "changes_14d": 111,
+    "changes_7d": 67,
+    "changes_14d": 115,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-16T20:22:15Z",
-      "commit": "8696ace",
-      "commit_full": "8696ace9f722faef66906c681668829a0beea089",
-      "subject": "Merge pull request #5515"
+      "ts": "2026-12-17T01:49:42Z",
+      "commit": "8011cdd",
+      "commit_full": "8011cdda74a8d61e645fb98a7f46e76060d0510c",
+      "subject": "Merge pull request #5214"
     },
-    "last_commit_ts": "2026-12-16T20:22:15Z",
+    "last_commit_ts": "2026-12-17T01:49:42Z",
     "repo_since": "2026-10-06T02:09:42Z",
     "window": [
-      2,
       9,
       3,
       5,
@@ -491,7 +490,8 @@
       28,
       0,
       1,
-      25
+      29,
+      2
     ],
     "days": [
       {
@@ -1616,20 +1616,35 @@
       },
       {
         "d": "2026-12-16",
-        "code": 25,
+        "code": 29,
         "other": 0,
         "samples": [
           {
-            "commit": "8696ace",
-            "subject": "Merge pull request #5515"
+            "commit": "003a642",
+            "subject": "Merge pull request #5070"
           },
           {
-            "commit": "720901f",
-            "subject": "Merge pull request #5220"
+            "commit": "710ab8d",
+            "subject": "Merge pull request #1499"
           },
           {
-            "commit": "eafd130",
-            "subject": "Merge pull request #5223"
+            "commit": "3a6fdc0",
+            "subject": "Merge pull request #5092"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-17",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "8011cdd",
+            "subject": "Merge pull request #5214"
+          },
+          {
+            "commit": "9e6a224",
+            "subject": "refactor(cli): parse gridcraft-cli arguments with clap, following RFC-0018 (#4828)"
           }
         ]
       }
@@ -4797,7 +4812,30 @@
       "breadth_pct": 75.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "710ab8d",
+      "commit_full": "710ab8d0e9698622349d91fd55b0312d06526b12",
+      "commit_date": "2026-12-16T22:39:07Z",
+      "ts": "2026-12-16T22:39:07Z",
+      "message": "Merge pull request #1499",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-10",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1050
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Excel (Microsoft 365)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 75.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-16T22:49:35+00:00"
+  "updated_at": "2026-12-17T02:56:27+00:00"
 }
