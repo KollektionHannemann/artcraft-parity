@@ -25,6 +25,28 @@
   ],
   "latest_events": [
     {
+      "id": "fontcraft",
+      "name": "FontCraft",
+      "type": "release",
+      "ts": "2026-12-17T17:02:21Z",
+      "tag": "v0.1.0",
+      "kind": null,
+      "changes": null,
+      "url": "https://github.com/storytold/fontcraft/releases/tag/v0.1.0",
+      "prerelease": false
+    },
+    {
+      "id": "solidcraft",
+      "name": "SolidCraft",
+      "type": "release",
+      "ts": "2026-12-17T15:56:11Z",
+      "tag": "v0.67.0",
+      "kind": "minor",
+      "changes": 117,
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.67.0",
+      "prerelease": false
+    },
+    {
       "id": "craft-anything",
       "name": "Craft Anything",
       "type": "release",
@@ -399,17 +421,6 @@
       "prerelease": true
     },
     {
-      "id": "solidcraft",
-      "name": "SolidCraft",
-      "type": "release",
-      "ts": "2026-12-15T06:14:43Z",
-      "tag": "v0.65.0-nightly.20261215.217.1",
-      "kind": "patch",
-      "changes": 64,
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.65.0-nightly.20261215.217.1",
-      "prerelease": true
-    },
-    {
       "id": "filmcraft",
       "name": "FilmCraft",
       "type": "release",
@@ -452,24 +463,13 @@
       "changes": null,
       "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
       "prerelease": true
-    },
-    {
-      "id": "deckcraft",
-      "name": "DeckCraft",
-      "type": "release",
-      "ts": "2026-12-15T02:31:18Z",
-      "tag": "v0.20.0-nightly.20261215.49435509756.1.g6ed85d602140",
-      "kind": null,
-      "changes": null,
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261215.49435509756.1.g6ed85d602140",
-      "prerelease": true
     }
   ],
   "release_waves": [
     {
       "day": "2026-12-17",
-      "apps": 1,
-      "changes": 262,
+      "apps": 3,
+      "changes": 379,
       "largest": {
         "id": "cadcraft",
         "name": "CADCraft",
@@ -546,18 +546,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.7,
+        "score": 10.8,
         "active_days_7d": 5,
-        "changes_7d": 38,
-        "changes_14d": 42,
+        "changes_7d": 39,
+        "changes_14d": 43,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-17T09:27:46Z",
-          "commit": "1fe7199",
-          "commit_full": "1fe719948aff3a6920fcb578c914a8ce9eb84cba",
-          "subject": "Fix Baking mode gaps: cage limits, view toggles, live preview, top bar, scene cache (#1174)"
+          "ts": "2026-12-17T19:06:24Z",
+          "commit": "78cf79d",
+          "commit_full": "78cf79d20fedbaf0576a94ee4416cab66cf61317",
+          "subject": "tool.lassoFill: fill a freehand loop in one undo step (#1290) (#1298)"
         },
-        "last_commit_ts": "2026-12-17T09:27:46Z",
+        "last_commit_ts": "2026-12-17T19:06:24Z",
         "repo_since": "2026-10-14T18:33:13Z",
         "window": [
           0,
@@ -573,7 +573,7 @@
           5,
           0,
           7,
-          16
+          17
         ]
       },
       "release": {
@@ -682,18 +682,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 33.0,
+        "score": 33.2,
         "active_days_7d": 7,
-        "changes_7d": 676,
-        "changes_14d": 1198,
-        "housekeeping_7d": 11,
+        "changes_7d": 686,
+        "changes_14d": 1208,
+        "housekeeping_7d": 12,
         "last_code_change": {
-          "ts": "2026-12-17T15:34:03Z",
-          "commit": "8202097",
-          "commit_full": "8202097b75cd43edde3f9b9853aa8393434a16d0",
-          "subject": "Outline view: area type frames and type on a path's paths draw as hairlines (#12613)"
+          "ts": "2026-12-17T19:18:36Z",
+          "commit": "8d66a3e",
+          "commit_full": "8d66a3eb43931f8d2da88bcde21b2d34fb66d418",
+          "subject": "Journal: keep the commands run inside a dialog's preview when an outside edit rebases it (#12616)"
         },
-        "last_commit_ts": "2026-12-17T15:34:03Z",
+        "last_commit_ts": "2026-12-17T19:18:36Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           85,
@@ -709,7 +709,7 @@
           110,
           75,
           68,
-          56
+          66
         ]
       },
       "release": {
@@ -815,18 +815,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 23.7,
+        "score": 24.8,
         "active_days_7d": 7,
-        "changes_7d": 197,
-        "changes_14d": 350,
+        "changes_7d": 211,
+        "changes_14d": 364,
         "housekeeping_7d": 9,
         "last_code_change": {
-          "ts": "2026-12-17T15:27:46Z",
-          "commit": "2d35ce1",
-          "commit_full": "2d35ce131ccb835164aa4c8191767c82b860f8da",
-          "subject": "LRC-LIB-CATALOG-LOCK: library files are never opened through a planted link (#2552) (#2637)"
+          "ts": "2026-12-17T17:43:05Z",
+          "commit": "63e7759",
+          "commit_full": "63e7759f8be9679d528f7eff9b3244f954ceb559",
+          "subject": "Merge pull request #5613"
         },
-        "last_commit_ts": "2026-12-17T15:27:46Z",
+        "last_commit_ts": "2026-12-17T17:43:05Z",
         "repo_since": "2026-09-30T14:04:12Z",
         "window": [
           0,
@@ -842,7 +842,7 @@
           26,
           36,
           55,
-          11
+          25
         ]
       },
       "release": {
@@ -956,16 +956,16 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 21.1,
+        "score": 22.5,
         "active_days_7d": 7,
-        "changes_7d": 147,
-        "changes_14d": 618,
+        "changes_7d": 155,
+        "changes_14d": 626,
         "housekeeping_7d": 7,
         "last_code_change": {
           "ts": "2026-12-17T04:54:37Z",
-          "commit": "0d2bc69",
-          "commit_full": "0d2bc699200f023be3fed56ebb86c69a76cd4d50",
-          "subject": "wordcraft-cli: follow RFC-0018 (clap, run(args, out, err), exit 1 for strict reports, packaged completions and man pages) (#7915)"
+          "commit": "daf0a59",
+          "commit_full": "daf0a5970a6759194ca12696b5c96b60790d9be4",
+          "subject": "Merge pull request #10783"
         },
         "last_commit_ts": "2026-12-17T04:54:37Z",
         "repo_since": "2026-10-06T00:23:39Z",
@@ -983,7 +983,7 @@
           41,
           63,
           7,
-          4
+          12
         ]
       },
       "release": {
@@ -1207,18 +1207,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 9.0,
-        "active_days_7d": 6,
-        "changes_7d": 41,
-        "changes_14d": 41,
-        "housekeeping_7d": 2,
+        "score": 11.3,
+        "active_days_7d": 7,
+        "changes_7d": 45,
+        "changes_14d": 45,
+        "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-16T20:26:20Z",
-          "commit": "92476e1",
-          "commit_full": "92476e1c4eb05a5f6a1424f7d1fd01b460ee9114",
-          "subject": "Merge pull request #2759"
+          "ts": "2026-12-17T17:42:51Z",
+          "commit": "71ffc45",
+          "commit_full": "71ffc45a1960afbfa667e0d93da26c193e793723",
+          "subject": "Merge pull request #3088"
         },
-        "last_commit_ts": "2026-12-16T20:26:20Z",
+        "last_commit_ts": "2026-12-17T17:42:51Z",
         "repo_since": "2026-10-06T02:13:02Z",
         "window": [
           0,
@@ -1234,7 +1234,7 @@
           13,
           8,
           3,
-          0
+          4
         ]
       },
       "release": {
@@ -1297,7 +1297,7 @@
         "value_since": "2026-10-11T21:41:28Z",
         "releases_since": 4,
         "releases_since_capped": true,
-        "revisions_since": 297,
+        "revisions_since": 298,
         "hours_since": {
           "from": [
             273,
@@ -1352,39 +1352,39 @@
         }
       },
       "roadmap": {
-        "revisions": 349,
-        "revisions_7d": 2,
+        "revisions": 350,
+        "revisions_7d": 3,
         "last_revision": {
-          "ts": "2026-12-14T15:31:30Z",
+          "ts": "2026-12-17T18:39:10Z",
           "kind": "content",
-          "commit": "9667f1b",
-          "commit_full": "9667f1bba2e1f026ad79449a8f0e3ddb2f983d2c",
-          "message": "feat: keep canvas readouts and state marks visible with any accent (#3308)"
+          "commit": "326b9b3",
+          "commit_full": "326b9b37264368df269ec409e0610e54a2aa16a1",
+          "message": "M7: offer Hugeicons Free in the desktop Icons tab (#3797)"
         },
         "last_update": {
-          "ts": "2026-12-14T15:31:30Z",
+          "ts": "2026-12-17T18:39:10Z",
           "kind": "content",
-          "commit": "9667f1b",
-          "commit_full": "9667f1bba2e1f026ad79449a8f0e3ddb2f983d2c",
-          "message": "feat: keep canvas readouts and state marks visible with any accent (#3308)"
+          "commit": "326b9b3",
+          "commit_full": "326b9b37264368df269ec409e0610e54a2aa16a1",
+          "message": "M7: offer Hugeicons Free in the desktop Icons tab (#3797)"
         },
         "self_reported": "2026-12-11"
       },
       "milestone": null,
       "activity": {
-        "level": "active",
-        "score": 19.5,
-        "active_days_7d": 6,
-        "changes_7d": 131,
-        "changes_14d": 465,
+        "level": "buzzing",
+        "score": 22.1,
+        "active_days_7d": 7,
+        "changes_7d": 136,
+        "changes_14d": 470,
         "housekeeping_7d": 10,
         "last_code_change": {
-          "ts": "2026-12-16T20:06:29Z",
-          "commit": "05453b7",
-          "commit_full": "05453b7fed9b9697398deea52a890d1e5ce4474d",
-          "subject": "Flatpak: share the writable Craft font store"
+          "ts": "2026-12-17T19:46:27Z",
+          "commit": "91132a1",
+          "commit_full": "91132a1a5458cec474bee2daafdc03174513d66a",
+          "subject": "fix: Windows draws on the GPU that drives the monitors (#3813)"
         },
-        "last_commit_ts": "2026-12-16T20:06:29Z",
+        "last_commit_ts": "2026-12-17T19:46:27Z",
         "repo_since": "2026-10-09T15:38:50Z",
         "window": [
           27,
@@ -1400,7 +1400,7 @@
           26,
           22,
           17,
-          0
+          5
         ]
       },
       "release": {
@@ -1442,11 +1442,11 @@
           "v": 53.0
         },
         {
-          "t": "2026-12-14T15:31:30Z",
+          "t": "2026-12-17T18:39:10Z",
           "v": 53.0
         }
       ],
-      "history_len": 349
+      "history_len": 350
     },
     {
       "repo_url": "https://github.com/storytold/pdfcraft",
@@ -1480,7 +1480,7 @@
         "value_since": "2026-10-15T06:21:11Z",
         "releases_since": 3,
         "releases_since_capped": false,
-        "revisions_since": 172,
+        "revisions_since": 173,
         "hours_since": null,
         "areas_since": null,
         "changes": 1,
@@ -1497,37 +1497,37 @@
         }
       },
       "roadmap": {
-        "revisions": 262,
-        "revisions_7d": 12,
+        "revisions": 263,
+        "revisions_7d": 13,
         "last_revision": {
-          "ts": "2026-12-16T21:55:03Z",
+          "ts": "2026-12-17T13:09:41Z",
           "kind": "content",
-          "commit": "e68c8c3",
-          "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
-          "message": "Merge pull request #4656"
+          "commit": "45bd122",
+          "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
+          "message": "Merge pull request #6284"
         },
         "last_update": {
-          "ts": "2026-12-16T21:55:03Z",
+          "ts": "2026-12-17T13:09:41Z",
           "kind": "content",
-          "commit": "e68c8c3",
-          "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
-          "message": "Merge pull request #4656"
+          "commit": "45bd122",
+          "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
+          "message": "Merge pull request #6284"
         },
         "self_reported": "2026-11-25"
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.1,
+        "score": 16.4,
         "active_days_7d": 5,
-        "changes_7d": 221,
-        "changes_14d": 221,
+        "changes_7d": 227,
+        "changes_14d": 227,
         "housekeeping_7d": 4,
         "last_code_change": {
           "ts": "2026-12-17T13:09:41Z",
-          "commit": "52ee875",
-          "commit_full": "52ee875f6d0b74ac129c209a325ef9abdd25c2b5",
-          "subject": "Pin shading and dock fixes and use real Windows monitor work areas (#8814)"
+          "commit": "3008afb",
+          "commit_full": "3008afbd7254dd2851bf19ab20fba9d5178e016f",
+          "subject": "Merge pull request #7803"
         },
         "last_commit_ts": "2026-12-17T13:09:41Z",
         "repo_since": "2026-09-30T09:17:08Z",
@@ -1545,7 +1545,7 @@
           71,
           82,
           9,
-          3
+          9
         ]
       },
       "release": {
@@ -1575,11 +1575,11 @@
           "v": 50.0
         },
         {
-          "t": "2026-12-16T21:55:03Z",
+          "t": "2026-12-17T13:09:41Z",
           "v": 50.0
         }
       ],
-      "history_len": 262
+      "history_len": 263
     },
     {
       "repo_url": "https://github.com/storytold/gridcraft",
@@ -1732,7 +1732,7 @@
         "value_since": "2026-10-10T18:09:17Z",
         "releases_since": 0,
         "releases_since_capped": false,
-        "revisions_since": 218,
+        "revisions_since": 219,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -1740,39 +1740,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 219,
-        "revisions_7d": 28,
+        "revisions": 220,
+        "revisions_7d": 29,
         "last_revision": {
-          "ts": "2026-12-17T02:40:26Z",
+          "ts": "2026-12-17T14:01:31Z",
           "kind": "content",
-          "commit": "d2b4254",
-          "commit_full": "d2b4254c2096090e4252e98a145e809ead2c47c5",
-          "message": "ROADMAP: direction marks in hidden characters"
+          "commit": "8397d8f",
+          "commit_full": "8397d8f2b51c06d7221c580e89e3f38e313e045e",
+          "message": "Merge pull request #4427"
         },
         "last_update": {
-          "ts": "2026-12-17T02:40:26Z",
+          "ts": "2026-12-17T14:01:31Z",
           "kind": "content",
-          "commit": "d2b4254",
-          "commit_full": "d2b4254c2096090e4252e98a145e809ead2c47c5",
-          "message": "ROADMAP: direction marks in hidden characters"
+          "commit": "8397d8f",
+          "commit_full": "8397d8f2b51c06d7221c580e89e3f38e313e045e",
+          "message": "Merge pull request #4427"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.3,
+        "score": 12.8,
         "active_days_7d": 6,
-        "changes_7d": 55,
-        "changes_14d": 55,
-        "housekeeping_7d": 1,
+        "changes_7d": 65,
+        "changes_14d": 65,
+        "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-17T05:46:02Z",
-          "commit": "6c5727d",
-          "commit_full": "6c5727d6499fdd4fd81f3db07cb0da038f302c87",
-          "subject": "Merge pull request #3006"
+          "ts": "2026-12-17T18:17:20Z",
+          "commit": "95c113e",
+          "commit_full": "95c113e9411bcd49859c4d0552586abd778f60cd",
+          "subject": "Merge pull request #4402"
         },
-        "last_commit_ts": "2026-12-17T05:46:02Z",
+        "last_commit_ts": "2026-12-17T18:17:20Z",
         "repo_since": "2026-10-01T13:00:02Z",
         "window": [
           0,
@@ -1788,7 +1788,7 @@
           2,
           26,
           18,
-          5
+          15
         ]
       },
       "release": {
@@ -1813,11 +1813,11 @@
           "v": 47.0
         },
         {
-          "t": "2026-12-17T02:40:26Z",
+          "t": "2026-12-17T14:01:31Z",
           "v": 47.0
         }
       ],
-      "history_len": 219
+      "history_len": 220
     },
     {
       "repo_url": "https://github.com/storytold/photocraft",
@@ -1880,18 +1880,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 20.7,
+        "score": 20.9,
         "active_days_7d": 6,
-        "changes_7d": 318,
-        "changes_14d": 318,
+        "changes_7d": 324,
+        "changes_14d": 324,
         "housekeeping_7d": 8,
         "last_code_change": {
-          "ts": "2026-12-17T11:25:43Z",
-          "commit": "faff58f",
-          "commit_full": "faff58fc1d5ab18efd7a3710e6c4adb9a27bfb4c",
-          "subject": "Merge pull request #24318"
+          "ts": "2026-12-17T16:59:17Z",
+          "commit": "37e15b5",
+          "commit_full": "37e15b59e2d6c3852e9891e8ae824cb918ef4ee4",
+          "subject": "Merge pull request #24565"
         },
-        "last_commit_ts": "2026-12-17T11:25:43Z",
+        "last_commit_ts": "2026-12-17T16:59:17Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
           0,
@@ -1907,7 +1907,7 @@
           73,
           111,
           81,
-          38
+          44
         ]
       },
       "release": {
@@ -2000,18 +2000,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 13.7,
+        "score": 15.8,
         "active_days_7d": 6,
-        "changes_7d": 47,
-        "changes_14d": 185,
+        "changes_7d": 54,
+        "changes_14d": 192,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-17T01:43:14Z",
-          "commit": "4f9764b",
-          "commit_full": "4f9764be527c994bf0b3882f75f48facd6d0131d",
-          "subject": "Viewer: schedule interactive previews and reuse cached frame snapshots (#4825)"
+          "ts": "2026-12-17T19:25:01Z",
+          "commit": "f10a092",
+          "commit_full": "f10a0929e408e2d791271d3861d2e5d086a58416",
+          "subject": "Merge pull request #5041"
         },
-        "last_commit_ts": "2026-12-17T01:43:14Z",
+        "last_commit_ts": "2026-12-17T19:25:01Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
           11,
@@ -2027,7 +2027,7 @@
           0,
           15,
           18,
-          1
+          8
         ]
       },
       "release": {
@@ -2691,18 +2691,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 38.9,
+        "score": 39.4,
         "active_days_7d": 7,
-        "changes_7d": 1603,
-        "changes_14d": 3985,
+        "changes_7d": 1626,
+        "changes_14d": 4008,
         "housekeeping_7d": 40,
         "last_code_change": {
-          "ts": "2026-12-17T14:30:41Z",
-          "commit": "8bab5bc",
-          "commit_full": "8bab5bcad16c4a535312911f192a6d9f1d60492f",
-          "subject": "Merge #34011: solidcore: a perspective-projected curve's derivatives are those of the projected curve"
+          "ts": "2026-12-17T19:31:50Z",
+          "commit": "1092c14",
+          "commit_full": "1092c14d25c67d5bf7ccb17c0d4b6f0025be6a23",
+          "subject": "Merge #34461: Release 0.67.1: version bump and format fold"
         },
-        "last_commit_ts": "2026-12-17T14:30:41Z",
+        "last_commit_ts": "2026-12-17T19:31:50Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           265,
@@ -2718,16 +2718,16 @@
           349,
           222,
           71,
-          55
+          78
         ]
       },
       "release": {
-        "tag": "v0.66.0",
-        "name": "SolidCraft v0.66.0",
-        "ts": "2026-12-16T01:01:50Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.66.0",
-        "changes": 179,
-        "new_contributors": 2,
+        "tag": "v0.67.0",
+        "name": "SolidCraft v0.67.0",
+        "ts": "2026-12-17T15:56:11Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.67.0",
+        "changes": 117,
+        "new_contributors": 4,
         "platforms": [
           "macOS",
           "Windows",
@@ -2787,18 +2787,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 3.9,
+        "score": 4.3,
         "active_days_7d": 3,
-        "changes_7d": 6,
-        "changes_14d": 20,
+        "changes_7d": 7,
+        "changes_14d": 21,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-17T02:24:45Z",
-          "commit": "51ffa0a",
-          "commit_full": "51ffa0a8130a576b152d77d66215d5b150403fec",
-          "subject": "Merge pull request #225"
+          "ts": "2026-12-17T17:45:36Z",
+          "commit": "89ad30b",
+          "commit_full": "89ad30ba5dcde114b0fff0bfad35dcd76375272c",
+          "subject": "Lasso Fill and Polygon Fill tools (#930) (#936)"
         },
-        "last_commit_ts": "2026-12-17T02:24:45Z",
+        "last_commit_ts": "2026-12-17T17:45:36Z",
         "repo_since": "2026-11-06T06:58:25Z",
         "window": [
           2,
@@ -2814,7 +2814,7 @@
           0,
           0,
           0,
-          2
+          3
         ]
       },
       "release": {
@@ -2882,18 +2882,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.9,
+        "score": 11.6,
         "active_days_7d": 7,
-        "changes_7d": 40,
-        "changes_14d": 41,
+        "changes_7d": 44,
+        "changes_14d": 45,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-17T14:54:11Z",
-          "commit": "1bd7880",
-          "commit_full": "1bd7880d1c903966f2bc2ef89b4bd68519361674",
-          "subject": "Give the Task Runner's plan-usage reserve one value, the user's server setting"
+          "ts": "2026-12-17T16:07:50Z",
+          "commit": "062c7b4",
+          "commit_full": "062c7b48e35ad42222646ff5c059d58db819f667",
+          "subject": "Give a review session with reviewers room to share, read-only restart notes and its cost across restarts"
         },
-        "last_commit_ts": "2026-12-17T14:54:11Z",
+        "last_commit_ts": "2026-12-17T16:07:50Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
           0,
@@ -2909,7 +2909,7 @@
           7,
           3,
           6,
-          5
+          9
         ]
       },
       "release": null,
@@ -3161,18 +3161,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 16.6,
+        "score": 17.3,
         "active_days_7d": 7,
-        "changes_7d": 92,
-        "changes_14d": 96,
+        "changes_7d": 105,
+        "changes_14d": 109,
         "housekeeping_7d": 6,
         "last_code_change": {
-          "ts": "2026-12-17T15:41:46Z",
-          "commit": "2921492",
-          "commit_full": "29214929066236c140f0b92816ff1f17f597fbaf",
-          "subject": "feat: Rotate piano-roll notes a snap step round the bars (#252)"
+          "ts": "2026-12-17T18:22:42Z",
+          "commit": "169f4eb",
+          "commit_full": "169f4eb19232cc3defe9add0e6cbcf2f8f31a6f7",
+          "subject": "feat: Choose source MIDI channels for Into pattern imports (#273)"
         },
-        "last_commit_ts": "2026-12-17T15:41:46Z",
+        "last_commit_ts": "2026-12-17T18:22:42Z",
         "repo_since": "2026-10-13T08:33:11Z",
         "window": [
           0,
@@ -3188,7 +3188,7 @@
           21,
           20,
           17,
-          20
+          33
         ]
       },
       "release": {
@@ -3268,18 +3268,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.6,
+        "score": 16.0,
         "active_days_7d": 7,
-        "changes_7d": 78,
-        "changes_14d": 171,
+        "changes_7d": 79,
+        "changes_14d": 172,
         "housekeeping_7d": 13,
         "last_code_change": {
-          "ts": "2026-12-17T14:11:58Z",
-          "commit": "c65f276",
-          "commit_full": "c65f276b1a49ee78ff9a766d6c2b5772438dac7f",
-          "subject": "release: v0.0.38 (#1038)"
+          "ts": "2026-12-17T16:25:06Z",
+          "commit": "85c9a40",
+          "commit_full": "85c9a40b492082f47edea4d1e1a78200446ae90a",
+          "subject": "Top quick wins: section groups, Alt digits, ribbon focus, GridCraft path, Flatpak/Arch, i18n, numbering (#1012)"
         },
-        "last_commit_ts": "2026-12-17T15:37:14Z",
+        "last_commit_ts": "2026-12-17T16:25:06Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
           16,
@@ -3295,7 +3295,7 @@
           2,
           8,
           5,
-          2
+          3
         ]
       },
       "release": {
@@ -3406,7 +3406,22 @@
           2
         ]
       },
-      "release": null,
+      "release": {
+        "tag": "v0.1.0",
+        "name": "FontCraft v0.1.0",
+        "ts": "2026-12-17T17:02:21Z",
+        "url": "https://github.com/storytold/fontcraft/releases/tag/v0.1.0",
+        "changes": null,
+        "new_contributors": null,
+        "platforms": [
+          "macOS",
+          "Windows",
+          "Linux"
+        ],
+        "prerelease": false,
+        "source": "release",
+        "kind": null
+      },
       "series": [],
       "history_len": 0
     }
@@ -3418,5 +3433,5 @@
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-17T15:42:28+00:00"
+  "generated_at": "2026-12-17T20:10:19+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "e68c8c3",
-  "latest_commit_date": "2026-12-16T21:55:03Z",
-  "latest_message": "Merge pull request #4656",
+  "latest_commit": "45bd122",
+  "latest_commit_date": "2026-12-17T13:09:41Z",
+  "latest_message": "Merge pull request #6284",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -354,6 +354,10 @@
       },
       {
         "date": "2026-11-05",
+        "text": "(M7, letter-spaced small caps): Edit text reads the word space between letter-spaced small caps. TeX sets \\textsc under a wide Tc that TJ adjustments take back between letters, so the only gap between two words of one string is the Tc after the first: \"1. A section\" listed as \"1. Asection\", and editing that heading wrote \"Asubsection\". Tc now counts as the gap it opens, and Tc that spaces every letter alike stays tracking. Of 987 corpus files, Edit text's page 1 listing changes in two: this heading, and a formula whose letters sit an em apart."
+      },
+      {
+        "date": "2026-11-05",
         "text": "(M2, #5889): A non-embedded Arial set as a TrueType CID font (CIDFontType2, Identity-H, as Word and PDFMaker write it) draws the glyphs its codes name. Those codes are glyph indexes in the author's Arial, whose first 258 glyphs follow the standard Macintosh order, so the standard substitute now draws each glyph by name (vendored hayro-interpret patch 76). Before, it took each code as one of its own glyph indexes, and \"Low Power\" drew as \"@ck 'Dck Yf\". Arial Narrow, Black and Unicode MS, and CIDFontType0 fonts, are not read this way. Copying or searching those runs still needs a /ToUnicode."
       },
       {
@@ -447,10 +451,6 @@
       {
         "date": "2026-10-31",
         "text": "(M2, PR #4172 review): Added same-machine pixel oracles for GBK Song, Hei, Kai and FangSong, including all four subset-prefixed Founder aliases. Reference PDFs use explicit Unicode mappings and independently selected installed faces; font data and rasters remain in memory. All eight cases ran; wrong-glyph and wrong-family production mutations each failed the new assertion and were restored. Validation: 422 renderer unit tests, renderer all-target Clippy with -D warnings, formatting, layers/assets/parity and renderer WASM checks passed; existing optional-patch/WASM warnings and parity notes remain. Estimates unchanged."
-      },
-      {
-        "date": "2026-10-31",
-        "text": "(M2, PR #4172): Integrated main fa5f9f8c, retaining both roadmap histories and raster regression groups. Restored displayconfig and thumbnailconfig imports after the upstream explicit-import migration. Validation: 422 renderer unit tests, engine/UI all-target checks, scoped all-target Clippy with -D warnings, formatting, layers, assets, parity and renderer/engine WASM checks passed. Existing optional-patch/WASM warnings and parity notes remain; no full engine/UI runtime test rerun. Display-only font policy and estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 172,
+    "revisions_since": 173,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,37 +476,37 @@
     }
   },
   "roadmap": {
-    "revisions": 262,
-    "revisions_7d": 12,
+    "revisions": 263,
+    "revisions_7d": 13,
     "last_revision": {
-      "ts": "2026-12-16T21:55:03Z",
+      "ts": "2026-12-17T13:09:41Z",
       "kind": "content",
-      "commit": "e68c8c3",
-      "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
-      "message": "Merge pull request #4656"
+      "commit": "45bd122",
+      "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
+      "message": "Merge pull request #6284"
     },
     "last_update": {
-      "ts": "2026-12-16T21:55:03Z",
+      "ts": "2026-12-17T13:09:41Z",
       "kind": "content",
-      "commit": "e68c8c3",
-      "commit_full": "e68c8c39a6b08fd4fe45dbd34bcc81d9bbc91098",
-      "message": "Merge pull request #4656"
+      "commit": "45bd122",
+      "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
+      "message": "Merge pull request #6284"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.1,
+    "score": 16.4,
     "active_days_7d": 5,
-    "changes_7d": 221,
-    "changes_14d": 221,
+    "changes_7d": 227,
+    "changes_14d": 227,
     "housekeeping_7d": 4,
     "last_code_change": {
       "ts": "2026-12-17T13:09:41Z",
-      "commit": "52ee875",
-      "commit_full": "52ee875f6d0b74ac129c209a325ef9abdd25c2b5",
-      "subject": "Pin shading and dock fixes and use real Windows monitor work areas (#8814)"
+      "commit": "3008afb",
+      "commit_full": "3008afbd7254dd2851bf19ab20fba9d5178e016f",
+      "subject": "Merge pull request #7803"
     },
     "last_commit_ts": "2026-12-17T13:09:41Z",
     "repo_since": "2026-09-30T09:17:08Z",
@@ -524,7 +524,7 @@
       71,
       82,
       9,
-      3
+      9
     ],
     "days": [
       {
@@ -1678,20 +1678,20 @@
       },
       {
         "d": "2026-12-17",
-        "code": 3,
+        "code": 9,
         "other": 0,
         "samples": [
           {
-            "commit": "52ee875",
-            "subject": "Pin shading and dock fixes and use real Windows monitor work areas (#8814)"
+            "commit": "3008afb",
+            "subject": "Merge pull request #7803"
           },
           {
-            "commit": "9744bd9",
-            "subject": "Print: keep Windows driver settings with the job (#8986)"
+            "commit": "45bd122",
+            "subject": "Merge pull request #6284"
           },
           {
-            "commit": "22e88a9",
-            "subject": "Merge pull request #10285"
+            "commit": "e23c976",
+            "subject": "Merge pull request #7798"
           }
         ]
       }
@@ -7921,7 +7921,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "45bd122",
+      "commit_full": "45bd122411f2ac6c99e0c372186032c6c77caadc",
+      "commit_date": "2026-12-17T13:09:41Z",
+      "ts": "2026-12-17T13:09:41Z",
+      "message": "Merge pull request #6284",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-17T15:39:22+00:00"
+  "updated_at": "2026-12-17T20:07:11+00:00"
 }
