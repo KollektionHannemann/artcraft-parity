@@ -495,7 +495,756 @@
     "self_reported": "2026-11-25"
   },
   "milestone": null,
-  "activity": null,
+  "activity": {
+    "level": "quiet",
+    "score": 4.0,
+    "active_days_7d": 1,
+    "changes_7d": 13,
+    "changes_14d": 15,
+    "housekeeping_7d": 0,
+    "last_code_change": {
+      "ts": "2026-12-18T20:27:13Z",
+      "commit": "0a86e2b",
+      "commit_full": "0a86e2b3b505b85a13937cf3d05bc0c39fcfb630",
+      "subject": "Merge pull request #8208"
+    },
+    "last_commit_ts": "2026-12-18T20:27:13Z",
+    "repo_since": "2026-09-30T09:17:08Z",
+    "window": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13
+    ],
+    "days": [
+      {
+        "d": "2026-09-30",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5f61bde",
+            "subject": "more work"
+          },
+          {
+            "commit": "3074fbb",
+            "subject": "work in progress"
+          },
+          {
+            "commit": "108fdc1",
+            "subject": "more progress, roadmap, wip"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-01",
+        "code": 26,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "f1111c0",
+            "subject": "M4.4: parity (page labels shipped), roadmap update for session 7"
+          },
+          {
+            "commit": "2fc7cb4",
+            "subject": "Community links: Discord button in the title bar, ArtCraft community card on Home, About dialog with ArtCraft mark/wordmark and links, Help menu commands (help."
+          },
+          {
+            "commit": "bb31b5a",
+            "subject": "Brand assets: ArtCraft logos attributed as Storyteller-owned (not open source, LicenseRef-Storyteller-Trademark) with a narrow asset-gate exception for docs/bra"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-02",
+        "code": 78,
+        "other": 14,
+        "samples": [
+          {
+            "commit": "e849fbc",
+            "subject": "xtask: make version.rs compile here and register `cargo xtask version`"
+          },
+          {
+            "commit": "92dd783",
+            "subject": "Web: add Trunk.toml so the release zip finds the site in dist/web with relative URLs"
+          },
+          {
+            "commit": "4466fe8",
+            "subject": "Signed release pipeline (macOS/Windows/Linux/Web); README community note"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-03",
+        "code": 19,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "70280a4",
+            "subject": "M10: Export to Word (.docx), HTML and RTF (new export crate with a small zip writer): paragraphs, headings, bold/italic, images, page breaks; doc_export_office "
+          },
+          {
+            "commit": "4d60af8",
+            "subject": "M11: PDF/A (new preflight crate): verify PDF/A-2b/3b structural rules, Save as PDF/A (XMP identification, generated sRGB output intent, forbidden actions, annot"
+          },
+          {
+            "commit": "632a21b",
+            "subject": "M13: Action Wizard: built-in actions (Prepare for Distribution, Optimize Scanned Documents, page numbers, confidential, sanitize), custom actions with 12 step k"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-04",
+        "code": 28,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "1449b71",
+            "subject": "Never crash: bound the allocations behind the nightly fuzz runner's out-of-memory deaths"
+          },
+          {
+            "commit": "330a4f5",
+            "subject": "Fuzz: run the CLI cargo built, refuse to run without it, and cap child memory on Linux"
+          },
+          {
+            "commit": "9ecfd0a",
+            "subject": "Tests: frame budgets take turns and keep the best of three rounds"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-05",
+        "code": 21,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "d7749e6",
+            "subject": "Identity test: wait for the highlight to land before reading its author"
+          },
+          {
+            "commit": "b315eff",
+            "subject": "Preferences ▸ Identity: the name on new comments, remembered"
+          },
+          {
+            "commit": "b4e1d48",
+            "subject": "Comments: an opacity control in the quick bar (per tool, 10-100 %)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-06",
+        "code": 14,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "376ffcd",
+            "subject": "Add text: clicking elsewhere keeps the text and starts a new box (#74) (#86)"
+          },
+          {
+            "commit": "f3e22b7",
+            "subject": "macOS: open PDFs from Finder, Open With and the Dock (#73) (#82)"
+          },
+          {
+            "commit": "edaa444",
+            "subject": "UI: sharper, higher-contrast text, most visible on Windows (#76) (#84)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-07",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d3db998",
+            "subject": "Rename PrintCraft to PdfCraft (#174)"
+          },
+          {
+            "commit": "1c78ff4",
+            "subject": "Windows: register PrintCraft as a PDF handler, so it can be the default (#107) (#122)"
+          },
+          {
+            "commit": "64fc904",
+            "subject": "Docs: automation README, internal craftrules links, docs/releasing.md (#97, #98, #100) (#120)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-08",
+        "code": 110,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "31f3631",
+            "subject": "Home: pin folders and list their newest PDFs (#383)"
+          },
+          {
+            "commit": "07b9540",
+            "subject": "Comments without an appearance stream are drawn (display only, never saved) (#371)"
+          },
+          {
+            "commit": "3b8a274",
+            "subject": "M2.6: non-embedded Japanese CID fonts draw in a craft-fonts face (#368)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-09",
+        "code": 118,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "dc4b3ee",
+            "subject": "Fix #378: draw on the GPU that drives the primary display on Windows (#631)"
+          },
+          {
+            "commit": "994b42c",
+            "subject": "CLI: pdfcraft-cli.exe carries a Windows version resource (#598)"
+          },
+          {
+            "commit": "74e30e5",
+            "subject": "CLI: pdfcraft-cli ui refuses a control file another user could plant (#597)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-10",
+        "code": 136,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "b8ddf71",
+            "subject": "Drawn signatures and drawings resize from their handles (#920)"
+          },
+          {
+            "commit": "10965fb",
+            "subject": "Select tool picks up a signature placed over a form field (#916) (#917)"
+          },
+          {
+            "commit": "40a4b41",
+            "subject": "Fill & Sign: Add text keeps what was typed on click-away, and its box grows (#918)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-11",
+        "code": 123,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "4a1e205",
+            "subject": "Accessibility: export before-and-after review record (#1204)"
+          },
+          {
+            "commit": "b65b7ad",
+            "subject": "Accessibility: edit structure tag properties through tools (#1210)"
+          },
+          {
+            "commit": "fe2eadb",
+            "subject": "Accessibility: identify structure objects in checker findings (#1207)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-12",
+        "code": 93,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "0a09864",
+            "subject": "F1, F2: adapt to main and re-pin the Arabic layout golden"
+          },
+          {
+            "commit": "ce9a1d1",
+            "subject": "F2: read glyph names by the naming algorithm, and stop reading Symbol as Latin"
+          },
+          {
+            "commit": "117430f",
+            "subject": "F1: measure an added item with the face it is written as"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-13",
+        "code": 61,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "d9607ec",
+            "subject": "F3: one documented substitution chain, and report what it chose and why"
+          },
+          {
+            "commit": "3f044b6",
+            "subject": "fix(print): adopt native Windows spooler"
+          },
+          {
+            "commit": "b5467d9",
+            "subject": "fix(ui): preserve native open actions and password prompts"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-14",
+        "code": 11,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "ac89a11",
+            "subject": "fix(xtask): the text oracle scored us zero for honouring a no-copy document"
+          },
+          {
+            "commit": "e0c6354",
+            "subject": "test(render): pin that every JBIG2 conformance fixture decodes to the same picture"
+          },
+          {
+            "commit": "5e08aa8",
+            "subject": "fix(oracle): say what the render-oracle score does and does not mean"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-15",
+        "code": 200,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "f65f733",
+            "subject": "fix(render): faster sampled functions, image decodes across zoom levels and patch meshes (vendored hayro-interpret patches 31–33) (#2436)"
+          },
+          {
+            "commit": "50cbf5f",
+            "subject": "feat(oracle): score reading order, which word F1 cannot see"
+          },
+          {
+            "commit": "13e3154",
+            "subject": "fix(fonts): read the Annex D.2 alias codes as the ink they draw"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-16",
+        "code": 3,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "924c4da",
+            "subject": "M8: the redaction audit finds a cover over one word of a long line (#2662) (#2698)"
+          },
+          {
+            "commit": "9e5b70d",
+            "subject": "test: retain open regressions and deterministic fixtures (#2067)"
+          },
+          {
+            "commit": "5fdd820",
+            "subject": "fix(ui): validated signature display, snapshot tab reuse (#1895)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-17",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4f6d163",
+            "subject": "fix(filters): preserve output-limit errors in raw Flate fallback (#2267)"
+          },
+          {
+            "commit": "0ac9b84",
+            "subject": "M6: preserve whitespace in XML and XFDF attributes (#1917)"
+          },
+          {
+            "commit": "be0254d",
+            "subject": "deny: acknowledge the new zbus unmaintained advisories (#3091)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-18",
+        "code": 56,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "4db6ac4",
+            "subject": "M3: Accelerate coarse wheel scrolling (#1094)"
+          },
+          {
+            "commit": "dab3149",
+            "subject": "M2: a fax image with fewer /Rows than its /Height is decoded to its height (#3308) (#3316)"
+          },
+          {
+            "commit": "6fd49d6",
+            "subject": "M1: a saved file keeps its creation date (#2658) (#3291)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-19",
+        "code": 25,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "ec0a965",
+            "subject": "M5.6: preserve nested annotation values in FDF exports (#1971)"
+          },
+          {
+            "commit": "459379e",
+            "subject": "Edit text: refuse a rewrite of text that is a clipping path (#3447)"
+          },
+          {
+            "commit": "e503324",
+            "subject": "Add fills and border widths to text boxes and callouts (#3366)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-20",
+        "code": 0,
+        "other": 4,
+        "samples": []
+      },
+      {
+        "d": "2026-10-21",
+        "code": 13,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "e451934",
+            "subject": "M6: calculation order: read, check, fix and set the order fields calculate in (#3708)"
+          },
+          {
+            "commit": "606c560",
+            "subject": "Use chrono instead of hand-rolled UTC conversion (#3824)"
+          },
+          {
+            "commit": "6898094",
+            "subject": "M6: renaming a field renames it in the calculations that read it (#3550)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-22",
+        "code": 59,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "adea2c9",
+            "subject": "M14: recover existing macOS PDF associations after open and save (#3558)"
+          },
+          {
+            "commit": "8555d6f",
+            "subject": "fix(parity): cite the renamed renderer-check test and drop fixed redaction gaps"
+          },
+          {
+            "commit": "b720788",
+            "subject": "fix(content): end inline images where the renderer ends them"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-23",
+        "code": 44,
+        "other": 8,
+        "samples": [
+          {
+            "commit": "c4a6dd6",
+            "subject": "Assets: don't hash translation catalogs in ATTRIBUTION.toml (#4284)"
+          },
+          {
+            "commit": "8d99a5c",
+            "subject": "Translations: a missing string never fails a test; xtask ci prints the gaps (#4302)"
+          },
+          {
+            "commit": "c9ac28a",
+            "subject": "test(automation): give sign_document a real digital ID and document in the hostile-arguments sweep (#4277)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-24",
+        "code": 33,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "a7801dc",
+            "subject": "fix(ui): text typed into a new text box counts as unsaved work (#4441)"
+          },
+          {
+            "commit": "d445410",
+            "subject": "Order the render integration-test modules (cargo fmt) (#4486)"
+          },
+          {
+            "commit": "cc5fd54",
+            "subject": "M6: an editable combo box takes a typed value (ISO 32000-2 Table 233 Edit) (#4451)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-25",
+        "code": 36,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "13bfbd0",
+            "subject": "chore(deps): bump 11 safe dependency updates (#4737)"
+          },
+          {
+            "commit": "cda2d01",
+            "subject": "build: pin craft-update to craft-libs main (495e597) (#4721)"
+          },
+          {
+            "commit": "833cd63",
+            "subject": "proposal(redact): prevent retention of confidential vector paths behind clipping (F-008) (#4577)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-26",
+        "code": 5,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "f94668f",
+            "subject": "fix(sonar): clear css:S9441 and S3776 in forms actions"
+          },
+          {
+            "commit": "32a9af4",
+            "subject": "proposal(redact): unlink unused Type 3 glyph programs and fonts on redaction (F-011)"
+          },
+          {
+            "commit": "d28d047",
+            "subject": "refactor(engine): split lib.rs into modules (#4730)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-27",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5af1027",
+            "subject": "Windows installation policy: PdfCraft (#4892)"
+          },
+          {
+            "commit": "9e90b2a",
+            "subject": "refactor(ui): use craft-ui's ComboBox for every dropdown (#4988)"
+          },
+          {
+            "commit": "1889690",
+            "subject": "Packaging: fetch OCR models from the ONNX URLs (legacy RTEN URLs return 403) (#5039)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-28",
+        "code": 16,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "dc943ee",
+            "subject": "fix(ui): Update previews the page without the marks it replaces (#4718)"
+          },
+          {
+            "commit": "7cde655",
+            "subject": "fix(ui): the page sets its cursor once, from the top claim the tool reaches (#4709)"
+          },
+          {
+            "commit": "f824475",
+            "subject": "M6: Delete removes one selected radio button, not its whole group (#4609) (#4631)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-29",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "726ecf2",
+            "subject": "packaging: Flatpak finds and prints to CUPS printers (#5346)"
+          },
+          {
+            "commit": "c735fb7",
+            "subject": "Make PdfCraft's app color red (#5245)"
+          },
+          {
+            "commit": "3109bb2",
+            "subject": "Integrate 13 KenM76 fixes for forms, text and rendering (#5236)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-30",
+        "code": 4,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "fa5f9f8",
+            "subject": "Integrate 27 reviewed PDF editing, forms and optimizer PRs (#5426)"
+          },
+          {
+            "commit": "1d1cbc4",
+            "subject": "UPD.1: honor app pretend versions in update checks (#5397)"
+          },
+          {
+            "commit": "3517d05",
+            "subject": "Update prompt shows the app icon and accent color instead of a letter (#5388)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-31",
+        "code": 11,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "eea00a6",
+            "subject": "M3: Add optional page-edge shadows setting (fixes #1577) (#2088)"
+          },
+          {
+            "commit": "a471cb1",
+            "subject": "M3: add optional --two-paged CLI flag (fixes #1354) (#1433)"
+          },
+          {
+            "commit": "19c9601",
+            "subject": "Add automated licensing validation for bundled assets (#2175) (#2212)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-01",
+        "code": 22,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "0cba87a",
+            "subject": "feat(ui,annot): customizable hotbar strip, freehand highlight, and moveable navigation rail (#5677)"
+          },
+          {
+            "commit": "85c8a2a",
+            "subject": "M8: a redacted black-and-white scan is stored as Group 4, or JBIG2 again, when smaller (protect.redact-image-pixels) (#5474)"
+          },
+          {
+            "commit": "4d8eede",
+            "subject": "M11: Monochrome Images reads JBIG2 scans: averaged like any, and stored again as JBIG2 (optimize.mono-compression) (#5472)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-02",
+        "code": 11,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "168a3cb",
+            "subject": "fix(ui): prevent panel resize handle collision with scrollbar (#5730) (#5740)"
+          },
+          {
+            "commit": "e261518",
+            "subject": "M2.6: the images of a run, and a page's JBIG2 images, share one allowance of decoding (#5569)"
+          },
+          {
+            "commit": "1303684",
+            "subject": "fix(ui): the rail's page box fits, and the zoom field looks like a field (#5636) (#5639)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-03",
+        "code": 15,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "320e5b9",
+            "subject": "fix(engine): bound XFA resetData matching and skip resets past the event budget"
+          },
+          {
+            "commit": "14ae839",
+            "subject": "i18n(tr): translate the 288 strings the gaps report lists (#5795)"
+          },
+          {
+            "commit": "d9b7359",
+            "subject": "i18n(fr): translate the 16 strings the report listed as missing (#5736)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-08",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "fd8f83e",
+            "subject": "review: report a resetData cut short by its comparison bound"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "c6c0dc9",
+            "subject": "address review: the deadline is rechecked before a reset batch is applied"
+          },
+          {
+            "commit": "58caad4",
+            "subject": "address review: each resetData call counts before batching, skipped calls' names are not prepared, and each skip cause is reported apart"
+          },
+          {
+            "commit": "ed5acca",
+            "subject": "address review: resetData is capped per event by count as well as by clock, and skipped resets are reported with the budget they hit"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-06",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "9bc9e5e",
+            "subject": "Merge remote-tracking branch 'origin/main' into fix/sec-xfa-reset-bounds"
+          },
+          {
+            "commit": "428010d",
+            "subject": "fix(engine): flush before the reset deadline check"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-18",
+        "code": 13,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0a86e2b",
+            "subject": "Merge pull request #8208"
+          },
+          {
+            "commit": "b75e7e8",
+            "subject": "Merge pull request #7393"
+          },
+          {
+            "commit": "3d4c4ed",
+            "subject": "Turn the Pages panel thumbnails with the view rotation"
+          }
+        ]
+      }
+    ]
+  },
   "releases": [
     {
       "tag": "v0.23.2-nightly.20261214.49241633321.1.gcf6d7a863c60",
@@ -4997,5 +5746,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-18T20:18:03+00:00"
+  "updated_at": "2026-12-18T23:46:40+00:00"
 }

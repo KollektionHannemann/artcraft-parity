@@ -64,7 +64,1427 @@
     "self_reported": null
   },
   "milestone": null,
-  "activity": null,
+  "activity": {
+    "level": "buzzing",
+    "score": 39.4,
+    "active_days_7d": 7,
+    "changes_7d": 1471,
+    "changes_14d": 3917,
+    "housekeeping_7d": 33,
+    "last_code_change": {
+      "ts": "2026-12-18T22:11:55Z",
+      "commit": "bbb1e5b",
+      "commit_full": "bbb1e5b47b32590da6314fed0638de20104cebe2",
+      "subject": "Merge #30385: Parting Draft: draft every wall of a body away from a parting plane, without picking faces"
+    },
+    "last_commit_ts": "2026-12-18T22:11:55Z",
+    "repo_since": "2026-10-07T17:01:29Z",
+    "window": [
+      242,
+      364,
+      376,
+      339,
+      402,
+      394,
+      329,
+      232,
+      345,
+      349,
+      222,
+      71,
+      133,
+      119
+    ],
+    "days": [
+      {
+        "d": "2026-10-07",
+        "code": 69,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "cb01314",
+            "subject": "3D sketch curves (wires): Include 3D Geometry keeps out-of-plane edges and curves 3D; Project To Surface (curves onto a face along the sketch normal), Intersect"
+          },
+          {
+            "commit": "beab69c",
+            "subject": "Measure tool (I): pick one or two vertices, edges or faces for length/area/position, minimum distance with ΔX/ΔY/ΔZ and a line in the view, and the angle betwee"
+          },
+          {
+            "commit": "7518c4f",
+            "subject": "Edit Feature dialogs for rectangular/circular patterns, loft, sweep and move (directions along other vectors are kept)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-08",
+        "code": 215,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "740360d",
+            "subject": "Fillet corners: a radius per edge (kernel::fillet_radii), rounds next to earlier rounds of another radius, and smooth corner patches where three rounds meet"
+          },
+          {
+            "commit": "7820ee4",
+            "subject": "Chamfer dialog: Chamfer Type (Equal Distance, Two Distances, Distance and Angle) with the second distance or the angle and Flip, sent as the engine's distance2 "
+          },
+          {
+            "commit": "dffa1c7",
+            "subject": "Provenance of sweeps and lofts: swept_origins (start cap in the profile's plane, walls by the profile segment under their start edge, end caps) and sweep_origin"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-09",
+        "code": 43,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "5d69452",
+            "subject": "View cube: the axis triad is drawn behind the cube, so only its parts outside the cube show"
+          },
+          {
+            "commit": "322a357",
+            "subject": "Y-up worlds in the camera: an up axis on the camera (Z by default, or Y), with yaw and pitch measured about it; standard views, the home view, Look At, orbit, p"
+          },
+          {
+            "commit": "abb9d74",
+            "subject": "Acceptance project (#27): examples/acceptance/sensor_enclosure.json, a sensor enclosure sized from user parameters (case with USB cut-out, patterned PCB standof"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-10",
+        "code": 77,
+        "other": 10,
+        "samples": [
+          {
+            "commit": "95ae096",
+            "subject": "Restore minimal view-cube turns and drag-to-orbit"
+          },
+          {
+            "commit": "13dd456",
+            "subject": "Fix chamfers on sloped end faces and enforce rim clearance (#102)"
+          },
+          {
+            "commit": "e575bde",
+            "subject": "Fix construction-plane references in mirror, section, and sketches (#99)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-11",
+        "code": 52,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "6dd202d",
+            "subject": "Fix desktop launch, app icons and keyboard parameter editing"
+          },
+          {
+            "commit": "8fa52c8",
+            "subject": "fix(ui): restore free Shift-middle orbit (#197)"
+          },
+          {
+            "commit": "d8beaed",
+            "subject": "Open Parameters directly and prepare SolidCraft 0.3.0"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-12",
+        "code": 129,
+        "other": 8,
+        "samples": [
+          {
+            "commit": "809ecf7",
+            "subject": "Version 0.6.0 (#444)"
+          },
+          {
+            "commit": "01bf0e4",
+            "subject": "perf: pattern joins skip pushing apart faces that don't meet (#437)"
+          },
+          {
+            "commit": "0d995c6",
+            "subject": "fix: lines and arcs that touch meet at one point in planar booleans (#432)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-13",
+        "code": 200,
+        "other": 11,
+        "samples": [
+          {
+            "commit": "7eac1de",
+            "subject": "Open large designs faster: list each face's mesh vertices once when flagging seams (#914)"
+          },
+          {
+            "commit": "fe07f79",
+            "subject": "fix: a hole at sketch points drills into the part its sketch touches (#910)"
+          },
+          {
+            "commit": "b52d439",
+            "subject": "face.delete heal: false leaves an open surface body (#861)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-14",
+        "code": 149,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "9935133",
+            "subject": "Live preview: the tool alone, the boolean only on OK, computed off the window thread (#1201)"
+          },
+          {
+            "commit": "a261aaa",
+            "subject": "Render: integrated workspace, preview image jobs and opaque PBR (#1046)"
+          },
+          {
+            "commit": "e4ef6cf",
+            "subject": "French (fr) UI localization (#1224)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-15",
+        "code": 125,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "845f491",
+            "subject": "render: add opaque CPU sampling and bounded mip chains (#1459)"
+          },
+          {
+            "commit": "78242d6",
+            "subject": "Import FreeCAD and Rhino files through cadmpeg (#1435)"
+          },
+          {
+            "commit": "2b45635",
+            "subject": "Version 0.13.1"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-16",
+        "code": 114,
+        "other": 22,
+        "samples": [
+          {
+            "commit": "3749619",
+            "subject": "Motion analysis: chart a study's joints and points, and find the parts that collide along it (#1712)"
+          },
+          {
+            "commit": "9de0b9d",
+            "subject": "Merge pull request #1839 from jyviko/fix/goldens-seed-55"
+          },
+          {
+            "commit": "649ad39",
+            "subject": "3D mouse: read spacenavd on Linux so the spnavcfg settings apply (#1000) (#1825)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-17",
+        "code": 76,
+        "other": 22,
+        "samples": [
+          {
+            "commit": "2acc344",
+            "subject": "Sketch: show open and untied profile ends (#2000) (#2001)"
+          },
+          {
+            "commit": "487aa64",
+            "subject": "Multi profile extrusion performance (#2064)"
+          },
+          {
+            "commit": "180e62c",
+            "subject": "Macos space mouse support (#1815)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-18",
+        "code": 54,
+        "other": 18,
+        "samples": [
+          {
+            "commit": "e887792",
+            "subject": "Fix orbit about the picked point (regression in 0.16.0) (#2753)"
+          },
+          {
+            "commit": "dd23be1",
+            "subject": "UI: the Interference dialog and the continuity legend's Gap are translatable (#2443)"
+          },
+          {
+            "commit": "ab22da1",
+            "subject": "Browser sidebar: drag its width, and float it over the workspace (#2741)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-19",
+        "code": 117,
+        "other": 21,
+        "samples": [
+          {
+            "commit": "3ffd8ef",
+            "subject": "Loft: preserve holes through matching sketch sections (#2435) (#2447)"
+          },
+          {
+            "commit": "26dd254",
+            "subject": "Preview modeled threads using the desktop background worker (#2264)"
+          },
+          {
+            "commit": "07be3f8",
+            "subject": "Paste saved linked designs at the viewport pointer (#2430) (#2433)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-20",
+        "code": 104,
+        "other": 13,
+        "samples": [
+          {
+            "commit": "079a600",
+            "subject": "Recovery: autosave every open design tab (#2884) (#2952)"
+          },
+          {
+            "commit": "94bd871",
+            "subject": "STEP import: a void reads as a cavity whichever way its shell flag points (#3730) (#3872)"
+          },
+          {
+            "commit": "fc3dedf",
+            "subject": "STEP import: regression sweep over the step-conformance parts of known shape (#3880)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-21",
+        "code": 85,
+        "other": 8,
+        "samples": [
+          {
+            "commit": "dfd5829",
+            "subject": "Navigation: opt-in free orbit and shared Normal to Selection (#1912)"
+          },
+          {
+            "commit": "ba4f786",
+            "subject": "Export Current View as DXF includes shown sketches (#3708) (#3780)"
+          },
+          {
+            "commit": "b289dc2",
+            "subject": "Sketch Dimension: `name = value` defines a user parameter (#2916) (#3638)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-22",
+        "code": 25,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0301874",
+            "subject": "Release 0.20.0 (#5118)"
+          },
+          {
+            "commit": "198fbeb",
+            "subject": "i18n: every UI label reaches the catalog, on the UI kit (#2483)"
+          },
+          {
+            "commit": "186096c",
+            "subject": "agent chat: agent detection finishes on the start page (#3265)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-23",
+        "code": 132,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "fb374b5",
+            "subject": "UI: integrate theme radii, borders, palettes and viewport refresh (#5045) (#5046)"
+          },
+          {
+            "commit": "0dffb20",
+            "subject": "Assembly: ground the first part; drag free joint chains (#2804) (#2805)"
+          },
+          {
+            "commit": "30b01e8",
+            "subject": "A spherical shell revolves into a solid with a void, and cuts and joins with hollow tools work (#451) (#4182)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-24",
+        "code": 85,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "4b119dd",
+            "subject": "Performance overlay: frame-time graph and histogram, triangles, draw calls (#2548) (#2549)"
+          },
+          {
+            "commit": "6224cbf",
+            "subject": "Thread: the refusal for a fine-only size says what to type (#4971) (#4977)"
+          },
+          {
+            "commit": "e89a8f5",
+            "subject": "MidPoint: the point goes to the line's middle, whichever is picked first (#5011)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-25",
+        "code": 214,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "d396be7",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "cbac207",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "ff2ca2d",
+            "subject": "Keep focus when correcting an invalid parameter name (#3965) (#4000)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-26",
+        "code": 139,
+        "other": 24,
+        "samples": [
+          {
+            "commit": "56bcd87",
+            "subject": "Cone primitive: solid.cone with base and top radius (#5641) (#6250)"
+          },
+          {
+            "commit": "6c0fca3",
+            "subject": "Press Pull on a fillet's round face edits the fillet (#1932) (#6815)"
+          },
+          {
+            "commit": "ef1d02f",
+            "subject": "Claim bot: let an unassigned claimant /unclaim (#6718) (#6719)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-27",
+        "code": 143,
+        "other": 10,
+        "samples": [
+          {
+            "commit": "03606ec",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "c4fb42f",
+            "subject": "Preferences: search settings (#2218) (#6002)"
+          },
+          {
+            "commit": "00e31c2",
+            "subject": "Sketch: Delete on a picked profile deletes the curves around it (#7107) (#7120)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-28",
+        "code": 225,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "1937dea",
+            "subject": "Sketch constraints: refuse one curve picked twice for a two-curve constraint (#8577)"
+          },
+          {
+            "commit": "a545f32",
+            "subject": "Render stage panels: Surfaces and references, Studios and environments, and the review dialogs (#6281) (#7999)"
+          },
+          {
+            "commit": "05a7a4f",
+            "subject": "Traditional Chinese: translate the 56 messages main gained since batch 1 (batch 3) (#8365)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-29",
+        "code": 191,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "87206f2",
+            "subject": "Theme: the System theme leaves the window to follow the system appearance (#8983) (#9103)"
+          },
+          {
+            "commit": "5a24d40",
+            "subject": "Sketch: an old edge-on projection keeps its line when it is re-resolved (#9025) (#9097)"
+          },
+          {
+            "commit": "3e62553",
+            "subject": "Release 0.27.0 (#9106)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-30",
+        "code": 208,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "045cfed",
+            "subject": "Release 0.28.0 (#9766)"
+          },
+          {
+            "commit": "5f60d78",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "646eb97",
+            "subject": "motion.list gives study keys in motion.study units (#9741) (#9760)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-31",
+        "code": 201,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "df04e77",
+            "subject": "Assembly: let components extruded from reference faces move independently (#10289) (#10332)"
+          },
+          {
+            "commit": "e4a67d1",
+            "subject": "Assembly: move sketches to the part they're drawn on (#10218) (#10219)"
+          },
+          {
+            "commit": "ed9599d",
+            "subject": "View angles card: per-axis zero buttons and locks (#4581) (#10344)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-01",
+        "code": 128,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "afa4f72",
+            "subject": "Insert SVG: say why a sketch is too large (#10874) (#10880)"
+          },
+          {
+            "commit": "cfc4644",
+            "subject": "Joints: an edge origin shares the joint faces' measurement (#10866)"
+          },
+          {
+            "commit": "58c64ca",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-02",
+        "code": 160,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "185c480",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "ea772a0",
+            "subject": "Merge develop into main: SolidCraft on the SMLib kernel (v1.1.0-alpha) (#11351)"
+          },
+          {
+            "commit": "841b355",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-03",
+        "code": 38,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "6178d1a",
+            "subject": "Selection fields: remove one picked item from the dialog (#3683) (#4232)"
+          },
+          {
+            "commit": "e12afd1",
+            "subject": "Ellipse and spline extrudes make one wall; coplanar faces never lose their names to a budget (#11687)"
+          },
+          {
+            "commit": "1e0bfca",
+            "subject": "Release 0.40.0-rc.2 (#11751)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-04",
+        "code": 158,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "a6e7126",
+            "subject": "Closed stderr pipes no longer crash the app, CLI or MCP server (#10111) (#10126)"
+          },
+          {
+            "commit": "4a90669",
+            "subject": "Browser: the component menu keeps its everyday actions and groups the rest in flyouts (#8769) (#8770)"
+          },
+          {
+            "commit": "a137f2d",
+            "subject": "Sketch Trim: keep the driving distance when trimming a line offset first (#11442)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-05",
+        "code": 109,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "0c09414",
+            "subject": "Sketch Break and Extend: a cut or stop on a shape's centre ends there, with no second point (#12299) (#12301)"
+          },
+          {
+            "commit": "1939adb",
+            "subject": "Sketch Dimension: pick an origin axis as a reference (#2364) (#2373)"
+          },
+          {
+            "commit": "207679e",
+            "subject": "Face and edge dialogs name the body of their picks (#7174)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-06",
+        "code": 44,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "871014f",
+            "subject": "Regenerate generated files and fold pending files [skip ci]"
+          },
+          {
+            "commit": "684a4f4",
+            "subject": "Render hotfix: speed up mapped GPU path setup on lavapipe (#12664) (#12692)"
+          },
+          {
+            "commit": "73e188d",
+            "subject": "Add Solarized Dark theme (#7852)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-07",
+        "code": 85,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "dc679ca",
+            "subject": "Agents and scripts: the parameter commands and Evaluate Expression describe their exact parameters and reply (#12497) (#12590)"
+          },
+          {
+            "commit": "dbbfa43",
+            "subject": "Agents and scripts: the tangent arcs and circles, slots, splines, conics, ellipses and sketch text describe their exact parameters and reply (#12550) (#12604)"
+          },
+          {
+            "commit": "6a1fe74",
+            "subject": "Sketch Tangent: a line's end point and a curve make a tangent joint (#12092) (#12377)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-08",
+        "code": 70,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "956fe00",
+            "subject": "Revolve: input and output schemas (part of #2829) (#13319)"
+          },
+          {
+            "commit": "53ce0e4",
+            "subject": "Agents and scripts: Draw Dimensioned Sketch Geometry describes its exact parameters and reply (#13313) (#13354)"
+          },
+          {
+            "commit": "f46eae2",
+            "subject": "Joint drive: only features that read a pose-dependent mirror's copies recompute (#12139) (#12177)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-09",
+        "code": 151,
+        "other": 12,
+        "samples": [
+          {
+            "commit": "fa2c8cf",
+            "subject": "Section Analysis: a slider on Distance moves the cut live (#14013)"
+          },
+          {
+            "commit": "9215f96",
+            "subject": "Agents and scripts: Press Pull and Replace Face describe their exact parameters and reply (part of #2829) (#13380)"
+          },
+          {
+            "commit": "46df489",
+            "subject": "Mouse gestures: the standard views and Look At can go on the ring of tools (#12406) (#14016)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-10",
+        "code": 239,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "224e330",
+            "subject": "solidcore: the setback fill's convexity products scale shared factors once (#14754)"
+          },
+          {
+            "commit": "c2fe921",
+            "subject": "solidcore: G^n certificate feet Taylor models evaluate each series order once (#14740)"
+          },
+          {
+            "commit": "40e95b7",
+            "subject": "Fillet: a setback too short for its corner's fill is refused naming the setback, as data (#13913) (#14731)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 149,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "08ad6f1",
+            "subject": "GPU path tracer: shaders compile in seconds, not up to 21.6 minutes and 61 GB of memory (#14105) (#14834)"
+          },
+          {
+            "commit": "83ba62f",
+            "subject": "query::tangent_edge: the #13575 review fixes, a tight pcurve box and a centred net normal (tangency-labs/solidcraft#14611) (#15005)"
+          },
+          {
+            "commit": "94242dc",
+            "subject": "Projected nearest point on a curve: return the end of the interval when the answer is there (#13658) (#14964)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-12",
+        "code": 191,
+        "other": 16,
+        "samples": [
+          {
+            "commit": "297bc82",
+            "subject": "Motion: evaluate occurrence body centres from exact body bounds instead of display mesh (#15703)"
+          },
+          {
+            "commit": "114bdff",
+            "subject": "GLB export: keep the assembly's components and occurrences as named nodes (#5296) (#15662)"
+          },
+          {
+            "commit": "e6890a8",
+            "subject": "Sketch projection: keep projected model vertices on their corners via persistent topological names (#15324) (#15704)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-13",
+        "code": 203,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "a7468ec",
+            "subject": "Viewport: orbiting near the top view no longer drifts the model sideways (#16091) (#16207)"
+          },
+          {
+            "commit": "f910ff8",
+            "subject": "History: a new folder's name is typed in its row, not in a box at the window's corner (#16217) (#16326)"
+          },
+          {
+            "commit": "201d90c",
+            "subject": "History bar: a long history no longer slows down every frame (#16313) (#16314)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-14",
+        "code": 198,
+        "other": 18,
+        "samples": [
+          {
+            "commit": "ce18daa",
+            "subject": "solidcore: retire the two plane flags (plane_reparameterize_moves_origin, plane_recognition_origin_after_axes) (#16960)"
+          },
+          {
+            "commit": "fb8c9a7",
+            "subject": "solidcore: retire the Nx1 and 3x2 corner side-edge flags (#16961)"
+          },
+          {
+            "commit": "848a991",
+            "subject": "Booleans: a cut with a list of tools sets up its bookkeeping once, not once per tool (#16705) (#16709)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-15",
+        "code": 156,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "3269e94",
+            "subject": "Booleans: a join onto a face with a chamfered hole builds instead of failing the UV gap check (#14477) (#17383)"
+          },
+          {
+            "commit": "b19d183",
+            "subject": "solidcore: the B-rep reader refuses identities that name no edge, so the healer's region rays find their edges (#17063) (#17064)"
+          },
+          {
+            "commit": "84e19c3",
+            "subject": "Loft rails: a straight section's plane comes from the loft (#4080)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-16",
+        "code": 281,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "682b547",
+            "subject": "Construction lines: the pointer's coordinates in grey, typed as X and Y, and the length at the segment's middle, as the Line tool shows them (#15618) (#15788)"
+          },
+          {
+            "commit": "684b1c9",
+            "subject": "Surface validation: detect spline surfaces pinched to a point (#17108) (#18188)"
+          },
+          {
+            "commit": "51404ea",
+            "subject": "Forms: an arc that needs five quarters of its grid has a form cut to it, not one past a whole turn (#18200)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-17",
+        "code": 181,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "52aece6",
+            "subject": "Plugin dialogs: retain their positions when reopened (#18684) (#18737)"
+          },
+          {
+            "commit": "c17aa4b",
+            "subject": "Create Sketch and Offset Plane: the flat end face of a revolved part with a modelled Thread keeps its attachment (#18481)"
+          },
+          {
+            "commit": "49e7d4d",
+            "subject": "Lofted and extended faces: an edge's trim curve turns its corner on the surface's knot line, instead of in a tiny notch beside it (#18391)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-18",
+        "code": 177,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "86a955f",
+            "subject": "Check Drawing: a held sheet's balloons and notes show as out of date (#19137)"
+          },
+          {
+            "commit": "fe20fa4",
+            "subject": "Sketch: a saved text whose font is missing falls back instead of losing its outlines (#19230) (#19271)"
+          },
+          {
+            "commit": "11c9c88",
+            "subject": "Sketch Project: preserve source splines and selected trims (#14389)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-19",
+        "code": 215,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "7648b91",
+            "subject": "Edit: a hole's position given as expressions goes to the field that follows them (#19632) (#19668)"
+          },
+          {
+            "commit": "f5aa87b",
+            "subject": "Drawings: export a sheet or the whole drawing as a vector PDF at true paper size (#19709)"
+          },
+          {
+            "commit": "38a10b2",
+            "subject": "Point clouds: open and insert E57 scan files (#8841) (#19605)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-20",
+        "code": 189,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "8b7617f",
+            "subject": "STEP import: Chinese body names stay readable when the file also has UTF-8 strings (#19750) (#19945)"
+          },
+          {
+            "commit": "09c3f18",
+            "subject": "Usage statistics: count, keep and send anonymous daily reports (inert until the notice) (#20155)"
+          },
+          {
+            "commit": "b4a5169",
+            "subject": "Kernel: the release test no longer leaves which cached state survives to a clock (#20154)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-21",
+        "code": 120,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "a550f2e",
+            "subject": "Insert Part: a Flip checkbox turns a screw over when it goes into a hole upside down (#16688) (#16691)"
+          },
+          {
+            "commit": "027edb9",
+            "subject": "solidcore: check the global surface point solves of two golden units for a better point, and list the 53 wrong optima found as known failures (#13684, #20483) ("
+          },
+          {
+            "commit": "a6e102b",
+            "subject": "solidcore: a surface's continuity answers no longer depend on what ran before (#20054) (#20546)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-22",
+        "code": 203,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "cd4f88a",
+            "subject": "Typed errors (TE-O-03, part 1 of 4): the B-rep editor's face construction, surface transfer and face copy failures become named causes or reviewed defects (#198"
+          },
+          {
+            "commit": "0dbe349",
+            "subject": "Sheet metal: a flange on a slanted edge keeps the plate side's line, and the bend's free end follows both sides through the bend (#20193)"
+          },
+          {
+            "commit": "41f974a",
+            "subject": "Usage statistics: nothing is counted or sent until OK (#21001)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-23",
+        "code": 272,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "0c4245c",
+            "subject": "solidcore: solve each closest point once in curve_on_surfaces (#21413)"
+          },
+          {
+            "commit": "8912754",
+            "subject": "solidcore: interval product from the two ends the signs pick (#21412)"
+          },
+          {
+            "commit": "8e33e72",
+            "subject": "Plugins: a new plugin version's first file opens in seconds, and later sessions load its fast code (#21089)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-24",
+        "code": 299,
+        "other": 11,
+        "samples": [
+          {
+            "commit": "b5cd39c",
+            "subject": "fix(io): report specific body and feature when model cache fails round-trip (#21727)"
+          },
+          {
+            "commit": "3c41cb2",
+            "subject": "Pattern: keep source material and appearance when editing a body pattern (#21429)"
+          },
+          {
+            "commit": "ff1db8e",
+            "subject": "Kernel: the UI, renderer and benches call solidcore through SolidCraft's kernel interface (#21858)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-25",
+        "code": 387,
+        "other": 8,
+        "samples": [
+          {
+            "commit": "bbb9256",
+            "subject": "Merge #22014: Revolve: a turn of almost nothing is refused, instead of building a full ring with both caps on its seam"
+          },
+          {
+            "commit": "178f236",
+            "subject": "Merge #21832: STEP import: a straight edge stored as a spline no longer turns into a huge arc that stops the solid from importing"
+          },
+          {
+            "commit": "a2aad26",
+            "subject": "Merge #21761: Drawings: weld symbols, a validated weld record and its provisional paper strokes (#7259)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-26",
+        "code": 253,
+        "other": 13,
+        "samples": [
+          {
+            "commit": "0cd414f",
+            "subject": "Merge #21626: Kernel: direct chamfer and fillet sessions handle corners beside cutouts"
+          },
+          {
+            "commit": "058c3aa",
+            "subject": "Merge #22863: Tests: fix the healed-import model cache test that failed at random under load"
+          },
+          {
+            "commit": "5eb6818",
+            "subject": "Merge #22833: Kernel: the sketch solver's cancel token and failure codes go through the kernel interface"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-27",
+        "code": 314,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "4b559ca",
+            "subject": "Merge #23247: Keep patterned edge-referenced holes in their wall on shelled bodies"
+          },
+          {
+            "commit": "4882b51",
+            "subject": "Merge #23207: Circular Pattern: every feature added to a pattern is included in it (#14305)"
+          },
+          {
+            "commit": "e80910c",
+            "subject": "Merge #23287: Assembly Move: preview handle drags on the GPU and avoid redundant solves in joint.drive"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-28",
+        "code": 295,
+        "other": 18,
+        "samples": [
+          {
+            "commit": "02ff0aa",
+            "subject": "Merge #22680: Split Face with 3D curves (#22414)"
+          },
+          {
+            "commit": "54a2402",
+            "subject": "Merge #23802: Welds: find the joints between two parts for picking"
+          },
+          {
+            "commit": "62e9fa0",
+            "subject": "Merge #23792: Fillet: a variable round wider than its face is built by every variable-fillet call, not refused for its room (tangency-labs/solidcore#3326)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-29",
+        "code": 247,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "42fdff6",
+            "subject": "Merge #24000: Commands: axis, direction and move parameters are described as directions and moves, not as points in mm (#23215)"
+          },
+          {
+            "commit": "6030727",
+            "subject": "Merge #24198: Welds: joints among the picked parts, cut where another part stands on a run; edge-to-edge corners found once"
+          },
+          {
+            "commit": "1fc8f74",
+            "subject": "Merge #24300: Select Other: a sketch profile behind a body is lit when its row is hovered"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-30",
+        "code": 317,
+        "other": 10,
+        "samples": [
+          {
+            "commit": "d0ca331",
+            "subject": "Merge #23579: Pattern on Path: copies stay on the path, including around a closed loop (#22097)"
+          },
+          {
+            "commit": "264cbc4",
+            "subject": "Merge #24678: Offset Face: a top face moves when a hole cuts its rounded rim away from the cylinder's seam (#18277)"
+          },
+          {
+            "commit": "73b920e",
+            "subject": "Merge #24666: CI: the external corpus run exports nist_ctc_01 and reads it back, the same closed solid must return"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-01",
+        "code": 258,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "3531547",
+            "subject": "Merge #25254: Kernel layer stage 8d: a registered kernel thickens, offsets, moves and drafts faces of the bodies it holds"
+          },
+          {
+            "commit": "2e4d786",
+            "subject": "Merge #25253: Kernel layer stage 8c: a registered kernel takes set-back rounds and face-carrying chamfers"
+          },
+          {
+            "commit": "be9a840",
+            "subject": "Merge #23155: Threads: the Hole and Thread tools read one thread library"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 198,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "2b3349e",
+            "subject": "Merge #25637: Sketch profiles: split partially overlapping segments when merging regions"
+          },
+          {
+            "commit": "e6aa6ec",
+            "subject": "Merge #25486: fix(ui): keep active Assistant turn alive when opening another document (#25406)"
+          },
+          {
+            "commit": "c5cdcc1",
+            "subject": "Merge #24587: Sheet metal: hems on edges that meet at a corner build, mitred at the corner (#19706)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-03",
+        "code": 298,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "1fa542c",
+            "subject": "Merge #25746: Materials: custom materials you make are kept and offered in every new design"
+          },
+          {
+            "commit": "cc8d5b8",
+            "subject": "Merge #25728: Text boxes: tests that Japanese typing in the AI chat and report form survives the app's periodic updates"
+          },
+          {
+            "commit": "419ce87",
+            "subject": "Merge #26010: Windows: the main window never loads a dxcompiler.dll found on PATH (startup crash)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-04",
+        "code": 265,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "53ec5be",
+            "subject": "Merge #26518: Sheet metal: Recognize refuses a tube standing over a narrower opening instead of dropping the plate inside it (#11903)"
+          },
+          {
+            "commit": "cf2b3fe",
+            "subject": "Merge #26516: Show in Folder, Open With and the slicer launcher: a reaper thread the OS refuses no longer ends the app"
+          },
+          {
+            "commit": "e531712",
+            "subject": "Merge #26464: 3D mouse display: say \"paused\" while the keys do nothing (#26446)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "code": 242,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "303f928",
+            "subject": "Merge #26977: Delete Face: the flat top beside a groove heals when the part's side there is round or a spline"
+          },
+          {
+            "commit": "aecb497",
+            "subject": "Merge #26956: perf(doc): parallelize native drawing HLR projections (#21190)"
+          },
+          {
+            "commit": "5e1a380",
+            "subject": "Merge #11881: test(drawings): the W23 assembly sheet's parts list, balloons and revision rows (#11773)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-06",
+        "code": 364,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "a33c418",
+            "subject": "Merge #27500: STEP import: scope slivers::read_takes to faces touching kept edge and skip doomed fine retry (#27097)"
+          },
+          {
+            "commit": "fee8c08",
+            "subject": "Merge #27505: Surfaces: one continuity picker for every tool, naming each level and its code, \"Curvature (G2)\""
+          },
+          {
+            "commit": "a46bb26",
+            "subject": "Merge #26965: Send to Slicer: opening the slicer list no longer freezes the app (#26708)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-07",
+        "code": 376,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "fd74269",
+            "subject": "Merge #28353: Release 0.58.1"
+          },
+          {
+            "commit": "31b24b7",
+            "subject": "Merge #28311: Open: rebuild beside the window keeps saved bodies off the window thread and restarts on any edit"
+          },
+          {
+            "commit": "abd73cb",
+            "subject": "Retest batch #3171-#3182 on main f20a116033"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-08",
+        "code": 339,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "0c082a4",
+            "subject": "Merge #29104: Tests: the old-sides open test keeps passing when a design-format change is pending"
+          },
+          {
+            "commit": "55447be",
+            "subject": "Merge #28835: Drawings: the sheet page draws a placed image's pixels and a title block logo, not only their frame (#18413)"
+          },
+          {
+            "commit": "7678aee",
+            "subject": "Merge #28790: Basque: command help and About (427 messages)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 402,
+        "other": 10,
+        "samples": [
+          {
+            "commit": "f027ee4",
+            "subject": "Merge #29721: Release 0.60.0: version bump and format fold"
+          },
+          {
+            "commit": "2a02c24",
+            "subject": "Merge #29513: Sketch Mirror and pattern directions take a part's origin axis"
+          },
+          {
+            "commit": "6addbd8",
+            "subject": "Merge #29496: Undo: a new feature never takes the id of a feature that was undone (#28014)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 394,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "52656b5",
+            "subject": "Merge #24936: Chamfer: a convex and a concave chamfer meeting at a corner are joined by a flat face (#23136)"
+          },
+          {
+            "commit": "c8d28cf",
+            "subject": "Merge #19036: Drawings: apply a drawing template, or save the open drawing as one (#19035)"
+          },
+          {
+            "commit": "0b6d8a4",
+            "subject": "Merge #30341: Drawings: one side line of a cylinder or a rounded corner gives its length when the dimension is placed beside it (#23177)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 329,
+        "other": 11,
+        "samples": [
+          {
+            "commit": "9195e5a",
+            "subject": "Merge #31000: Named views: a view saved as Top now says that view.apply turns to the standard view, so its name will not restore it (#30302)"
+          },
+          {
+            "commit": "733da03",
+            "subject": "Merge #23218: STEP import: a failed geometry check names the edges it is about (#22929)"
+          },
+          {
+            "commit": "5a082e1",
+            "subject": "Merge #30996: Measure: a sketch spline is refused by name (#30971)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 232,
+        "other": 12,
+        "samples": [
+          {
+            "commit": "b7360a2",
+            "subject": "Merge #31565: Release 0.63.0: version bump and format fold"
+          },
+          {
+            "commit": "e508845",
+            "subject": "Merge #31263: Sheet metal: Measure Sheet Metal Body gives the surface point where a moved or copied body is shown"
+          },
+          {
+            "commit": "5106529",
+            "subject": "Merge #31210: Minimum Radius Analysis: hidden bodies are left out of the list and the picks, instead of answering a radius nobody can see"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "code": 345,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "6d32047",
+            "subject": "Merge #32065: Shell: a box with a rounded bottom edge and a step is no longer refused where the hollow's ceiling meets the round's top (#31610)"
+          },
+          {
+            "commit": "c6f9fc1",
+            "subject": "Merge #31931: Boolean: keep short circular arcs' polar-to-NURB conversion exact on near-tangent cuts"
+          },
+          {
+            "commit": "abcd983",
+            "subject": "Merge #31359: Surface Extend: trimmed edges at a corner of several faces grow together and stay sewn (#31079)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-14",
+        "code": 349,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "52815c8",
+            "subject": "Merge #27913: Thickness Analysis: add rolling-ball method and clipped out-of-range colours"
+          },
+          {
+            "commit": "6a707c9",
+            "subject": "Merge #31515: kernel-api: loft, sweep, bridge, fill and blend values move to kernel-api"
+          },
+          {
+            "commit": "8e35fd5",
+            "subject": "Merge #32771: Joint: Between Two Faces on the two ends of an extrusion puts the origin at their centre"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 222,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "7d07a32",
+            "subject": "Merge #33032: Sketch Trim: trimming a source curve releases symmetric, mixed, corner-round and ellipse offsets"
+          },
+          {
+            "commit": "e9b1d53",
+            "subject": "Merge #33438: solidcore: a setback corner fill tries its cheap degrees before 9"
+          },
+          {
+            "commit": "ee92f4f",
+            "subject": "Merge #33343: Offset: a pocket's, window's or inside corner's round corner grows past its radius, square above the apex"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 71,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "0c0da31",
+            "subject": "Merge #33560: Kernel layer: SolidCraft builds without solidcore (stub kernel acceptance test), and CI checks it"
+          },
+          {
+            "commit": "9dfeef4",
+            "subject": "Merge #32581: Welds: intermittent fillets on both sides of a web, chain or staggered (W22, part 1)"
+          },
+          {
+            "commit": "be3b934",
+            "subject": "Merge #30491: Plugins: a plugin's entry dialog has Restore defaults, as importer dialogs do"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-17",
+        "code": 133,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "dbdaf90",
+            "subject": "Merge #33483: Revolve: the angle's description says a positive angle turns towards the sketch's normal side"
+          },
+          {
+            "commit": "8b10cd2",
+            "subject": "Merge #32615: Delete: a new body no longer starts hidden because a deleted body had its name"
+          },
+          {
+            "commit": "68c7159",
+            "subject": "Merge #33410: Name lookup: a found face's pick point (face_triangles, pick_point) from the exact face, not the display mesh"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-18",
+        "code": 119,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "bbb1e5b",
+            "subject": "Merge #30385: Parting Draft: draft every wall of a body away from a parting plane, without picking faces"
+          },
+          {
+            "commit": "8007867",
+            "subject": "Merge #34770: [#34121] G2 corner fill: a loop the stock weights refuse is retried with the curvature rows weighed harder"
+          },
+          {
+            "commit": "97338e4",
+            "subject": "Merge #34970: Face edits: with Certify geometry off, an offset or moved face no longer comes back with edges raised to millimetres"
+          }
+        ]
+      }
+    ]
+  },
   "releases": [
     {
       "tag": "v0.67.1-nightly.20261218.224.1",
@@ -1688,5 +3108,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-18T20:24:09+00:00"
+  "updated_at": "2026-12-18T23:48:38+00:00"
 }
