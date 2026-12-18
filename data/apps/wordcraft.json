@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "24a8f99",
-  "latest_commit_date": "2026-12-17T04:54:37Z",
-  "latest_message": "Merge pull request #10950",
+  "latest_commit": "c2cb25e",
+  "latest_commit_date": "2026-12-18T10:53:57Z",
+  "latest_message": "Merge pull request #5455",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
       },
       {
         "date": "2026-12-08",
+        "text": "Charts from Word: bubble charts are drawn instead of a placeholder, sized as Word sizes them and kept inside the plot area: automatic axes leave room for them, a fixed axis end cuts them (#5941). A one-series bar, line, scatter or radar chart (not a filled radar) varies colours by point as Word does, when c:varyColors is on or absent, unless the series has its own colour (#5955); line, scatter and radar points (not a filled radar) take their own c:dPt line and marker colours (#5960); from six automatic colours on, charts use Word's shaded and tinted groups of the six accents, not the accents again (#5961); a one-series bar, line, scatter or radar chart lists its categories in the legend, not the series, whenever c:varyColors is on or absent (even when a series colour keeps its points one colour) or one of its points is coloured on its own; area, filled radar and bubble charts keep their series entry (#5978). The chart reader is craft-docx's: these landed in storytold/craft-libs#2736, which WordCraft reads at craft-libs 4d175476. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-12-08",
         "text": "New documents use Inter, not Aptos, for body text and headings (#10115). Inter is bundled in every build (Regular, Medium, SemiBold, plus the new Bold, Italic and Bold Italic, all Inter 4.001 from rsms/inter), so a new document shows no missing-font warning and bold and italic text use the real faces. Sizes and spacing are unchanged. A document that names Aptos is not rewritten: where Aptos is missing it is drawn in Inter and still reported missing, since Inter is not a metric twin; before, it was drawn in Carlito, which is narrower, so such documents now wrap differently. Readiness estimates unchanged. See docs/adr/0002-inter-default-font.md."
       },
       {
@@ -377,6 +381,10 @@
       {
         "date": "2026-11-28",
         "text": "Tracked changes made in WordCraft and saved as DOCX or Word XML are dated (w:date) in local wall-clock time with a Z, as Word writes and reads it, with their UTC time beside it in w16du:dateUtc (craft-libs#3220); they were saved in UTC, so Word showed them shifted by the author's offset from UTC (#6851). A change keeps its UTC time and is grouped by it, so two edits an hour apart in the repeated hour as daylight saving time ends stay separate changes, also after a save and reopen. A change read from a file is written as read: open doesn't guess the zone of a w:date without dateUtc. No ranked gap closed; readiness estimates unchanged."
+      },
+      {
+        "date": "2026-11-27",
+        "text": "Layout: contextual spacing reaches across a continuous section break, as in Word: the first paragraph of a section starting mid-page drops its space before under a paragraph of its own style, the paragraph closing the section drops its own contextual space after (the new section's columns starting that much higher), and an empty mark closing the section counts as the paragraph above; under a shorter last column of balanced columns the text stays below the tallest one (docxide-pdf continuous-context-; it kept its 12 pt). Readiness unchanged."
       },
       {
         "date": "2026-11-27",
@@ -485,14 +493,6 @@
       {
         "date": "2026-11-18",
         "text": "DOCX validation excludes the content-type manifest from main-part cardinality and reports untargeted ordinary document parts in coverage when one ordinary main is established."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "DOCX validation warns on an image signature mismatch when the image is unused or can be decoded in another raster format. Used, unusable images retain their error."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "DOCX validation warns once per duplicated folded font name, including case variants."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-17T04:54:37Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 0,
+    "revisions_since": 2,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 717,
-    "revisions_7d": 16,
+    "revisions": 719,
+    "revisions_7d": 18,
     "last_revision": {
-      "ts": "2026-12-17T04:54:37Z",
-      "kind": "parity",
-      "commit": "24a8f99",
-      "commit_full": "24a8f99b1b6402b2d771094ed9dbdf903bc20342",
-      "message": "Merge pull request #10950"
+      "ts": "2026-12-18T10:53:57Z",
+      "kind": "content",
+      "commit": "c2cb25e",
+      "commit_full": "c2cb25e1b3d4a46e3ac70e639262dfee56c81051",
+      "message": "Merge pull request #5455"
     },
     "last_update": {
-      "ts": "2026-12-17T04:54:37Z",
-      "kind": "parity",
-      "commit": "24a8f99",
-      "commit_full": "24a8f99b1b6402b2d771094ed9dbdf903bc20342",
-      "message": "Merge pull request #10950"
+      "ts": "2026-12-18T10:53:57Z",
+      "kind": "content",
+      "commit": "c2cb25e",
+      "commit_full": "c2cb25e1b3d4a46e3ac70e639262dfee56c81051",
+      "message": "Merge pull request #5455"
     },
     "self_reported": "2026-12-14"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.2,
+    "score": 24.1,
     "active_days_7d": 7,
-    "changes_7d": 202,
-    "changes_14d": 615,
-    "housekeeping_7d": 7,
+    "changes_7d": 216,
+    "changes_14d": 629,
+    "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-18T02:18:42Z",
-      "commit": "7ba58e8",
-      "commit_full": "7ba58e890c8dbc48b57de9e65a140de6851d90c4",
-      "subject": "Merge pull request #11321"
+      "ts": "2026-12-18T14:08:16Z",
+      "commit": "c115da2",
+      "commit_full": "c115da2409004eaadfd214d40e3a2a33a23f6f64",
+      "subject": "Merge pull request #11413"
     },
-    "last_commit_ts": "2026-12-18T02:18:42Z",
+    "last_commit_ts": "2026-12-18T14:08:16Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       154,
@@ -566,7 +566,7 @@
       63,
       7,
       58,
-      4
+      18
     ],
     "days": [
       {
@@ -1882,20 +1882,20 @@
       },
       {
         "d": "2026-12-18",
-        "code": 4,
-        "other": 0,
+        "code": 18,
+        "other": 1,
         "samples": [
           {
-            "commit": "7ba58e8",
-            "subject": "Merge pull request #11321"
+            "commit": "c115da2",
+            "subject": "Merge pull request #11413"
           },
           {
-            "commit": "6c23c25",
-            "subject": "Merge pull request #11215"
+            "commit": "2ed0e93",
+            "subject": "Merge pull request #10778"
           },
           {
-            "commit": "2369729",
-            "subject": "Merge pull request #11337"
+            "commit": "1f59a62",
+            "subject": "Merge pull request #10819"
           }
         ]
       }
@@ -18679,7 +18679,53 @@
       "full_prev": 60.0,
       "kind": "parity",
       "label_changed": true
+    },
+    {
+      "commit": "ae04239",
+      "commit_full": "ae042394fb38738eb2032f556e6c4fcb452d1f62",
+      "commit_date": "2026-12-18T10:17:21Z",
+      "ts": "2026-12-18T10:17:21Z",
+      "message": "Merge pull request #10180",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-14",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c2cb25e",
+      "commit_full": "c2cb25e1b3d4a46e3ac70e639262dfee56c81051",
+      "commit_date": "2026-12-18T10:53:57Z",
+      "ts": "2026-12-18T10:53:57Z",
+      "message": "Merge pull request #5455",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-14",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-18T09:02:04+00:00"
+  "updated_at": "2026-12-18T15:53:23+00:00"
 }

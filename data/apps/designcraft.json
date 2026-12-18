@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "0fc9e56",
-  "latest_commit_date": "2026-12-18T04:03:58Z",
-  "latest_message": "Merge pull request #3001",
+  "latest_commit": "b23953f",
+  "latest_commit_date": "2026-12-18T15:03:10Z",
+  "latest_message": "Merge pull request #3389",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -310,6 +310,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-18",
+        "text": "· Recovery skips a document unchanged since its checkpoint (#2178): the 30 s timer no longer serializes and rewrites every unsaved document, placed images included, while nothing was edited. The checkpoint is tracked per recovery folder by document revision and by the identity of its two files, so a removed, emptied, replaced or linked entry is written again; a failed preview, a live-caption refresh and the save after a panic all invalidate it. file.recovery.save returns the number of documents it wrote, which is 0 when every checkpoint is current. No readiness percentage change."
+      },
+      {
         "date": "2026-12-08",
         "text": "· Drop shadow and outer glow: Spread grows the silhouette of what the object paints (an image's opaque pixels, a frame's glyphs), not its frame's outline, so a transparent image casts no band along its frame (#1617); a group's objects cast its drop shadow and outer glow together (#1618). No readiness percentage change."
       },
@@ -336,6 +340,14 @@
       {
         "date": "2026-12-01",
         "text": "· The tool cursor no longer trails the pointer on a Wayland desktop: when an X display is there the window runs through XWayland, so the X11 server owns the pointer, and the canvas keeps the OS cursor faces there instead of painting the glyph itself, which could only move when a frame was presented. DESIGNCRAFTWAYLAND=1 keeps the painted glyph on a native Wayland window. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "· A font family that is both installed and bundled inside an application (#3388; Microsoft Word's own Times New Roman next to the system's) loads from the installed file: bundled fonts came first because their paths sort first (/Applications before /Library and /System), so text was set in a different version of the font than InDesign uses, with ff, ffi and ffl ligatures the installed one does not have (words with them came out 1 pt narrower at 24 pt). No readiness percentage change."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "· Nested styles: the delimiter of a Sentence is the space after its end mark, as in InDesign 2026 (#3393; measured with a 30 pt style on 12 pt text): \"through 1 sentence\" styles the sentence and the space after it, and \"up to 1 sentence\" stops after the end mark, where the mark itself was the delimiter (left unstyled by \"up to\", the space after it left unstyled by \"through\"), so the text after a sentence styled larger or smaller was set 1 to 5 pt off. No readiness percentage change."
       },
       {
         "date": "2026-11-30",
@@ -375,7 +387,31 @@
       },
       {
         "date": "2026-11-23",
+        "text": "· A table's space before is measured from the last baseline above it, not from the bottom of that line's descent (#3191), as in InDesign: a table below text no longer sits 0.2 × the text size too low (2.12 pt under 10 pt text). A table directly below another table now uses only its own space before, not also the upper table's space after (the default 4 pt before and -4 pt after gives a 4 pt gap, not 0)."
+      },
+      {
+        "date": "2026-11-23",
+        "text": "· A negative same-style paragraph spacing is no spacing (#3168), as in InDesign: a document that writes -1 (or -0.96 once the document scale factor is applied) for \"none\" no longer loses the space after between paragraphs of one style. A value of 0 or more still replaces the space after and before."
+      },
+      {
+        "date": "2026-11-23",
         "text": "· File ▸ Open and File ▸ Place suggest the active document's folder in native file pickers when it exists (#3166). No readiness percentage change."
+      },
+      {
+        "date": "2026-11-21",
+        "text": "· Hyphenation (#3128): -ing, and -ed after t or d, are syllables of their own and break off the stem, as in InDesign: \"staff-ing\", \"stiff-ing\", \"scoff-ing\", \"af-flict-ed\", \"ro-tat-ed\", \"field-ed\". The patterns found none of the -ing breaks after a doubled f, and -ed only inherited the stem's breaks. Of 1,892 words set alone in InDesign 2026 (English: USA), the break points now agree on 1,551 instead of 1,498, with none changed for the worse. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-20",
+        "text": "· A tab leader of more than one glyph (. , .-,  ) is set glyph by glyph on the grid of whole repeats, as InDesign does: a repeat cut by either end of the gap keeps the glyphs that fit (a glyph may overshoot the gap end by 0.1 pt), where only whole repeats were set before, leaving up to one repeat's width of the gap empty. Measured on 448 gaps (Georgia 10 pt, right and left tabs, moved in quarter-point steps): single-glyph leaders already matched, and all multi-glyph ones now do. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-20",
+        "text": "· Text wrap offsets are measured from the outer edge of the object's stroke, as InDesign does (measured on 1, 4 and 10 pt centred strokes and 6 pt inside and outside strokes): a centred stroke adds half its weight to the offset, an outside stroke all of it, an inside stroke nothing, and a stroke drawn through a scaled transform reaches as far as it is drawn. A framed picture or a shape with the default 1 pt stroke set its text 0.5 pt too close. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-20",
+        "text": "· Shaping applies kerning between a word space and the next word's first letter when the font defines that pair. The horizontal placement adjustment is carried by the space so it does not shift a glyph at the start of a new line. No readiness percentage change."
       },
       {
         "date": "2026-11-19",
@@ -400,6 +436,10 @@
       {
         "date": "2026-11-18",
         "text": "· View › Extras › Show/Hide Link Badge: frames showing a linked picture carry a link badge on their top edge, a warning when the file changed and a stop when it is missing; hidden in Preview. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-17",
+        "text": "· Composing a story checks once whether any run has a character style or a language other than English, instead of again for each English paragraph. Placing 20,000 paragraphs with one italic run each takes 9.7 s instead of 14.4 s; a story with a character style in every paragraph still walks its runs once per paragraph. No readiness percentage change."
       },
       {
         "date": "2026-11-17",
@@ -428,46 +468,6 @@
       {
         "date": "2026-11-14",
         "text": "· A text frame with corner options or another shaped outline no longer oversets a last line only because of its descenders: the descenders may reach below the text area's bottom, as in a rectangular frame, and a line band down to a bottom edge of a shaped frame's outline counts as inside it. A 19 pt frame with a 0.1 mm corner radius no longer oversets a 19 pt Cap Height line. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· A text frame whose insets fill its height sets no line and its text is overset, with a Fixed first baseline as with the others; before, a Fixed first baseline with a minimum of 0 set one line on the top inset with its descenders below the frame. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· PDF export presets other than PDF/X-1a:2003 keep transparency live instead of applying a 72 ppi Low Resolution flattener, and confirming or loading a named preset persists its flattener choice (flattenChosen) so the global flattener fallback does not override it on reopen or in Separations Preview (#2370). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· object.stroke refuses a tint or gap tint outside 0 to 1, a weight outside 0 to 1000 pt, a miter limit outside 1 to 500, a gap overprint that isn't true or false, and an alignment, cap, join or arrowhead name it doesn't have, instead of clamping the numbers and skipping the names. The Stroke panel's Weight and Miter Limit fields keep their values in those ranges. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· type.char, find.change and the character and paragraph style commands refuse a character stroke weight outside 0 to 800 pt, the range of the character style's Weight field, instead of setting any number. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· Photo books no longer freeze the canvas (#1411; based on #2051 by texjer). The image cache keeps only the mip level each image is drawn at, for every format and display quality: a TIFF, PNG, PSD or CMYK JPEG used to keep its full decode too (48 MB for a 12 MP photo), so after about a dozen photos each edit evicted and decoded them again on the render thread. The canvas no longer waits for decodes: an image not cached at its size shows a light box or another cached level and decodes on one of three background threads (within the same in-flight memory limit as the decodes ahead of a render), and finished decodes are drawn in batches, at most one canvas render every 250 ms. Zooming into an image decodes it at most twice. Thumbnails and exports still wait for every image. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· object.stroke, style.object.create and style.object.edit refuse a stroke type that can't draw: a dash pattern of zeros, more than 64 lengths or lengths outside 0.1 to 10000 pt, stripes that are empty, more than 64 or reach past the stroke weight, or a stroke style the document doesn't have. They applied it before. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· IDML export keeps each endnote reference as its number in superscript text, as the endnote frame lists it, instead of dropping it; the endnotes are still written as plain text, without IDML's endnote elements (#2753). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· Object › Text Frame Options shows the inset spacing (one Inset for a non-rectangular frame), the column width and gutter and the paragraph spacing limit in the document's ruler units, as the Properties panel does, instead of always in picas, and a bare number typed in any of its measure fields is in those units (#2739). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "· Export PDF › Output: Color Conversion to a CMYK destination (Convert to Destination converts RGB, and working-space CMYK when the destination is another profile; Preserve Numbers keeps CMYK numbers, except where an effect such as Basic Feather rasterizes a CMYK object, which then goes out as an RGB image converted as RGB); the destination is the blending space and, in PDF/X, the output intent. Placed PDF and SVG content and images that can't be decoded keep their own colours, with a warning. CMYK rasters go in as CMYK JPEG when the colour class's compression is JPEG and they are opaque, else lossless; a CMYK JPEG neither downsampled nor converted is passed through, and a CMYK Photoshop file keeps its inks (file.exportPdf {output: {conversion, destination}}, craft-pdf's Output settings through craft-cms transforms). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "· Export PDF › Compression per image class as in the reference app: colour, greyscale and monochrome images are downsampled (bicubic, average or subsample) above a resolution (pixel width over the narrowest placed width) and written as JPEG at an Image Quality or as ZIP, through craft-pdf's settings model; the presets fill it in (file.exportPdf {compression: {color, gray: {downsample, ppi, abovePpi, compression, quality}, mono: {downsample, ppi, abovePpi, compression}}}). No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 222,
+    "revisions_since": 238,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 223,
-    "revisions_7d": 32,
+    "revisions": 239,
+    "revisions_7d": 48,
     "last_revision": {
-      "ts": "2026-12-18T04:03:58Z",
+      "ts": "2026-12-18T15:03:10Z",
       "kind": "content",
-      "commit": "0fc9e56",
-      "commit_full": "0fc9e56b9ebedeff2b783475cd963977a5abf802",
-      "message": "Merge pull request #3001"
+      "commit": "b23953f",
+      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
+      "message": "Merge pull request #3389"
     },
     "last_update": {
-      "ts": "2026-12-18T04:03:58Z",
+      "ts": "2026-12-18T15:03:10Z",
       "kind": "content",
-      "commit": "0fc9e56",
-      "commit_full": "0fc9e56b9ebedeff2b783475cd963977a5abf802",
-      "message": "Merge pull request #3001"
+      "commit": "b23953f",
+      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
+      "message": "Merge pull request #3389"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.5,
+    "score": 15.7,
     "active_days_7d": 7,
-    "changes_7d": 74,
-    "changes_14d": 74,
+    "changes_7d": 100,
+    "changes_14d": 100,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-18T08:26:50Z",
-      "commit": "2f468bf",
-      "commit_full": "2f468bf0960c1df4afe8d6e7323fa3b361d2d731",
-      "subject": "Move egui to 327a96f9, winit to 60d49bec and craft-libs to 2d9e81e8 (dialog owner windows) (#4517)"
+      "ts": "2026-12-18T15:03:10Z",
+      "commit": "b23953f",
+      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
+      "subject": "Merge pull request #3389"
     },
-    "last_commit_ts": "2026-12-18T08:26:50Z",
+    "last_commit_ts": "2026-12-18T15:03:10Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       0,
@@ -532,7 +532,7 @@
       26,
       18,
       18,
-      6
+      32
     ],
     "days": [
       {
@@ -1303,20 +1303,20 @@
       },
       {
         "d": "2026-12-18",
-        "code": 6,
+        "code": 32,
         "other": 0,
         "samples": [
           {
-            "commit": "2f468bf",
-            "subject": "Move egui to 327a96f9, winit to 60d49bec and craft-libs to 2d9e81e8 (dialog owner windows) (#4517)"
+            "commit": "b23953f",
+            "subject": "Merge pull request #3389"
           },
           {
-            "commit": "e06b570",
-            "subject": "Merge pull request #4231"
+            "commit": "ffb4646",
+            "subject": "Merge pull request #2040"
           },
           {
-            "commit": "0fc9e56",
-            "subject": "Merge pull request #3001"
+            "commit": "abafcac",
+            "subject": "Dialogs open in OS windows of their own, so they can leave the main window (#4424)"
           }
         ]
       }
@@ -6646,7 +6646,375 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "6338d56",
+      "commit_full": "6338d56b4912e93667997e5fd9961d5c0044498d",
+      "commit_date": "2026-12-18T08:26:50Z",
+      "ts": "2026-12-18T08:26:50Z",
+      "message": "Merge pull request #2278",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "fad4007",
+      "commit_full": "fad4007ae2a227d60d5b8d215432eb7e761f9ccc",
+      "commit_date": "2026-12-18T08:26:50Z",
+      "ts": "2026-12-18T08:26:50Z",
+      "message": "Merge pull request #2979",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3c9e99d",
+      "commit_full": "3c9e99d9dfc0a419c913b9df652c54e98f41b73c",
+      "commit_date": "2026-12-18T09:36:56Z",
+      "ts": "2026-12-18T09:36:56Z",
+      "message": "Merge pull request #2276",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "52c79b3",
+      "commit_full": "52c79b37251dfea8402fcfc392886b4f9efb581d",
+      "commit_date": "2026-12-18T09:49:21Z",
+      "ts": "2026-12-18T09:49:21Z",
+      "message": "Merge pull request #3082",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "607cb2b",
+      "commit_full": "607cb2bf2eac999fb1c127b6e660193e8a30ec88",
+      "commit_date": "2026-12-18T09:49:21Z",
+      "ts": "2026-12-18T09:49:21Z",
+      "message": "Merge pull request #2925",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "efb4edc",
+      "commit_full": "efb4edcbcd6e4d46c02755417f3126165a8c31e5",
+      "commit_date": "2026-12-18T10:28:11Z",
+      "ts": "2026-12-18T10:28:11Z",
+      "message": "Merge pull request #3068",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b426992",
+      "commit_full": "b426992547ec4b2e2e4b9f3d6f0a131bfa5087b4",
+      "commit_date": "2026-12-18T12:02:06Z",
+      "ts": "2026-12-18T12:02:06Z",
+      "message": "Merge pull request #1774",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "41ab3d1",
+      "commit_full": "41ab3d15a18535ac02db96e2c8077cfaa2b06f11",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #2198",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "28d4bf7",
+      "commit_full": "28d4bf74278cf41bf26742b0cb043aebcb3a9b43",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #3085",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "fceba57",
+      "commit_full": "fceba57b474b93649f72c5ab013c75eb64ad3f5f",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #3152",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d03d1d2",
+      "commit_full": "d03d1d2a554b2ee594dde44261afcedfa2b3f6e0",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #3169",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c117a8f",
+      "commit_full": "c117a8fab62a2dd035aab4d6b6a86e2df4ff8b00",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #3192",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "20e962a",
+      "commit_full": "20e962a98da610acca44d3067100f668fd17e86f",
+      "commit_date": "2026-12-18T12:26:34Z",
+      "ts": "2026-12-18T12:26:34Z",
+      "message": "Merge pull request #3395",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "abafcac",
+      "commit_full": "abafcac81f976617c5c73222e8d4be70ed208846",
+      "commit_date": "2026-12-18T10:03:10-05:00",
+      "ts": "2026-12-18T15:03:10Z",
+      "message": "Dialogs open in OS windows of their own, so they can leave the main window (#4424)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ffb4646",
+      "commit_full": "ffb46467ebc2a7cc14b557e94b94ff13b827d5ba",
+      "commit_date": "2026-12-18T15:03:10Z",
+      "ts": "2026-12-18T15:03:10Z",
+      "message": "Merge pull request #2040",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b23953f",
+      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
+      "commit_date": "2026-12-18T15:03:10Z",
+      "ts": "2026-12-18T15:03:10Z",
+      "message": "Merge pull request #3389",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-18T09:01:57+00:00"
+  "updated_at": "2026-12-18T15:53:14+00:00"
 }
