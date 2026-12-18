@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "919ef60",
-  "latest_commit_date": "2026-12-17T20:18:50Z",
-  "latest_message": "Merge pull request #4418",
+  "latest_commit": "0fc9e56",
+  "latest_commit_date": "2026-12-18T04:03:58Z",
+  "latest_message": "Merge pull request #3001",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -383,6 +383,10 @@
       },
       {
         "date": "2026-11-19",
+        "text": "· A CJK drop cap (Hangul, Han, kana) is sized by its ink, from the ink top of the text beside it down to that text's ink depth below its last line's baseline (both measured on the first CJK characters after it, which stand for every line): sized by the Latin cap height, which these scripts don't have, it came out too large and ran into the line below it. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-19",
         "text": "· A placed TIFF drawn at a half, a quarter or an eighth of its pixel size or less (or past the 1 GiB full-size RGBA cap, #2381) is decoded a band at a time (TiffBands) into that reduced size, so large print TIFFs draw on the canvas, in page thumbnails and in linked-file proxies without a full-size decode. No readiness percentage change."
       },
       {
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-13",
         "text": "· Export PDF › Compression per image class as in the reference app: colour, greyscale and monochrome images are downsampled (bicubic, average or subsample) above a resolution (pixel width over the narrowest placed width) and written as JPEG at an Image Quality or as ZIP, through craft-pdf's settings model; the presets fill it in (file.exportPdf {compression: {color, gray: {downsample, ppi, abovePpi, compression, quality}, mono: {downsample, ppi, abovePpi, compression}}}). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-13",
-        "text": "· A placed Photoshop file comes in at its own resolution (ResolutionInfo), as other rasters do since #1991: a 300 ppi PSD was placed four times too large at 72 ppi. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 220,
+    "revisions_since": 222,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 221,
-    "revisions_7d": 30,
+    "revisions": 223,
+    "revisions_7d": 32,
     "last_revision": {
-      "ts": "2026-12-17T20:18:50Z",
+      "ts": "2026-12-18T04:03:58Z",
       "kind": "content",
-      "commit": "919ef60",
-      "commit_full": "919ef60a0c147121710042e84f0c83fc0184f42d",
-      "message": "Merge pull request #4418"
+      "commit": "0fc9e56",
+      "commit_full": "0fc9e56b9ebedeff2b783475cd963977a5abf802",
+      "message": "Merge pull request #3001"
     },
     "last_update": {
-      "ts": "2026-12-17T20:18:50Z",
+      "ts": "2026-12-18T04:03:58Z",
       "kind": "content",
-      "commit": "919ef60",
-      "commit_full": "919ef60a0c147121710042e84f0c83fc0184f42d",
-      "message": "Merge pull request #4418"
+      "commit": "0fc9e56",
+      "commit_full": "0fc9e56b9ebedeff2b783475cd963977a5abf802",
+      "message": "Merge pull request #3001"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.7,
+    "score": 13.5,
     "active_days_7d": 7,
-    "changes_7d": 69,
-    "changes_14d": 69,
+    "changes_7d": 74,
+    "changes_14d": 74,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-18T02:34:09Z",
-      "commit": "e3644a3",
-      "commit_full": "e3644a3b03e5ea10b3539c3091b7a887eacccc26",
-      "subject": "Links panel icon: two linked chain links"
+      "ts": "2026-12-18T08:26:50Z",
+      "commit": "2f468bf",
+      "commit_full": "2f468bf0960c1df4afe8d6e7323fa3b361d2d731",
+      "subject": "Move egui to 327a96f9, winit to 60d49bec and craft-libs to 2d9e81e8 (dialog owner windows) (#4517)"
     },
-    "last_commit_ts": "2026-12-18T02:34:09Z",
+    "last_commit_ts": "2026-12-18T08:26:50Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       0,
@@ -532,7 +532,7 @@
       26,
       18,
       18,
-      1
+      6
     ],
     "days": [
       {
@@ -1303,18 +1303,42 @@
       },
       {
         "d": "2026-12-18",
-        "code": 1,
+        "code": 6,
         "other": 0,
         "samples": [
           {
-            "commit": "e3644a3",
-            "subject": "Links panel icon: two linked chain links"
+            "commit": "2f468bf",
+            "subject": "Move egui to 327a96f9, winit to 60d49bec and craft-libs to 2d9e81e8 (dialog owner windows) (#4517)"
+          },
+          {
+            "commit": "e06b570",
+            "subject": "Merge pull request #4231"
+          },
+          {
+            "commit": "0fc9e56",
+            "subject": "Merge pull request #3001"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
+      "name": "designcraft Nightly v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
+      "ts": "2026-12-18T03:08:10Z",
+      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
     {
       "tag": "v0.22.0-nightly.20261217.49952282902.1.g76128787e839",
       "name": "designcraft Nightly v0.22.0-nightly.20261217.49952282902.1.g76128787e839",
@@ -1480,22 +1504,6 @@
       "name": "designcraft Nightly v0.22.0-nightly.20261205.47462732684.1.g1c3555e97a8a",
       "ts": "2026-12-05T02:31:45Z",
       "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261205.47462732684.1.g1c3555e97a8a",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.22.0-nightly.20261201.46556283982.1.ga6b58c813537",
-      "name": "designcraft Nightly v0.22.0-nightly.20261201.46556283982.1.ga6b58c813537",
-      "ts": "2026-12-01T02:43:09Z",
-      "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261201.46556283982.1.ga6b58c813537",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -6592,7 +6600,53 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "27f359e",
+      "commit_full": "27f359e7bcbe7ead8b26ff9a9a853126b52e339d",
+      "commit_date": "2026-12-18T02:37:35Z",
+      "ts": "2026-12-18T02:37:35Z",
+      "message": "Merge pull request #4486",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0fc9e56",
+      "commit_full": "0fc9e56b9ebedeff2b783475cd963977a5abf802",
+      "commit_date": "2026-12-18T04:03:58Z",
+      "ts": "2026-12-18T04:03:58Z",
+      "message": "Merge pull request #3001",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-18T02:57:44+00:00"
+  "updated_at": "2026-12-18T09:01:57+00:00"
 }
