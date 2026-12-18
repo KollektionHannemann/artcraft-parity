@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "b23953f",
-  "latest_commit_date": "2026-12-18T15:03:10Z",
-  "latest_message": "Merge pull request #3389",
+  "latest_commit": "0d72aa2",
+  "latest_commit_date": "2026-12-18T15:12:27-05:00",
+  "latest_message": "Show the note anchor marker in type on a path (#4555)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -314,6 +314,10 @@
         "text": "· Recovery skips a document unchanged since its checkpoint (#2178): the 30 s timer no longer serializes and rewrites every unsaved document, placed images included, while nothing was edited. The checkpoint is tracked per recovery folder by document revision and by the identity of its two files, so a removed, emptied, replaced or linked entry is written again; a failed preview, a live-caption refresh and the save after a panic all invalidate it. file.recovery.save returns the number of documents it wrote, which is 0 when every checkpoint is current. No readiness percentage change."
       },
       {
+        "date": "2026-12-18",
+        "text": "· Quick Apply (⌘Return) lists the items picked last at the top of an empty search, newest first (up to 8, under \"Recent and suggested\"), and keeps them in the preferences, so the same style or command can be applied again and again. Each row shows an icon for its kind (paragraph, character, object, table or cell style, or command). Table and cell styles are listed too. Which kinds it lists is set in Edit › Quick Apply Options, Preferences › Interface › Quick Apply Lists and window.quickApplyTypes; the search field's hint names the kinds when some are left out."
+      },
+      {
         "date": "2026-12-08",
         "text": "· Drop shadow and outer glow: Spread grows the silhouette of what the object paints (an image's opaque pixels, a frame's glyphs), not its frame's outline, so a transparent image casts no band along its frame (#1617); a group's objects cast its drop shadow and outer glow together (#1618). No readiness percentage change."
       },
@@ -340,6 +344,10 @@
       {
         "date": "2026-12-01",
         "text": "· The tool cursor no longer trails the pointer on a Wayland desktop: when an X display is there the window runs through XWayland, so the X11 server owns the pointer, and the canvas keeps the OS cursor faces there instead of painting the glyph itself, which could only move when a frame was presented. DESIGNCRAFTWAYLAND=1 keeps the painted glyph on a native Wayland window. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "· Text variables as InDesign 2026 sets them (#3396; measured with a master page footer over five pages): a Custom Text variable shows its contents (InDesign writes them as a <Contents> child of the preference's Properties, which the IDML model, reading an attribute, left empty), a running header on a page with no match shows the same kind of value (first or last on page) of the nearest earlier page that has one, where it showed that page's last for both, and one with nothing to show has no text before and after it either. No readiness percentage change."
       },
       {
         "date": "2026-11-30",
@@ -380,6 +388,10 @@
       {
         "date": "2026-11-29",
         "text": "· Text frames show their column guides (#2398): each gutter's two edges and, for a frame with an inset, the box its text is set in, paler than the frame's edge, on every frame whether selected or not, as in InDesign. They sit where the composed text places its columns, and hide with frame edges and in Preview. Not for text on a path, or the inset box of a frame that isn't a rectangle. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-24",
+        "text": "· A raised or lowered run, and a whole superscript or subscript line, no longer move the frame's first baseline (Ascent mode), as in InDesign: the offset is the font's ascender at the paragraph's size. A 10 pt raise put the first line 10 pt too low (and grew a table row), a whole subscript line sat 3 pt too high. Cap Height and x Height modes are unchanged (not measured). No readiness percentage change."
       },
       {
         "date": "2026-11-24",
@@ -456,18 +468,6 @@
       {
         "date": "2026-11-15",
         "text": "· Removed the obsolete gap saying pull requests have no test workflow: CI runs the shared quality gate on every pull request and push to main (#1352). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "· Accepting tracked deletions or rejecting insertions follows body-text selections through the removed text, including resolving all changes, and preserves independent cell and footnote insertion points. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "· Format follow-ups to the craft-libs cutover (craft-libs#778; ported from #2734 by Dylan M. Taylor): IDML export keeps CDATA image contents and table spans such as inf reach the table edge; DOCX plain-text import leaves out deleted tracked changes and expands inline objects; an XLSX number cell that isn't a number shows as written; unmarked CMYK JPEGs keep the shared decoder's ink polarity; PPTX export writes exact opacity; PDF export repins craft-pdf and craft-prepress to craft-libs main. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-14",
-        "text": "· A text frame with corner options or another shaped outline no longer oversets a last line only because of its descenders: the descenders may reach below the text area's bottom, as in a rectangular frame, and a line band down to a bottom edge of a shaped frame's outline counts as inside it. A 19 pt frame with a 0.1 mm corner radius no longer oversets a 19 pt Cap Height line. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 238,
+    "revisions_since": 246,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 239,
-    "revisions_7d": 48,
+    "revisions": 247,
+    "revisions_7d": 56,
     "last_revision": {
-      "ts": "2026-12-18T15:03:10Z",
+      "ts": "2026-12-18T20:12:27Z",
       "kind": "content",
-      "commit": "b23953f",
-      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
-      "message": "Merge pull request #3389"
+      "commit": "0d72aa2",
+      "commit_full": "0d72aa243d3c525e40fa57ce53bfcde58d4ab1df",
+      "message": "Show the note anchor marker in type on a path (#4555)"
     },
     "last_update": {
-      "ts": "2026-12-18T15:03:10Z",
+      "ts": "2026-12-18T20:12:27Z",
       "kind": "content",
-      "commit": "b23953f",
-      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
-      "message": "Merge pull request #3389"
+      "commit": "0d72aa2",
+      "commit_full": "0d72aa243d3c525e40fa57ce53bfcde58d4ab1df",
+      "message": "Show the note anchor marker in type on a path (#4555)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.7,
+    "score": 16.1,
     "active_days_7d": 7,
-    "changes_7d": 100,
-    "changes_14d": 100,
+    "changes_7d": 110,
+    "changes_14d": 110,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-18T15:03:10Z",
-      "commit": "b23953f",
-      "commit_full": "b23953fd19c8af8a4e26fe53ec7b1f2c2a41c6b0",
-      "subject": "Merge pull request #3389"
+      "ts": "2026-12-18T20:12:27Z",
+      "commit": "0d72aa2",
+      "commit_full": "0d72aa243d3c525e40fa57ce53bfcde58d4ab1df",
+      "subject": "Show the note anchor marker in type on a path (#4555)"
     },
-    "last_commit_ts": "2026-12-18T15:03:10Z",
+    "last_commit_ts": "2026-12-18T20:12:27Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       0,
@@ -532,7 +532,7 @@
       26,
       18,
       18,
-      32
+      42
     ],
     "days": [
       {
@@ -1303,20 +1303,20 @@
       },
       {
         "d": "2026-12-18",
-        "code": 32,
+        "code": 42,
         "other": 0,
         "samples": [
           {
-            "commit": "b23953f",
-            "subject": "Merge pull request #3389"
+            "commit": "0d72aa2",
+            "subject": "Show the note anchor marker in type on a path (#4555)"
           },
           {
-            "commit": "ffb4646",
-            "subject": "Merge pull request #2040"
+            "commit": "bfa2b37",
+            "subject": "Quick Apply: recent picks first, an icon for each kind, table and cell styles, and a choice of kinds to list (#4553)"
           },
           {
-            "commit": "abafcac",
-            "subject": "Dialogs open in OS windows of their own, so they can leave the main window (#4424)"
+            "commit": "28df87e",
+            "subject": "Cell styles: refuse edits to [None], which keeps no settings; duplicating it still works (#4554)"
           }
         ]
       }
@@ -7014,7 +7014,191 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "9d726fb",
+      "commit_full": "9d726fb3ca4f3ad2659d72245b0c18f3425e6edd",
+      "commit_date": "2026-12-18T11:15:54-05:00",
+      "ts": "2026-12-18T16:15:54Z",
+      "message": "Interface colours come from the shared suite themes (#4516)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "73853d2",
+      "commit_full": "73853d265c997edfee14f5a7d2d4b6e937495864",
+      "commit_date": "2026-12-18T16:15:54Z",
+      "ts": "2026-12-18T16:15:54Z",
+      "message": "Merge pull request #3209",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b57b8c2",
+      "commit_full": "b57b8c2a814bd2f169c0a19bbf4a89baf226834a",
+      "commit_date": "2026-12-18T16:15:54Z",
+      "ts": "2026-12-18T16:15:54Z",
+      "message": "Merge pull request #3397",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9324479",
+      "commit_full": "93244797ac340e4d747629e8be853047b2cbfc51",
+      "commit_date": "2026-12-18T12:50:37-05:00",
+      "ts": "2026-12-18T17:50:37Z",
+      "message": "Notes: one orange hourglass behind the text at each note anchor (#4544)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9cda63d",
+      "commit_full": "9cda63d592f46950a208b5608178c829ce096908",
+      "commit_date": "2026-12-18T12:56:25-05:00",
+      "ts": "2026-12-18T17:56:25Z",
+      "message": "Workspaces, Control bar, Properties: an open Properties column in every workspace, layouts kept per workspace, a shorter Properties panel and a History panel (#",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "28df87e",
+      "commit_full": "28df87e875dc118884b06a4460e4c6e8b8526eaa",
+      "commit_date": "2026-12-18T14:37:03-05:00",
+      "ts": "2026-12-18T19:37:03Z",
+      "message": "Cell styles: refuse edits to [None], which keeps no settings; duplicating it still works (#4554)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bfa2b37",
+      "commit_full": "bfa2b372a7cdfdeb2ce55c95f4fca61a97653dad",
+      "commit_date": "2026-12-18T15:10:02-05:00",
+      "ts": "2026-12-18T20:10:02Z",
+      "message": "Quick Apply: recent picks first, an icon for each kind, table and cell styles, and a choice of kinds to list (#4553)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0d72aa2",
+      "commit_full": "0d72aa243d3c525e40fa57ce53bfcde58d4ab1df",
+      "commit_date": "2026-12-18T15:12:27-05:00",
+      "ts": "2026-12-18T20:12:27Z",
+      "message": "Show the note anchor marker in type on a path (#4555)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-18T15:53:14+00:00"
+  "updated_at": "2026-12-18T20:18:13+00:00"
 }
