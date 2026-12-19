@@ -35,9 +35,573 @@
     "self_reported": null
   },
   "milestone": null,
-  "activity": null,
+  "activity": {
+    "level": "active",
+    "score": 12.7,
+    "active_days_7d": 7,
+    "changes_7d": 59,
+    "changes_14d": 77,
+    "housekeeping_7d": 1,
+    "last_code_change": {
+      "ts": "2026-12-19T00:43:02Z",
+      "commit": "3f4b189",
+      "commit_full": "3f4b1899a1040562875d52161d3fded341d88a4d",
+      "subject": "Reuse a landing queue car's integration PR until a car on it merges (#2085)"
+    },
+    "last_commit_ts": "2026-12-19T00:43:02Z",
+    "repo_since": "2026-11-02T14:36:17Z",
+    "window": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      13,
+      4,
+      2,
+      7,
+      3,
+      6,
+      6,
+      34,
+      1
+    ],
+    "days": [
+      {
+        "d": "2026-11-02",
+        "code": 64,
+        "other": 6,
+        "samples": [
+          {
+            "commit": "591ae95",
+            "subject": "Flow tests: track only the test repo"
+          },
+          {
+            "commit": "12342db",
+            "subject": "Merge branch 'priority-levels' into pipeline-full"
+          },
+          {
+            "commit": "73c737d",
+            "subject": "Merge branch 'fix-misc' into pipeline-full"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-03",
+        "code": 214,
+        "other": 9,
+        "samples": [
+          {
+            "commit": "6fecced",
+            "subject": "Merge main into ci-fix"
+          },
+          {
+            "commit": "920b159",
+            "subject": "CI fix: read a failing gate check and fix it (formatter run, once-per-head rerun, checked model patch)"
+          },
+          {
+            "commit": "afd7fb8",
+            "subject": "merge test: the merge-time discussion comment comes from a human contributor"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-04",
+        "code": 143,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "dc7cbb3",
+            "subject": "Merge branch 'review-no-undo'"
+          },
+          {
+            "commit": "1910866",
+            "subject": "Merge branch 'decision-cleanup'"
+          },
+          {
+            "commit": "e3e80a8",
+            "subject": "Merge branch 'item-decisions'"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-05",
+        "code": 76,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "38d2903",
+            "subject": "Merge close-reasons"
+          },
+          {
+            "commit": "b29e8dd",
+            "subject": "Merge app-identity-gaps"
+          },
+          {
+            "commit": "4d3c79f",
+            "subject": "Merge hold-scope-gaps"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-06",
+        "code": 45,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "0212b58",
+            "subject": "Identity guard test accepts the owner argument of the command-line merge recorder"
+          },
+          {
+            "commit": "7a26240",
+            "subject": "Merge write-pacing: pace GitHub writes per identity"
+          },
+          {
+            "commit": "0ee5f81",
+            "subject": "Merge call-queue: one queue for Claude calls with priority classes"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-07",
+        "code": 44,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "6e3ac87",
+            "subject": "Merge signals-followup: signal limits count only messages that name one to five items"
+          },
+          {
+            "commit": "18d0235",
+            "subject": "Merge alerts-followup: alerts keep the last known write permission; memo entries dropped with their rows"
+          },
+          {
+            "commit": "c505f18",
+            "subject": "Merge discord-decisions: /autocraft alerts, DMs for decisions the person may settle, choice buttons with a confirm step for GitHub writes, DMs updated after ans"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-08",
+        "code": 27,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "c1882e3",
+            "subject": "Unassign tests answer the pipeline account lookup with a fake gh"
+          },
+          {
+            "commit": "2695042",
+            "subject": "Merge pipeline-account: the pipeline's own account is always the box account's user, never the app's bot; claims and unassign use it"
+          },
+          {
+            "commit": "d68f4e1",
+            "subject": "Merge outside-limits: per-author daily budget for outside authors and an outside-surge breaker, with settings, Release and Resume in the dashboard"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-09",
+        "code": 27,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "bf1d5da",
+            "subject": "Merge shots-fix: own task step, no informational stage rows, restricted param patterns, switch off cancels renders, image checks"
+          },
+          {
+            "commit": "145243a",
+            "subject": "Merge pr-builds-fix: switch off stops queued builds, no retry after cancel, late CI disagreement, scope as claim"
+          },
+          {
+            "commit": "a260906",
+            "subject": "Merge shots-compare: before/after comparison, hold on a clear regression, item page card (switch off)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-10",
+        "code": 19,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d063a57",
+            "subject": "Merge hard-review"
+          },
+          {
+            "commit": "e6a158e",
+            "subject": "Cost report's runs list binds only the hidden-repo parameters, artifact names keep a plain filename next to the encoded one, a job may take its own lease again,"
+          },
+          {
+            "commit": "a1be494",
+            "subject": "Merge hard-lead-a"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 16,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ba13925",
+            "subject": "CI read for another commit, or workflow runs not yet finished at the head, counts as pending, not as no CI"
+          },
+          {
+            "commit": "8f3ccf0",
+            "subject": "Account id lookups skip owners no token can read and bind the rest"
+          },
+          {
+            "commit": "5f24753",
+            "subject": "Account id lookups leave PRs the token may not read unbound, and a failed lookup records its error for the dashboard settings"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-14",
+        "code": 21,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "aa27895",
+            "subject": "Merge branch 'sec3-runner-2'"
+          },
+          {
+            "commit": "0244a99",
+            "subject": "Merge branch 'sec3-worker-output-2'"
+          },
+          {
+            "commit": "ff3c7a1",
+            "subject": "Merge branch 'sec3-merge-rule-2'"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-15",
+        "code": 7,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "303a000",
+            "subject": "Diff re-reads run at most 800 an hour"
+          },
+          {
+            "commit": "5abb404",
+            "subject": "Diff re-reads run at most 600 an hour"
+          },
+          {
+            "commit": "80f9ba8",
+            "subject": "Each deploy installs the post-receive hook its commit carries"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-16",
+        "code": 13,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0bcc1f8",
+            "subject": "Unsent comments: a final CI fix comment waits on a person, the item bar and repost read the right rows, stored patches stay until their retries are used"
+          },
+          {
+            "commit": "e32c148",
+            "subject": "Unsent comment retries: CI fix reposts its stored patch, carry-overs back off, final unsent rows show as failed"
+          },
+          {
+            "commit": "f376827",
+            "subject": "Queue rows name a carried Merge answer from its audit, and an issue's queued PR that was not fast-tracked says so"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-17",
+        "code": 4,
+        "other": 8,
+        "samples": [
+          {
+            "commit": "d8e45b5",
+            "subject": "The runner reconciles one repo a day off its tick, giving way to the minute sync"
+          },
+          {
+            "commit": "9fba628",
+            "subject": "Merge #9: Live board on Home, Items and Home use the merge queue's table, one column per check, instant tooltips"
+          },
+          {
+            "commit": "a1acf43",
+            "subject": "Merge #10: the Needs you badge counts the picked project on pages without one"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-19",
+        "code": 49,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "cbb212f",
+            "subject": "Merge branch 'rb-timescale' into rb-int"
+          },
+          {
+            "commit": "b51b534",
+            "subject": "Merge branch 'rb-fix': review fixes"
+          },
+          {
+            "commit": "9ca70c7",
+            "subject": "Merge branch 'rb-t5-sched' into rb-int"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-20",
+        "code": 28,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "bf7402e",
+            "subject": "Merge #24 with fixes: My tasks, each user picks which kinds of work their Task Runners take; the task counts in claims, room, takers, the planner, pools, the ru"
+          },
+          {
+            "commit": "8109eb6",
+            "subject": "Merge #25 with fixes: a PR added with Queue items shows at once on the Merge queue board in a Queued group until its take review (live on pre-approval and plan "
+          },
+          {
+            "commit": "4a8cec6",
+            "subject": "A pre-approved merge lifts the label gate: Queue items, merge queue comments, queue_pr and fix-up then merge accept a PR whose label gets no review or has not s"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-21",
+        "code": 21,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "871c5b2",
+            "subject": "Merge restart without draining: jobs a runner stop interrupts resume under the same id (at most twice), adopt their open Task Runner calls by bundle hash, make "
+          },
+          {
+            "commit": "b70b808",
+            "subject": "The process's shared database handle ignores close() from modules that were given it; only closeDb closes it, so a job step closing its handle no longer ends th"
+          },
+          {
+            "commit": "147bee2",
+            "subject": "Merge async database layer on SQLite: every database call is async over the Db handle (codemod plus hand work), async interleaving fixes, tests converted; plann"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-22",
+        "code": 70,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "697ae10",
+            "subject": "Merge discord-priority: interactive slots per Task Runner for calls a person waits on (Discord); Task Runner 1.4.0 runs the interactive lane, older runners keep"
+          },
+          {
+            "commit": "7e9370a",
+            "subject": "Merge discord-wait: Discord model calls fall back after 8 s without a taker; search includes open and recently merged PRs"
+          },
+          {
+            "commit": "8b6731f",
+            "subject": "Merge mirror-wait: mirror pods wait for the crate mirror before their first network step"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-23",
+        "code": 64,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "61482bd",
+            "subject": "Task Runner service: skip relative PATH entries when choosing node"
+          },
+          {
+            "commit": "e7ac123",
+            "subject": "Task Runner service runs node through its PATH link, so a Homebrew upgrade does not strand it"
+          },
+          {
+            "commit": "6d9ce5c",
+            "subject": "Merge branch 'runner-login-gap'"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "14f1e91",
+            "subject": "Merge main (502a269d) into the pull request"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "code": 13,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "7ea1576",
+            "subject": "Merge pull request #1844"
+          },
+          {
+            "commit": "7f1fd48",
+            "subject": "Bound the GitHub checks of adding a repo to 20 s, and log slow dashboard requests (#1861)"
+          },
+          {
+            "commit": "36fb0b6",
+            "subject": "Say in a dry run that answer: <words> runs the asking task again with those words (#1860)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0b35a2a",
+            "subject": "Merge pull request #1879"
+          },
+          {
+            "commit": "687d01b",
+            "subject": "Part 1: kept answers are now shown to the session and the push check's s"
+          },
+          {
+            "commit": "3767118",
+            "subject": "Carry a maintainer's answers to the item's later work tasks"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "f4d4f27",
+            "subject": "Merge pull request #1630"
+          },
+          {
+            "commit": "4713fb2",
+            "subject": "Toolchain image: cargo-nextest and a passwd entry for the pods' uid"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-14",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "c3894e2",
+            "subject": "Merge pull request #1636"
+          },
+          {
+            "commit": "a995cb5",
+            "subject": "Merge pull request #1619"
+          },
+          {
+            "commit": "b527bb6",
+            "subject": "Merge pull request #1907"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-15",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4da7f1f",
+            "subject": "Merge pull request #1626"
+          },
+          {
+            "commit": "88c3161",
+            "subject": "Merge pull request #1637"
+          },
+          {
+            "commit": "08d59fb",
+            "subject": "Launchers carry on without a lost node"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-16",
+        "code": 6,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "f3e34d7",
+            "subject": "Repin pull requests without a model, and let pin-only commits pass the gate"
+          },
+          {
+            "commit": "291bc3e",
+            "subject": "Merge pull request #1988"
+          },
+          {
+            "commit": "f96be3a",
+            "subject": "Merge pull request #1905"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-17",
+        "code": 6,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "c3e1179",
+            "subject": "Repair Discord control panel refresh and interaction handling"
+          },
+          {
+            "commit": "7e32afa",
+            "subject": "Discord control panel: repo break/switch controls and decisions board"
+          },
+          {
+            "commit": "b0c6e07",
+            "subject": "Hold the merge of a person-approved pull request on a known regression until a person decides"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-18",
+        "code": 34,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "07d6b94",
+            "subject": "Merge pull request #2074"
+          },
+          {
+            "commit": "7fd205f",
+            "subject": "Merge pull request #2078"
+          },
+          {
+            "commit": "18a7929",
+            "subject": "Merge main (c9800548) into the pull request"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-19",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "3f4b189",
+            "subject": "Reuse a landing queue car's integration PR until a car on it merges (#2085)"
+          }
+        ]
+      }
+    ]
+  },
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-18T23:53:55+00:00"
+  "updated_at": "2026-12-19T02:57:25+00:00"
 }
