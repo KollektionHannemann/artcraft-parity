@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "cf1ef92",
-  "latest_commit_date": "2026-12-19T01:24:37-05:00",
-  "latest_message": "Cursors: the canvas shows only the system pointer on macOS while another app has the focus (#2066) (#2074)",
+  "latest_commit": "8b79b75",
+  "latest_commit_date": "2026-12-19T17:40:14Z",
+  "latest_message": "Merge pull request #4095",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -311,6 +311,10 @@
     "progress": [
       {
         "date": "2026-12-18",
+        "text": "· Each document spread and parent spread now has its own pasteboard bounded by a visible border line (hidden in Preview) (#4071): objects, frame edges, badges, guides and marquee selection stay clipped to their own spread's pasteboard without bleeding onto neighbouring spreads, interactive moves keep dragged objects partly inside their spread's pasteboard without pulling back axes that started outside, and pasteboards enlarge around distant objects on view or document switches (keeping saved pane views anchored) and shrink back when those objects move back or are deleted. No readiness percentage change."
+      },
+      {
+        "date": "2026-12-18",
         "text": "· Recovery skips a document unchanged since its checkpoint (#2178): the 30 s timer no longer serializes and rewrites every unsaved document, placed images included, while nothing was edited. The checkpoint is tracked per recovery folder by document revision and by the identity of its two files, so a removed, emptied, replaced or linked entry is written again; a failed preview, a live-caption refresh and the save after a panic all invalidate it. file.recovery.save returns the number of documents it wrote, which is 0 when every checkpoint is current. No readiness percentage change."
       },
       {
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-15",
         "text": "· Equations can be edited from the menus (#2559): Type ▸ Insert Math Expression… with one equation selected opens with its LaTeX and size, and OK replaces that equation in place instead of placing a second one. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "· Removed the obsolete gap saying pull requests have no test workflow: CI runs the shared quality gate on every pull request and push to main (#1352). No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 248,
+    "revisions_since": 249,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 249,
-    "revisions_7d": 57,
+    "revisions": 250,
+    "revisions_7d": 58,
     "last_revision": {
-      "ts": "2026-12-19T06:24:37Z",
+      "ts": "2026-12-19T17:40:14Z",
       "kind": "content",
-      "commit": "cf1ef92",
-      "commit_full": "cf1ef92837467bab6d4d8b39b2b49c90b2e7ffe5",
-      "message": "Cursors: the canvas shows only the system pointer on macOS while another app has the focus (#2066) (#2074)"
+      "commit": "8b79b75",
+      "commit_full": "8b79b75c2e10c5af5677ed3a9f6db3e63104c8af",
+      "message": "Merge pull request #4095"
     },
     "last_update": {
-      "ts": "2026-12-19T06:24:37Z",
+      "ts": "2026-12-19T17:40:14Z",
       "kind": "content",
-      "commit": "cf1ef92",
-      "commit_full": "cf1ef92837467bab6d4d8b39b2b49c90b2e7ffe5",
-      "message": "Cursors: the canvas shows only the system pointer on macOS while another app has the focus (#2066) (#2074)"
+      "commit": "8b79b75",
+      "commit_full": "8b79b75c2e10c5af5677ed3a9f6db3e63104c8af",
+      "message": "Merge pull request #4095"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.7,
+    "score": 16.9,
     "active_days_7d": 7,
-    "changes_7d": 120,
-    "changes_14d": 123,
+    "changes_7d": 121,
+    "changes_14d": 124,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-19T17:17:31Z",
-      "commit": "410346a",
-      "commit_full": "410346a65729d09bd3acaaa1217a1be20798a077",
-      "subject": "Pen tool: start a new path while another object is selected (#4276)"
+      "ts": "2026-12-19T17:40:14Z",
+      "commit": "8b79b75",
+      "commit_full": "8b79b75c2e10c5af5677ed3a9f6db3e63104c8af",
+      "subject": "Merge pull request #4095"
     },
-    "last_commit_ts": "2026-12-19T17:17:31Z",
+    "last_commit_ts": "2026-12-19T17:40:14Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       0,
@@ -532,7 +532,7 @@
       18,
       18,
       45,
-      10
+      11
     ],
     "days": [
       {
@@ -1322,9 +1322,13 @@
       },
       {
         "d": "2026-12-19",
-        "code": 10,
+        "code": 11,
         "other": 2,
         "samples": [
+          {
+            "commit": "8b79b75",
+            "subject": "Merge pull request #4095"
+          },
           {
             "commit": "410346a",
             "subject": "Pen tool: start a new path while another object is selected (#4276)"
@@ -1332,10 +1336,6 @@
           {
             "commit": "41c17f9",
             "subject": "Contextual Task Bar: the font, style and size fields are one height on one line (#4599)"
-          },
-          {
-            "commit": "89ea995",
-            "subject": "Export PDF and Print: the options scroll in the dialog's own window (#4598)"
           }
         ]
       }
@@ -7263,7 +7263,30 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "8b79b75",
+      "commit_full": "8b79b75c2e10c5af5677ed3a9f6db3e63104c8af",
+      "commit_date": "2026-12-19T17:40:14Z",
+      "ts": "2026-12-19T17:40:14Z",
+      "message": "Merge pull request #4095",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-19T18:58:01+00:00"
+  "updated_at": "2026-12-19T21:48:51+00:00"
 }

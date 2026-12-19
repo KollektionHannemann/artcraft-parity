@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/gridcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/gridcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "710ab8d",
-  "latest_commit_date": "2026-12-16T22:39:07Z",
-  "latest_message": "Merge pull request #1499",
+  "latest_commit": "894b418",
+  "latest_commit_date": "2026-12-19T20:21:53+01:00",
+  "latest_message": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -435,7 +435,7 @@
     "value_since": "2026-10-10T18:09:06Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 127,
+    "revisions_since": 128,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -443,39 +443,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 130,
-    "revisions_7d": 1,
+    "revisions": 131,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-16T22:39:07Z",
+      "ts": "2026-12-19T19:21:53Z",
       "kind": "content",
-      "commit": "710ab8d",
-      "commit_full": "710ab8d0e9698622349d91fd55b0312d06526b12",
-      "message": "Merge pull request #1499"
+      "commit": "894b418",
+      "commit_full": "894b418bf24f4366c83e35a964567c876cfe6df1",
+      "message": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)"
     },
     "last_update": {
-      "ts": "2026-12-16T22:39:07Z",
+      "ts": "2026-12-19T19:21:53Z",
       "kind": "content",
-      "commit": "710ab8d",
-      "commit_full": "710ab8d0e9698622349d91fd55b0312d06526b12",
-      "message": "Merge pull request #1499"
+      "commit": "894b418",
+      "commit_full": "894b418bf24f4366c83e35a964567c876cfe6df1",
+      "message": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)"
     },
     "self_reported": "2026-12-10"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.8,
+    "score": 14.1,
     "active_days_7d": 6,
-    "changes_7d": 75,
-    "changes_14d": 118,
+    "changes_7d": 76,
+    "changes_14d": 119,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-19T18:32:58Z",
-      "commit": "1e3cd8a",
-      "commit_full": "1e3cd8a469e7ac8533b3d3ac1a1633e7f3c3c443",
-      "subject": "M12: display numbers, dates and times in a region (numfmt, engine display) (#3712)"
+      "ts": "2026-12-19T19:21:53Z",
+      "commit": "894b418",
+      "commit_full": "894b418bf24f4366c83e35a964567c876cfe6df1",
+      "subject": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)"
     },
-    "last_commit_ts": "2026-12-19T18:32:58Z",
+    "last_commit_ts": "2026-12-19T19:21:53Z",
     "repo_since": "2026-10-06T02:09:42Z",
     "window": [
       5,
@@ -491,7 +491,7 @@
       29,
       5,
       8,
-      4
+      5
     ],
     "days": [
       {
@@ -1673,9 +1673,13 @@
       },
       {
         "d": "2026-12-19",
-        "code": 4,
+        "code": 5,
         "other": 0,
         "samples": [
+          {
+            "commit": "894b418",
+            "subject": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)"
+          },
           {
             "commit": "1e3cd8a",
             "subject": "M12: display numbers, dates and times in a region (numfmt, engine display) (#3712)"
@@ -1683,10 +1687,6 @@
           {
             "commit": "9bdd8e9",
             "subject": "Build separate Intel and Apple silicon macOS artifacts (#5338)"
-          },
-          {
-            "commit": "5de7be7",
-            "subject": "Editor: a lone + or - starts point mode, so an arrow key inserts a reference (#5598) (#5599)"
           }
         ]
       }
@@ -4877,7 +4877,30 @@
       "breadth_pct": 75.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "894b418",
+      "commit_full": "894b418bf24f4366c83e35a964567c876cfe6df1",
+      "commit_date": "2026-12-19T20:21:53+01:00",
+      "ts": "2026-12-19T19:21:53Z",
+      "message": "Use the shared Region parser for DATEVALUE/TIMEVALUE and recalculation (#1886)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-10",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        650,
+        1050
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft Excel (Microsoft 365)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 63.0,
+      "breadth_pct": 75.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-19T18:58:31+00:00"
+  "updated_at": "2026-12-19T21:49:15+00:00"
 }

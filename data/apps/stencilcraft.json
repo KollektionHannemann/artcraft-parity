@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "ee8c1b9",
-  "latest_commit_date": "2026-12-18T12:21:04-05:00",
-  "latest_message": "Use craft-ui from startup through the StencilCraft editor, panels and dialogs (#303)",
+  "latest_commit": "e4ebe3c",
+  "latest_commit_date": "2026-12-19T14:31:10-05:00",
+  "latest_message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -78,6 +78,14 @@
       {
         "date": "2026-12-08",
         "text": "— Panels › Stroke edits path width in display units, with millimetres in native"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "— A placed image can be turned from its knob again: a press on the knob counted as empty"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "— Geometry: a placed image's row carries the same operation tags as a shape row (pills"
       },
       {
         "date": "2026-12-05",
@@ -182,14 +190,6 @@
       {
         "date": "2026-11-03",
         "text": "— M3: Make limits mat choices to the selected cutter catalog and"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Linux cutter access setup generates udev rules for catalogued"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: grant raw USB access in both Flatpak manifests and the"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 81,
-    "revisions_7d": 8,
+    "revisions": 83,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-18T17:21:04Z",
+      "ts": "2026-12-19T19:31:10Z",
       "kind": "content",
-      "commit": "ee8c1b9",
-      "commit_full": "ee8c1b90e0da6bfc663f19f5413e2306db27dd75",
-      "message": "Use craft-ui from startup through the StencilCraft editor, panels and dialogs (#303)"
+      "commit": "e4ebe3c",
+      "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
+      "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
     },
     "last_update": {
-      "ts": "2026-12-18T17:21:04Z",
+      "ts": "2026-12-19T19:31:10Z",
       "kind": "content",
-      "commit": "ee8c1b9",
-      "commit_full": "ee8c1b90e0da6bfc663f19f5413e2306db27dd75",
-      "message": "Use craft-ui from startup through the StencilCraft editor, panels and dialogs (#303)"
+      "commit": "e4ebe3c",
+      "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
+      "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.1,
+    "score": 11.5,
     "active_days_7d": 5,
-    "changes_7d": 33,
-    "changes_14d": 57,
+    "changes_7d": 38,
+    "changes_14d": 62,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-19T18:43:31Z",
-      "commit": "59955aa",
-      "commit_full": "59955aa74e3b98bc8548c2f0fa4086eed67c414d",
-      "subject": "refactor(machine): use the shared Craft cutter drivers (#316)"
+      "ts": "2026-12-19T20:09:17Z",
+      "commit": "9c5d31f",
+      "commit_full": "9c5d31fc68d1c5f6ee607f2a22305b81e7dcbd14",
+      "subject": "fix(canvas): a corner drag of a placed image scales in proportion (#240)"
     },
-    "last_commit_ts": "2026-12-19T18:43:31Z",
+    "last_commit_ts": "2026-12-19T20:09:17Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       2,
@@ -254,7 +254,7 @@
       9,
       0,
       3,
-      12
+      17
     ],
     "days": [
       {
@@ -805,20 +805,20 @@
       },
       {
         "d": "2026-12-19",
-        "code": 12,
+        "code": 17,
         "other": 1,
         "samples": [
           {
-            "commit": "59955aa",
-            "subject": "refactor(machine): use the shared Craft cutter drivers (#316)"
+            "commit": "9c5d31f",
+            "subject": "fix(canvas): a corner drag of a placed image scales in proportion (#240)"
           },
           {
-            "commit": "7793487",
-            "subject": "build: refresh Craft libraries for DXF and shared cutter drivers (#315)"
+            "commit": "7dc1d61",
+            "subject": "test(e2e): prevent a race between stable and nightly launcher probes (#318)"
           },
           {
-            "commit": "9fc5781",
-            "subject": "docs: make the README stencil a single cut operation and refresh both screenshots (#314)"
+            "commit": "97892ec",
+            "subject": "fix(profiles): a profile click applies its strategy, not only its numbers (#238)"
           }
         ]
       }
@@ -1569,8 +1569,22 @@
       "commit": "ee8c1b9",
       "commit_full": "ee8c1b90e0da6bfc663f19f5413e2306db27dd75",
       "message": "Use craft-ui from startup through the StencilCraft editor, panels and dialogs (#303)"
+    },
+    {
+      "ts": "2026-12-19T19:22:51Z",
+      "kind": "content",
+      "commit": "f70eeb0",
+      "commit_full": "f70eeb02b2679845b16799adabfbdbc4739ee3c2",
+      "message": "fix(dxf): verify exports through the shared R2000 writer (#317)"
+    },
+    {
+      "ts": "2026-12-19T19:31:10Z",
+      "kind": "content",
+      "commit": "e4ebe3c",
+      "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
+      "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-19T19:00:34+00:00"
+  "updated_at": "2026-12-19T21:51:09+00:00"
 }
