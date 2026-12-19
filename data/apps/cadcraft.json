@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/cadcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/cadcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "d99f637",
-  "latest_commit_date": "2026-12-15T03:07:39Z",
-  "latest_message": "Merge pull request #4007",
+  "latest_commit": "8a47bcd",
+  "latest_commit_date": "2026-12-19T22:24:57+07:00",
+  "latest_message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -273,6 +273,10 @@
         "text": "HATCHEDIT adds boundaries from internal points or closed objects and removes selected loops in the dialog, command line and JSON command; associative links and undo are covered by tests."
       },
       {
+        "date": "2026-10-13",
+        "text": "Crosshair at CURSORSIZE 100 runs out to every edge of the drawing area (the horizontal arm is as long as the area is wide, not as its height); smaller sizes are unchanged (#951)"
+      },
+      {
         "date": "2026-10-12",
         "text": "TRIM: a pick after a closed polyline's last cut keeps only the complementary run instead of an extra circuit of the outline (#726)"
       },
@@ -319,7 +323,7 @@
     "value_since": "2026-10-10T18:13:04Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 17,
+    "revisions_since": 18,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -327,39 +331,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 18,
-    "revisions_7d": 1,
+    "revisions": 19,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-15T03:07:39Z",
+      "ts": "2026-12-19T15:24:57Z",
       "kind": "content",
-      "commit": "d99f637",
-      "commit_full": "d99f637ec2873b95e66f836f13c7c9959b7d54a9",
-      "message": "Merge pull request #4007"
+      "commit": "8a47bcd",
+      "commit_full": "8a47bcd4db2b7b424986c1fa2d3c2c9c6b62e0b5",
+      "message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)"
     },
     "last_update": {
-      "ts": "2026-12-15T03:07:39Z",
+      "ts": "2026-12-19T15:24:57Z",
       "kind": "content",
-      "commit": "d99f637",
-      "commit_full": "d99f637ec2873b95e66f836f13c7c9959b7d54a9",
-      "message": "Merge pull request #4007"
+      "commit": "8a47bcd",
+      "commit_full": "8a47bcd4db2b7b424986c1fa2d3c2c9c6b62e0b5",
+      "message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 18.0,
+    "score": 18.4,
     "active_days_7d": 7,
-    "changes_7d": 87,
-    "changes_14d": 176,
-    "housekeeping_7d": 3,
+    "changes_7d": 97,
+    "changes_14d": 186,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-19T13:28:22Z",
-      "commit": "6761639",
-      "commit_full": "6761639e5774a44904add0ef1e287350f2e2d0cb",
-      "subject": "LISP: define `menucmd` and `grtext` (#3002) (#3174)"
+      "ts": "2026-12-19T16:53:35Z",
+      "commit": "ae87a6e",
+      "commit_full": "ae87a6e6ef4f15c71633287f655f25bafb916f5d",
+      "subject": "An edited copy of a justified TEXT is saved with its new insertion point; properties.set counts only what it changed (part of #3729) (#3923)"
     },
-    "last_commit_ts": "2026-12-19T13:28:22Z",
+    "last_commit_ts": "2026-12-19T16:53:35Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
       0,
@@ -375,7 +379,7 @@
       6,
       4,
       34,
-      31
+      41
     ],
     "days": [
       {
@@ -1552,20 +1556,20 @@
       },
       {
         "d": "2026-12-19",
-        "code": 31,
-        "other": 0,
+        "code": 41,
+        "other": 1,
         "samples": [
           {
-            "commit": "6761639",
-            "subject": "LISP: define `menucmd` and `grtext` (#3002) (#3174)"
+            "commit": "ae87a6e",
+            "subject": "An edited copy of a justified TEXT is saved with its new insertion point; properties.set counts only what it changed (part of #3729) (#3923)"
           },
           {
-            "commit": "a25a924",
-            "subject": "Spline: rational knot spans sample by a chord-error bound, not 8 x degree each (#4155)"
+            "commit": "7f44077",
+            "subject": "MTEXT: read ^M as a carriage return and write a CR as ^M (#4275)"
           },
           {
-            "commit": "7793cfd",
-            "subject": "Select: pick single-line text inside the box around what it draws (#4305) (#4315)"
+            "commit": "2281c83",
+            "subject": "AR-CONC: draw small stones and dots, so objects a few units across show the pattern (#3140) (#3156)"
           }
         ]
       }
@@ -2181,7 +2185,30 @@
       "breadth_pct": 50.0,
       "full_prev": 38.0,
       "kind": "content"
+    },
+    {
+      "commit": "8a47bcd",
+      "commit_full": "8a47bcd4db2b7b424986c1fa2d3c2c9c6b62e0b5",
+      "commit_date": "2026-12-19T22:24:57+07:00",
+      "ts": "2026-12-19T15:24:57Z",
+      "message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-11",
+      "full_pct": 38.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1850
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Autodesk AutoCAD 2027",
+      "mainstream_pct": 28.0,
+      "essentials_pct": 46.0,
+      "breadth_pct": 50.0,
+      "full_prev": 38.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-19T14:47:39+00:00"
+  "updated_at": "2026-12-19T18:58:27+00:00"
 }
