@@ -436,18 +436,18 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.1,
-    "active_days_7d": 4,
-    "changes_7d": 74,
-    "changes_14d": 212,
+    "score": 15.5,
+    "active_days_7d": 5,
+    "changes_7d": 79,
+    "changes_14d": 217,
     "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-19T14:51:38Z",
-      "commit": "19745d3",
-      "commit_full": "19745d330065617fe0e9bd1ede307574205dd24d",
-      "subject": "#2650: Links in a message being written can be opened, and a typed address becomes one (#2654)"
+      "ts": "2026-12-20T02:13:38Z",
+      "commit": "d0b0f28",
+      "commit_full": "d0b0f28d9240eb45a94176935bf1daa0ff81d375",
+      "subject": "Tests that failed under load: a stand-in that hung on its way out, and ports nobody owns (#3069)"
     },
-    "last_commit_ts": "2026-12-19T20:50:32Z",
+    "last_commit_ts": "2026-12-20T02:13:38Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
       34,
@@ -462,8 +462,8 @@
       2,
       4,
       55,
-      13,
-      0
+      14,
+      4
     ],
     "days": [
       {
@@ -1716,9 +1716,13 @@
       },
       {
         "d": "2026-12-19",
-        "code": 13,
+        "code": 14,
         "other": 2,
         "samples": [
+          {
+            "commit": "2c9a962",
+            "subject": "Google sign-in: drop the testers-only mode and testing-mode help (#984) (#3067)"
+          },
           {
             "commit": "19745d3",
             "subject": "#2650: Links in a message being written can be opened, and a typed address becomes one (#2654)"
@@ -1726,10 +1730,25 @@
           {
             "commit": "0eb4797",
             "subject": "#2859: macOS: the unread count on the Dock icon (#2861)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-20",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d0b0f28",
+            "subject": "Tests that failed under load: a stand-in that hung on its way out, and ports nobody owns (#3069)"
           },
           {
-            "commit": "490b710",
-            "subject": "Write messages on a light background in the dark theme (#2172) (#2573)"
+            "commit": "a252c85",
+            "subject": "Three tests that can fail for reasons of their own (#3064)"
+          },
+          {
+            "commit": "2c34fde",
+            "subject": "Engine tests that failed the full suite: search budget bodies of their own, short folder names (#3032)"
           }
         ]
       }
@@ -7803,5 +7822,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-20T00:17:40+00:00"
+  "updated_at": "2026-12-20T05:27:52+00:00"
 }

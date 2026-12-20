@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/lightcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/lightcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "bed4601",
-  "latest_commit_date": "2026-12-07T09:36:54+05:30",
-  "latest_message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)",
+  "latest_commit": "3cf09d4",
+  "latest_commit_date": "2026-12-19T22:51:14Z",
+  "latest_message": "Merge pull request #4531",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -274,7 +274,7 @@
       "CR3 for every Canon body (25–45 h)",
       "Render-fidelity suite against Lightroom, then tuning (30–60 h)",
       "~~Full-resolution zoom~~ (done 2026-10-12)",
-      "AI masks: Subject / Sky / People (40–70 h + model decision)",
+      "AI masks: People; Sky, Subject and Background prefer SAM 3 with legacy fallback, with model setup and fidelity validation still outstanding (40–70 h + model decision)",
       "Compressed ORF (support withdrawn; estimate pending provenance review) and HE NEF (20–40 h)",
       "Lens profile database of our own (40–80 h, #329)",
       "Tests in CI on macOS and Windows, and the GPU tests in CI (6–12 h)"
@@ -403,7 +403,7 @@
     "value_since": "2026-12-06T18:02:22Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 1,
+    "revisions_since": 2,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -420,39 +420,39 @@
     }
   },
   "roadmap": {
-    "revisions": 17,
-    "revisions_7d": 0,
+    "revisions": 18,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-07T04:06:54Z",
+      "ts": "2026-12-19T22:51:14Z",
       "kind": "content",
-      "commit": "bed4601",
-      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
-      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)"
+      "commit": "3cf09d4",
+      "commit_full": "3cf09d4e557e415d43e41b36d9d2fef56d4bd1bb",
+      "message": "Merge pull request #4531"
     },
     "last_update": {
-      "ts": "2026-12-07T04:06:54Z",
+      "ts": "2026-12-19T22:51:14Z",
       "kind": "content",
-      "commit": "bed4601",
-      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
-      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)"
+      "commit": "3cf09d4",
+      "commit_full": "3cf09d4e557e415d43e41b36d9d2fef56d4bd1bb",
+      "message": "Merge pull request #4531"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.0,
-    "active_days_7d": 6,
-    "changes_7d": 242,
-    "changes_14d": 459,
+    "score": 23.3,
+    "active_days_7d": 7,
+    "changes_7d": 255,
+    "changes_14d": 472,
     "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-19T22:02:10Z",
-      "commit": "a34bb01",
-      "commit_full": "a34bb01e6002b72fd397bb0caed7119c1628ae92",
-      "subject": "Merge pull request #4880"
+      "ts": "2026-12-20T03:48:47Z",
+      "commit": "5474710",
+      "commit_full": "5474710f0257f3e0fb3b0c4add76ee2b3d6e82c1",
+      "subject": "Merge pull request #6286"
     },
-    "last_commit_ts": "2026-12-19T22:02:10Z",
+    "last_commit_ts": "2026-12-20T03:48:47Z",
     "repo_since": "2026-09-30T14:04:12Z",
     "window": [
       36,
@@ -467,8 +467,8 @@
       55,
       27,
       49,
-      49,
-      0
+      61,
+      1
     ],
     "days": [
       {
@@ -1293,20 +1293,31 @@
       },
       {
         "d": "2026-12-19",
-        "code": 49,
+        "code": 61,
         "other": 0,
         "samples": [
           {
-            "commit": "a34bb01",
-            "subject": "Merge pull request #4880"
+            "commit": "91315ff",
+            "subject": "Merge pull request #775"
           },
           {
-            "commit": "96f71f8",
-            "subject": "Merge pull request #6245"
+            "commit": "dcb2d88",
+            "subject": "Merge pull request #4279"
           },
           {
-            "commit": "1709091",
-            "subject": "Merge pull request #5949"
+            "commit": "2ecf9ac",
+            "subject": "Merge pull request #3587"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-20",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5474710",
+            "subject": "Merge pull request #6286"
           }
         ]
       }
@@ -1909,7 +1920,30 @@
       "breadth_pct": 83.2,
       "full_prev": 62.0,
       "kind": "content"
+    },
+    {
+      "commit": "3cf09d4",
+      "commit_full": "3cf09d4e557e415d43e41b36d9d2fef56d4bd1bb",
+      "commit_date": "2026-12-19T22:51:14Z",
+      "ts": "2026-12-19T22:51:14Z",
+      "message": "Merge pull request #4531",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": null,
+      "full_pct": 62.0,
+      "full_range": null,
+      "full_hours": [
+        980,
+        1750
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 83.2,
+      "full_prev": 62.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-20T00:14:56+00:00"
+  "updated_at": "2026-12-20T05:25:26+00:00"
 }
