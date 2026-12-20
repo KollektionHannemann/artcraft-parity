@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "326b9b3",
-  "latest_commit_date": "2026-12-18T01:39:10+07:00",
-  "latest_message": "M7: offer Hugeicons Free in the desktop Icons tab (#3797)",
+  "latest_commit": "0d4c944",
+  "latest_commit_date": "2026-12-20T23:39:08+07:00",
+  "latest_message": "feat: Group preferences under accessible section headings (#3861)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-18",
+        "text": "· Preferences groups related controls under labelled section headings that screen readers can navigate (#3727)."
+      },
+      {
         "date": "2026-12-10",
         "text": "· Nested instances keep their constraint layout (M3, #3445): an instance nested in another component's auto layout and set to fill it kept its laid-out box when an instance of the outer component was rebuilt, but its layers came back at the geometry of its main's size, so a vector set to scale or pinned to the bottom edge no longer reached the box's edge. A rebuild now places them by their constraints from the main layer's size. Test: nestedinstancelayersfollowconstraintsafterrebuilds. Numbers unchanged."
       },
@@ -494,10 +498,6 @@
       {
         "date": "2026-10-17",
         "text": "· Number variables on text content (M3, #629): the Typography section's variable picker also lists number variables for a text layer's content, as the engine already accepted (the text shows the number, e.g. 42.5, and follows the variable). Other text fields keep their own types. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-17",
-        "text": "· Frames and sections convert into each other (M1, #719): object.convertToSection turns a frame on the page or in a section into a section in place (same box, name, fill and layers, which stay where they are; what only a frame has goes: auto layout, clipping, layout grids, guides, scrolling), and object.convertToFrame now also turns a section into a frame that keeps its fill and doesn't clip, so the look stays. Nested frames, instances, main components and sections holding sections are refused with the reason; one undo step each. Both are in the canvas context menu (Convert to section / Convert to frame) and in Spanish. Numbers unchanged."
       }
     ]
   },
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 4,
     "releases_since_capped": true,
-    "revisions_since": 298,
+    "revisions_since": 299,
     "hours_since": {
       "from": [
         273,
@@ -561,39 +561,39 @@
     }
   },
   "roadmap": {
-    "revisions": 350,
-    "revisions_7d": 2,
+    "revisions": 351,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-17T18:39:10Z",
+      "ts": "2026-12-20T16:39:08Z",
       "kind": "content",
-      "commit": "326b9b3",
-      "commit_full": "326b9b37264368df269ec409e0610e54a2aa16a1",
-      "message": "M7: offer Hugeicons Free in the desktop Icons tab (#3797)"
+      "commit": "0d4c944",
+      "commit_full": "0d4c94433ffcdebc8d2199fcd68d95dc490a2641",
+      "message": "feat: Group preferences under accessible section headings (#3861)"
     },
     "last_update": {
-      "ts": "2026-12-17T18:39:10Z",
+      "ts": "2026-12-20T16:39:08Z",
       "kind": "content",
-      "commit": "326b9b3",
-      "commit_full": "326b9b37264368df269ec409e0610e54a2aa16a1",
-      "message": "M7: offer Hugeicons Free in the desktop Icons tab (#3797)"
+      "commit": "0d4c944",
+      "commit_full": "0d4c94433ffcdebc8d2199fcd68d95dc490a2641",
+      "message": "feat: Group preferences under accessible section headings (#3861)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 19.0,
+    "score": 19.7,
     "active_days_7d": 7,
-    "changes_7d": 106,
-    "changes_14d": 425,
+    "changes_7d": 111,
+    "changes_14d": 430,
     "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-20T14:58:18Z",
-      "commit": "7de8638",
-      "commit_full": "7de86388882bf35b23fb5151ffa1d08aa4a15adb",
-      "subject": "feat: Copy and paste variables between collections and files (#3857)"
+      "ts": "2026-12-20T19:28:40Z",
+      "commit": "04a36a3",
+      "commit_full": "04a36a36b69333f6c6e99188c77b2738753a28e0",
+      "subject": "fix: Clear retired variable modes on library updates (#3868)"
     },
-    "last_commit_ts": "2026-12-20T14:58:18Z",
+    "last_commit_ts": "2026-12-20T19:28:40Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       65,
@@ -609,7 +609,7 @@
       5,
       27,
       2,
-      7
+      12
     ],
     "days": [
       {
@@ -1892,20 +1892,20 @@
       },
       {
         "d": "2026-12-20",
-        "code": 7,
+        "code": 12,
         "other": 0,
         "samples": [
           {
-            "commit": "7de8638",
-            "subject": "feat: Copy and paste variables between collections and files (#3857)"
+            "commit": "04a36a3",
+            "subject": "fix: Clear retired variable modes on library updates (#3868)"
           },
           {
-            "commit": "d92573a",
-            "subject": "feat: Follow prototype navigation from the preview pane (#3739)"
+            "commit": "ea20ae1",
+            "subject": "fix(ui): refuse file rename from the left panel in Dev Mode (#3863)"
           },
           {
-            "commit": "eb6f018",
-            "subject": "feat: Clear slot command that keeps the default for Reset (#3816)"
+            "commit": "019b902",
+            "subject": "fix(export): name the missing parent folder in write errors (#3864)"
           }
         ]
       }
@@ -10432,7 +10432,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "0d4c944",
+      "commit_full": "0d4c94433ffcdebc8d2199fcd68d95dc490a2641",
+      "commit_date": "2026-12-20T23:39:08+07:00",
+      "ts": "2026-12-20T16:39:08Z",
+      "message": "feat: Group preferences under accessible section headings (#3861)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-20T15:56:22+00:00"
+  "updated_at": "2026-12-20T19:42:50+00:00"
 }
