@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "68c26f2",
-  "latest_commit_date": "2026-12-19T13:01:06+01:00",
-  "latest_message": "Merge origin/main into issue-3272, keep footnotes and endnotes in plain-text export on the shared flow model (#3272)",
+  "latest_commit": "c0a849c",
+  "latest_commit_date": "2026-12-20T13:31:54Z",
+  "latest_message": "Merge pull request #11621",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-20",
     "metrics": {
       "full": {
         "label": "Ready for real work (full target)",
@@ -335,6 +335,14 @@
     ],
     "progress": [
       {
+        "date": "2026-12-20",
+        "text": "AutoFit tables no longer squeeze neighbouring text columns because of paragraph indents in empty unnumbered cells (part of #11535)."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Newly opened document windows inherit the most recently active window’s maximized state along with its cascade placement (#11593)."
+      },
+      {
         "date": "2026-12-13",
         "text": "Page breaks (#3403): Ctrl+Enter, Insert › Page Break and Blank Page put the break in a paragraph of its own and the caret goes on after it, on the new page, so the first Enter adds a line there. Backspace and Delete by the break join paragraphs as usual. Follows Word for Mac and Windows (user-checked on Mac); Word for the web differs. In a table cell or a one-line content control the break stays in the paragraph"
       },
@@ -485,14 +493,6 @@
       {
         "date": "2026-11-19",
         "text": "Legacy header floats (#6805): three short header lines stay in place around a narrow Square, Tight or Through logo in mode 14 and flow beside it in mode 15. Measured in Word for Windows with a synthetic document. Overall readiness unchanged"
-      },
-      {
-        "date": "2026-11-18",
-        "text": "DOCX validation reports undeclared binary tombstones in coverage notes when relationship discovery establishes that no relationship targets the part."
-      },
-      {
-        "date": "2026-11-18",
-        "text": "DOCX validation excludes the content-type manifest from main-part cardinality and reports untargeted ordinary document parts in coverage when one ordinary main is established."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 0,
+    "revisions_since": 2,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 377,
-    "revisions_7d": 1,
+    "revisions": 379,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-19T12:01:06Z",
-      "kind": "parity",
-      "commit": "68c26f2",
-      "commit_full": "68c26f23777a55bd6f44db949a97746f2f57cbf9",
-      "message": "Merge origin/main into issue-3272, keep footnotes and endnotes in plain-text export on the shared flow model (#3272)"
+      "ts": "2026-12-20T13:31:54Z",
+      "kind": "content",
+      "commit": "c0a849c",
+      "commit_full": "c0a849c3a8041d7141425fb9fbb67d436bc60e86",
+      "message": "Merge pull request #11621"
     },
     "last_update": {
-      "ts": "2026-12-19T12:01:06Z",
-      "kind": "parity",
-      "commit": "68c26f2",
-      "commit_full": "68c26f23777a55bd6f44db949a97746f2f57cbf9",
-      "message": "Merge origin/main into issue-3272, keep footnotes and endnotes in plain-text export on the shared flow model (#3272)"
+      "ts": "2026-12-20T13:31:54Z",
+      "kind": "content",
+      "commit": "c0a849c",
+      "commit_full": "c0a849c3a8041d7141425fb9fbb67d436bc60e86",
+      "message": "Merge pull request #11621"
     },
-    "self_reported": "2026-12-14"
+    "self_reported": "2026-12-20"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.0,
+    "score": 5.5,
     "active_days_7d": 2,
-    "changes_7d": 9,
-    "changes_14d": 9,
+    "changes_7d": 14,
+    "changes_14d": 14,
     "housekeeping_7d": 1,
     "last_code_change": {
-      "ts": "2026-12-20T08:39:50Z",
-      "commit": "4e1536b",
-      "commit_full": "4e1536b6abb46ad0f30d668483cdb28e51ea4546",
-      "subject": "Part 3: `add_ptab_stops` in crates/formats/src/odt.rs no longer skips a"
+      "ts": "2026-12-20T13:31:54Z",
+      "commit": "c0a849c",
+      "commit_full": "c0a849c3a8041d7141425fb9fbb67d436bc60e86",
+      "subject": "Merge pull request #11621"
     },
-    "last_commit_ts": "2026-12-20T08:39:50Z",
+    "last_commit_ts": "2026-12-20T13:31:54Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -566,7 +566,7 @@
       0,
       0,
       7,
-      2
+      7
     ],
     "days": [
       {
@@ -860,16 +860,20 @@
       },
       {
         "d": "2026-12-20",
-        "code": 2,
+        "code": 7,
         "other": 0,
         "samples": [
           {
-            "commit": "4e1536b",
-            "subject": "Part 3: `add_ptab_stops` in crates/formats/src/odt.rs no longer skips a"
+            "commit": "c0a849c",
+            "subject": "Merge pull request #11621"
           },
           {
-            "commit": "dc1ae1c",
-            "subject": "ODT export: positional tabs keep their place, alignment and leader (#7293)"
+            "commit": "bf362cf",
+            "subject": "Merge #11627 into main"
+          },
+          {
+            "commit": "78e3eae",
+            "subject": "Merge #11622 into main"
           }
         ]
       }
@@ -9829,7 +9833,53 @@
       "full_prev": 60.0,
       "kind": "parity",
       "label_changed": true
+    },
+    {
+      "commit": "78e3eae",
+      "commit_full": "78e3eae8fa9a553de2cc00dc2b2153cece20a874",
+      "commit_date": "2026-12-20T13:14:17Z",
+      "ts": "2026-12-20T13:14:17Z",
+      "message": "Merge #11622 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-20",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c0a849c",
+      "commit_full": "c0a849c3a8041d7141425fb9fbb67d436bc60e86",
+      "commit_date": "2026-12-20T13:31:54Z",
+      "ts": "2026-12-20T13:31:54Z",
+      "message": "Merge pull request #11621",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-20",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-20T10:58:58+00:00"
+  "updated_at": "2026-12-20T15:56:26+00:00"
 }
