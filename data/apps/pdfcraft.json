@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "8c709bd",
-  "latest_commit_date": "2026-12-18T06:50:41Z",
-  "latest_message": "Merge main (191fa21b) into the pull request",
+  "latest_commit": "ca3ef72",
+  "latest_commit_date": "2026-12-21T00:00:57-05:00",
+  "latest_message": "M12: scroll the Accessibility Checker results in short windows (#9686)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -293,6 +293,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-20",
+        "text": "(M12, #9686) The Accessibility Checker scrolls through the summary, comparison and results so the last rule stays reachable in short windows."
+      },
+      {
         "date": "2026-12-16",
         "text": "(M3, #9227, #9220): File > Exit no longer shows or binds Ctrl+Q on Windows, matching v0.22.0; macOS keeps Cmd+Q and Linux keeps Ctrl+Q. The tab strip's button reads \"Open\" (the translated File > Open label without its ellipsis); the File menu item keeps \"Open…\". Unit and UI regressions cover each platform's quit shortcut and the strip label; estimates unchanged."
       },
@@ -447,10 +451,6 @@
       {
         "date": "2026-11-01",
         "text": "PR #2155 latest follow-up handles explicit image-paste events without release-time guesses, refreshes the font-size field when a selection becomes mixed, and specifies mixed-script normalization with exact Undo restoration. Candidate only; estimates unchanged."
-      },
-      {
-        "date": "2026-11-01",
-        "text": "PR #2155 review follow-up preserves editor crops through group moves and keeps arranged artwork outside added-item streams; unsafe nested-tag extraction is refused. Image handles and flips follow page orientation, added images accept general transforms, and clipboard/text/Home/font-discovery edge cases have focused regressions. Candidate only; estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 99,
+    "revisions_since": 100,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 187,
-    "revisions_7d": 1,
+    "revisions": 188,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-18T06:50:41Z",
+      "ts": "2026-12-21T05:00:57Z",
       "kind": "content",
-      "commit": "8c709bd",
-      "commit_full": "8c709bd1c7a3ef7f80cf2d8bec1bcc3de8e2dc42",
-      "message": "Merge main (191fa21b) into the pull request"
+      "commit": "ca3ef72",
+      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
+      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)"
     },
     "last_update": {
-      "ts": "2026-12-18T06:50:41Z",
+      "ts": "2026-12-21T05:00:57Z",
       "kind": "content",
-      "commit": "8c709bd",
-      "commit_full": "8c709bd1c7a3ef7f80cf2d8bec1bcc3de8e2dc42",
-      "message": "Merge main (191fa21b) into the pull request"
+      "commit": "ca3ef72",
+      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
+      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
-    "level": "quiet",
-    "score": 7.6,
-    "active_days_7d": 3,
-    "changes_7d": 37,
-    "changes_14d": 37,
+    "level": "active",
+    "score": 8.6,
+    "active_days_7d": 4,
+    "changes_7d": 38,
+    "changes_14d": 38,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-20T23:02:44Z",
-      "commit": "760c0e2",
-      "commit_full": "760c0e2c3e75284bc1de150414e1101ad540b351",
-      "subject": "Merge #10673 into main"
+      "ts": "2026-12-21T05:00:57Z",
+      "commit": "ca3ef72",
+      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
+      "subject": "M12: scroll the Accessibility Checker results in short windows (#9686)"
     },
-    "last_commit_ts": "2026-12-20T23:02:44Z",
+    "last_commit_ts": "2026-12-21T05:00:57Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -524,7 +524,7 @@
       15,
       11,
       11,
-      0
+      1
     ],
     "days": [
       {
@@ -1278,6 +1278,17 @@
           {
             "commit": "21407d2",
             "subject": "M3: scroll the navigation controls in short windows (#9685)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-21",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ca3ef72",
+            "subject": "M12: scroll the Accessibility Checker results in short windows (#9686)"
           }
         ]
       }
@@ -5782,7 +5793,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "ca3ef72",
+      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
+      "commit_date": "2026-12-21T00:00:57-05:00",
+      "ts": "2026-12-21T05:00:57Z",
+      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-21T01:41:48+00:00"
+  "updated_at": "2026-12-21T08:00:40+00:00"
 }

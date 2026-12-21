@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/cadcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/cadcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "8a47bcd",
-  "latest_commit_date": "2026-12-19T22:24:57+07:00",
-  "latest_message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)",
+  "latest_commit": "7bcc872",
+  "latest_commit_date": "2026-12-21T08:47:38+07:00",
+  "latest_message": "ROADMAP: record DWG/DXF deep-dive findings (#4076)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -265,6 +265,30 @@
     "upcoming": [],
     "progress": [
       {
+        "date": "2026-12-19",
+        "text": "Merged from the deep-dive series: DIMALTTZ (286) and DIMUPT (288) dimension style fields (#4053), hatch loop flags and boundary sources (#4071), PICKSTYLE hatch selection with its boundaries (#4051), and centred-text baseline reporting in UCS, LIST and TEXTS (#4086)"
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Stroke font glyphs re-derived from the published Hershey Simplex tables under the Hershey use notice, replacing the measurement-derived table (#4054, closes #4048); the text-extents advance bounds derive from the stroke table"
+      },
+      {
+        "date": "2026-12-11",
+        "text": "In review, not in the current acadrust pin: DWG dimension-variable overrides carried on DimensionBase — the ACAD DSTYLE override list through the DXF reader/writer and DWG EED, R14 null style-handle dimensions synthesised from the header's current variables plus DIMSTYLEDATA, and EXPLODE using the effective style (storytold/acadrust#5), and block-record DesignCenter unit gating in storytold/acadrust#27"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "In review, not in the current acadrust pin: legacy DWG class-table source registrations and schema versions (storytold/acadrust#7); standalone MLEADER contexts and pre-2018 MLATT attributes (storytold/acadrust#19); the table recompose record (storytold/acadrust#20); numeric geom-dependency subentity ids at every version (storytold/acadrust#21); empty binary xdata (storytold/acadrust#22); ANNOALLVISIBLE in the DWG header flags word (storytold/acadrust#23); VIEW/BLOCKRECORD extension dictionaries (storytold/acadrust#24); the source spline storage scenario (storytold/acadrust#25); the DIMFXL reader default, table-cell style spelling and null complex-linetype style (storytold/acadrust#26); and SHAPE numeric names, the DesignCenter block-units gate, MATERIAL/VISUALSTYLE dictionary gates and MTEXT caret codes (storytold/acadrust#27)"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "In review, not in the current craft-libs pin: the DWG header's current linetype resolved by name from $CELTYPE (storytold/craft-libs#7919); SummaryInfo carried through the DXF bridge (storytold/craft-libs#7920); and source class registrations and proxies preserved at every DWG version (storytold/craft-libs#7922, stacked on storytold/acadrust#7)"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "In review (open PRs, several approved and awaiting merge; draft PRs stacked on the acadrust and craft-libs pin bumps): model plots following the saved view twist and supersampled PNG plots (#4049); clipped-viewport/boundary transforms (#4050); attribute/text insertion points kept from the file (#4068); numbered paper-space layout names and unnamed blocks (#4069); header write-back and read canonicalization (#4070); bridge visual-style reporting (#4072); foreign-data retention (#4073); entity-referenced xref linetypes and styles (#4074); deep-dive round-trip regression tests (#4075); and the saved-view extents aspect (#4084)"
+      },
+      {
         "date": "2026-10-21",
         "text": "DXF save keeps each proxy object's and proxy entity's class: its class number (group 91) is renumbered to the rewritten CLASSES instead of naming another class, so AutoCAD's visual styles in an R14 file no longer come back as SCALE or MLEADERSTYLE (#1812)"
       },
@@ -323,7 +347,7 @@
     "value_since": "2026-10-10T18:13:04Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 18,
+    "revisions_since": 19,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -331,39 +355,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 19,
-    "revisions_7d": 2,
+    "revisions": 20,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-19T15:24:57Z",
+      "ts": "2026-12-21T01:47:38Z",
       "kind": "content",
-      "commit": "8a47bcd",
-      "commit_full": "8a47bcd4db2b7b424986c1fa2d3c2c9c6b62e0b5",
-      "message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)"
+      "commit": "7bcc872",
+      "commit_full": "7bcc872f57331846ccf1d26a08ff1ea86e9fe7a2",
+      "message": "ROADMAP: record DWG/DXF deep-dive findings (#4076)"
     },
     "last_update": {
-      "ts": "2026-12-19T15:24:57Z",
+      "ts": "2026-12-21T01:47:38Z",
       "kind": "content",
-      "commit": "8a47bcd",
-      "commit_full": "8a47bcd4db2b7b424986c1fa2d3c2c9c6b62e0b5",
-      "message": "Crosshair: CURSORSIZE 100 runs out to every edge of the drawing area (#951) (#992)"
+      "commit": "7bcc872",
+      "commit_full": "7bcc872f57331846ccf1d26a08ff1ea86e9fe7a2",
+      "message": "ROADMAP: record DWG/DXF deep-dive findings (#4076)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.9,
-    "active_days_7d": 6,
-    "changes_7d": 116,
-    "changes_14d": 174,
-    "housekeeping_7d": 6,
+    "score": 19.5,
+    "active_days_7d": 7,
+    "changes_7d": 127,
+    "changes_14d": 185,
+    "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-20T14:32:16Z",
-      "commit": "8ba4ac5",
-      "commit_full": "8ba4ac547b9f402689344e457f9f43d288f834c4",
-      "subject": "DXF: an attribute keeps other applications' extended data on save (#4237)"
+      "ts": "2026-12-21T07:51:11Z",
+      "commit": "44aac0d",
+      "commit_full": "44aac0d58626e5daaa18041b19ca15e84cbd7e62",
+      "subject": "Merge #4109 into main"
     },
-    "last_commit_ts": "2026-12-20T14:32:16Z",
+    "last_commit_ts": "2026-12-21T07:51:11Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
       17,
@@ -379,7 +403,7 @@
       34,
       45,
       23,
-      0
+      11
     ],
     "days": [
       {
@@ -1591,6 +1615,25 @@
             "subject": "Blocks: one helper places a block array's copies; rename a stale test (#3934)"
           }
         ]
+      },
+      {
+        "d": "2026-12-21",
+        "code": 11,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "44aac0d",
+            "subject": "Merge #4109 into main"
+          },
+          {
+            "commit": "2153990",
+            "subject": "Remove three unused dependencies from cadcraft-cli and cadcraft-mcp (#4118)"
+          },
+          {
+            "commit": "ce4b3bc",
+            "subject": "fix(annotate): accept polyline arc segments in radial dimensions (#3649) (#3680)"
+          }
+        ]
       }
     ]
   },
@@ -2227,7 +2270,30 @@
       "breadth_pct": 50.0,
       "full_prev": 38.0,
       "kind": "content"
+    },
+    {
+      "commit": "7bcc872",
+      "commit_full": "7bcc872f57331846ccf1d26a08ff1ea86e9fe7a2",
+      "commit_date": "2026-12-21T08:47:38+07:00",
+      "ts": "2026-12-21T01:47:38Z",
+      "message": "ROADMAP: record DWG/DXF deep-dive findings (#4076)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-11",
+      "full_pct": 38.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1850
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Autodesk AutoCAD 2027",
+      "mainstream_pct": 28.0,
+      "essentials_pct": 46.0,
+      "breadth_pct": 50.0,
+      "full_prev": 38.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-21T01:42:39+00:00"
+  "updated_at": "2026-12-21T08:01:13+00:00"
 }
