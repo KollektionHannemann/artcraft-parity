@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "4fff174",
-  "latest_commit_date": "2026-12-21T11:05:49-05:00",
-  "latest_message": "M8: skip redaction audit comparisons outside page text bounds (#10677)",
+  "latest_commit": "4b9a1db",
+  "latest_commit_date": "2026-12-21T16:12:51Z",
+  "latest_message": "Merge pull request #10695",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -297,6 +297,10 @@
         "text": "(M8, #10677) The redaction audit skips full comparisons for covers outside all text on a page."
       },
       {
+        "date": "2026-12-21",
+        "text": "(M12, #8333) Direct FormCalc descendant steps count matches among siblings of the first match."
+      },
+      {
         "date": "2026-12-20",
         "text": "(M12, #9686) The Accessibility Checker scrolls through the summary, comparison and results so the last rule stays reachable in short windows."
       },
@@ -447,10 +451,6 @@
       {
         "date": "2026-11-01",
         "text": "(M5/M14, customizable hotbar, freehand highlight, and moveable navigation rail): Added Freehand-Highlight (/Subtype /Ink, /IT /FreehandHighlight, Multiply blending, 100 pt max line width) inside the standard Highlight flyout and headless commentadd; added a customizable floating or side-docked hotbar with a full-side chrome strip mode, settings gear icon anchored at the bar end, and 24–64 px sizing; and added Left/Right docking for the navigation rail (railside). Focused unit and integration tests pass across annot, automation, and ui-egui. Estimates unchanged."
-      },
-      {
-        "date": "2026-11-01",
-        "text": "PR #2155 further review preserves inherited Form text state and soft-mask chronology during Arrange, composes crop-group moves in the proper scope, and uses affine/press-relative image resize plus a shared rotation pivot. No-op script buttons preserve hidden source text; paste coordinates, visible selection ownership, and Snapshot/Export permissions have dedicated regressions. Candidate only; estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 101,
+    "revisions_since": 102,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 189,
-    "revisions_7d": 3,
+    "revisions": 190,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-21T16:05:49Z",
+      "ts": "2026-12-21T16:12:51Z",
       "kind": "content",
-      "commit": "4fff174",
-      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
-      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
+      "commit": "4b9a1db",
+      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
+      "message": "Merge pull request #10695"
     },
     "last_update": {
-      "ts": "2026-12-21T16:05:49Z",
+      "ts": "2026-12-21T16:12:51Z",
       "kind": "content",
-      "commit": "4fff174",
-      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
-      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
+      "commit": "4b9a1db",
+      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
+      "message": "Merge pull request #10695"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 9.1,
+    "score": 10.1,
     "active_days_7d": 4,
-    "changes_7d": 39,
-    "changes_14d": 39,
+    "changes_7d": 42,
+    "changes_14d": 42,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-21T16:05:49Z",
-      "commit": "4fff174",
-      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
-      "subject": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
+      "ts": "2026-12-21T19:53:03Z",
+      "commit": "18415b9",
+      "commit_full": "18415b99502425c9f20904ae537240d074da776f",
+      "subject": "Merge pull request #10715"
     },
-    "last_commit_ts": "2026-12-21T16:05:49Z",
+    "last_commit_ts": "2026-12-21T19:53:03Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -524,7 +524,7 @@
       15,
       11,
       11,
-      2
+      5
     ],
     "days": [
       {
@@ -1283,16 +1283,20 @@
       },
       {
         "d": "2026-12-21",
-        "code": 2,
+        "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "4fff174",
-            "subject": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
+            "commit": "18415b9",
+            "subject": "Merge pull request #10715"
           },
           {
-            "commit": "ca3ef72",
-            "subject": "M12: scroll the Accessibility Checker results in short windows (#9686)"
+            "commit": "1d74178",
+            "subject": "M6: keep the decimal separator for alternate printf floats (#8708)"
+          },
+          {
+            "commit": "4b9a1db",
+            "subject": "Merge pull request #10695"
           }
         ]
       }
@@ -5843,7 +5847,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "4b9a1db",
+      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
+      "commit_date": "2026-12-21T16:12:51Z",
+      "ts": "2026-12-21T16:12:51Z",
+      "message": "Merge pull request #10695",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-21T17:38:47+00:00"
+  "updated_at": "2026-12-21T23:53:00+00:00"
 }
