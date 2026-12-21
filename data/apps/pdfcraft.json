@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ca3ef72",
-  "latest_commit_date": "2026-12-21T00:00:57-05:00",
-  "latest_message": "M12: scroll the Accessibility Checker results in short windows (#9686)",
+  "latest_commit": "4fff174",
+  "latest_commit_date": "2026-12-21T11:05:49-05:00",
+  "latest_message": "M8: skip redaction audit comparisons outside page text bounds (#10677)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -293,6 +293,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-21",
+        "text": "(M8, #10677) The redaction audit skips full comparisons for covers outside all text on a page."
+      },
+      {
         "date": "2026-12-20",
         "text": "(M12, #9686) The Accessibility Checker scrolls through the summary, comparison and results so the last rule stays reachable in short windows."
       },
@@ -447,10 +451,6 @@
       {
         "date": "2026-11-01",
         "text": "PR #2155 further review preserves inherited Form text state and soft-mask chronology during Arrange, composes crop-group moves in the proper scope, and uses affine/press-relative image resize plus a shared rotation pivot. No-op script buttons preserve hidden source text; paste coordinates, visible selection ownership, and Snapshot/Export permissions have dedicated regressions. Candidate only; estimates unchanged."
-      },
-      {
-        "date": "2026-11-01",
-        "text": "PR #2155 latest follow-up handles explicit image-paste events without release-time guesses, refreshes the font-size field when a selection becomes mixed, and specifies mixed-script normalization with exact Undo restoration. Candidate only; estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 100,
+    "revisions_since": 101,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 188,
-    "revisions_7d": 2,
+    "revisions": 189,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-21T05:00:57Z",
+      "ts": "2026-12-21T16:05:49Z",
       "kind": "content",
-      "commit": "ca3ef72",
-      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
-      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)"
+      "commit": "4fff174",
+      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
+      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
     },
     "last_update": {
-      "ts": "2026-12-21T05:00:57Z",
+      "ts": "2026-12-21T16:05:49Z",
       "kind": "content",
-      "commit": "ca3ef72",
-      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
-      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)"
+      "commit": "4fff174",
+      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
+      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.6,
+    "score": 9.1,
     "active_days_7d": 4,
-    "changes_7d": 38,
-    "changes_14d": 38,
+    "changes_7d": 39,
+    "changes_14d": 39,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-21T05:00:57Z",
-      "commit": "ca3ef72",
-      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
-      "subject": "M12: scroll the Accessibility Checker results in short windows (#9686)"
+      "ts": "2026-12-21T16:05:49Z",
+      "commit": "4fff174",
+      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
+      "subject": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
     },
-    "last_commit_ts": "2026-12-21T05:00:57Z",
+    "last_commit_ts": "2026-12-21T16:05:49Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -524,7 +524,7 @@
       15,
       11,
       11,
-      1
+      2
     ],
     "days": [
       {
@@ -1283,9 +1283,13 @@
       },
       {
         "d": "2026-12-21",
-        "code": 1,
+        "code": 2,
         "other": 0,
         "samples": [
+          {
+            "commit": "4fff174",
+            "subject": "M8: skip redaction audit comparisons outside page text bounds (#10677)"
+          },
           {
             "commit": "ca3ef72",
             "subject": "M12: scroll the Accessibility Checker results in short windows (#9686)"
@@ -5816,7 +5820,30 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "4fff174",
+      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
+      "commit_date": "2026-12-21T11:05:49-05:00",
+      "ts": "2026-12-21T16:05:49Z",
+      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-21T08:00:40+00:00"
+  "updated_at": "2026-12-21T17:38:47+00:00"
 }
