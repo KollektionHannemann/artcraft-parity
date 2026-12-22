@@ -2311,6 +2311,7 @@
       "89578fb8386999a0303d3bc5535df6fc54e46f60",
       "8b1ac987e767aa7160dc283f420c2366b27e37bc",
       "8d0080524588e1df9110de159db45c5876f3efe1",
+      "8f4e1efb8e3da60d182c4baaed0d3395e6697f02",
       "978ae068d610486a25ccb4b409ba8b6d2780189f",
       "9ebbfc366a4398bc6f40e074db9241f2126005a9",
       "a1f0919e388ed7344c1a9a87e68c23796b258505",
@@ -2433,6 +2434,15 @@
       "9cc5cbecf4ee4a06a8f1507f9adca278baf3c759",
       "c9c371113173893271264d197a36cf2c4da5a0c8",
       "d984f1aab0cf3d509130868322f60f8120e3babe"
+    ],
+    "boxcraft": [
+      "2e89275c77c4ab51409a65d5bdb8372b8f88631f",
+      "34f442e15e2956168501867567ed024b380f7393",
+      "65bb5ebf6363ff525646ea8bff7a5c3b7e742f37",
+      "77c902cd666d79af3594f3843f5a407591755b4a",
+      "7c403f76d443dbcf05f3b6b7d9229aebb1fb1c5a",
+      "7f06dba90f9cfbf6f06c3f890cea067026d2a99a",
+      "ae4ac489b85759e7ce9f75a416fc4248a4ac095b"
     ]
   },
   "discovery_checked": {
@@ -2516,7 +2526,8 @@
     "crafting-hub-public": "2026-12-06",
     "fontcraft": "2026-12-22",
     "craft-conventions": "2026-12-22",
-    "craft-font-mirror": "2026-12-22"
+    "craft-font-mirror": "2026-12-22",
+    "boxcraft": "2026-12-22"
   },
   "truncated": {
     "photocraft": false,
@@ -2540,7 +2551,8 @@
     "stencilcraft": false,
     "loopcraft": false,
     "notecraft": false,
-    "fontcraft": false
+    "fontcraft": false,
+    "boxcraft": false
   },
   "releases": {
     "photocraft": [
@@ -5716,7 +5728,7 @@
           "Linux",
           "Web"
         ],
-        "prerelease": true,
+        "prerelease": false,
         "source": "release",
         "kind": "patch"
       },
@@ -6295,6 +6307,22 @@
     "tokencraft": [],
     "stencilcraft": [
       {
+        "tag": "v0.1.0",
+        "name": "StencilCraft v0.1.0",
+        "ts": "2026-12-22T21:45:26Z",
+        "url": "https://github.com/storytold/stencilcraft/releases/tag/v0.1.0",
+        "changes": 4,
+        "new_contributors": null,
+        "platforms": [
+          "macOS",
+          "Windows",
+          "Linux"
+        ],
+        "prerelease": false,
+        "source": "release",
+        "kind": null
+      },
+      {
         "tag": "v0.1.0-nightly.20261222.51012437410.1.ga737c936ff62",
         "name": "stencilcraft Nightly v0.1.0-nightly.20261222.51012437410.1.ga737c936ff62",
         "ts": "2026-12-22T10:46:38Z",
@@ -6469,12 +6497,14 @@
         "prerelease": true,
         "source": "release",
         "kind": null
-      },
+      }
+    ],
+    "loopcraft": [
       {
-        "tag": "v0.1.0-nightly.20261208.48086536717.1.gc72b91bb4522",
-        "name": "stencilcraft Nightly v0.1.0-nightly.20261208.48086536717.1.gc72b91bb4522",
-        "ts": "2026-12-08T15:50:57Z",
-        "url": "https://github.com/storytold/stencilcraft/releases/tag/v0.1.0-nightly.20261208.48086536717.1.gc72b91bb4522",
+        "tag": "v0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1",
+        "name": "loopcraft Nightly v0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1",
+        "ts": "2026-12-22T20:07:29Z",
+        "url": "https://github.com/storytold/loopcraft/releases/tag/v0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1",
         "changes": null,
         "new_contributors": null,
         "platforms": [
@@ -6485,9 +6515,7 @@
         "prerelease": true,
         "source": "release",
         "kind": null
-      }
-    ],
-    "loopcraft": [
+      },
       {
         "tag": "v0.1.1-nightly.20261221.50743689044.1.gf30317956bab",
         "name": "loopcraft Nightly v0.1.1-nightly.20261221.50743689044.1.gf30317956bab",
@@ -6840,7 +6868,8 @@
         "source": "release",
         "kind": null
       }
-    ]
+    ],
+    "boxcraft": []
   },
   "schema": 3,
   "catalog_sources": {
@@ -7256,6 +7285,14 @@
         "color": "#8a4dea"
       },
       {
+        "id": "boxcraft",
+        "name": "BoxCraft",
+        "repo": "storytold/boxcraft",
+        "category": "Virtual machine manager",
+        "kind": "official",
+        "color": "#0069f5"
+      },
+      {
         "id": "solidcraft",
         "name": "SolidCraft",
         "repo": "tangency-labs/solidcraft",
@@ -7283,8 +7320,8 @@
   },
   "discovery_candidates": {},
   "discovery": {
-    "catalog_count": 22,
-    "tracked_from_catalog": 22,
+    "catalog_count": 23,
+    "tracked_from_catalog": 23,
     "missing": [],
     "candidates": []
   },
@@ -7411,6 +7448,11 @@
     ],
     "fontcraft": [
       "storytold/fontcraft",
+      "main",
+      "ROADMAP.md"
+    ],
+    "boxcraft": [
+      "storytold/boxcraft",
       "main",
       "ROADMAP.md"
     ]
