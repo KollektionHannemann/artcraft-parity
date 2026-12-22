@@ -13,6 +13,28 @@
   ],
   "latest_events": [
     {
+      "id": "filmcraft",
+      "name": "FilmCraft",
+      "type": "release",
+      "ts": "2026-12-22T16:07:09Z",
+      "tag": "v0.21.1-nightly.20261222.51014840392.1.g323d3456cd12",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261222.51014840392.1.g323d3456cd12",
+      "prerelease": true
+    },
+    {
+      "id": "notecraft",
+      "name": "NoteCraft",
+      "type": "release",
+      "ts": "2026-12-22T15:50:45Z",
+      "tag": "v0.0.42",
+      "kind": "patch",
+      "changes": 6,
+      "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.42",
+      "prerelease": false
+    },
+    {
       "id": "stencilcraft",
       "name": "StencilCraft",
       "type": "release",
@@ -354,17 +376,6 @@
       "prerelease": true
     },
     {
-      "id": "notecraft",
-      "name": "NoteCraft",
-      "type": "release",
-      "ts": "2026-12-19T13:53:29Z",
-      "tag": "v0.0.39",
-      "kind": "patch",
-      "changes": 8,
-      "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.39",
-      "prerelease": false
-    },
-    {
       "id": "wordcraft",
       "name": "WordCraft",
       "type": "parity",
@@ -440,25 +451,19 @@
       "changes": null,
       "url": "https://github.com/storytold/texturecraft/releases/tag/v0.7.4-nightly.20261218.50237250380.1.g520de810faa1",
       "prerelease": true
-    },
-    {
-      "id": "soundcraft",
-      "name": "SoundCraft",
-      "type": "release",
-      "ts": "2026-12-18T06:26:37Z",
-      "tag": "v0.21.0-nightly.20261218.50233031897.1.g3eb1734f112c",
-      "kind": null,
-      "changes": null,
-      "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261218.50233031897.1.g3eb1734f112c",
-      "prerelease": true
     }
   ],
   "release_waves": [
     {
       "day": "2026-12-22",
-      "apps": 1,
-      "changes": 0,
-      "largest": null
+      "apps": 2,
+      "changes": 6,
+      "largest": {
+        "id": "notecraft",
+        "name": "NoteCraft",
+        "tag": "v0.0.42",
+        "changes": 6
+      }
     },
     {
       "day": "2026-12-21",
@@ -551,18 +556,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 6.5,
-        "active_days_7d": 5,
-        "changes_7d": 31,
-        "changes_14d": 47,
+        "score": 7.5,
+        "active_days_7d": 6,
+        "changes_7d": 32,
+        "changes_14d": 48,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-20T04:03:01Z",
-          "commit": "3102cd1",
-          "commit_full": "3102cd13e1828bc3a70b91aeef8074f23febd781",
-          "subject": "Integration batch integration-texturecraft-20261219-1 (#1398)"
+          "ts": "2026-12-22T17:39:54Z",
+          "commit": "a05b554",
+          "commit_full": "a05b554834badcc130d277a89924712728eb3d25",
+          "subject": "packaging: use [[ for bash tests (SonarCloud) (#1427)"
         },
-        "last_commit_ts": "2026-12-20T04:03:01Z",
+        "last_commit_ts": "2026-12-22T17:39:54Z",
         "repo_since": "2026-10-14T18:33:13Z",
         "window": [
           1,
@@ -578,7 +583,7 @@
           3,
           1,
           0,
-          0
+          1
         ]
       },
       "release": {
@@ -687,18 +692,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 37.0,
+        "score": 37.3,
         "active_days_7d": 7,
-        "changes_7d": 988,
-        "changes_14d": 1663,
-        "housekeeping_7d": 25,
+        "changes_7d": 1064,
+        "changes_14d": 1739,
+        "housekeeping_7d": 30,
         "last_code_change": {
-          "ts": "2026-12-22T12:13:14Z",
-          "commit": "a4456cc",
-          "commit_full": "a4456cce3a2ccedb28b69c719c434ad7b7b90663",
-          "subject": "Use ordered membership in Artboard marquee selection (#13695)"
+          "ts": "2026-12-22T19:28:18Z",
+          "commit": "51f0789",
+          "commit_full": "51f0789b4597e7a2b08bb81fc7b2402b56ec8201",
+          "subject": "Brushes, Symbols: a name typed after F2 renames the item (#13813)"
         },
-        "last_commit_ts": "2026-12-22T12:13:14Z",
+        "last_commit_ts": "2026-12-22T19:28:18Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           42,
@@ -714,7 +719,7 @@
           143,
           152,
           237,
-          266
+          342
         ]
       },
       "release": {
@@ -820,18 +825,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.0,
+        "score": 10.9,
         "active_days_7d": 4,
-        "changes_7d": 40,
-        "changes_14d": 40,
+        "changes_7d": 47,
+        "changes_14d": 47,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-22T08:10:25Z",
-          "commit": "485b2c2",
-          "commit_full": "485b2c255c14b9c9b96f7e93fe6e1ee1d2d1fede",
-          "subject": "Merge #8306 into main"
+          "ts": "2026-12-22T19:18:34Z",
+          "commit": "c1f6e2f",
+          "commit_full": "c1f6e2f4c07ee23042935314b5e2906cdca28b74",
+          "subject": "Merge #11734 into main"
         },
-        "last_commit_ts": "2026-12-22T08:10:25Z",
+        "last_commit_ts": "2026-12-22T19:18:34Z",
         "repo_since": "2026-10-06T00:23:39Z",
         "window": [
           0,
@@ -847,7 +852,7 @@
           7,
           19,
           6,
-          8
+          15
         ]
       },
       "release": {
@@ -952,18 +957,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 14.1,
+        "score": 14.2,
         "active_days_7d": 3,
-        "changes_7d": 53,
-        "changes_14d": 245,
+        "changes_7d": 55,
+        "changes_14d": 247,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-22T08:55:45Z",
-          "commit": "11c7994",
-          "commit_full": "11c7994e8615457e2fc67985415ff9259c3ab513",
-          "subject": "Merge pull request #6473"
+          "ts": "2026-12-22T12:27:32Z",
+          "commit": "86877ab",
+          "commit_full": "86877ab858c40b7e3443c47dfa574671b3c6fb8a",
+          "subject": "Merge pull request #6501"
         },
-        "last_commit_ts": "2026-12-22T12:06:29Z",
+        "last_commit_ts": "2026-12-22T12:27:32Z",
         "repo_since": "2026-09-30T14:04:12Z",
         "window": [
           22,
@@ -979,7 +984,7 @@
           0,
           0,
           29,
-          20
+          22
         ]
       },
       "release": {
@@ -1207,18 +1212,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.4,
+        "score": 11.8,
         "active_days_7d": 6,
-        "changes_7d": 35,
-        "changes_14d": 73,
+        "changes_7d": 40,
+        "changes_14d": 78,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-22T06:38:02Z",
-          "commit": "1263edb",
-          "commit_full": "1263edbb5bc542006fb620a59ca582cd8b2acae0",
-          "subject": "render: write the narrow tile width as 59/120, not a literal Sonar reads as a mistyped suffix (SonarCloud S7454)"
+          "ts": "2026-12-22T14:08:39Z",
+          "commit": "6e86994",
+          "commit_full": "6e86994b84537b32cf6daa61bbddf52e8db78c38",
+          "subject": "Merge #3198 into main"
         },
-        "last_commit_ts": "2026-12-22T06:38:02Z",
+        "last_commit_ts": "2026-12-22T14:08:39Z",
         "repo_since": "2026-10-06T02:13:02Z",
         "window": [
           0,
@@ -1234,7 +1239,7 @@
           2,
           4,
           0,
-          2
+          7
         ]
       },
       "release": {
@@ -1373,18 +1378,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 20.6,
+        "score": 21.3,
         "active_days_7d": 7,
-        "changes_7d": 105,
-        "changes_14d": 322,
+        "changes_7d": 116,
+        "changes_14d": 333,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-22T10:47:04Z",
-          "commit": "b7d7407",
-          "commit_full": "b7d74073147f0162304c41f4d0c6a2c43261defb",
-          "subject": "feat: Publisher's note in each library's pending update (#3917)"
+          "ts": "2026-12-22T19:28:02Z",
+          "commit": "2443b18",
+          "commit_full": "2443b18aeabdaf792a038b32baee311b60882566",
+          "subject": "fix: Name the wrong image filter and show video playback keys (#3968)"
         },
-        "last_commit_ts": "2026-12-22T10:47:04Z",
+        "last_commit_ts": "2026-12-22T19:28:02Z",
         "repo_since": "2026-10-09T15:38:50Z",
         "window": [
           41,
@@ -1400,7 +1405,7 @@
           2,
           14,
           22,
-          18
+          29
         ]
       },
       "release": {
@@ -1518,18 +1523,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.6,
+        "score": 13.5,
         "active_days_7d": 5,
-        "changes_7d": 59,
-        "changes_14d": 59,
-        "housekeeping_7d": 0,
+        "changes_7d": 73,
+        "changes_14d": 73,
+        "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-22T11:45:35Z",
-          "commit": "e8278e3",
-          "commit_full": "e8278e3f0dcb727ffc73342faa849e8a189e68ad",
-          "subject": "Merge #10780 into main"
+          "ts": "2026-12-22T18:49:22Z",
+          "commit": "883f33e",
+          "commit_full": "883f33e58c82476919b2b2b0a805e77d5e54687f",
+          "subject": "Merge #10841 into main"
         },
-        "last_commit_ts": "2026-12-22T11:45:35Z",
+        "last_commit_ts": "2026-12-22T18:49:22Z",
         "repo_since": "2026-09-30T09:17:08Z",
         "window": [
           0,
@@ -1545,7 +1550,7 @@
           11,
           11,
           6,
-          16
+          30
         ]
       },
       "release": {
@@ -1642,18 +1647,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 13.8,
+        "score": 14.0,
         "active_days_7d": 6,
-        "changes_7d": 68,
-        "changes_14d": 121,
+        "changes_7d": 69,
+        "changes_14d": 122,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-22T07:35:31Z",
-          "commit": "0c0490b",
-          "commit_full": "0c0490b28ffa4d5755fe4a50892eae231bf97e2a",
-          "subject": "Dependencies: patch craft-libs' vendored hayro crates so craft-pdf compiles (#5621)"
+          "ts": "2026-12-22T13:57:54Z",
+          "commit": "9d1b49a",
+          "commit_full": "9d1b49a5773fcba1ecaa170127b81a2bbbef01a8",
+          "subject": "xlsx: typed dates with a negative UTC offset are read, not blank (#4455) (#4524)"
         },
-        "last_commit_ts": "2026-12-22T07:35:31Z",
+        "last_commit_ts": "2026-12-22T13:57:54Z",
         "repo_since": "2026-10-06T02:09:42Z",
         "window": [
           6,
@@ -1669,7 +1674,7 @@
           5,
           0,
           12,
-          9
+          10
         ]
       },
       "release": {
@@ -1732,7 +1737,7 @@
         "value_since": "2026-10-10T18:09:17Z",
         "releases_since": 1,
         "releases_since_capped": false,
-        "revisions_since": 252,
+        "revisions_since": 253,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -1740,39 +1745,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 253,
-        "revisions_7d": 45,
+        "revisions": 254,
+        "revisions_7d": 46,
         "last_revision": {
-          "ts": "2026-12-22T01:59:44Z",
+          "ts": "2026-12-22T14:31:39Z",
           "kind": "content",
-          "commit": "2396ade",
-          "commit_full": "2396adea4d91136c175b7ef905d3af6d43706e39",
-          "message": "Use copied image files when a clipboard bitmap is too large (#4788)"
+          "commit": "150e4f4",
+          "commit_full": "150e4f484852881e7624e1050d9351eed7a1b079",
+          "message": "Proof Colors: proof on the render threads with an integer lookup (#4763)"
         },
         "last_update": {
-          "ts": "2026-12-22T01:59:44Z",
+          "ts": "2026-12-22T14:31:39Z",
           "kind": "content",
-          "commit": "2396ade",
-          "commit_full": "2396adea4d91136c175b7ef905d3af6d43706e39",
-          "message": "Use copied image files when a clipboard bitmap is too large (#4788)"
+          "commit": "150e4f4",
+          "commit_full": "150e4f484852881e7624e1050d9351eed7a1b079",
+          "message": "Proof Colors: proof on the render threads with an integer lookup (#4763)"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.4,
+        "score": 17.7,
         "active_days_7d": 7,
-        "changes_7d": 118,
-        "changes_14d": 150,
+        "changes_7d": 120,
+        "changes_14d": 152,
         "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-22T11:05:25Z",
-          "commit": "c2cd1b4",
-          "commit_full": "c2cd1b47a461b1f95b7f723455c786021e44f9f2",
-          "subject": "Paste: Preserve the physical resolution of clipboard PNGs (#4814)"
+          "ts": "2026-12-22T14:31:39Z",
+          "commit": "150e4f4",
+          "commit_full": "150e4f484852881e7624e1050d9351eed7a1b079",
+          "subject": "Proof Colors: proof on the render threads with an integer lookup (#4763)"
         },
-        "last_commit_ts": "2026-12-22T11:05:25Z",
+        "last_commit_ts": "2026-12-22T14:31:39Z",
         "repo_since": "2026-10-01T13:00:02Z",
         "window": [
           0,
@@ -1788,7 +1793,7 @@
           12,
           5,
           10,
-          10
+          12
         ]
       },
       "release": {
@@ -1814,11 +1819,11 @@
           "v": 47.0
         },
         {
-          "t": "2026-12-22T01:59:44Z",
+          "t": "2026-12-22T14:31:39Z",
           "v": 47.0
         }
       ],
-      "history_len": 253
+      "history_len": 254
     },
     {
       "repo_url": "https://github.com/storytold/photocraft",
@@ -1881,18 +1886,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 27.5,
+        "score": 28.8,
         "active_days_7d": 7,
-        "changes_7d": 562,
-        "changes_14d": 761,
-        "housekeeping_7d": 10,
+        "changes_7d": 591,
+        "changes_14d": 790,
+        "housekeeping_7d": 11,
         "last_code_change": {
-          "ts": "2026-12-22T11:56:33Z",
-          "commit": "6c3c8d2",
-          "commit_full": "6c3c8d284690aa04b71df2b79a785ca617825fdd",
-          "subject": "Hand tool: Bird's Eye View below the fit zoom shows the fit zoom (#18847) (#27439)"
+          "ts": "2026-12-22T18:52:37Z",
+          "commit": "e843793",
+          "commit_full": "e843793ed899253194a5a771b2064d0d8d70d59e",
+          "subject": "Document windows: typing, Esc and pickers work in an extra window (#16897) (#27301)"
         },
-        "last_commit_ts": "2026-12-22T11:56:33Z",
+        "last_commit_ts": "2026-12-22T18:52:37Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
           0,
@@ -1908,7 +1913,7 @@
           207,
           20,
           62,
-          20
+          49
         ]
       },
       "release": {
@@ -2001,18 +2006,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 21.8,
+        "score": 22.2,
         "active_days_7d": 7,
-        "changes_7d": 176,
-        "changes_14d": 265,
+        "changes_7d": 183,
+        "changes_14d": 272,
         "housekeeping_7d": 8,
         "last_code_change": {
-          "ts": "2026-12-22T08:32:29Z",
-          "commit": "b7fe108",
-          "commit_full": "b7fe108cc4b9cf8a2ed60b5f21c292093aff28a2",
-          "subject": "Merge pull request #5300"
+          "ts": "2026-12-22T19:15:02Z",
+          "commit": "209f24e",
+          "commit_full": "209f24eb7d8f9c735269ba8c1992654211c19e49",
+          "subject": "Merge #4577 into main"
         },
-        "last_commit_ts": "2026-12-22T08:32:29Z",
+        "last_commit_ts": "2026-12-22T19:15:02Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
           54,
@@ -2028,7 +2033,7 @@
           22,
           10,
           39,
-          23
+          30
         ]
       },
       "release": {
@@ -2092,7 +2097,7 @@
         "value_since": "2026-10-10T18:08:49Z",
         "releases_since": 0,
         "releases_since_capped": false,
-        "revisions_since": 37,
+        "revisions_since": 39,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -2100,39 +2105,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 38,
-        "revisions_7d": 1,
+        "revisions": 40,
+        "revisions_7d": 3,
         "last_revision": {
-          "ts": "2026-12-18T12:39:45Z",
+          "ts": "2026-12-22T17:57:30Z",
           "kind": "content",
-          "commit": "7fcbc68",
-          "commit_full": "7fcbc681a59671f1b44b776da6dbd96899b73fdf",
-          "message": "Merge pull request #2358"
+          "commit": "0d6684b",
+          "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
+          "message": "Merge pull request #2391"
         },
         "last_update": {
-          "ts": "2026-12-18T12:39:45Z",
+          "ts": "2026-12-22T17:57:30Z",
           "kind": "content",
-          "commit": "7fcbc68",
-          "commit_full": "7fcbc681a59671f1b44b776da6dbd96899b73fdf",
-          "message": "Merge pull request #2358"
+          "commit": "0d6684b",
+          "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
+          "message": "Merge pull request #2391"
         },
-        "self_reported": "2026-12-08"
+        "self_reported": "2026-12-10"
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.6,
+        "score": 19.9,
         "active_days_7d": 7,
-        "changes_7d": 102,
-        "changes_14d": 152,
-        "housekeeping_7d": 0,
+        "changes_7d": 146,
+        "changes_14d": 196,
+        "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-22T11:16:54Z",
-          "commit": "e4bd4a8",
-          "commit_full": "e4bd4a8e9fb680140c120e62ccb257c5712511f5",
-          "subject": "Merge #2883 into main"
+          "ts": "2026-12-22T18:11:34Z",
+          "commit": "aec3bee",
+          "commit_full": "aec3bee19774a4c0ef2a26e7915367ddd587897c",
+          "subject": "Merge pull request #2483"
         },
-        "last_commit_ts": "2026-12-22T11:16:54Z",
+        "last_commit_ts": "2026-12-22T18:11:34Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
           14,
@@ -2148,7 +2153,7 @@
           9,
           5,
           26,
-          10
+          54
         ]
       },
       "release": {
@@ -2173,11 +2178,11 @@
           "v": 40.0
         },
         {
-          "t": "2026-12-18T12:39:45Z",
+          "t": "2026-12-22T17:57:30Z",
           "v": 40.0
         }
       ],
-      "history_len": 38
+      "history_len": 40
     },
     {
       "repo_url": "https://github.com/storytold/cadcraft",
@@ -2240,18 +2245,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 22.0,
+        "score": 22.2,
         "active_days_7d": 7,
-        "changes_7d": 178,
-        "changes_14d": 223,
+        "changes_7d": 184,
+        "changes_14d": 229,
         "housekeeping_7d": 7,
         "last_code_change": {
-          "ts": "2026-12-22T11:44:29Z",
-          "commit": "93abbfb",
-          "commit_full": "93abbfb58a6c8b97a79dc7ede9bf5bc47c9aae60",
-          "subject": "Merge #1619 into main"
+          "ts": "2026-12-22T14:18:29Z",
+          "commit": "ff7f607",
+          "commit_full": "ff7f6073f2e2c9ad3d57955bb63b461e6e3a54ce",
+          "subject": "Merge #4535 into main"
         },
-        "last_commit_ts": "2026-12-22T11:44:29Z",
+        "last_commit_ts": "2026-12-22T14:18:29Z",
         "repo_since": "2026-10-06T00:15:47Z",
         "window": [
           2,
@@ -2267,7 +2272,7 @@
           45,
           23,
           27,
-          39
+          45
         ]
       },
       "release": {
@@ -2364,14 +2369,14 @@
         "active_days_7d": 7,
         "changes_7d": 128,
         "changes_14d": 185,
-        "housekeeping_7d": 13,
+        "housekeeping_7d": 14,
         "last_code_change": {
           "ts": "2026-12-22T06:11:24Z",
           "commit": "71b1d44",
           "commit_full": "71b1d44b86c8b13c17d20ef37bc41f3acdc35863",
           "subject": "#2859: ask macOS for leave to badge the Dock at the start (#3050)"
         },
-        "last_commit_ts": "2026-12-22T06:28:41Z",
+        "last_commit_ts": "2026-12-22T18:25:50Z",
         "repo_since": "2026-10-12T18:17:00Z",
         "window": [
           9,
@@ -2476,19 +2481,19 @@
       },
       "milestone": null,
       "activity": {
-        "level": "quiet",
-        "score": 7.9,
-        "active_days_7d": 6,
-        "changes_7d": 25,
-        "changes_14d": 37,
+        "level": "active",
+        "score": 8.9,
+        "active_days_7d": 7,
+        "changes_7d": 26,
+        "changes_14d": 38,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-21T08:33:39Z",
-          "commit": "6c107ab",
-          "commit_full": "6c107abd18158fc31d986316f3ad6ac323ed809d",
-          "subject": "3D view: ambient occlusion 20x as fast, height edits up to 3x as fast (#533)"
+          "ts": "2026-12-22T17:39:50Z",
+          "commit": "07dde41",
+          "commit_full": "07dde4189827bc8d46137d15cc9707fd713e2767",
+          "subject": "packaging: use [[ for bash tests (SonarCloud) (#549)"
         },
-        "last_commit_ts": "2026-12-21T08:33:39Z",
+        "last_commit_ts": "2026-12-22T17:39:50Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
           0,
@@ -2504,7 +2509,7 @@
           9,
           2,
           2,
-          0
+          1
         ]
       },
       "release": {
@@ -2565,38 +2570,38 @@
       },
       "roadmap": {
         "revisions": 1000,
-        "revisions_7d": 17,
+        "revisions_7d": 21,
         "last_revision": {
-          "ts": "2026-12-22T06:07:02Z",
+          "ts": "2026-12-22T15:53:29Z",
           "kind": "content",
-          "commit": "73b9865",
-          "commit_full": "73b986548e6b4c1a7e2011186b21c26e5e15d94c",
-          "message": "Hold remote builds on an API key to the spending limit (R5.3) (#2939)"
+          "commit": "1474e59",
+          "commit_full": "1474e598c20ad189cb90a92936534c89a443b322",
+          "message": "Capture the tab the website was opened in, never the browser's own page (R3.13, #3151) (#3156)"
         },
         "last_update": {
-          "ts": "2026-12-22T06:07:02Z",
+          "ts": "2026-12-22T15:53:29Z",
           "kind": "content",
-          "commit": "73b9865",
-          "commit_full": "73b986548e6b4c1a7e2011186b21c26e5e15d94c",
-          "message": "Hold remote builds on an API key to the spending limit (R5.3) (#2939)"
+          "commit": "1474e59",
+          "commit_full": "1474e598c20ad189cb90a92936534c89a443b322",
+          "message": "Capture the tab the website was opened in, never the browser's own page (R3.13, #3151) (#3156)"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.9,
+        "score": 13.2,
         "active_days_7d": 6,
-        "changes_7d": 51,
-        "changes_14d": 83,
-        "housekeeping_7d": 3,
+        "changes_7d": 61,
+        "changes_14d": 93,
+        "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-22T06:07:02Z",
-          "commit": "73b9865",
-          "commit_full": "73b986548e6b4c1a7e2011186b21c26e5e15d94c",
-          "subject": "Hold remote builds on an API key to the spending limit (R5.3) (#2939)"
+          "ts": "2026-12-22T15:53:29Z",
+          "commit": "1474e59",
+          "commit_full": "1474e598c20ad189cb90a92936534c89a443b322",
+          "subject": "Capture the tab the website was opened in, never the browser's own page (R3.13, #3151) (#3156)"
         },
-        "last_commit_ts": "2026-12-22T06:07:02Z",
+        "last_commit_ts": "2026-12-22T15:53:29Z",
         "repo_since": "2026-10-31T14:52:14Z",
         "window": [
           0,
@@ -2612,7 +2617,7 @@
           1,
           0,
           13,
-          6
+          16
         ]
       },
       "release": {
@@ -2693,18 +2698,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 38.2,
+        "score": 39.4,
         "active_days_7d": 7,
-        "changes_7d": 927,
-        "changes_14d": 3200,
-        "housekeeping_7d": 18,
+        "changes_7d": 1084,
+        "changes_14d": 3357,
+        "housekeeping_7d": 21,
         "last_code_change": {
-          "ts": "2026-12-22T11:21:25Z",
-          "commit": "685edaf",
-          "commit_full": "685edaf8018302d9e83e700c8c393da573de603e",
-          "subject": "Merge #36329: MidPoint: the refusal of another sketch's bare line id says how to name that line"
+          "ts": "2026-12-22T18:42:02Z",
+          "commit": "76dda95",
+          "commit_full": "76dda958e593e67148aebe2c3f34e7077c2ddd32",
+          "subject": "Merge #32785: Boolean: cut extrusions whose curved walls touch along one edge"
         },
-        "last_commit_ts": "2026-12-22T11:21:25Z",
+        "last_commit_ts": "2026-12-22T18:42:02Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           402,
@@ -2720,7 +2725,7 @@
           125,
           161,
           203,
-          112
+          269
         ]
       },
       "release": {
@@ -2883,19 +2888,19 @@
       },
       "milestone": null,
       "activity": {
-        "level": "quiet",
-        "score": 8.0,
-        "active_days_7d": 4,
-        "changes_7d": 31,
-        "changes_14d": 61,
+        "level": "active",
+        "score": 11.1,
+        "active_days_7d": 6,
+        "changes_7d": 28,
+        "changes_14d": 58,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-22T02:55:14Z",
-          "commit": "f695ccb",
-          "commit_full": "f695ccb75324eaeb512ae14ac90bb27693d1394d",
-          "subject": "Part 22: in the setup checklist of worker/autocraft.mjs, the no-URL logi"
+          "ts": "2026-12-22T17:56:16Z",
+          "commit": "2e76bc8",
+          "commit_full": "2e76bc8718ef7615d01db4d4feaf174bdf23a583",
+          "subject": "Merge main (f695ccb7) into the pull request"
         },
-        "last_commit_ts": "2026-12-22T02:55:14Z",
+        "last_commit_ts": "2026-12-22T17:56:16Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
           0,
@@ -2906,12 +2911,12 @@
           7,
           3,
           6,
-          6,
-          16,
+          3,
           0,
-          0,
-          0,
-          3
+          1,
+          9,
+          4,
+          5
         ]
       },
       "release": null,
@@ -3035,39 +3040,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 83,
-        "revisions_7d": 9,
+        "revisions": 86,
+        "revisions_7d": 12,
         "last_revision": {
-          "ts": "2026-12-19T19:31:10Z",
+          "ts": "2026-12-22T19:20:18Z",
           "kind": "content",
-          "commit": "e4ebe3c",
-          "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
-          "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
+          "commit": "732e2e7",
+          "commit_full": "732e2e702db9d643c2258d28ad7162752215c219",
+          "message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)"
         },
         "last_update": {
-          "ts": "2026-12-19T19:31:10Z",
+          "ts": "2026-12-22T19:20:18Z",
           "kind": "content",
-          "commit": "e4ebe3c",
-          "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
-          "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
+          "commit": "732e2e7",
+          "commit_full": "732e2e702db9d643c2258d28ad7162752215c219",
+          "message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 10.8,
+        "score": 13.3,
         "active_days_7d": 6,
-        "changes_7d": 37,
-        "changes_14d": 67,
-        "housekeeping_7d": 2,
+        "changes_7d": 56,
+        "changes_14d": 86,
+        "housekeeping_7d": 5,
         "last_code_change": {
-          "ts": "2026-12-22T06:37:54Z",
-          "commit": "a737c93",
-          "commit_full": "a737c936ff6233107b033aa2439a7c411ec1b1f0",
-          "subject": "packaging(linux): use [[ for bash tests (SonarCloud S7688)"
+          "ts": "2026-12-22T19:20:46Z",
+          "commit": "d7bdc6c",
+          "commit_full": "d7bdc6cf6b003660df8d19a10daeeed30deb76b6",
+          "subject": "feat(select,object): wire Reselect, Clipping Masks, and Lock/Hide scope actions"
         },
-        "last_commit_ts": "2026-12-22T06:37:54Z",
+        "last_commit_ts": "2026-12-22T19:20:46Z",
         "repo_since": "2026-10-29T14:30:36Z",
         "window": [
           12,
@@ -3083,7 +3088,7 @@
           17,
           1,
           4,
-          3
+          22
         ]
       },
       "release": {
@@ -3163,18 +3168,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 22.0,
+        "score": 22.9,
         "active_days_7d": 7,
-        "changes_7d": 183,
-        "changes_14d": 240,
+        "changes_7d": 200,
+        "changes_14d": 257,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-22T11:41:30Z",
-          "commit": "17611df",
-          "commit_full": "17611dfabaf2f346406a8a5189d9c66ccb67a8c6",
-          "subject": "fix: Select all tracks when reopening a MIDI file (#509)"
+          "ts": "2026-12-22T18:12:32Z",
+          "commit": "7c926f2",
+          "commit_full": "7c926f247ac192b93eb1cd547b44eae2573d92d2",
+          "subject": "feat(ui): port LoopCraft to the shared Craft UI (#402)"
         },
-        "last_commit_ts": "2026-12-22T11:41:30Z",
+        "last_commit_ts": "2026-12-22T18:12:32Z",
         "repo_since": "2026-10-13T08:33:11Z",
         "window": [
           2,
@@ -3190,7 +3195,7 @@
           3,
           31,
           56,
-          21
+          38
         ]
       },
       "release": {
@@ -3270,18 +3275,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 14.0,
+        "score": 15.3,
         "active_days_7d": 7,
-        "changes_7d": 34,
-        "changes_14d": 145,
-        "housekeeping_7d": 8,
+        "changes_7d": 41,
+        "changes_14d": 152,
+        "housekeeping_7d": 10,
         "last_code_change": {
-          "ts": "2026-12-22T08:44:24Z",
-          "commit": "b44bdda",
-          "commit_full": "b44bddad722a27f03daf699d389d1774850428de",
-          "subject": "fix(editor): Tab in a note keeps the caret in the page (#1081) (#1100)"
+          "ts": "2026-12-22T16:47:12Z",
+          "commit": "e4a843c",
+          "commit_full": "e4a843cde3301418a52d16970c367391c957cbda",
+          "subject": "fix(editor): keep link addresses whole when stars are protected (#1099)"
         },
-        "last_commit_ts": "2026-12-22T08:44:24Z",
+        "last_commit_ts": "2026-12-22T16:47:12Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
           14,
@@ -3297,15 +3302,15 @@
           7,
           2,
           9,
-          4
+          11
         ]
       },
       "release": {
-        "tag": "v0.0.41",
-        "name": "NoteCraft v0.0.41",
-        "ts": "2026-12-21T17:21:52Z",
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.41",
-        "changes": 9,
+        "tag": "v0.0.42",
+        "name": "NoteCraft v0.0.42",
+        "ts": "2026-12-22T15:50:45Z",
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.42",
+        "changes": 6,
         "new_contributors": null,
         "platforms": [
           "macOS",
@@ -3378,18 +3383,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 5.5,
-        "active_days_7d": 4,
-        "changes_7d": 16,
-        "changes_14d": 151,
+        "score": 6.5,
+        "active_days_7d": 5,
+        "changes_7d": 18,
+        "changes_14d": 153,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-19T19:58:18Z",
-          "commit": "edb80a5",
-          "commit_full": "edb80a5e25f00508b16aca0c1eed45003dd118c2",
-          "subject": "Parts 1, 2, 3, 4, 6 and 7 are made in the working tree. `cargo fmt --all"
+          "ts": "2026-12-20T21:22:55Z",
+          "commit": "0ae2350",
+          "commit_full": "0ae2350327333cdbddb840a9b36fe6b0c50c61b2",
+          "subject": "Settings › Appearance: Apply to holds its choice, imports land in the group, Graphite's edges on fallback"
         },
-        "last_commit_ts": "2026-12-19T19:58:18Z",
+        "last_commit_ts": "2026-12-20T21:22:55Z",
         "repo_since": "2026-10-21T20:00:04Z",
         "window": [
           71,
@@ -3403,7 +3408,7 @@
           2,
           2,
           2,
-          0,
+          2,
           0,
           0
         ]
@@ -3435,5 +3440,5 @@
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-22T12:19:34+00:00"
+  "generated_at": "2026-12-22T19:35:22+00:00"
 }

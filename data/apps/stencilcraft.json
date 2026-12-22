@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "e4ebe3c",
-  "latest_commit_date": "2026-12-19T14:31:10-05:00",
-  "latest_message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)",
+  "latest_commit": "732e2e7",
+  "latest_commit_date": "2026-12-22T14:20:18-05:00",
+  "latest_message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -31,6 +31,18 @@
     "features": [],
     "upcoming": [],
     "progress": [
+      {
+        "date": "2026-12-20",
+        "text": "— A mixed selection of shapes and placed images stays coherent: Delete removes"
+      },
+      {
+        "date": "2026-12-20",
+        "text": "— Nesting refuses fewer than two pieces instead of dropping one on the page corner"
+      },
+      {
+        "date": "2026-12-18",
+        "text": "— Desktop Copy, Cut and Paste exchange paths, groups and placed images"
+      },
       {
         "date": "2026-12-18",
         "text": "— The shared AppShell places the editor bars, tool rail and workspace."
@@ -58,6 +70,10 @@
       {
         "date": "2026-12-15",
         "text": "— Saved profiles: the profilelimit preference (default 1000) guards the"
+      },
+      {
+        "date": "2026-12-11",
+        "text": "— An effect's Apply is in the Operations panel's footer, so it stays on screen at the"
       },
       {
         "date": "2026-12-09",
@@ -174,22 +190,6 @@
       {
         "date": "2026-11-03",
         "text": "— M4: Delete and Backspace remove selected shapes in Make as"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: USB outcomes and errors are shown at the top of Make"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Make displays the detected USB cutter model without a"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Make describes validation and USB submission separately,"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Make limits mat choices to the selected cutter catalog and"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 83,
-    "revisions_7d": 9,
+    "revisions": 86,
+    "revisions_7d": 12,
     "last_revision": {
-      "ts": "2026-12-19T19:31:10Z",
+      "ts": "2026-12-22T19:20:18Z",
       "kind": "content",
-      "commit": "e4ebe3c",
-      "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
-      "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
+      "commit": "732e2e7",
+      "commit_full": "732e2e702db9d643c2258d28ad7162752215c219",
+      "message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)"
     },
     "last_update": {
-      "ts": "2026-12-19T19:31:10Z",
+      "ts": "2026-12-22T19:20:18Z",
       "kind": "content",
-      "commit": "e4ebe3c",
-      "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
-      "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
+      "commit": "732e2e7",
+      "commit_full": "732e2e702db9d643c2258d28ad7162752215c219",
+      "message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.8,
+    "score": 13.3,
     "active_days_7d": 6,
-    "changes_7d": 37,
-    "changes_14d": 67,
-    "housekeeping_7d": 2,
+    "changes_7d": 56,
+    "changes_14d": 86,
+    "housekeeping_7d": 5,
     "last_code_change": {
-      "ts": "2026-12-22T06:37:54Z",
-      "commit": "a737c93",
-      "commit_full": "a737c936ff6233107b033aa2439a7c411ec1b1f0",
-      "subject": "packaging(linux): use [[ for bash tests (SonarCloud S7688)"
+      "ts": "2026-12-22T19:20:46Z",
+      "commit": "d7bdc6c",
+      "commit_full": "d7bdc6cf6b003660df8d19a10daeeed30deb76b6",
+      "subject": "feat(select,object): wire Reselect, Clipping Masks, and Lock/Hide scope actions"
     },
-    "last_commit_ts": "2026-12-22T06:37:54Z",
+    "last_commit_ts": "2026-12-22T19:20:46Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       12,
@@ -254,7 +254,7 @@
       17,
       1,
       4,
-      3
+      22
     ],
     "days": [
       {
@@ -854,20 +854,20 @@
       },
       {
         "d": "2026-12-22",
-        "code": 3,
-        "other": 0,
+        "code": 22,
+        "other": 3,
         "samples": [
           {
-            "commit": "a737c93",
-            "subject": "packaging(linux): use [[ for bash tests (SonarCloud S7688)"
+            "commit": "d7bdc6c",
+            "subject": "feat(select,object): wire Reselect, Clipping Masks, and Lock/Hide scope actions"
           },
           {
-            "commit": "ae579b8",
-            "subject": "Preserve PNG/JPEG DPI on export and reimport and add #10321/#10322 tests"
+            "commit": "e33df75",
+            "subject": "feat(path): add path.add-anchor-points command and wire Object > Path > Add Anchor Points"
           },
           {
-            "commit": "e1c8759",
-            "subject": "build: bump craft-libs to 875531c29b and matching egui 3825167f"
+            "commit": "364163a",
+            "subject": "fix(wasm): gate desktop rfd::FileDialog in pickers and unused wasm imports"
           }
         ]
       }
@@ -1648,8 +1648,29 @@
       "commit": "e4ebe3c",
       "commit_full": "e4ebe3c297233cea8c69e607cc782f5c8876b491",
       "message": "feat(laser): sweep Fill and a raster strategy in export, settings and profiles (#201)"
+    },
+    {
+      "ts": "2026-12-22T13:43:23Z",
+      "kind": "content",
+      "commit": "a26bdca",
+      "commit_full": "a26bdca5f645ac4341eec4770365859596a5342a",
+      "message": "fix(canvas): Select All, a marquee and Shift pick placed images too (#239)"
+    },
+    {
+      "ts": "2026-12-22T13:44:03Z",
+      "kind": "content",
+      "commit": "3f05178",
+      "commit_full": "3f0517852ad4532e51314cf9c7aeaa3dc42f2a4d",
+      "message": "feat(nesting): pack a placed image by its alpha silhouette (#256)"
+    },
+    {
+      "ts": "2026-12-22T19:20:18Z",
+      "kind": "content",
+      "commit": "732e2e7",
+      "commit_full": "732e2e702db9d643c2258d28ad7162752215c219",
+      "message": "feat(clipboard): share paths, groups and images through Craft Objects (#311)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-22T12:19:23+00:00"
+  "updated_at": "2026-12-22T19:35:08+00:00"
 }
