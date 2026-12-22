@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "7c6debb",
-  "latest_commit_date": "2026-12-21T21:30:32Z",
-  "latest_message": "Merge #4652 into main",
+  "latest_commit": "85d3143",
+  "latest_commit_date": "2026-12-22T01:56:00Z",
+  "latest_message": "Merge #11697 into main",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "metrics": {
       "full": {
         "label": "Ready for real work (full target)",
@@ -335,6 +335,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-21",
+        "text": "Layout: text in Apple's Helvetica takes 1.2 em lines, as in Word for Mac, instead of its own one em: a form whose empty paragraphs are set in Helvetica no longer starts its pages higher than Word does (#9320)."
+      },
+      {
         "date": "2026-12-20",
         "text": "AutoFit tables no longer squeeze neighbouring text columns because of paragraph indents in empty unnumbered cells (part of #11535)."
       },
@@ -489,10 +493,6 @@
       {
         "date": "2026-11-19",
         "text": "Page text on macOS and Windows is no longer soft. Baselines sit on whole device pixels, so the feet of the letters fill one pixel row instead of greying two; and the macOS font smoothing we imitate thickens letters sideways only, by widening each outline and filling it once, where a stroke all round added a third of a pixel of grey above and below every letter. Found by comparing 144 dpi screenshots of the same paragraph in WordCraft, Preview and OpenOffice: none of the three used subpixel antialiasing; WordCraft alone had its serifs spread over two rows. Linux and BSD text was already hinted onto the grid; exports are unchanged. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-19",
-        "text": "Layout: when strict column balancing moves an anchor line to the next column, it releases the floating object's wrap area from the abandoned column (#6821). Readiness estimates unchanged."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 3,
+    "revisions_since": 4,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 380,
-    "revisions_7d": 4,
+    "revisions": 381,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-21T21:30:32Z",
+      "ts": "2026-12-22T01:56:00Z",
       "kind": "content",
-      "commit": "7c6debb",
-      "commit_full": "7c6debbc00100baed813f2840268889f80d4bb36",
-      "message": "Merge #4652 into main"
+      "commit": "85d3143",
+      "commit_full": "85d3143345b324bf5c1a12d9b99873ca3fe910c9",
+      "message": "Merge #11697 into main"
     },
     "last_update": {
-      "ts": "2026-12-21T21:30:32Z",
+      "ts": "2026-12-22T01:56:00Z",
       "kind": "content",
-      "commit": "7c6debb",
-      "commit_full": "7c6debbc00100baed813f2840268889f80d4bb36",
-      "message": "Merge #4652 into main"
+      "commit": "85d3143",
+      "commit_full": "85d3143345b324bf5c1a12d9b99873ca3fe910c9",
+      "message": "Merge #11697 into main"
     },
-    "self_reported": "2026-12-20"
+    "self_reported": "2026-12-21"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 8.4,
-    "active_days_7d": 3,
-    "changes_7d": 32,
-    "changes_14d": 32,
+    "score": 8.9,
+    "active_days_7d": 4,
+    "changes_7d": 35,
+    "changes_14d": 35,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-21T23:45:35Z",
-      "commit": "78e06e5",
-      "commit_full": "78e06e53f0bf663cf4989550ba0e30d8d2a977a9",
-      "subject": "Desktop: ask wgpu for small GPU memory blocks (idle memory 144 MB to 92 MB) (#6295)"
+      "ts": "2026-12-22T02:51:45Z",
+      "commit": "4b0e82d",
+      "commit_full": "4b0e82d279679f26709c1e7f9b4c8182025e4ec9",
+      "subject": "Merge pull request #6674"
     },
-    "last_commit_ts": "2026-12-21T23:45:35Z",
+    "last_commit_ts": "2026-12-22T02:51:45Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -563,10 +563,10 @@
       0,
       0,
       0,
-      0,
       7,
       19,
-      6
+      6,
+      3
     ],
     "days": [
       {
@@ -893,6 +893,25 @@
           {
             "commit": "7c6debb",
             "subject": "Merge #4652 into main"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-22",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "4b0e82d",
+            "subject": "Merge pull request #6674"
+          },
+          {
+            "commit": "5512bad",
+            "subject": "Merge #11700 into main"
+          },
+          {
+            "commit": "85d3143",
+            "subject": "Merge #11697 into main"
           }
         ]
       }
@@ -9921,7 +9940,30 @@
       "breadth_pct": 85.0,
       "full_prev": 63.0,
       "kind": "content"
+    },
+    {
+      "commit": "85d3143",
+      "commit_full": "85d3143345b324bf5c1a12d9b99873ca3fe910c9",
+      "commit_date": "2026-12-22T01:56:00Z",
+      "ts": "2026-12-22T01:56:00Z",
+      "message": "Merge #11697 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-21",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-21T23:53:14+00:00"
+  "updated_at": "2026-12-22T04:39:22+00:00"
 }
