@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "0d6684b",
-  "latest_commit_date": "2026-12-22T17:57:30Z",
-  "latest_message": "Merge pull request #2391",
+  "latest_commit": "85cfc29",
+  "latest_commit_date": "2026-12-23T20:15:38Z",
+  "latest_message": "Merge pull request #855",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -375,6 +375,10 @@
         "text": "A built-in Ring Modulator (ringmod) applies ring modulation, frequency modulation or a positive or negative resonator, and an LFO, an envelope follower or sample and hold moves its frequency. AudioSuite › Modulation › Sci-Fi now runs it instead of the Flanger. No readiness percentage change."
       },
       {
+        "date": "2026-10-22",
+        "text": "The interface falls back to the system's Japanese, Chinese and Korean fonts: every UI family appends a Japanese face (kana and Han), a Chinese face for the characters the Japanese face lacks, and the Korean face, ordered by the interface language so a Korean interface draws Han from the Korean face first (#141). The faces are read at startup from the platform's font paths (fc-match sans-serif:lang=ja|zh-cn|ko on Linux/BSD) and never redistributed; regression tests check the candidate lists, the language order and glyph coverage in every family. No readiness percentage change."
+      },
+      {
         "date": "2026-10-19",
         "text": "Float32 WAV and AIFF-C encoding preserve finite samples above full scale. Integer PCM still clips at full scale. Tests cover whole-file and streaming encoders, non-finite samples, and bounce output with normalization on and off. No readiness percentage change."
       },
@@ -421,10 +425,6 @@
       {
         "date": "2026-10-13",
         "text": "A bounce of a bus that an aux returns onto lines up with the timeline: the aux insert's lookahead is compensated like the main mix's (it left the bus late and cut the end off), and tracks routed to that bus wait for it too (#246)"
-      },
-      {
-        "date": "2026-10-13",
-        "text": "Delay compensation covers the inserts of the master faders: a bounce of the main mix with a Maximizer on the master lines up with the same mix without it (it came out 71 samples late) (#351)"
       }
     ]
   },
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 39,
+    "revisions_since": 41,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 40,
-    "revisions_7d": 3,
+    "revisions": 42,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-22T17:57:30Z",
+      "ts": "2026-12-23T20:15:38Z",
       "kind": "content",
-      "commit": "0d6684b",
-      "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
-      "message": "Merge pull request #2391"
+      "commit": "85cfc29",
+      "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
+      "message": "Merge pull request #855"
     },
     "last_update": {
-      "ts": "2026-12-22T17:57:30Z",
+      "ts": "2026-12-23T20:15:38Z",
       "kind": "content",
-      "commit": "0d6684b",
-      "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
-      "message": "Merge pull request #2391"
+      "commit": "85cfc29",
+      "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
+      "message": "Merge pull request #855"
     },
     "self_reported": "2026-12-10"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.4,
+    "score": 23.3,
     "active_days_7d": 7,
-    "changes_7d": 216,
-    "changes_14d": 259,
-    "housekeeping_7d": 3,
+    "changes_7d": 280,
+    "changes_14d": 323,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-23T16:25:39Z",
-      "commit": "d5fd874",
-      "commit_full": "d5fd8743e1df5bc9df7e01e8173420ab0df2d00e",
-      "subject": "Merge pull request #2983"
+      "ts": "2026-12-23T21:26:20Z",
+      "commit": "4d1055b",
+      "commit_full": "4d1055b5b12f2ccbf3a59d27b3394f2c2350ae79",
+      "subject": "Merge pull request #3031"
     },
-    "last_commit_ts": "2026-12-23T16:25:39Z",
+    "last_commit_ts": "2026-12-23T21:26:20Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       9,
@@ -489,7 +489,7 @@
       5,
       26,
       59,
-      72
+      136
     ],
     "days": [
       {
@@ -1622,20 +1622,20 @@
       },
       {
         "d": "2026-12-23",
-        "code": 72,
-        "other": 0,
+        "code": 136,
+        "other": 1,
         "samples": [
           {
-            "commit": "d5fd874",
-            "subject": "Merge pull request #2983"
+            "commit": "4d1055b",
+            "subject": "Merge pull request #3031"
           },
           {
-            "commit": "9ef60b7",
-            "subject": "Merge pull request #2193"
+            "commit": "905904a",
+            "subject": "Merge pull request #3043"
           },
           {
-            "commit": "e29f3ff",
-            "subject": "Merge pull request #2993"
+            "commit": "38fe718",
+            "subject": "Merge pull request #3044"
           }
         ]
       }
@@ -2756,7 +2756,53 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "795d7ed",
+      "commit_full": "795d7edc8f248f1548c943f8172e16dfd20813d9",
+      "commit_date": "2026-12-23T20:15:38Z",
+      "ts": "2026-12-23T20:15:38Z",
+      "message": "Merge pull request #1625",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-10",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
+    },
+    {
+      "commit": "85cfc29",
+      "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
+      "commit_date": "2026-12-23T20:15:38Z",
+      "ts": "2026-12-23T20:15:38Z",
+      "message": "Merge pull request #855",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-10",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-23T18:01:18+00:00"
+  "updated_at": "2026-12-23T22:40:44+00:00"
 }

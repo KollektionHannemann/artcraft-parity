@@ -19,6 +19,28 @@
   ],
   "latest_events": [
     {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "type": "release",
+      "ts": "2026-12-23T22:25:33Z",
+      "tag": "v0.22.0-nightly.20261223.51424123926.1.gced7afaff157",
+      "kind": "patch",
+      "changes": null,
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.22.0-nightly.20261223.51424123926.1.gced7afaff157",
+      "prerelease": true
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "type": "release",
+      "ts": "2026-12-23T18:06:07Z",
+      "tag": "v0.22.0",
+      "kind": null,
+      "changes": 668,
+      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.22.0",
+      "prerelease": false
+    },
+    {
       "id": "fontcraft",
       "name": "FontCraft",
       "type": "release",
@@ -400,17 +422,6 @@
       "prerelease": false
     },
     {
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "type": "release",
-      "ts": "2026-12-21T08:47:14Z",
-      "tag": "v0.21.0-nightly.20261221.50747801072.1.g8edd3f0ab674",
-      "kind": null,
-      "changes": null,
-      "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261221.50747801072.1.g8edd3f0ab674",
-      "prerelease": true
-    },
-    {
       "id": "loopcraft",
       "name": "LoopCraft",
       "type": "release",
@@ -442,35 +453,18 @@
       "changes": null,
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261221.50705357076.1.g3551bfe16af9",
       "prerelease": true
-    },
-    {
-      "id": "notecraft",
-      "name": "NoteCraft",
-      "type": "release",
-      "ts": "2026-12-20T13:49:40Z",
-      "tag": "v0.0.40",
-      "kind": "patch",
-      "changes": 5,
-      "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.40",
-      "prerelease": false
     }
   ],
   "release_waves": [
     {
       "day": "2026-12-23",
-      "apps": 2,
-      "changes": 0,
-      "largest": null
-    },
-    {
-      "day": "2026-12-22",
       "apps": 3,
-      "changes": 10,
+      "changes": 668,
       "largest": {
-        "id": "notecraft",
-        "name": "NoteCraft",
-        "tag": "v0.0.42",
-        "changes": 6
+        "id": "wordcraft",
+        "name": "WordCraft",
+        "tag": "v0.22.0",
+        "changes": 668
       }
     }
   ],
@@ -548,18 +542,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 37.4,
+        "score": 37.8,
         "active_days_7d": 7,
-        "changes_7d": 1207,
-        "changes_14d": 1908,
+        "changes_7d": 1241,
+        "changes_14d": 1942,
         "housekeeping_7d": 31,
         "last_code_change": {
-          "ts": "2026-12-23T17:44:08Z",
-          "commit": "2452885",
-          "commit_full": "2452885a543485443301459c8e7c6ea7156d9024",
-          "subject": "Edit Colors: a recolored image keeps the resolution its file declares (#14193)"
+          "ts": "2026-12-23T22:22:00Z",
+          "commit": "239cc15",
+          "commit_full": "239cc15cb622cd3f0d00361d6b8ca37543364c92",
+          "subject": "Recolor Artwork: colors in rows left alone keep their spot and global swatches (#14173)"
         },
-        "last_commit_ts": "2026-12-23T17:44:08Z",
+        "last_commit_ts": "2026-12-23T22:22:00Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           81,
@@ -575,7 +569,7 @@
           152,
           237,
           442,
-          111
+          145
         ]
       },
       "release": {
@@ -771,7 +765,7 @@
       "parity": {
         "tracked_since": "2026-10-10T18:11:53Z",
         "value_since": "2026-12-19T12:01:06Z",
-        "releases_since": 0,
+        "releases_since": 1,
         "releases_since_capped": false,
         "revisions_since": 4,
         "hours_since": null,
@@ -811,18 +805,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 12.7,
+        "score": 13.2,
         "active_days_7d": 5,
-        "changes_7d": 62,
-        "changes_14d": 62,
+        "changes_7d": 67,
+        "changes_14d": 67,
         "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-23T14:53:33Z",
-          "commit": "ced7afa",
-          "commit_full": "ced7afaff157ba4f6e516fec3a3fc3f765fac771",
-          "subject": "Exercise title bar command search from a mouse click through Enter"
+          "ts": "2026-12-23T22:10:38Z",
+          "commit": "d31073f",
+          "commit_full": "d31073ffd336f1b61dc43c1dfbfd777f93de3398",
+          "subject": "Merge #11840 into main"
         },
-        "last_commit_ts": "2026-12-23T14:53:33Z",
+        "last_commit_ts": "2026-12-23T22:10:38Z",
         "repo_since": "2026-10-06T00:23:39Z",
         "window": [
           0,
@@ -838,22 +832,23 @@
           19,
           6,
           20,
-          10
+          15
         ]
       },
       "release": {
-        "tag": "v0.21.0-nightly.20261222.50995977910.1.gaaae1ea34204",
-        "name": "wordcraft Nightly v0.21.0-nightly.20261222.50995977910.1.gaaae1ea34204",
-        "ts": "2026-12-22T09:15:29Z",
-        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261222.50995977910.1.gaaae1ea34204",
-        "changes": null,
-        "new_contributors": null,
+        "tag": "v0.22.0",
+        "name": "WordCraft v0.22.0",
+        "ts": "2026-12-23T18:06:07Z",
+        "url": "https://github.com/storytold/wordcraft/releases/tag/v0.22.0",
+        "changes": 668,
+        "new_contributors": 11,
         "platforms": [
           "macOS",
           "Windows",
-          "Linux"
+          "Linux",
+          "Web"
         ],
-        "prerelease": true,
+        "prerelease": false,
         "source": "release",
         "kind": null
       },
@@ -943,18 +938,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.1,
+        "score": 17.5,
         "active_days_7d": 3,
-        "changes_7d": 103,
-        "changes_14d": 277,
-        "housekeeping_7d": 2,
+        "changes_7d": 111,
+        "changes_14d": 285,
+        "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2026-12-23T16:35:18Z",
-          "commit": "c2556b6",
-          "commit_full": "c2556b63bf38e473f057d404322933d774e87b9f",
-          "subject": "Merge pull request #6490"
+          "ts": "2026-12-23T20:25:06Z",
+          "commit": "cadff78",
+          "commit_full": "cadff78c6265a6866ef62f2d2383ca822165e930",
+          "subject": "Fix the build: adapt the engine to harfrust 0.16 and jiff 1.1 (#6687)"
         },
-        "last_commit_ts": "2026-12-23T16:35:18Z",
+        "last_commit_ts": "2026-12-23T20:26:34Z",
         "repo_since": "2026-09-30T14:04:12Z",
         "window": [
           39,
@@ -970,7 +965,7 @@
           0,
           29,
           44,
-          30
+          38
         ]
       },
       "release": {
@@ -1067,18 +1062,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 4.9,
+        "score": 5.1,
         "active_days_7d": 4,
-        "changes_7d": 20,
-        "changes_14d": 21,
+        "changes_7d": 21,
+        "changes_14d": 22,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-22T01:54:47Z",
-          "commit": "323d345",
-          "commit_full": "323d3456cd12bc3e4134421c413b636dd5064d9b",
-          "subject": "Merge pull request #4830"
+          "ts": "2026-12-22T03:57:12Z",
+          "commit": "5a1dcee",
+          "commit_full": "5a1dcee991cd920338c7fa9eb81d4581a9d2da61",
+          "subject": "Merge pull request #5018"
         },
-        "last_commit_ts": "2026-12-22T01:54:47Z",
+        "last_commit_ts": "2026-12-22T03:57:12Z",
         "repo_since": "2026-09-30T09:22:00Z",
         "window": [
           0,
@@ -1093,7 +1088,7 @@
           8,
           0,
           0,
-          3,
+          4,
           0
         ]
       },
@@ -1509,18 +1504,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.0,
+        "score": 15.3,
         "active_days_7d": 6,
-        "changes_7d": 93,
-        "changes_14d": 93,
+        "changes_7d": 96,
+        "changes_14d": 96,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2026-12-23T17:56:33Z",
-          "commit": "3604856",
-          "commit_full": "360485646c3d0992a4edcc0038b4faa8e0f18a43",
-          "subject": "Merge #10908 into main"
+          "ts": "2026-12-23T21:29:02Z",
+          "commit": "507612a",
+          "commit_full": "507612a8bd554ce750910e6e01d0bec2460cef95",
+          "subject": "M12: Validate full ISO dates before FormCalc conversion (#8342)"
         },
-        "last_commit_ts": "2026-12-23T17:56:33Z",
+        "last_commit_ts": "2026-12-23T21:29:02Z",
         "repo_since": "2026-09-30T09:17:08Z",
         "window": [
           0,
@@ -1536,7 +1531,7 @@
           11,
           6,
           38,
-          12
+          15
         ]
       },
       "release": {
@@ -1996,14 +1991,14 @@
         "active_days_7d": 7,
         "changes_7d": 167,
         "changes_14d": 220,
-        "housekeeping_7d": 7,
+        "housekeeping_7d": 8,
         "last_code_change": {
           "ts": "2026-12-23T17:27:10Z",
           "commit": "7eb175e",
           "commit_full": "7eb175e42568f992d554cd653ff44abd2029309a",
           "subject": "Merge #4685 into main"
         },
-        "last_commit_ts": "2026-12-23T17:27:10Z",
+        "last_commit_ts": "2026-12-23T18:10:41Z",
         "repo_since": "2026-10-01T16:48:39Z",
         "window": [
           7,
@@ -2083,7 +2078,7 @@
         "value_since": "2026-10-10T18:08:49Z",
         "releases_since": 0,
         "releases_since_capped": false,
-        "revisions_since": 39,
+        "revisions_since": 41,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -2091,39 +2086,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 40,
-        "revisions_7d": 3,
+        "revisions": 42,
+        "revisions_7d": 5,
         "last_revision": {
-          "ts": "2026-12-22T17:57:30Z",
+          "ts": "2026-12-23T20:15:38Z",
           "kind": "content",
-          "commit": "0d6684b",
-          "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
-          "message": "Merge pull request #2391"
+          "commit": "85cfc29",
+          "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
+          "message": "Merge pull request #855"
         },
         "last_update": {
-          "ts": "2026-12-22T17:57:30Z",
+          "ts": "2026-12-23T20:15:38Z",
           "kind": "content",
-          "commit": "0d6684b",
-          "commit_full": "0d6684b11a751465f1a3367424166c93cc543e63",
-          "message": "Merge pull request #2391"
+          "commit": "85cfc29",
+          "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
+          "message": "Merge pull request #855"
         },
         "self_reported": "2026-12-10"
       },
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 22.4,
+        "score": 23.3,
         "active_days_7d": 7,
-        "changes_7d": 216,
-        "changes_14d": 259,
-        "housekeeping_7d": 3,
+        "changes_7d": 280,
+        "changes_14d": 323,
+        "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-23T16:25:39Z",
-          "commit": "d5fd874",
-          "commit_full": "d5fd8743e1df5bc9df7e01e8173420ab0df2d00e",
-          "subject": "Merge pull request #2983"
+          "ts": "2026-12-23T21:26:20Z",
+          "commit": "4d1055b",
+          "commit_full": "4d1055b5b12f2ccbf3a59d27b3394f2c2350ae79",
+          "subject": "Merge pull request #3031"
         },
-        "last_commit_ts": "2026-12-23T16:25:39Z",
+        "last_commit_ts": "2026-12-23T21:26:20Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
           9,
@@ -2139,7 +2134,7 @@
           5,
           26,
           59,
-          72
+          136
         ]
       },
       "release": {
@@ -2164,11 +2159,11 @@
           "v": 40.0
         },
         {
-          "t": "2026-12-22T17:57:30Z",
+          "t": "2026-12-23T20:15:38Z",
           "v": 40.0
         }
       ],
-      "history_len": 40
+      "history_len": 42
     },
     {
       "repo_url": "https://github.com/storytold/cadcraft",
@@ -2322,7 +2317,7 @@
         "value_since": "2026-10-12T18:17:00Z",
         "releases_since": 12,
         "releases_since_capped": true,
-        "revisions_since": 284,
+        "revisions_since": 285,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -2330,39 +2325,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 289,
-        "revisions_7d": 2,
+        "revisions": 290,
+        "revisions_7d": 3,
         "last_revision": {
-          "ts": "2026-12-22T19:53:49Z",
+          "ts": "2026-12-23T19:33:53Z",
           "kind": "content",
-          "commit": "d5e5381",
-          "commit_full": "d5e5381eac082f5f16236cc67db2f9e818584348",
-          "message": "B11: a CASA and DASA security baseline, and a gate for every change (#3150)"
+          "commit": "3ecee29",
+          "commit_full": "3ecee29c6bc9dbc7df9391469afdf6b577aad621",
+          "message": "B11: close the gaps of the CASA and DASA baseline (#3159)"
         },
         "last_update": {
-          "ts": "2026-12-22T19:53:49Z",
+          "ts": "2026-12-23T19:33:53Z",
           "kind": "content",
-          "commit": "d5e5381",
-          "commit_full": "d5e5381eac082f5f16236cc67db2f9e818584348",
-          "message": "B11: a CASA and DASA security baseline, and a gate for every change (#3150)"
+          "commit": "3ecee29",
+          "commit_full": "3ecee29c6bc9dbc7df9391469afdf6b577aad621",
+          "message": "B11: close the gaps of the CASA and DASA baseline (#3159)"
         },
         "self_reported": "2026-12-13"
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 18.9,
+        "score": 19.6,
         "active_days_7d": 7,
-        "changes_7d": 158,
-        "changes_14d": 208,
+        "changes_7d": 162,
+        "changes_14d": 212,
         "housekeeping_7d": 13,
         "last_code_change": {
-          "ts": "2026-12-23T16:10:13Z",
-          "commit": "0b98b38",
-          "commit_full": "0b98b38681e39339748fecaca64d0ba6a1ea9010",
-          "subject": "#2668: After moving or deleting, go on the way the arrow keys were going, by default (#2671)"
+          "ts": "2026-12-23T21:00:45Z",
+          "commit": "04be4d3",
+          "commit_full": "04be4d35179ec6f015729dfd952b5d5ad43f08c3",
+          "subject": "Merge commit from fork"
         },
-        "last_commit_ts": "2026-12-23T16:10:13Z",
+        "last_commit_ts": "2026-12-23T21:00:45Z",
         "repo_since": "2026-10-12T18:17:00Z",
         "window": [
           13,
@@ -2378,7 +2373,7 @@
           32,
           20,
           28,
-          5
+          9
         ]
       },
       "release": {
@@ -2404,11 +2399,11 @@
           "v": 25.0
         },
         {
-          "t": "2026-12-22T19:53:49Z",
+          "t": "2026-12-23T19:33:53Z",
           "v": 25.0
         }
       ],
-      "history_len": 289
+      "history_len": 290
     },
     {
       "repo_url": "https://github.com/storytold/materialcraft",
@@ -2468,18 +2463,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 8.3,
+        "score": 8.9,
         "active_days_7d": 7,
-        "changes_7d": 20,
-        "changes_14d": 39,
+        "changes_7d": 21,
+        "changes_14d": 40,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-23T06:15:26Z",
-          "commit": "0211cb8",
-          "commit_full": "0211cb806cdbb03fa717612d946b310410b4c921",
-          "subject": "Combined review — Vangel, Yoriswind and erispe (13 PRs) (#553)"
+          "ts": "2026-12-23T18:07:47Z",
+          "commit": "0fdb194",
+          "commit_full": "0fdb194ed159209a980e29fe563b34874ba871f3",
+          "subject": "nightly: keep embedded HDR panoramas out of the web build (WASM over 24 MiB) (#555)"
         },
-        "last_commit_ts": "2026-12-23T06:15:26Z",
+        "last_commit_ts": "2026-12-23T18:07:47Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
           1,
@@ -2495,7 +2490,7 @@
           2,
           2,
           1,
-          1
+          2
         ]
       },
       "release": {
@@ -2684,18 +2679,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 41.0,
+        "score": 41.3,
         "active_days_7d": 7,
-        "changes_7d": 1581,
-        "changes_14d": 3523,
+        "changes_7d": 1661,
+        "changes_14d": 3603,
         "housekeeping_7d": 29,
         "last_code_change": {
-          "ts": "2026-12-23T17:05:03Z",
-          "commit": "846eaa3",
-          "commit_full": "846eaa39a76f2aed62209b62d577c50c798ec78c",
-          "subject": "Merge #36980: Kernel: a round bar lying across the turning axis sweeps a solid instead of being refused"
+          "ts": "2026-12-23T22:04:05Z",
+          "commit": "c72e97c",
+          "commit_full": "c72e97cac71f68bc803810ef8b4b2cf04eebd583",
+          "subject": "Merge #38287: Pattern and Mirror: a copied fillet or chamfer is rounded again where the copy's corners have another radius (takes #27935 out)"
         },
-        "last_commit_ts": "2026-12-23T17:05:03Z",
+        "last_commit_ts": "2026-12-23T22:04:05Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           394,
@@ -2711,7 +2706,7 @@
           161,
           203,
           451,
-          386
+          466
         ]
       },
       "release": {
@@ -2780,18 +2775,18 @@
       "milestone": null,
       "activity": {
         "level": "quiet",
-        "score": 3.3,
-        "active_days_7d": 2,
-        "changes_7d": 7,
-        "changes_14d": 8,
+        "score": 4.9,
+        "active_days_7d": 3,
+        "changes_7d": 9,
+        "changes_14d": 10,
         "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2026-12-22T19:46:43Z",
-          "commit": "f6737c5",
-          "commit_full": "f6737c57e8c634930978ac9beac43f07da872c40",
-          "subject": "Merge #977 into main"
+          "ts": "2026-12-23T22:17:26Z",
+          "commit": "b7c4984",
+          "commit_full": "b7c4984d8405c4acc3a69d625372a918288a9334",
+          "subject": "fix(ui): attach document tabs and edit bar to the Stage (#880)"
         },
-        "last_commit_ts": "2026-12-22T19:46:43Z",
+        "last_commit_ts": "2026-12-23T22:17:26Z",
         "repo_since": "2026-11-06T06:58:25Z",
         "window": [
           1,
@@ -2807,7 +2802,7 @@
           0,
           4,
           3,
-          0
+          2
         ]
       },
       "release": {
@@ -2875,18 +2870,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 14.7,
+        "score": 13.8,
         "active_days_7d": 6,
-        "changes_7d": 54,
-        "changes_14d": 90,
-        "housekeeping_7d": 1,
+        "changes_7d": 42,
+        "changes_14d": 78,
+        "housekeeping_7d": 2,
         "last_code_change": {
-          "ts": "2026-12-23T16:27:05Z",
-          "commit": "7447db7",
-          "commit_full": "7447db787d53a27d92d9f180d4d61f2b91772b30",
-          "subject": "Keep a merge train car going when one of its pull requests is merged by hand (#2202)"
+          "ts": "2026-12-23T20:46:44Z",
+          "commit": "84ba4e5",
+          "commit_full": "84ba4e5e397fcb6f4678108a41ffa4d2b8532c1a",
+          "subject": "Merge train repin: leave packages the upstream does not touch alone in Cargo.lock (#2221)"
         },
-        "last_commit_ts": "2026-12-23T16:27:05Z",
+        "last_commit_ts": "2026-12-23T20:46:44Z",
         "repo_since": "2026-11-02T14:36:17Z",
         "window": [
           1,
@@ -2901,8 +2896,8 @@
           1,
           9,
           4,
-          11,
-          26
+          14,
+          11
         ]
       },
       "release": null,
@@ -3047,18 +3042,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 14.1,
+        "score": 14.4,
         "active_days_7d": 6,
-        "changes_7d": 57,
-        "changes_14d": 84,
+        "changes_7d": 59,
+        "changes_14d": 86,
         "housekeeping_7d": 4,
         "last_code_change": {
-          "ts": "2026-12-23T00:45:23Z",
-          "commit": "a211239",
-          "commit_full": "a211239a4af6b25a1d7ed3b62441b1802e9e5c7c",
-          "subject": "feat(view): wire View > Presentation Mode with Escape exit"
+          "ts": "2026-12-23T21:21:19Z",
+          "commit": "11e4018",
+          "commit_full": "11e40181ab2faeaa18e273d09d1e03c352664a2e",
+          "subject": "chore(release): bump StencilCraft to 0.1.1 (#362)"
         },
-        "last_commit_ts": "2026-12-23T00:45:23Z",
+        "last_commit_ts": "2026-12-23T21:21:19Z",
         "repo_since": "2026-10-29T14:30:36Z",
         "window": [
           4,
@@ -3074,7 +3069,7 @@
           1,
           4,
           23,
-          9
+          11
         ]
       },
       "release": {
@@ -3261,18 +3256,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.8,
+        "score": 15.9,
         "active_days_7d": 7,
-        "changes_7d": 47,
-        "changes_14d": 149,
-        "housekeeping_7d": 10,
+        "changes_7d": 48,
+        "changes_14d": 150,
+        "housekeeping_7d": 11,
         "last_code_change": {
-          "ts": "2026-12-23T17:29:05Z",
-          "commit": "ece40a3",
-          "commit_full": "ece40a3af67ec128870f2c915920a81647eed659",
-          "subject": "Skip desktop cloud-folder discovery in the browser (#1071)"
+          "ts": "2026-12-23T21:05:54Z",
+          "commit": "e4c7cee",
+          "commit_full": "e4c7ceeb633fff6241f1d49641187fc92d957f31",
+          "subject": "fix(store): deleting a page on Windows no longer fails because its folder is busy for a moment (#1212)"
         },
-        "last_commit_ts": "2026-12-23T17:29:05Z",
+        "last_commit_ts": "2026-12-23T22:30:07Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
           26,
@@ -3288,7 +3283,7 @@
           2,
           9,
           12,
-          10
+          11
         ]
       },
       "release": {
@@ -3476,18 +3471,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 19.2,
+        "score": 19.4,
         "active_days_7d": 5,
-        "changes_7d": 314,
-        "changes_14d": 314,
+        "changes_7d": 317,
+        "changes_14d": 317,
         "housekeeping_7d": 18,
         "last_code_change": {
-          "ts": "2026-12-23T06:29:41Z",
-          "commit": "03a3857",
-          "commit_full": "03a38577b2ec21d5235e05bb39ede34cb3ec520d",
-          "subject": "Include new_coverage and new_duplicated_lines_density in nightly signing policy (#387)"
+          "ts": "2026-12-23T22:42:04Z",
+          "commit": "a296a6a",
+          "commit_full": "a296a6abb796e333ca1233fda41bb17fed84f96b",
+          "subject": "Add a serial terminal to the console, and serial-send to the CLI and MCP (#401)"
         },
-        "last_commit_ts": "2026-12-23T06:29:41Z",
+        "last_commit_ts": "2026-12-23T22:42:04Z",
         "repo_since": "2026-12-19T03:37:00Z",
         "window": [
           0,
@@ -3503,7 +3498,7 @@
           138,
           28,
           109,
-          23
+          26
         ]
       },
       "release": {
@@ -3533,5 +3528,5 @@
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2026-12-23T18:03:12+00:00"
+  "generated_at": "2026-12-23T22:43:49+00:00"
 }
