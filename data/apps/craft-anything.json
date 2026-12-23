@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "f28af4e",
-  "latest_commit_date": "2026-12-23T10:32:12+05:30",
-  "latest_message": "List a tail call where it is, not at the function's end (#3245)",
+  "latest_commit": "7d7a8dc",
+  "latest_commit_date": "2026-12-23T21:28:56+05:30",
+  "latest_message": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,38 +46,38 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 26,
+    "revisions_7d": 35,
     "last_revision": {
-      "ts": "2026-12-23T05:02:12Z",
+      "ts": "2026-12-23T15:58:56Z",
       "kind": "content",
-      "commit": "f28af4e",
-      "commit_full": "f28af4e9c2b852ea3386985c1c05ed7baa9d5296",
-      "message": "List a tail call where it is, not at the function's end (#3245)"
+      "commit": "7d7a8dc",
+      "commit_full": "7d7a8dc8af374479e309e480229d816f6f7d0bc0",
+      "message": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)"
     },
     "last_update": {
-      "ts": "2026-12-23T05:02:12Z",
+      "ts": "2026-12-23T15:58:56Z",
       "kind": "content",
-      "commit": "f28af4e",
-      "commit_full": "f28af4e9c2b852ea3386985c1c05ed7baa9d5296",
-      "message": "List a tail call where it is, not at the function's end (#3245)"
+      "commit": "7d7a8dc",
+      "commit_full": "7d7a8dc8af374479e309e480229d816f6f7d0bc0",
+      "message": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.7,
+    "score": 15.6,
     "active_days_7d": 6,
-    "changes_7d": 59,
-    "changes_14d": 107,
+    "changes_7d": 72,
+    "changes_14d": 120,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-23T05:48:17Z",
-      "commit": "1b08a29",
-      "commit_full": "1b08a293b8555c410e042890ef94f8342b6d776c",
-      "subject": "fix(mcp): normalize boolean JSON Schema nodes for strict hosts (#3149)"
+      "ts": "2026-12-23T15:58:56Z",
+      "commit": "7d7a8dc",
+      "commit_full": "7d7a8dc8af374479e309e480229d816f6f7d0bc0",
+      "subject": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)"
     },
-    "last_commit_ts": "2026-12-23T05:48:17Z",
+    "last_commit_ts": "2026-12-23T15:58:56Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
       4,
@@ -93,7 +93,7 @@
       0,
       13,
       16,
-      14
+      27
     ],
     "days": [
       {
@@ -900,20 +900,20 @@
       },
       {
         "d": "2026-12-23",
-        "code": 14,
+        "code": 27,
         "other": 0,
         "samples": [
           {
-            "commit": "1b08a29",
-            "subject": "fix(mcp): normalize boolean JSON Schema nodes for strict hosts (#3149)"
+            "commit": "7d7a8dc",
+            "subject": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)"
           },
           {
-            "commit": "f28af4e",
-            "subject": "List a tail call where it is, not at the function's end (#3245)"
+            "commit": "0a73116",
+            "subject": "Find a game's archives at any depth and say what couldn't be read (#3213)"
           },
           {
-            "commit": "b9f34e7",
-            "subject": "Write the original files of an index source map (R3.12) (#3212)"
+            "commit": "2949c2b",
+            "subject": "Tell a coding agent which answers carry text from the target (R1.6) (#3249)"
           }
         ]
       }
@@ -1115,69 +1115,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-03T08:48:57Z",
-      "kind": "content",
-      "commit": "888f75b",
-      "commit_full": "888f75b3f16a5d4a6572adc9d60ac53bb17aacd6",
-      "message": "Help models correct rejected tool argument types (#546)"
-    },
-    {
-      "ts": "2026-11-03T08:51:05Z",
-      "kind": "content",
-      "commit": "f307d39",
-      "commit_full": "f307d39480ec0aa5ce23ebcc50c0de8e9bbc8223",
-      "message": "Retry builder turns from typed failures, including stateless backends (#552)"
-    },
-    {
-      "ts": "2026-11-03T12:31:22Z",
-      "kind": "content",
-      "commit": "48759fb",
-      "commit_full": "48759fb5fccde45405c2db29d162ac55edbc6562",
-      "message": "Stop unchanged rebuilds after two turns across runs (#557)"
-    },
-    {
-      "ts": "2026-11-03T12:53:16Z",
-      "kind": "content",
-      "commit": "1d66a6b",
-      "commit_full": "1d66a6ba4b0e1de161b18ced8fc4c4504b2153d1",
-      "message": "Choose OpenCode models and thinking depth locally or over SSH (#413)"
-    },
-    {
-      "ts": "2026-11-03T12:58:08Z",
-      "kind": "content",
-      "commit": "0eea78d",
-      "commit_full": "0eea78d7aa50a4943c8cf60c1a3dcadf0d85e658",
-      "message": "Read HTML pages' scripts and preloads correctly in more cases (#645)"
-    },
-    {
-      "ts": "2026-11-03T13:07:33Z",
-      "kind": "content",
-      "commit": "3ee1642",
-      "commit_full": "3ee164277023a3d76a3859f5796782eba6260f3f",
-      "message": "Serve previews only to this computer, stream their files and bound their connections (#649)"
-    },
-    {
-      "ts": "2026-11-03T13:14:49Z",
-      "kind": "content",
-      "commit": "b9c4c53",
-      "commit_full": "b9c4c53099fecc493c87617bf92908fab77a8bda",
-      "message": "Find Hermes Agent's native Windows install when the app's PATH is older than it (#585)"
-    },
-    {
-      "ts": "2026-11-03T13:15:01Z",
-      "kind": "content",
-      "commit": "78e1f7d",
-      "commit_full": "78e1f7dce0e440b514c4673ba0b91c42b7903d27",
-      "message": "Say where a program is when it is there but can't start, instead of \"isn't installed\" (#583)"
-    },
-    {
-      "ts": "2026-11-03T13:25:48Z",
-      "kind": "content",
-      "commit": "82856a3",
-      "commit_full": "82856a30b2e464018616bcbb5822927ce241f0bc",
-      "message": "Redact HAR reports more thoroughly and count their bodies correctly (#648)"
-    },
     {
       "ts": "2026-11-03T13:29:18Z",
       "kind": "content",
@@ -8114,8 +8051,71 @@
       "commit": "f28af4e",
       "commit_full": "f28af4e9c2b852ea3386985c1c05ed7baa9d5296",
       "message": "List a tail call where it is, not at the function's end (#3245)"
+    },
+    {
+      "ts": "2026-12-23T14:50:35Z",
+      "kind": "content",
+      "commit": "57e6a7f",
+      "commit_full": "57e6a7f05a357286fe55a2fbc02348b6a1956ca2",
+      "message": "Show re-exported, weak, upward and delayed Mach-O libraries as such (#3211)"
+    },
+    {
+      "ts": "2026-12-23T15:16:11Z",
+      "kind": "content",
+      "commit": "35cea37",
+      "commit_full": "35cea37c99d8d622a1cf8bf056a7988186b56966",
+      "message": "Don't send the builder to fix tests that were already failing (R2.7, #3118) (#3272)"
+    },
+    {
+      "ts": "2026-12-23T15:16:49Z",
+      "kind": "content",
+      "commit": "e69643a",
+      "commit_full": "e69643a73e33850cdf6eda42b497ab67c5cb92e3",
+      "message": "Show the cases of a switch in arm64 programs (R3.11) (#3266)"
+    },
+    {
+      "ts": "2026-12-23T15:17:02Z",
+      "kind": "content",
+      "commit": "aa7ec34",
+      "commit_full": "aa7ec34acc021d906b11912ab6ba53a0690f45ca",
+      "message": "Give text fields and dropdowns an edge that can be seen at rest (R2.9) (#3262)"
+    },
+    {
+      "ts": "2026-12-23T15:17:16Z",
+      "kind": "content",
+      "commit": "f706401",
+      "commit_full": "f706401b8a69acc6c185d23ada991d5cc327611a",
+      "message": "Test that real pictures reach each API whole and in their place (R5.4) (#3261)"
+    },
+    {
+      "ts": "2026-12-23T15:17:29Z",
+      "kind": "content",
+      "commit": "ad0c0f0",
+      "commit_full": "ad0c0f03c7c5e1c455921c608e55b69989e98bf5",
+      "message": "Show Windows functions whole when the compiler split them (R3.11) (#3255)"
+    },
+    {
+      "ts": "2026-12-23T15:17:42Z",
+      "kind": "content",
+      "commit": "2949c2b",
+      "commit_full": "2949c2b095243eaa98c4ef6ba948626eff1acac3",
+      "message": "Tell a coding agent which answers carry text from the target (R1.6) (#3249)"
+    },
+    {
+      "ts": "2026-12-23T15:17:55Z",
+      "kind": "content",
+      "commit": "0a73116",
+      "commit_full": "0a73116105bf7a475169d890568fc437eae8a9ae",
+      "message": "Find a game's archives at any depth and say what couldn't be read (#3213)"
+    },
+    {
+      "ts": "2026-12-23T15:58:56Z",
+      "kind": "content",
+      "commit": "7d7a8dc",
+      "commit_full": "7d7a8dc8af374479e309e480229d816f6f7d0bc0",
+      "message": "Read functions past instructions the disassembler doesn't know (R3.11) (#3258)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-23T11:04:04+00:00"
+  "updated_at": "2026-12-23T18:01:43+00:00"
 }
