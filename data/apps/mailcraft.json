@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/UCSLabs/mailcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/UCSLabs/mailcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "3ecee29",
-  "latest_commit_date": "2026-12-24T01:03:53+05:30",
-  "latest_message": "B11: close the gaps of the CASA and DASA baseline (#3159)",
+  "latest_commit": "bb11035",
+  "latest_commit_date": "2026-12-24T06:40:23Z",
+  "latest_message": "After v0.19.0: the published notes, and the documents' rows joined in (#3242)",
   "parsed": {
     "stage": "public beta",
     "next_stage": "leaving",
@@ -241,164 +241,164 @@
     ],
     "progress": [
       {
-        "date": "2026-12-13",
-        "text": "#2797: an Exchange server account whose server refuses to make the Archive because it has one reads the folder list from its start in the same full run, so that a folder an earlier list passed over is found and takes the mail waiting here; one that is here already as another folder (renamed or moved there to be the Archive) becomes the Archive, with the waiting mail, its folders, rules and favourites"
+        "date": "2026-12-22",
+        "text": "On Windows a graphics error at the start is no longer a panic (apps/mailcraft/src/graphicsstart.rs): the device's errors are noted, the other of DirectX 12 and OpenGL is tried (never OpenGL with an AMD graphics card), and when the window can't be drawn a message says so; a start without a window never counts as a working start of an update, one beside a window that runs never as a failed one, and none touches an update being installed. The 32-bit program, which ended at every start, draws with DirectX 12: our fork of wgpu 30.0.1 aligns a pipeline's description as a 32-bit program needs it. windows-start.yml starts both programs on a runner"
       },
       {
-        "date": "2026-12-13",
-        "text": "#1525: the browser build is reproducible, with a manifest of its files' hashes; its page runs under a strict Content-Security-Policy"
+        "date": "2026-12-22",
+        "text": "Gaps of the security baseline closed or narrowed: DLLs from System32 alone and Control Flow Guard on Windows, GPG signing ready for a key, pictures over https, the settings' names encrypted, passwords overwritten in memory, no paths in errors, the browser build's data removable, and the mailbox encrypted where its owner turns that on"
       },
       {
-        "date": "2026-12-13",
-        "text": "#1524: pictures on the web in a JMAP account whose server stores messages encrypted come through that server when it offers to fetch them, and never past it"
+        "date": "2026-12-22",
+        "text": "The security baseline covers CASA and DASA (ASA-WG v2.2.0), all 89 requirements, in docs/casa-requirements.md; a gate in AGENTS.md, cargo xtask baseline, a secret scan in CI, checks of the published files' hardening and signatures, and a scan of the browser build on a local server"
       },
       {
-        "date": "2026-12-13",
-        "text": "#1520: JMAP servers that store every message encrypted and list little of one: asked only for what they list, and the message itself says the rest once it is open"
+        "date": "2026-12-22",
+        "text": "#775: Find a Time (crates/engine/src/syncdriver/freebusy.rs) asks the account's row whether its server can say when other people are busy (AccountRow::canseeattendeesfreebusy), in place of a rule of its own: a personal Outlook.com account, which Microsoft refuses, is no longer asked every half a minute, and the page says why; for a calendar another kind of server keeps it no longer says that it is on this computer"
       },
       {
-        "date": "2026-12-12",
-        "text": "#2616: rules that wait for their turn bring in the calendar parts, header lines and pictures they read when those are kept on disk, within the rules' work and the memory budget, and wait on when one can't be read now, instead of passing the message over for good"
+        "date": "2026-12-22",
+        "text": "#3174: Exchange server accounts: a folder is renamed with its change key, and deleted beside a namesake in Deleted Items"
       },
       {
-        "date": "2026-12-12",
-        "text": "#209: reading calendars from a calendar server (CalDAV) is on by default in the desktop app, as a preview: read-only, nothing asked of any server until the owner sets one up in File › Info, contacts not read yet, an invitation still answered by mail, iCloud's app-specific password said where a password is typed; MAILCRAFTDAV=0 turns it off, and sending changes has a switch of its own, still off"
+        "date": "2026-12-22",
+        "text": "#3141: the check before a folder is deleted for good on an Exchange server (AU3-H7) reads the folder list of the store the run is of, so a folder deleted for good in the mailbox's online archive is found there and deleted on the server, or kept and brought back when the server holds in it or under it what wasn't shown here; it read the mailbox's list, never found the folder, and the deletion was dropped as done with the folder still on the server. In both stores a folder under it that isn't a mail folder (a calendar, or a class of another program's, which can hold mail) now keeps it, where the check passed over that one and it was deleted unseen; so does a mail folder whose place the list doesn't say, and one moved under it while the list is read. A folder the list names but can't take in is no longer taken for gone, and after a busy server's wait the check is made again before the deletion is. A page of a folder's items is read as the last by the same rule as one of the folder list (#3001): 0 in IncludesLastItemInRange was taken for the last page, so the check missed the mail on the pages after it, and a run left that for the next one. An empty page that isn't the last and has the state it was asked from is an error now, so that a server that never writes true or 1 isn't asked for the same page thousands of times. An answer without the flag still ends a run's read; the check reads on, in both lists, until a page brings nothing"
       },
       {
-        "date": "2026-12-12",
-        "text": "#209 D8: an IMAP account's contacts are read from its contacts server (CardDAV): each address book is a contacts folder of the account, read every quarter of an hour by its sync token or change tag and read-only until changes go up (D9). A contact goes only when the server says its card is gone or a whole listing doesn't name it; groups are passed over; each card is kept as it came, with its ETag, beside the mailbox; a contacts server in trouble holds up neither the calendars nor another account. A change of an account's servers takes only what was under a home that went, and no Undo reaches past it; Stop leaves nothing of the server's behind, whatever was undone before"
+        "date": "2026-12-22",
+        "text": "A contact's postal addresses over JMAP (#3105): an address another device adds or changes while a change to the addresses waits here stays on the card and is taken in beside the change; a people.edit that swaps two addresses' keys and edits them in the same command keeps neither key, so nothing hidden of one follows it to the other"
       },
       {
-        "date": "2026-12-12",
-        "text": "#2689: behind MAILCRAFTDAV=1, Find and the calendar read sign in to iCloud when its answer leaves Basic out (its own hosts, https, port 443 only); a saved address that is no calendar folder, or holds no calendars, is said in the status bar once and in File › Info as the address's trouble with Find named, and is asked again at growing intervals instead of every minute, until it is changed; an iCloud calendar home that fails no longer stops Find's search for contacts"
+        "date": "2026-12-22",
+        "text": "A contacts server's card that isn't all text (#3090): a contact deleted here whose card there has characters that can't be read as text (U+FFFD), and isn't the version last read, comes back and is said, as they all read alike and may hide somebody's change; a contacts or calendar server's document that grows past the size cap as text is one too large to read"
       },
       {
-        "date": "2026-12-12",
-        "text": "#2208: an IMAP account's folder that two complete folder listings in a row leave out (renamed or deleted on the server by another program) is settled at the end of a run that went through without a problem, once every listed folder has been read whole: removed, with what is under it, when it is empty or each of its messages has a copy with the same content in a folder the server still lists (what is kept only here, categories, follow-up, pinned, a to-do, goes to the copy); kept as a folder on this computer under \"Kept from\" and the account's address when it holds mail only this computer has; left as it is while anything is still owed to the server. Rules that filed into it are turned off. A folder list cut at its caps no longer counts as complete. The owner is told what went, what was kept and which rules were turned off"
+        "date": "2026-12-22",
+        "text": "Taking back an undo or a redo made after a move to another time zone (#3086): what that step changed is worked out once both sides are by one clock, so an event a download changed, brought or took away since the step keeps what the download did"
       },
       {
-        "date": "2026-12-12",
-        "text": "#1700: IMAP folder listing asks a server that offers SPECIAL-USE for its special-use flags (RETURN (SPECIAL-USE), RFC 6154), falling back to a plain LIST; the older \\Spam flag marks junk; a Sent, Deleted or Junk folder that follows no mailbox yet goes to the one the listing gives its job, never a new one made beside it"
+        "date": "2026-12-22",
+        "text": "#2956: a calendar or contacts folder typed with @ is found on a server that writes it %40 (Radicale does), and the other way round; what is kept is spelled as the server spells it, as before, and stays when the folder's address is typed the other way"
       },
       {
-        "date": "2026-12-12",
-        "text": "#1129: the Outlook step-in question remembers a no per account (Account Settings switch, File › Info Ask again)"
+        "date": "2026-12-21",
+        "text": "#3131: an Exchange server account's log names a refusal code that is exactly one of the names Microsoft publishes (ResponseCodeType, [MS-OXWSCDATA] 2.2.5.24; crates/ews/src/responsecodes.rs), where it said only \"a code not named in the log\"; anything else stays out of the log, however much it looks like a code. A contact with one address given a second is tested through a server stand-in that holds entries to the reference: EmailAddress1 written again, the new address under EmailAddress3, EmailAddress2 deleted, and no address change writes an entry empty (crates/ews/src/contactaddresstests.rs)"
       },
       {
-        "date": "2026-12-11",
-        "text": "IMAP: a sent message's copy that didn't reach the server's Sent folder waits to go up, carrying a marker; the next run looks for it in Sent before putting it there, and a message moved on meanwhile (also during the run) follows that copy; temporary refusals and a server that won't search are tried again a few runs at most, then the message is kept here only and the owner told; a message deleted for good or moved off the account meanwhile takes the copy with it; a Digitally signed message's copy goes up only as the signed bytes it went as, never unsigned and never with a file removed since (#2657)"
+        "date": "2026-12-21",
+        "text": "#3087: an Exchange (EWS) run's read of the folder list follows as many pages as the check before a folder is deleted for good (AU3-H7), at most 50 (it was 20), so a folder the check keeps on the server, having read a list of 21 to 50 pages to its end, comes back at the next read of the folder list afresh (in the same run when that run reads; a run that only goes up takes none in), where every read afresh stopped at 20 pages with \"Couldn't read the folders from the server\"; a list that never ends is now asked 50 times before that line (up to 100 when the server refuses the list's state part way), and a read afresh after a state the server no longer knows follows 50 pages of its own"
       },
       {
-        "date": "2026-12-11",
-        "text": "#2616: mail downloaded whole in the background counts against the 128 MiB memory budget as bodies brought in from disk do; once the autosave has written it, what is past the budget goes back to naming its content on disk, so a long Exchange (or Microsoft, JMAP, IMAP) download, the new mail (and mail read again) an IMAP Send/Receive takes in, and the copies rules make of downloaded mail, hold about the budget and its latest batch instead of everything it brought"
+        "date": "2026-12-21",
+        "text": "#2397: a subject, sender name or attachment name in ISO-2022-JP that the sender cut into pieces (several encoded-words, or RFC 2231 pieces) no longer shows a � where a cut fell inside Japanese text: a piece's closing escape sequence is left out when the next piece opens with one, which sets the state on its own (mailcraftcharset::append, used by decodewords and parseparams); other character sets are joined as before, and mail already here keeps what it was stored with"
       },
       {
-        "date": "2026-12-11",
-        "text": "#2603: a personal Microsoft account (Outlook.com, Hotmail, Live) sends its mail over SMTP instead of through Microsoft Graph, which Microsoft had started to bounce; an older sign-in is asked once for the permission, and the Outbox waits until then. Meeting mail (answers, invitations, cancellations, forwards) still goes through Graph"
+        "date": "2026-12-21",
+        "text": "#2301: on an Exchange server (EWS) account, a contact change deletes the e-mail, phone and address keys the contact leaves unused, and the empty parts of an address, with DeleteItemField instead of writing them empty, which a strict server may refuse; an address's country goes under contacts:PhysicalAddress:CountryOrRegion, the name the schema has for it (#2735)"
       },
       {
-        "date": "2026-12-11",
-        "text": "#2272: Wider signature tables keep their width inside auto-sized wrappers"
+        "date": "2026-12-20",
+        "text": "#3100: a message whose content file is surely gone (the folder whole, the file not there or of another length) is fetched whole again from a server that has it, at opening or once the window has looked, a protected one's original with it, and Remove Attachment is refused while a whole download waits; a file there at its length but damaged, a draft, a part removed here and local mail stay as they are"
       },
       {
-        "date": "2026-12-11",
-        "text": "#1928: a refused move of a Microsoft 365 or Exchange message that can't be put back (its server folder isn't one of the account's here) is asked once, not at every run; it stays where the owner put it until it is moved again"
+        "date": "2026-12-20",
+        "text": "#3056: mail from one of the owner's own aliases no longer warns \"Your own name\": an IMAP account's aliases count as the owner's own addresses, like the account's, for the sender warnings, the External tag and reactions; its send-as addresses (#1313) don't"
       },
       {
-        "date": "2026-12-10",
-        "text": "Post-quantum mailbox keys (#2336): mailcraft-keylock makes and checks keys of one profile, p1 (OpenPGP v6 with an SLH-DSA-SHAKE-256s primary and an ML-KEM-1024+X448 subkey, every signature over SHA3-512, RFC 9980), encrypts to them (v6 PKESK, SEIPD v2, AES-256-OCB) and checks a message by its packet headers alone; it writes and opens symmetric and public-key Key Locks (format version 1) and the SLH-DSA recovery verifier. The RFC 9980 test vectors and NIST's ACVP SLH-DSA-SHAKE-256s vectors run in its own tests."
+        "date": "2026-12-20",
+        "text": "#3001 (part 1): an Exchange (EWS) server's folder list reads IncludesLastFolderInRange as the xs:boolean it is: only true or 1 (with spaces around it, in any case) ends the list, and 0, like false, or any other text says more pages follow, so a server that writes 0 has its whole list read, still at most 20 pages, and the check before a folder is deleted for good (AU3-H7) reads on past it too, at most 50 pages, so a folder under it that only a later page lists keeps it on the server; an answer without the flag is still taken as the last page until #2589 settles that for message changes"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2290: File mailboxes preserve the distinction between meeting parts and ordinary calendar attachments when attachment bytes are on disk"
+        "date": "2026-12-20",
+        "text": "#2911: a read mark or flag changed here and not sent yet, in an ordinary IMAP folder of the account's own renamed or deleted on the server, no longer keeps that folder and every other gone folder of the account from being settled: once a complete listing has left the folder out, the change isn't asked of the server, and the next settling keeps the folder on this computer with the message as it is here (while settling leaves the folder as it is for its tree, a folder under it still listed or made here, say, the change waits on the message with no line). In a shared, unknown-owner or standard folder, which settling never takes, the change is asked for as before, and its error line still keeps the account's other gone folders from being settled"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2202: Gmail labels synced over IMAP stay in their folder tree when a parent label is missing"
+        "date": "2026-12-20",
+        "text": "#2857: a phone number, address or web page kept only here that takes a place the server let go is taken in only once its change can be noted; with the queue of contact changes full, or in a folder that may only be read, it stays, held out of that place by the entries the server let go (as many as it takes, two when two places go in one read) while the server's other changes are taken, and is no longer lost on the next read (Microsoft 365 and Exchange server accounts)"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2146: Waiting mail rules count loading saved message bodies against their work budget"
+        "date": "2026-12-20",
+        "text": "#2855: a message Outlook.com's mail server refuses for now (a 4xx, or a sign-in asked for in the middle of a session) still waits in the Outbox, and Send/Receive now says why, with its subject and the server's words, as for an IMAP account; a connection that is gone is still said once, by the run"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2141: Waiting mail rules stop after MailCraft removes its local data"
+        "date": "2026-12-20",
+        "text": "#2706: iCloud mail vouches for its sender: its run of Authentication-Results is read past the lines iCloud writes among them (X-ARC-Info, X-DMARC-Policy, X-DMARC-Info, Received-SPF, the BIMI lines), which stay on the message with the line after them; mail kept before is not read that way"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2140: The desktop checks whether mailbox servers need confirmation before running waiting mail rules"
+        "date": "2026-12-19",
+        "text": "#2594: who the owner wrote to (for the sender warnings) is brought up to date by reading, in a chunk of the mailbox that changed, only the sent messages that changed, not every one in it: 5.2 ms to 1.6 ms for one message changed in each of 20 chunks, the same people"
       },
       {
-        "date": "2026-12-10",
-        "text": "#2633: removing a Google account asks Google to revoke its access token as well as its refresh token (not while another account in the mailbox uses the same grant, and the account is removed whatever Google answers), and removing a Microsoft account offers Microsoft's page to end MailCraft's access there (not for a shared mailbox or an online archive, nor while another account signs in as the same Microsoft user); an access token is trusted for at most 24 hours after it was issued"
+        "date": "2026-12-19",
+        "text": "#2594: the message list's date headings find the time zone once per list, not once per message, and keep the day's group for the next message on the same day: a list of 100,000 messages 70 ms to 64 ms, the same headings"
       },
       {
-        "date": "2026-12-08",
-        "text": "#2432: Opening older mail keeps the folder counts and conversation index when it makes stored headers available. The message list is kept when its inputs stay the same."
+        "date": "2026-12-19",
+        "text": "#2594: the folder and account counts are carried through the chunks of the mailbox that changed since they were counted, when mail was taken in outside a command (a run, the background fetch), rather than counted over every message again: 45 ms to 0.08 ms after one message changed in 212,000"
       },
       {
-        "date": "2026-12-08",
-        "text": "The folder pane and the message list keep the widths the owner set when the window is made smaller and large again: only the owner's resize changes the width kept, a small window only limits what is drawn (#2547)"
+        "date": "2026-12-19",
+        "text": "#1173: the plain-text part takes a text link's address through safelink (appendplainrun, for paragraphs and table cells), as it already did a picture's and as the HTML part does: an address the HTML part leaves out (javascript:, cid: and the rest) is not written after the words, and one with spaces around it is written, and compared with the words, trimmed. Every way into the text already cleans its links, so what a message says is unchanged"
       },
       {
-        "date": "2026-12-08",
-        "text": "#2497: Native HTML table cells no longer hide their contents just because their maximum width is zero. Explicit visibility and clipping rules still apply."
+        "date": "2026-12-19",
+        "text": "#3061 brings All Accounts to Android. The app uses the desktop's All Accounts views for Inbox, Drafts, Sent Items, Deleted Items and Archive. A stripe on each row matches the account dot in the drawer."
       },
       {
-        "date": "2026-12-08",
-        "text": "#2478: iCloud accounts read the checks iCloud writes (one Authentication-Results per check, under five ids) as one server's word, only through its whole block in iCloud's order, so sender pictures and the warning for mail that failed its checks work there; a lone or partial block a sender could have written vouches for nothing. Behaviour change: iCloud mail split by an earlier version no longer vouches for its sender (no sender picture, no remembered-sender picture download) until it is downloaded again, as where its block ended wasn't kept; the same for a message whose block is followed by a line read into the message (Subject, From…)"
+        "date": "2026-12-19",
+        "text": "#3036: the contact form has every postal address of a contact, with a button to add one, and people.new / people.edit take them as addresses"
       },
       {
-        "date": "2026-12-07",
-        "text": "#2215: Base64 PNG, JPEG, GIF and WebP images in HTML signatures are carried as inline message parts in previews, composing, HTML drafts and outgoing mail, including signatures from linked files. Supported inline styles and image dimensions are kept (a <style> block is still dropped, #1652); the existing bounded image reader and HTML sanitizer remain in use."
+        "date": "2026-12-19",
+        "text": "Guided app passwords (#3028): Yahoo, AOL, iCloud and Fastmail get the steps and a link to the provider's own page on the password page, as Google does; a refused password opens them"
       },
       {
-        "date": "2026-12-07",
-        "text": "Message windows: Archive and Move to Folder file the open message and close on success; the toolbar works at narrow widths (#2342)"
+        "date": "2026-12-19",
+        "text": "The macOS menu bar acts on the window of its own that has the keyboard or is greyed there: a message window runs its own action row's commands on its message; selection and folder commands are greyed in every window of its own (crates/ui-egui/src/menubar.rs, #2937)"
       },
       {
-        "date": "2026-12-07",
-        "text": "#2326: Account Settings lets an IMAP account leave sent copies to a provider that saves SMTP messages automatically"
+        "date": "2026-12-19",
+        "text": "#2932: the folder pane draws the totals of Drafts, the Outbox and Junk Email in square brackets, as its own tests already said, so a Junk Email count that Mark All as Read leaves (it counts every message, read or not) isn't taken for unread mail"
       },
       {
-        "date": "2026-12-07",
-        "text": "The Fuzz workflow builds the picked targets once, in a job of its own with a build cache that only the weekly run and main write, and each target's job runs the program it built for its minute; the same targets, time, corpus, seeds and sanitizer, on a dated nightly"
+        "date": "2026-12-19",
+        "text": "#2907: the message being written checks the paragraph typed in for spelling when the typing pauses (0.6 s), not at every key: each key had the whole paragraph checked by the system's checker on the window's thread, which held typing back in long paragraphs"
       },
       {
-        "date": "2026-12-07",
-        "text": "CI on Linux no longer builds the workspace again after its tests: the doc-tests reuse the test build (build scripts and proc-macros are given no debuginfo outright, where cargo's default gave the crates the app also links a different profile in a build without the app), and the GNOME account linking tests run through nextest over the whole workspace instead of cargo test -p mailcraft, whose narrower features compiled two dozen crates again. The same tests run, the bus tests still one at a time"
+        "date": "2026-12-19",
+        "text": "Documents kept for a calendar or contacts server that the computer refuses to remove (#2816): said under Send/Receive problems with the folder; the folder is moved aside first and the removal tried again at every opening, what is left after a refused move is said but not tried again, and a Forget or change of server leaves the rest to the next whole reading"
       },
       {
-        "date": "2026-12-07",
-        "text": "#2424: the mailbox file goes to format 5, so a build that doesn't know a message's Encrypt, Sign and kept-here state refuses the file instead of sending in the clear what was to go Encrypted"
+        "date": "2026-12-19",
+        "text": "#2786: an IMAP account's IDLE watch keeps its count when the server says EXPUNGE or EXISTS as IDLE is renewed (after DONE, or before the server's go-ahead), so the next new message is announced within moments instead of at the next Send/Receive; lines said before the go-ahead count against the connection's allowance too"
       },
       {
-        "date": "2026-12-07",
-        "text": "#2424: a forward in Plain Text carries the pictures its quoted original drew as ordinary attachments, as written and as a draft opened again"
+        "date": "2026-12-19",
+        "text": "#2525: a To Do job answered after the account's sign-in changed keeps no token, takes in nothing it read and notes no permission, but still settles the changes that went up; the rule (samesigninidentity) moved into mailcraft-host, shared with the phone (part of #2525; the Inbox pass is left until #2555 lands)"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2400: the messages of a folder a complete Graph listing no longer has are set aside until every folder's delta has ended; one listed again elsewhere is the same message there, the rest go once a run has read every folder and passed none over"
+        "date": "2026-12-19",
+        "text": "#2004: after deleting, archiving, moving, snoozing or sending to Junk the message being read, the message selected next is marked as read the way a clicked one is, following File › Options › Mail (#2624 too)"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2438: IMAP Send/Receive fetches groups of small messages in one request. It falls back to individual fetches when the server does not complete a group."
+        "date": "2026-12-19",
+        "text": "#1313: each sender address of an IMAP account is an alias or a send-as address (two lists in Account Settings, kind in account.senderAddresses / account.setSenderAddresses); only aliases count as the owner's own (Reply All, Reply-To, replies to sent mail, suggestions), and mail sent to a send-as address is answered from the account's own address"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2437: Gmail Inbox refresh classifies incoming mail and hands it to the window before refreshing older messages' categories."
+        "date": "2026-12-19",
+        "text": "#984: Google verified MailCraft's Gmail access after a CASA assessment at AL1; Google sign-in open to every Google address"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2425: a Microsoft account's saved draft that went clear is kept as the sent message in Sent Items whatever the account's Encrypt and signing settings; only what was actually sent decides"
+        "date": "2026-12-19",
+        "text": "#514: macOS hands MailCraft a mailto: link once the owner chooses it as the default email reader: the bundle declares the scheme, and the GetURL Apple event that brings the link (now passed on by fmv-macos-events 0.2.0) opens a new message, a mailto: link alone, checked as a later start's hand-over is"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2421: S/MIME encrypting only writes RSAES-OAEP with the hashes MailCraft opens (SHA-1, SHA-256), so the owner's copy of a message is always readable"
+        "date": "2026-12-18",
+        "text": "#2683: when the owner asks for an online archive and the Exchange server has none, the status bar says so, and Show Online Archive stays in the menu"
       },
       {
-        "date": "2026-12-06",
-        "text": "#2414: hostile input no longer stalls the program. Reopening a draft reads each cell of its tables without a copy of every picture still to take, takes no more pictures than a text holds (crates/mime-model/src/rich.rs), and refuses a part that may not be a picture once, not again for each time the HTML shows it (crates/engine/src/cmd/compose.rs); BER written again as DER reads each element once, however deep, deciding what is DER already from its children rather than walking the same part again at each level (crates/ber); a signer's chain hashes each certificate of the store and reads each name once, not again at each step of the walk (apps/mailcraft/src/keyholders/certificate.rs). A test for each shape, with the work counted or timed."
+        "date": "2026-12-18",
+        "text": "#2594: bringing the word index in step before a search looks only into the chunks of mail changed since the index last held all of theirs: 31 ms to 0.15 ms after one change in 212,000 messages, the index left as a look at every message leaves it"
       }
     ]
   },
@@ -407,7 +407,7 @@
     "value_since": "2026-10-12T18:17:00Z",
     "releases_since": 12,
     "releases_since_capped": true,
-    "revisions_since": 285,
+    "revisions_since": 286,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -415,39 +415,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 290,
-    "revisions_7d": 3,
+    "revisions": 291,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-23T19:33:53Z",
+      "ts": "2026-12-24T06:40:23Z",
       "kind": "content",
-      "commit": "3ecee29",
-      "commit_full": "3ecee29c6bc9dbc7df9391469afdf6b577aad621",
-      "message": "B11: close the gaps of the CASA and DASA baseline (#3159)"
+      "commit": "bb11035",
+      "commit_full": "bb11035f58b474acd27ed193f2f9b25cbbf68342",
+      "message": "After v0.19.0: the published notes, and the documents' rows joined in (#3242)"
     },
     "last_update": {
-      "ts": "2026-12-23T19:33:53Z",
+      "ts": "2026-12-24T06:40:23Z",
       "kind": "content",
-      "commit": "3ecee29",
-      "commit_full": "3ecee29c6bc9dbc7df9391469afdf6b577aad621",
-      "message": "B11: close the gaps of the CASA and DASA baseline (#3159)"
+      "commit": "bb11035",
+      "commit_full": "bb11035f58b474acd27ed193f2f9b25cbbf68342",
+      "message": "After v0.19.0: the published notes, and the documents' rows joined in (#3242)"
     },
     "self_reported": "2026-12-13"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.8,
-    "active_days_7d": 6,
-    "changes_7d": 158,
-    "changes_14d": 199,
-    "housekeeping_7d": 14,
+    "score": 17.4,
+    "active_days_7d": 7,
+    "changes_7d": 160,
+    "changes_14d": 201,
+    "housekeeping_7d": 15,
     "last_code_change": {
-      "ts": "2026-12-23T21:00:45Z",
-      "commit": "04be4d3",
-      "commit_full": "04be4d35179ec6f015729dfd952b5d5ad43f08c3",
-      "subject": "Merge commit from fork"
+      "ts": "2026-12-24T06:47:31Z",
+      "commit": "36c4c39",
+      "commit_full": "36c4c39d7c8a8c1cd7c367ce6a855cb42f57176c",
+      "subject": "#3128: a range copied in Excel on Windows pastes as a table (#3130)"
     },
-    "last_commit_ts": "2026-12-23T22:12:20Z",
+    "last_commit_ts": "2026-12-24T06:47:31Z",
     "repo_since": "2026-10-12T18:17:00Z",
     "window": [
       12,
@@ -463,7 +463,7 @@
       20,
       28,
       9,
-      0
+      2
     ],
     "days": [
       {
@@ -1806,6 +1806,21 @@
           {
             "commit": "3ecee29",
             "subject": "B11: close the gaps of the CASA and DASA baseline (#3159)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "code": 2,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "36c4c39",
+            "subject": "#3128: a range copied in Excel on Windows pastes as a table (#3130)"
+          },
+          {
+            "commit": "faf5833",
+            "subject": "#288: Open With on an attachment, and Open and Open With on a picture in a message (#2953)"
           }
         ]
       }
@@ -7923,7 +7938,30 @@
       "breadth_pct": 79.4,
       "full_prev": 25.0,
       "kind": "content"
+    },
+    {
+      "commit": "bb11035",
+      "commit_full": "bb11035f58b474acd27ed193f2f9b25cbbf68342",
+      "commit_date": "2026-12-24T06:40:23Z",
+      "ts": "2026-12-24T06:40:23Z",
+      "message": "After v0.19.0: the published notes, and the documents' rows joined in (#3242)",
+      "stage": "public beta",
+      "next_stage": "leaving",
+      "last_updated": "2026-12-13",
+      "full_pct": 25.0,
+      "full_range": null,
+      "full_hours": [
+        410,
+        800
+      ],
+      "full_label": "Full target (everything Outlook does)",
+      "target": "Microsoft Outlook (Microsoft 365, classic desktop)",
+      "mainstream_pct": 35.0,
+      "essentials_pct": 50.0,
+      "breadth_pct": 79.4,
+      "full_prev": 25.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-24T02:59:44+00:00"
+  "updated_at": "2026-12-24T09:48:02+00:00"
 }
