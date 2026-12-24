@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "85cfc29",
-  "latest_commit_date": "2026-12-23T20:15:38Z",
-  "latest_message": "Merge pull request #855",
+  "latest_commit": "666aec2",
+  "latest_commit_date": "2026-12-23T22:05:21Z",
+  "latest_message": "Merge pull request #2446",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
     "target": "Avid Pro Tools Ultimate 2026.4.1",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-12",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -263,9 +263,13 @@
       "macOS plugin entitlement (#153), then embedded CLAP editors on macOS (G-05). 1 h for the entitlement (needed for the mix row), then 5–10 h; AU editors are hosted (#501).",
       "Land the open bug-fix PRs and clear the correctness backlog (G-04). 15–25 h.",
       "PR CI running cargo xtask ci on three OSes (G-14). 5–10 h.",
-      "Fidelity harness against Pro Tools (G-07). 20–30 h."
+      "Pro Tools reference and wider fidelity cases (G-07). 15–25 h; the phase-1 verification harness is in."
     ],
     "progress": [
+      {
+        "date": "2026-12-12",
+        "text": "(fidelity harness, G-07 phase 1, #2444): crates/mix/tests/it/fidelity.rs checks the mix engine against an independent f64 oracle (1/10/50/100-track sums), the four pan laws, the fader law and block-size invariance, with a known-bad case; no Pro Tools or hardware. The Pro Tools reference, fade/PDC/automation cases, plugin responses and elastic audio remain. No readiness percentage change."
+      },
       {
         "date": "2026-12-10",
         "text": "Audio Units open their own editor on macOS: the unit's Cocoa view in a host window that follows its size, with edits made in it going into the session like the generic sliders' (#501). Units without a view keep the generic sliders. No readiness percentage change."
@@ -421,10 +425,6 @@
       {
         "date": "2026-10-13",
         "text": "mix.instrument takes the built-in instrument's parameters in params (validated, clamped) and refuses any other field, so a synth setting written beside plugin is an error instead of being accepted and ignored (#265)"
-      },
-      {
-        "date": "2026-10-13",
-        "text": "A bounce of a bus that an aux returns onto lines up with the timeline: the aux insert's lookahead is compensated like the main mix's (it left the bus late and cut the end off), and tracks routed to that bus wait for it too (#246)"
       }
     ]
   },
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 41,
+    "revisions_since": 42,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,42 +441,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 42,
-    "revisions_7d": 5,
+    "revisions": 43,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-23T20:15:38Z",
+      "ts": "2026-12-23T22:05:21Z",
       "kind": "content",
-      "commit": "85cfc29",
-      "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
-      "message": "Merge pull request #855"
+      "commit": "666aec2",
+      "commit_full": "666aec2530e1d54ceebfcee4a58ed899acae1901",
+      "message": "Merge pull request #2446"
     },
     "last_update": {
-      "ts": "2026-12-23T20:15:38Z",
+      "ts": "2026-12-23T22:05:21Z",
       "kind": "content",
-      "commit": "85cfc29",
-      "commit_full": "85cfc29a0b30b5e31ca7e0a83f1afe8a91da5bcd",
-      "message": "Merge pull request #855"
+      "commit": "666aec2",
+      "commit_full": "666aec2530e1d54ceebfcee4a58ed899acae1901",
+      "message": "Merge pull request #2446"
     },
-    "self_reported": "2026-12-10"
+    "self_reported": "2026-12-12"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 23.3,
+    "score": 22.8,
     "active_days_7d": 7,
-    "changes_7d": 280,
-    "changes_14d": 323,
+    "changes_7d": 315,
+    "changes_14d": 356,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-23T21:26:20Z",
-      "commit": "4d1055b",
-      "commit_full": "4d1055b5b12f2ccbf3a59d27b3394f2c2350ae79",
-      "subject": "Merge pull request #3031"
+      "ts": "2026-12-24T01:02:10Z",
+      "commit": "426cc84",
+      "commit_full": "426cc847344de066ced5323646d01e91b4f98e04",
+      "subject": "Merge pull request #3256"
     },
-    "last_commit_ts": "2026-12-23T21:26:20Z",
+    "last_commit_ts": "2026-12-24T01:02:10Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
-      9,
       6,
       0,
       2,
@@ -489,7 +488,8 @@
       5,
       26,
       59,
-      136
+      167,
+      11
     ],
     "days": [
       {
@@ -1622,20 +1622,39 @@
       },
       {
         "d": "2026-12-23",
-        "code": 136,
+        "code": 167,
         "other": 1,
         "samples": [
           {
-            "commit": "4d1055b",
-            "subject": "Merge pull request #3031"
+            "commit": "38d1928",
+            "subject": "Merge pull request #3182"
           },
           {
-            "commit": "905904a",
-            "subject": "Merge pull request #3043"
+            "commit": "fd859f3",
+            "subject": "Merge pull request #3103"
           },
           {
-            "commit": "38fe718",
-            "subject": "Merge pull request #3044"
+            "commit": "726af5d",
+            "subject": "Merge pull request #3147"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "code": 11,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "426cc84",
+            "subject": "Merge pull request #3256"
+          },
+          {
+            "commit": "18d8405",
+            "subject": "Merge pull request #3250"
+          },
+          {
+            "commit": "739f3aa",
+            "subject": "Merge pull request #2924"
           }
         ]
       }
@@ -2802,7 +2821,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "666aec2",
+      "commit_full": "666aec2530e1d54ceebfcee4a58ed899acae1901",
+      "commit_date": "2026-12-23T22:05:21Z",
+      "ts": "2026-12-23T22:05:21Z",
+      "message": "Merge pull request #2446",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-12",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-23T22:40:44+00:00"
+  "updated_at": "2026-12-24T02:58:34+00:00"
 }

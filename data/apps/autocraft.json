@@ -37,21 +37,20 @@
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.8,
+    "score": 12.3,
     "active_days_7d": 6,
-    "changes_7d": 42,
-    "changes_14d": 78,
+    "changes_7d": 41,
+    "changes_14d": 79,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-23T20:46:44Z",
-      "commit": "84ba4e5",
-      "commit_full": "84ba4e5e397fcb6f4678108a41ffa4d2b8532c1a",
-      "subject": "Merge train repin: leave packages the upstream does not touch alone in Cargo.lock (#2221)"
+      "ts": "2026-12-24T02:55:04Z",
+      "commit": "477c58c",
+      "commit_full": "477c58c765982c522f7203c046e517a91572479b",
+      "subject": "Merge train: force-cancel the CI runs an ended car leaves going (#2225)"
     },
-    "last_commit_ts": "2026-12-23T20:46:44Z",
+    "last_commit_ts": "2026-12-24T02:55:04Z",
     "repo_since": "2026-11-02T14:36:17Z",
     "window": [
-      1,
       13,
       4,
       2,
@@ -64,7 +63,8 @@
       9,
       4,
       14,
-      11
+      12,
+      1
     ],
     "days": [
       {
@@ -638,9 +638,13 @@
       },
       {
         "d": "2026-12-23",
-        "code": 11,
+        "code": 12,
         "other": 1,
         "samples": [
+          {
+            "commit": "480b118",
+            "subject": "Merge train: read a red car built on a landed car against that car (#2223)"
+          },
           {
             "commit": "84ba4e5",
             "subject": "Merge train repin: leave packages the upstream does not touch alone in Cargo.lock (#2221)"
@@ -648,10 +652,17 @@
           {
             "commit": "702f50c",
             "subject": "At most 20 round trips per job: six changes together (#2220)"
-          },
+          }
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "code": 1,
+        "other": 0,
+        "samples": [
           {
-            "commit": "748030d",
-            "subject": "Merge main (b8e24313) into the pull request"
+            "commit": "477c58c",
+            "subject": "Merge train: force-cancel the CI runs an ended car leaves going (#2225)"
           }
         ]
       }
@@ -660,5 +671,5 @@
   "releases": [],
   "roadmap_history": [],
   "history": [],
-  "updated_at": "2026-12-23T22:43:26+00:00"
+  "updated_at": "2026-12-24T02:59:49+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/boxcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/boxcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "143416c",
-  "latest_commit_date": "2026-12-22T23:06:05-05:00",
-  "latest_message": "docs: describe BoxCraft as a functioning pre-release VM manager (#382)",
+  "latest_commit": "b3ecf9a",
+  "latest_commit_date": "2026-12-23T19:44:41-05:00",
+  "latest_message": "Plan accelerated guest desktops and fast disposable labs (#408)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -45,42 +45,41 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 9,
-    "revisions_7d": 9,
+    "revisions": 10,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-23T04:06:05Z",
+      "ts": "2026-12-24T00:44:41Z",
       "kind": "content",
-      "commit": "143416c",
-      "commit_full": "143416cecc89043d3819adf6abc56671bdd743cb",
-      "message": "docs: describe BoxCraft as a functioning pre-release VM manager (#382)"
+      "commit": "b3ecf9a",
+      "commit_full": "b3ecf9a6962b7185c2c8161f814292b1e2d7663c",
+      "message": "Plan accelerated guest desktops and fast disposable labs (#408)"
     },
     "last_update": {
-      "ts": "2026-12-23T04:06:05Z",
+      "ts": "2026-12-24T00:44:41Z",
       "kind": "content",
-      "commit": "143416c",
-      "commit_full": "143416cecc89043d3819adf6abc56671bdd743cb",
-      "message": "docs: describe BoxCraft as a functioning pre-release VM manager (#382)"
+      "commit": "b3ecf9a",
+      "commit_full": "b3ecf9a6962b7185c2c8161f814292b1e2d7663c",
+      "message": "Plan accelerated guest desktops and fast disposable labs (#408)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 19.4,
-    "active_days_7d": 5,
-    "changes_7d": 317,
-    "changes_14d": 317,
-    "housekeeping_7d": 18,
+    "level": "buzzing",
+    "score": 20.5,
+    "active_days_7d": 6,
+    "changes_7d": 341,
+    "changes_14d": 341,
+    "housekeeping_7d": 24,
     "last_code_change": {
-      "ts": "2026-12-23T22:42:04Z",
-      "commit": "a296a6a",
-      "commit_full": "a296a6abb796e333ca1233fda41bb17fed84f96b",
-      "subject": "Add a serial terminal to the console, and serial-send to the CLI and MCP (#401)"
+      "ts": "2026-12-24T02:48:21Z",
+      "commit": "1e52501",
+      "commit_full": "1e52501eae3edd5e19c25d385fda9df1ea0ef400",
+      "subject": "Add Ctrl+Alt+Backspace and map Print Screen in the console (#447)"
     },
-    "last_commit_ts": "2026-12-23T22:42:04Z",
+    "last_commit_ts": "2026-12-24T02:48:21Z",
     "repo_since": "2026-12-19T03:37:00Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -93,7 +92,8 @@
       138,
       28,
       109,
-      26
+      28,
+      22
     ],
     "days": [
       {
@@ -174,26 +174,61 @@
       },
       {
         "d": "2026-12-23",
-        "code": 26,
-        "other": 3,
+        "code": 28,
+        "other": 4,
         "samples": [
+          {
+            "commit": "069a287",
+            "subject": "Render CJK and other non-Latin UI text with installed system fonts (#406)"
+          },
+          {
+            "commit": "5bb41ea",
+            "subject": "Keep the console clipboard in step automatically (#380)"
+          },
           {
             "commit": "a296a6a",
             "subject": "Add a serial terminal to the console, and serial-send to the CLI and MCP (#401)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "code": 22,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "1e52501",
+            "subject": "Add Ctrl+Alt+Backspace and map Print Screen in the console (#447)"
           },
           {
-            "commit": "37a7282",
-            "subject": "Give x86-64 QEMU disk guests VirtIO block, NVMe and a VirtIO RNG at fixed PCI slots (#402)"
+            "commit": "9c48f00",
+            "subject": "Set the bundle folder to 0755 in the bundled-copy test, whatever the umask (#455)"
           },
           {
-            "commit": "d984eca",
-            "subject": "Let QEMU disk guests power off on reset (#388)"
+            "commit": "b26424c",
+            "subject": "Share metadata for direct installer ISO downloads (#446)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.1.0-nightly.20261223.51455847245.1.ga296a6abb796",
+      "name": "boxcraft Nightly v0.1.0-nightly.20261223.51455847245.1.ga296a6abb796",
+      "ts": "2026-12-24T00:30:51Z",
+      "url": "https://github.com/storytold/boxcraft/releases/tag/v0.1.0-nightly.20261223.51455847245.1.ga296a6abb796",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
     {
       "tag": "v0.1.0-nightly.20261223.51274307602.1.g03a38577b2ec",
       "name": "boxcraft Nightly v0.1.0-nightly.20261223.51274307602.1.g03a38577b2ec",
@@ -274,8 +309,15 @@
       "commit": "143416c",
       "commit_full": "143416cecc89043d3819adf6abc56671bdd743cb",
       "message": "docs: describe BoxCraft as a functioning pre-release VM manager (#382)"
+    },
+    {
+      "ts": "2026-12-24T00:44:41Z",
+      "kind": "content",
+      "commit": "b3ecf9a",
+      "commit_full": "b3ecf9a6962b7185c2c8161f814292b1e2d7663c",
+      "message": "Plan accelerated guest desktops and fast disposable labs (#408)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-23T22:43:49+00:00"
+  "updated_at": "2026-12-24T03:00:01+00:00"
 }
