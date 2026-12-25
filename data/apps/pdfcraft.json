@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "4b9a1db",
-  "latest_commit_date": "2026-12-21T16:12:51Z",
-  "latest_message": "Merge pull request #10695",
+  "latest_commit": "5843caa",
+  "latest_commit_date": "2026-12-25T05:16:20Z",
+  "latest_message": "Merge main into fix/vertical-range-format-7280",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 2,
     "releases_since_capped": true,
-    "revisions_since": 102,
+    "revisions_since": 150,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 190,
-    "revisions_7d": 3,
+    "revisions": 239,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-21T16:12:51Z",
+      "ts": "2026-12-25T05:16:20Z",
       "kind": "content",
-      "commit": "4b9a1db",
-      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
-      "message": "Merge pull request #10695"
+      "commit": "5843caa",
+      "commit_full": "5843caa8a9765ba3363d234b06f5d277772b8e27",
+      "message": "Merge main into fix/vertical-range-format-7280"
     },
     "last_update": {
-      "ts": "2026-12-21T16:12:51Z",
+      "ts": "2026-12-25T05:16:20Z",
       "kind": "content",
-      "commit": "4b9a1db",
-      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
-      "message": "Merge pull request #10695"
+      "commit": "5843caa",
+      "commit_full": "5843caa8a9765ba3363d234b06f5d277772b8e27",
+      "message": "Merge main into fix/vertical-range-format-7280"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 13.1,
-    "active_days_7d": 6,
-    "changes_7d": 92,
-    "changes_14d": 107,
-    "housekeeping_7d": 1,
+    "level": "quiet",
+    "score": 1.0,
+    "active_days_7d": 1,
+    "changes_7d": 1,
+    "changes_14d": 1,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-24T21:14:31Z",
-      "commit": "e8577e8",
-      "commit_full": "e8577e803fefc93af5d1216fe453cc34e422f9ad",
-      "subject": "Clear Rust 1.101 Clippy warnings in rendering and the editor (#11002)"
+      "ts": "2026-12-25T05:16:20Z",
+      "commit": "5843caa",
+      "commit_full": "5843caa8a9765ba3363d234b06f5d277772b8e27",
+      "subject": "Merge main into fix/vertical-range-format-7280"
     },
-    "last_commit_ts": "2026-12-24T21:14:31Z",
+    "last_commit_ts": "2026-12-25T05:16:20Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -517,14 +517,14 @@
       0,
       0,
       0,
-      15,
-      11,
-      11,
-      6,
-      38,
-      17,
-      9,
-      0
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
     ],
     "days": [
       {
@@ -1162,198 +1162,240 @@
       },
       {
         "d": "2026-11-03",
-        "code": 15,
+        "code": 26,
         "other": 1,
         "samples": [
           {
-            "commit": "320e5b9",
-            "subject": "fix(engine): bound XFA resetData matching and skip resets past the event budget"
+            "commit": "9ce6d89",
+            "subject": "i18n: interface translations from craft-i18n (#6055)"
           },
           {
-            "commit": "14ae839",
-            "subject": "i18n(tr): translate the 288 strings the gaps report lists (#5795)"
+            "commit": "801fd3a",
+            "subject": "fix(engine): decode signature preview images within a small work allowance (#5981)"
           },
           {
-            "commit": "d9b7359",
-            "subject": "i18n(fr): translate the 16 strings the report listed as missing (#5736)"
+            "commit": "76260bb",
+            "subject": "fix(xfa): scripts come only from the XDP's own packets and quote the date pattern (#5987)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-04",
+        "code": 23,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "083b3ac",
+            "subject": "M12: model_render, a page's 3D model drawn to a PNG (stacked on #6069) (#6087)"
+          },
+          {
+            "commit": "ef8c71a",
+            "subject": "M12: headless renderer for PRC models (`pdfcraft-prc-render`), stacked on #5786 (#6069)"
+          },
+          {
+            "commit": "8f8842e",
+            "subject": "fix(edit): an edited OCR phrase under its scan image is drawn on top (#3973) (#5396)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-05",
+        "code": 36,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "9f04acc",
+            "subject": "M10: OCR engines, confidence, preprocessing and a review workflow (#977)"
+          },
+          {
+            "commit": "250c262",
+            "subject": "Tests: pin the file identifier formula, not a whole rewritten file (#6346)"
+          },
+          {
+            "commit": "60f60fc",
+            "subject": "Give a redacted or sanitized copy a new file identifier (#3734)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-06",
+        "code": 9,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "dc5cb12",
+            "subject": "trust certificate key type when CNG algorithm group is unreadable (#6391)"
+          },
+          {
+            "commit": "1d71d60",
+            "subject": "Add PCX image support to Create PDF conversion (#6396)"
+          },
+          {
+            "commit": "a081165",
+            "subject": "Add Pages range field to Compare Files dialog (#6336)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-07",
+        "code": 6,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "5644d56",
+            "subject": "refactor(ui): tell Edit text, the text layer and links whether a press is theirs (router PR 4b) (#6243)"
+          },
+          {
+            "commit": "9dbede8",
+            "subject": "feat(cos): list the objects that could not be read in doc_info (#5816)"
+          },
+          {
+            "commit": "784ce92",
+            "subject": "pdfcraft-web: window.pdfcraft, the page command API from craft-web-api, opt-in with ?control (#6497)"
           }
         ]
       },
       {
         "d": "2026-11-08",
-        "code": 1,
-        "other": 0,
+        "code": 31,
+        "other": 3,
         "samples": [
           {
-            "commit": "fd8f83e",
-            "subject": "review: report a resetData cut short by its comparison bound"
+            "commit": "8d5d39e",
+            "subject": "Combine files: a drop is one undo step, in order, and names what it can't take (#6645)"
+          },
+          {
+            "commit": "0f27427",
+            "subject": "Fill & Sign test checks Escape writes nothing by edits, not saved bytes (#6646)"
+          },
+          {
+            "commit": "71aa902",
+            "subject": "Exports keep a wrapped paragraph and a bulleted list as paragraphs (#5404, merged with main) (#6643)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-09",
+        "code": 206,
+        "other": 7,
+        "samples": [
+          {
+            "commit": "821636f",
+            "subject": "Print: each printer keeps its paper, sizing and two-sided choice across restarts (#2001) (#6779)"
+          },
+          {
+            "commit": "0c0f0b6",
+            "subject": "M10: grayscale with Print as image prints on a driver that keeps no grayscale (#5806) (#5882)"
+          },
+          {
+            "commit": "efd7c9f",
+            "subject": "fix(print): fall back to the lpoptions listing when the PPD is unreadable (#4699) (#4703)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-10",
+        "code": 62,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "9345b5c",
+            "subject": "cos: drop the second decoded_strict_within that #6046 merged in (#6933)"
+          },
+          {
+            "commit": "ad3e6d4",
+            "subject": "fix(optimize): bound each unused-resource decode by the remaining shared budget (#6046)"
+          },
+          {
+            "commit": "832a51e",
+            "subject": "Fix #5211: persist JavaScript field colours (#5499)"
           }
         ]
       },
       {
         "d": "2026-11-11",
+        "code": 45,
+        "other": 5,
+        "samples": [
+          {
+            "commit": "1d2af99",
+            "subject": "Fix Flatpak updates and bump to 0.21.1 (#7020)"
+          },
+          {
+            "commit": "80e26e6",
+            "subject": "fix(redact): remove a stroked path by the box its stroke paints (#5876)"
+          },
+          {
+            "commit": "9f76363",
+            "subject": "fix(forms,xfa): find every password field before a save skips scrubbing it (#5864)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-12",
         "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "c6c0dc9",
-            "subject": "address review: the deadline is rechecked before a reset batch is applied"
+            "commit": "be9fe43",
+            "subject": "feat: LaTeX animate playback — page actions, timers, getOCGs, view-only overrides (port of #4751) (#6985)"
           },
           {
-            "commit": "58caad4",
-            "subject": "address review: each resetData call counts before batching, skipped calls' names are not prepared, and each skip cause is reported apart"
+            "commit": "120c62f",
+            "subject": "Auto-tag Apply tags headings by size and weight (#7062) (#7069)"
           },
           {
-            "commit": "ed5acca",
-            "subject": "address review: resetData is capped per event by count as well as by clock, and skipped resets are reported with the budget they hit"
+            "commit": "490287f",
+            "subject": "prc: rebuild compressed tessellations whose normals are recalculated (#1297) (#7034)"
           }
         ]
       },
       {
-        "d": "2026-12-06",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "9bc9e5e",
-            "subject": "Merge remote-tracking branch 'origin/main' into fix/sec-xfa-reset-bounds"
-          },
-          {
-            "commit": "428010d",
-            "subject": "fix(engine): flush before the reset deadline check"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-18",
-        "code": 15,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "bd7cf36",
-            "subject": "Merge pull request #9585"
-          },
-          {
-            "commit": "f847b90",
-            "subject": "Merge pull request #10502"
-          },
-          {
-            "commit": "0a86e2b",
-            "subject": "Merge pull request #8208"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-19",
-        "code": 11,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "cb2f9c4",
-            "subject": "fix(forms): run annotation close actions before page close"
-          },
-          {
-            "commit": "fc26db6",
-            "subject": "fix(xfa): import namespaced data with a matching root"
-          },
-          {
-            "commit": "c7e8cf8",
-            "subject": "fix(ocr): drop overlapping duplicate detector readings"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-20",
-        "code": 11,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "760c0e2",
-            "subject": "Merge #10673 into main"
-          },
-          {
-            "commit": "5bd3534",
-            "subject": "fix(xfa): format embedded date defaults (#8404)"
-          },
-          {
-            "commit": "21407d2",
-            "subject": "M3: scroll the navigation controls in short windows (#9685)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-21",
-        "code": 6,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "42c4ba9",
-            "subject": "Merge pull request #10711"
-          },
-          {
-            "commit": "18415b9",
-            "subject": "Merge pull request #10715"
-          },
-          {
-            "commit": "1d74178",
-            "subject": "M6: keep the decimal separator for alternate printf floats (#8708)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-22",
-        "code": 38,
+        "d": "2026-11-13",
+        "code": 14,
         "other": 1,
         "samples": [
           {
-            "commit": "5cb60ae",
-            "subject": "Keep the pages usable when panels fill a small window (#10535)"
+            "commit": "0f22627",
+            "subject": "Link JavaScript actions and app.openDoc (port of #2081) (#7144)"
           },
           {
-            "commit": "22fd850",
-            "subject": "Select: keep a plain click from selecting the whole scan (#10318)"
+            "commit": "c83c9dd",
+            "subject": "test(ui): run the Home recent Reveal test inline so its toast check can't race (#7202)"
           },
           {
-            "commit": "a925377",
-            "subject": "Prepare a form: a drag or an arrow moves every selected field, as one undo step (#10690) (#10693)"
+            "commit": "8034990",
+            "subject": "fix(startup): an OPENSSL_ia32cap naming a missing CPU feature no longer stops PdfCraft (#2916) (#7141)"
           }
         ]
       },
       {
-        "d": "2026-12-23",
-        "code": 17,
+        "d": "2026-11-14",
+        "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "778d548",
-            "subject": "M12: Keep the FormCalc ISO date for leap seconds (#8342)"
+            "commit": "5caed96",
+            "subject": "fix(edit): refuse formatting part of a vertical text column (#7280)"
           },
           {
-            "commit": "483627a",
-            "subject": "Print: keep paper catalogs and private settings with their printer (#10864)"
+            "commit": "e98dc17",
+            "subject": "Move remaining file formats and codecs to craft-libs (#778) (#7261)"
           },
           {
-            "commit": "507612a",
-            "subject": "M12: Validate full ISO dates before FormCalc conversion (#8342)"
+            "commit": "9475e50",
+            "subject": "export: migrate zip writer to craft-zip (#778) (#7260)"
           }
         ]
       },
       {
-        "d": "2026-12-24",
-        "code": 9,
+        "d": "2026-12-25",
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "e8577e8",
-            "subject": "Clear Rust 1.101 Clippy warnings in rendering and the editor (#11002)"
-          },
-          {
-            "commit": "f38a5d8",
-            "subject": "Merge #10923 into main"
-          },
-          {
-            "commit": "63e4848",
-            "subject": "Merge #10921 into main"
+            "commit": "5843caa",
+            "subject": "Merge main into fix/vertical-range-format-7280"
           }
         ]
       }
@@ -5790,11 +5832,1046 @@
       "kind": "content"
     },
     {
-      "commit": "1384c95",
-      "commit_full": "1384c9511bb80aa86ae2d61a041ebbd4f4fb7706",
-      "commit_date": "2026-11-11T11:18:59Z",
-      "ts": "2026-11-11T11:18:59Z",
-      "message": "Merge branch 'main' into fix/sec-xfa-reset-bounds",
+      "commit": "ea353f7",
+      "commit_full": "ea353f7a598ff032e412f27352a3373357ccef50",
+      "commit_date": "2026-11-03T14:00:16+01:00",
+      "ts": "2026-11-03T13:00:16Z",
+      "message": "fix(ui): do not open right-click context menu on image in crop mode (#5835) (#5900)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-01",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0d3f57e",
+      "commit_full": "0d3f57e120a3bd0e103f870b5e32d59e43c3ba94",
+      "commit_date": "2026-11-03T10:24:45-05:00",
+      "ts": "2026-11-03T15:24:45Z",
+      "message": "M5: keep Fill & Sign editing on Enter and preserve line breaks (#5850) (#5954)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d579f26",
+      "commit_full": "d579f26de342ecdf3fe6d3079ea07c7719db293d",
+      "commit_date": "2026-11-04T13:34:08+01:00",
+      "ts": "2026-11-04T12:34:08Z",
+      "message": "M11: JBIG2 images share a symbol dictionary, up to 16 at a time (optimize.mono-compression) (#5910)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3788af1",
+      "commit_full": "3788af11d330452d9533f837924f0287cebd90f6",
+      "commit_date": "2026-11-04T18:53:39+01:00",
+      "ts": "2026-11-04T17:53:39Z",
+      "message": "M12: add a 3D model (U3D or PRC) to a page with a poster (#1297) (#5808)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "84e85c1",
+      "commit_full": "84e85c1ff36861a6dade7089abc761ed6ad55718",
+      "commit_date": "2026-11-05T05:39:12+01:00",
+      "ts": "2026-11-05T04:39:12Z",
+      "message": "M14: Preferences can turn off the update check at start (#5737, #5460) (#5758)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "15c505d",
+      "commit_full": "15c505d1c656a5d5cb82e5c14193b48d42e6a085",
+      "commit_date": "2026-11-05T06:03:58+01:00",
+      "ts": "2026-11-05T05:03:58Z",
+      "message": "M2: scans stay sharp at screen size and smooth when zoomed (area-average shrink, bilinear enlarge) (#3858)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "863af86",
+      "commit_full": "863af864a70f18bcf780a298f1e9923ee792c2ac",
+      "commit_date": "2026-11-05T09:28:43+01:00",
+      "ts": "2026-11-05T08:28:43Z",
+      "message": "M1: respect generations in PDF object references and full saves (#1143)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8d56906",
+      "commit_full": "8d569066b8dd5ce97d71fa50dd121b577ed818ce",
+      "commit_date": "2026-11-05T13:13:56+01:00",
+      "ts": "2026-11-05T12:13:56Z",
+      "message": "M5: Escape leaves a Fill & Sign tool, as it leaves a comment tool (#4539)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "419b267",
+      "commit_full": "419b267ee5f2e1b2bb6860cfa997faf5460f3111",
+      "commit_date": "2026-11-05T13:36:55+01:00",
+      "ts": "2026-11-05T12:36:55Z",
+      "message": "M10: Enhance scanned file cleans scanned pages in place (#5125)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "96fe832",
+      "commit_full": "96fe832e12c6de3ba88005496ba3d57cc3039fa9",
+      "commit_date": "2026-11-05T14:01:18+01:00",
+      "ts": "2026-11-05T13:01:18Z",
+      "message": "M5: Shift holds lines level or plumb while drawing (ortho) (#4285)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c56a63b",
+      "commit_full": "c56a63bcb619e5b284befddbd7768fb9cadae370",
+      "commit_date": "2026-11-05T14:20:12+01:00",
+      "ts": "2026-11-05T13:20:12Z",
+      "message": "feat(web): page host mode, so a page can host PdfCraft in its own document (#4731) (#4732)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "983e2f2",
+      "commit_full": "983e2f2ad6bfa4b7377163050f9b3fe16af980d3",
+      "commit_date": "2026-11-05T14:25:56+01:00",
+      "ts": "2026-11-05T13:25:56Z",
+      "message": "M3: → / ← scroll a page wider than the window before turning it (#4540)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c3c36f7",
+      "commit_full": "c3c36f77cf1f1beb8785ad5caccf6cb654f598c5",
+      "commit_date": "2026-11-05T14:39:36+01:00",
+      "ts": "2026-11-05T13:39:36Z",
+      "message": "M5: a comment's text, border or line, and fill each at an opacity of its own (#4542)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "42bc4f1",
+      "commit_full": "42bc4f117d849b58cf01f5c65f0aadfa1d4f24cf",
+      "commit_date": "2026-11-05T16:41:45+01:00",
+      "ts": "2026-11-05T15:41:45Z",
+      "message": "M5: copy and paste comments between documents, select several, finish connected lines from the menu (#3484)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "496e37d",
+      "commit_full": "496e37d72be8d5f041520a59312830ad8a98d029",
+      "commit_date": "2026-11-05T17:32:01+01:00",
+      "ts": "2026-11-05T16:32:01Z",
+      "message": "M5: text boxes and typed text take an oval or a circle for their border (#4543)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "6f63f98",
+      "commit_full": "6f63f98717aab80d4f9575b74fc72fecac5dc141",
+      "commit_date": "2026-11-05T20:10:37+01:00",
+      "ts": "2026-11-05T19:10:37Z",
+      "message": "docs: add comparative PDF workflow research reference (#2940)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9f04acc",
+      "commit_full": "9f04accceff67174fc2817035f8ab4577bef8285",
+      "commit_date": "2026-11-05T23:39:55+01:00",
+      "ts": "2026-11-05T22:39:55Z",
+      "message": "M10: OCR engines, confidence, preprocessing and a review workflow (#977)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "97cef90",
+      "commit_full": "97cef90e016fc81d6683996e88c6eed13c1b8be7",
+      "commit_date": "2026-11-06T10:01:42+01:00",
+      "ts": "2026-11-06T09:01:42Z",
+      "message": "Redaction: a pattern nothing paints with any more leaves the page (#3680)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "adbf1dc",
+      "commit_full": "adbf1dc01fefbdad070f676d16f442a76ee0c31d",
+      "commit_date": "2026-11-07T20:37:17-06:00",
+      "ts": "2026-11-08T02:37:17Z",
+      "message": "M9: signed appearances show their real validation state (#79) (#2808)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "7d02602",
+      "commit_full": "7d02602bde836640964635e96571be1e4e924e9a",
+      "commit_date": "2026-11-08T13:19:28+01:00",
+      "ts": "2026-11-08T12:19:28Z",
+      "message": "Add Crop pages to the document quick toolbar (#5330) (#5564)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5e0619d",
+      "commit_full": "5e0619d7eb187b26f0b7cb8b62029381ebb4d365",
+      "commit_date": "2026-11-08T13:30:34+01:00",
+      "ts": "2026-11-08T12:30:34Z",
+      "message": "Redact: mark text by caller-supplied regex (#1886) (#1977)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "883ab41",
+      "commit_full": "883ab41bca5a4547718a04281522bf9f64d7b6f5",
+      "commit_date": "2026-11-08T17:39:19+01:00",
+      "ts": "2026-11-08T16:39:19Z",
+      "message": "M10: adopt file-backed Windows printing with approved dependencies and the crash fix (#6514)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "da6ee1e",
+      "commit_full": "da6ee1e62ad3b27d61dd4dc9e3ba0353ef358c2e",
+      "commit_date": "2026-11-09T01:10:19+08:00",
+      "ts": "2026-11-08T17:10:19Z",
+      "message": "OCR in the web build (#1641, merged with main, two fixes) (#6634)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "83c6780",
+      "commit_full": "83c67803da76e4adcaee41030ecaca4c729b4935",
+      "commit_date": "2026-11-09T01:51:21+08:00",
+      "ts": "2026-11-08T17:51:21Z",
+      "message": "M7: edit grouped Thai text with one click, on Ungroup's form expansion (#6249 + review fixes) (#6627)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c07e092",
+      "commit_full": "c07e092ff5739310649e16eb8e671e776316086b",
+      "commit_date": "2026-11-09T02:25:04+08:00",
+      "ts": "2026-11-08T18:25:04Z",
+      "message": "M7: break Thai rows between dictionary words (#3492, merged with main) (#6637)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bf409db",
+      "commit_full": "bf409db55c22f125284ea376c9bbf9cb2e47ad69",
+      "commit_date": "2026-11-09T08:38:40+08:00",
+      "ts": "2026-11-09T00:38:40Z",
+      "message": "M3: pages shorter than the window sit in its middle (#5708) (#5759)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ccbfa6d",
+      "commit_full": "ccbfa6d24a9e450066dad5192e2f4404bec778d3",
+      "commit_date": "2026-11-09T08:40:07+08:00",
+      "ts": "2026-11-09T00:40:07Z",
+      "message": "M14: localization parity counts every catalog with the i18n report (#5805) (#5894)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b8c8616",
+      "commit_full": "b8c8616d057ac4d55f5e88fb26e5c26618b22d72",
+      "commit_date": "2026-11-09T10:13:38+08:00",
+      "ts": "2026-11-09T02:13:38Z",
+      "message": "M14: the Windows installer lets the user choose the install folder (#1139) (#2480)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "cde331f",
+      "commit_full": "cde331fb7eaea9bb87e4b046f5450e884323a9b4",
+      "commit_date": "2026-11-09T10:54:50+08:00",
+      "ts": "2026-11-09T02:54:50Z",
+      "message": "Land render and font patches (#6292, #6287, #6314, #6353, #6359, #6368, #6409, #6491, #6545, #6516, #6521, #6528, #6533, #6529, #6542, #6543, #6569, #6572) (#66",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ca9e3c2",
+      "commit_full": "ca9e3c2c33356593a3f4cdd55eb7b0320cb83c39",
+      "commit_date": "2026-11-09T11:50:22+08:00",
+      "ts": "2026-11-09T03:50:22Z",
+      "message": "Land redaction, organize, forms, annotation, text, measure, XFA, XFDF and edit fixes (#6458, #6459, #6460, #6463, #6474, #5969, #5761, #5852, #6231, #6366, #650",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "bd5db5d",
+      "commit_full": "bd5db5dc35093e02ddcfb245864cadc8a7e327ab",
+      "commit_date": "2026-11-09T18:09:37+08:00",
+      "ts": "2026-11-09T10:09:37Z",
+      "message": "M2: a page whose content was cut at the renderer's limits says so (#623) (#2113)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c028b51",
+      "commit_full": "c028b51b3d4088c4add7dd16a8463b11727043e0",
+      "commit_date": "2026-11-09T18:10:56+08:00",
+      "ts": "2026-11-09T10:10:56Z",
+      "message": "M14: \"Combine files in PdfCraft\" on File Explorer's PDF menu (#585) (#2503)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "08c3d3a",
+      "commit_full": "08c3d3a5ab5b362a523eb1e062f603387b206897",
+      "commit_date": "2026-11-09T18:11:13+08:00",
+      "ts": "2026-11-09T10:11:13Z",
+      "message": "feat(ui): split view: two panes, one document or two (#2518)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ba2846c",
+      "commit_full": "ba2846cba800926c63a64996f089c3fc4f5255ec",
+      "commit_date": "2026-11-09T18:33:33+08:00",
+      "ts": "2026-11-09T10:33:33Z",
+      "message": "M4: a recovered document's first Save asks where instead of writing the sidecar's path (#3923) (#4327)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "2c30c14",
+      "commit_full": "2c30c14e10b28fcdbf1eb0d453392b4274730952",
+      "commit_date": "2026-11-09T21:14:02+07:00",
+      "ts": "2026-11-09T14:14:02Z",
+      "message": "Land comment groups, appearance defaults, callout parts, pop-ups and stamp lines (#4358, #4365, #4094, #2137, #2345) (#6713)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5aae0c3",
+      "commit_full": "5aae0c3b827b216cadbc2daa7c19da1e82e167fc",
+      "commit_date": "2026-11-09T22:20:37+07:00",
+      "ts": "2026-11-09T15:20:37Z",
+      "message": "Land print production, viewer, attachment and optimizer changes (#1918, #1998, #2539, #2348, #2701, #3806, #4139, #4378, #4401, #4763, #5259, #5508, #5316, #443",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "abb06c7",
+      "commit_full": "abb06c70f8caf6e444378003adc490ac8c9ef7ef",
+      "commit_date": "2026-11-09T23:09:03+01:00",
+      "ts": "2026-11-09T22:09:03Z",
+      "message": "M10: the Print dialog remembers two-sided, grayscale, collate, sizing, comments & forms and Print as image (#2001, #6392) (#2103)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "6914607",
+      "commit_full": "6914607f175c882254de84ac1fa5109afa5a4e4b",
+      "commit_date": "2026-11-10T01:33:32+01:00",
+      "ts": "2026-11-10T00:33:32Z",
+      "message": "fix(print): M10 — Windows ya no cambia las letras de las fuentes TrueType incrustadas (#3132) (#4098)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-08",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a71b512",
+      "commit_full": "a71b5124bc388e6b86ec0ee5ec16d31fa1955117",
+      "commit_date": "2026-11-10T02:38:14+01:00",
+      "ts": "2026-11-10T01:38:14Z",
+      "message": "M10 #5130: resolve Windows printer-default duplex before spooling (#5180)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f48cf6e",
+      "commit_full": "f48cf6eeba748e26c116335165651b68f1d582c9",
+      "commit_date": "2026-11-10T14:22:36+07:00",
+      "ts": "2026-11-10T07:22:36Z",
+      "message": "fix(edit): preserve source fonts in mixed-script paragraphs (#2778, merged with main) (#6806)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "45d51d8",
+      "commit_full": "45d51d8c464523ddedffdf22d4838535cd5c87fb",
+      "commit_date": "2026-11-10T14:23:54+07:00",
+      "ts": "2026-11-10T07:23:54Z",
+      "message": "M3: a file named with open parameters opens at their destination (#3425) (#5049)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b7cfbd3",
+      "commit_full": "b7cfbd3980d6e045c91bc944bf91c5cd0506ba29",
+      "commit_date": "2026-11-10T15:19:55+07:00",
+      "ts": "2026-11-10T08:19:55Z",
+      "message": "Find and replace text in Edit text mode: a Replace row in the Find box, Replace all as one undo step (#2467)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8864903",
+      "commit_full": "8864903795373b3b23d13cb98ab0a1df692f2e16",
+      "commit_date": "2026-11-10T19:23:21+07:00",
+      "ts": "2026-11-10T12:23:21Z",
+      "message": "M10: Recognize text no longer clips the first and last letters of a line (#5058)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1a159c5",
+      "commit_full": "1a159c57fc48e7106cb3373b17941a3899c9135f",
+      "commit_date": "2026-11-10T19:58:04+07:00",
+      "ts": "2026-11-10T12:58:04Z",
+      "message": "Print a selected area from Take a Snapshot (lands #2491) (#6820)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "debb826",
+      "commit_full": "debb826f29b9c430d51b09842f9b90da8e9dbec7",
+      "commit_date": "2026-11-10T15:17:15+01:00",
+      "ts": "2026-11-10T14:17:15Z",
+      "message": "M10: preserve annotation placement precision (#4995) (#5002)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "905e9ab",
+      "commit_full": "905e9abf6f891b9dc8eeee9df3a65bb402bf1441",
+      "commit_date": "2026-11-10T15:50:16+01:00",
+      "ts": "2026-11-10T14:50:16Z",
+      "message": "fix(forms): ignore print requests from automatic field scripts (#4166)",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-09",
@@ -5813,14 +6890,14 @@
       "kind": "estimates"
     },
     {
-      "commit": "9bc9e5e",
-      "commit_full": "9bc9e5ea674158da1faa4e2ec9f99ba5f8209bef",
-      "commit_date": "2026-12-06T09:05:54-05:00",
-      "ts": "2026-12-06T14:05:54Z",
-      "message": "Merge remote-tracking branch 'origin/main' into fix/sec-xfa-reset-bounds",
+      "commit": "afca38a",
+      "commit_full": "afca38ad714879f54ace023429ab1e4739f95fc2",
+      "commit_date": "2026-11-10T16:05:43+01:00",
+      "ts": "2026-11-10T15:05:43Z",
+      "message": "M10: retain printed artwork with indirect annotation metadata (lands #4668) (#6855)",
       "stage": null,
       "next_stage": null,
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-11-09",
       "full_pct": 50.0,
       "full_range": null,
       "full_hours": [
@@ -5836,14 +6913,14 @@
       "kind": "content"
     },
     {
-      "commit": "8c709bd",
-      "commit_full": "8c709bd1c7a3ef7f80cf2d8bec1bcc3de8e2dc42",
-      "commit_date": "2026-12-18T06:50:41Z",
-      "ts": "2026-12-18T06:50:41Z",
-      "message": "Merge main (191fa21b) into the pull request",
+      "commit": "919db9b",
+      "commit_full": "919db9bd5154ad26b937c3c7761f278635864790",
+      "commit_date": "2026-11-10T17:04:04+01:00",
+      "ts": "2026-11-10T16:04:04Z",
+      "message": "M10: preserve NoRotate appearance geometry in vector printing (#5036)",
       "stage": null,
       "next_stage": null,
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-09",
       "full_pct": 50.0,
       "full_range": null,
       "full_hours": [
@@ -5859,14 +6936,14 @@
       "kind": "content"
     },
     {
-      "commit": "ca3ef72",
-      "commit_full": "ca3ef72a8f8ca513a52460ae9e7d7267ba9ad225",
-      "commit_date": "2026-12-21T00:00:57-05:00",
-      "ts": "2026-12-21T05:00:57Z",
-      "message": "M12: scroll the Accessibility Checker results in short windows (#9686)",
+      "commit": "92b965d",
+      "commit_full": "92b965dba324a15c3c3a48e5d7b1e78fb5e4e6bc",
+      "commit_date": "2026-11-10T18:26:50+01:00",
+      "ts": "2026-11-10T17:26:50Z",
+      "message": "M10: preserve annotation layers in vector print output (#5019)",
       "stage": null,
       "next_stage": null,
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-09",
       "full_pct": 50.0,
       "full_range": null,
       "full_hours": [
@@ -5882,14 +6959,14 @@
       "kind": "content"
     },
     {
-      "commit": "4fff174",
-      "commit_full": "4fff174a7907d554a45a5488d59c382a1bb698d7",
-      "commit_date": "2026-12-21T11:05:49-05:00",
-      "ts": "2026-12-21T16:05:49Z",
-      "message": "M8: skip redaction audit comparisons outside page text bounds (#10677)",
+      "commit": "d47adef",
+      "commit_full": "d47adeff89653e1240dbf02019f0eaf9e8742625",
+      "commit_date": "2026-11-10T20:22:58+01:00",
+      "ts": "2026-11-10T19:22:58Z",
+      "message": "M4: bind property drafts with edit-session and replay UI scenarios (#4594)",
       "stage": null,
       "next_stage": null,
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-09",
       "full_pct": 50.0,
       "full_range": null,
       "full_hours": [
@@ -5905,11 +6982,103 @@
       "kind": "content"
     },
     {
-      "commit": "4b9a1db",
-      "commit_full": "4b9a1dbd407fc656b5aca7d6a94c5fa686b44e7a",
-      "commit_date": "2026-12-21T16:12:51Z",
-      "ts": "2026-12-21T16:12:51Z",
-      "message": "Merge pull request #10695",
+      "commit": "d0b17ef",
+      "commit_full": "d0b17ef95fd9434197b4a06207c423b3e4a78c6d",
+      "commit_date": "2026-11-10T23:21:48+01:00",
+      "ts": "2026-11-10T22:21:48Z",
+      "message": "Add JavaScript push-button caption methods (#5505)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f6c59c0",
+      "commit_full": "f6c59c0b93ec1671ff5e3d4acf28608a04cc7e6b",
+      "commit_date": "2026-11-11T08:42:04+01:00",
+      "ts": "2026-11-11T07:42:04Z",
+      "message": "fix: integrate persistent AcroForm script workflows with native prompts and appearance writeback (#5699)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "3a117c3",
+      "commit_full": "3a117c3c0e361c04a525e6d1f144e52428b2bea6",
+      "commit_date": "2026-11-11T11:06:01+01:00",
+      "ts": "2026-11-11T10:06:01Z",
+      "message": "M10: open Word, Excel and PowerPoint files through LibreOffice",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "330cde8",
+      "commit_full": "330cde803515dfc68f9628139dad20e441489253",
+      "commit_date": "2026-11-13T02:19:00+01:00",
+      "ts": "2026-11-13T01:19:00Z",
+      "message": "Reveal recent files in the system file manager from Home (#5452) (#5559)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "editorial"
+    },
+    {
+      "commit": "5843caa",
+      "commit_full": "5843caa8a9765ba3363d234b06f5d277772b8e27",
+      "commit_date": "2026-12-25T05:16:20Z",
+      "ts": "2026-12-25T05:16:20Z",
+      "message": "Merge main into fix/vertical-range-format-7280",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-25",
@@ -5928,5 +7097,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-25T01:59:20+00:00"
+  "updated_at": "2026-12-25T08:29:29+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "8f4e1ef",
-  "latest_commit_date": "2026-12-22T15:11:30-05:00",
-  "latest_message": "fix(tiling): warn when shapes extend past the page (#336)",
+  "latest_commit": "14c19f6",
+  "latest_commit_date": "2026-12-25T01:51:48-05:00",
+  "latest_message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -31,6 +31,46 @@
     "features": [],
     "upcoming": [],
     "progress": [
+      {
+        "date": "2026-12-25",
+        "text": "— A shape stays in the operations it was put in when another one is drawn, moved or"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— Pathfinder keeps holes (#376): a shape subtracted from inside another gives one ring,"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— The tiling preview shows the sheets upright and in page order (#373), with the"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— Pieces keep the right way up on the mat (#365): the mat layout turned every"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— The app's UI tests run as Linux on every machine (#371), so cargo xtask ci"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— .cdr and .cdt drawings and .cmx files open and import (#349): File › Open,"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— Send to a plotter over the network (#351): the Send tab has a Network plotter"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— HP-GL and HP-GL/2 plot files (.plt, .hpgl) open and import at their real"
+      },
+      {
+        "date": "2026-12-25",
+        "text": "— compact registration marks (#343, part): Fit Marks to Design in Print & Cut and page.compact in Print Then Cut sheets move the right and bottom marks in to the artwork; Type 2 is offered only for cutters that read four marks, and the CAMEO 4 Pro profile defaults to three. Bleed bands now print from the Print & Cut panel. Not verified on hardware; intermediate and segment marks remain open."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "— Tools › Barcode and QR code places Code 128 or QR artwork in one undo step"
+      },
       {
         "date": "2026-12-22",
         "text": "— Tiled export no longer leaves geometry out silently (#334): tiling covers"
@@ -150,46 +190,6 @@
       {
         "date": "2026-11-15",
         "text": "— Agent surface: JSON-RPC envelopes and bounded line reads use craft-jsonrpc;"
-      },
-      {
-        "date": "2026-11-15",
-        "text": "advanced the shared format pin to consume craft-libs #1206 bounded DXF SPLINE paths. Existing full-entity and joined-line assertions remain unchanged; hosted validation pending."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "— M3: no file format is written or parsed by this workspace's own code any more."
-      },
-      {
-        "date": "2026-11-11",
-        "text": "— M3: PDF export is written through craft-libs' shared PDF writer (craft-pdf,"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "— machine protocols moved to craft-libs: crates/machine encodes through"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— Ubuntu build guide now calls out the Rust 1.95 minimum, using rustup"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Linux Bluetooth LE discovery and transport plus experimental"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— Flatpak manifests grant Bluetooth sockets, network access and"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Make exposes cut/draw, tool, holder, passes and mirror"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: Make offers matless sheet dimensions and optional AutoBlade"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "— M3: documented Pop-out Cut behavior and unresolved channel"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 87,
-    "revisions_7d": 6,
+    "revisions": 97,
+    "revisions_7d": 16,
     "last_revision": {
-      "ts": "2026-12-22T20:11:30Z",
+      "ts": "2026-12-25T06:51:48Z",
       "kind": "content",
-      "commit": "8f4e1ef",
-      "commit_full": "8f4e1efb8e3da60d182c4baaed0d3395e6697f02",
-      "message": "fix(tiling): warn when shapes extend past the page (#336)"
+      "commit": "14c19f6",
+      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
+      "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
     },
     "last_update": {
-      "ts": "2026-12-22T20:11:30Z",
+      "ts": "2026-12-25T06:51:48Z",
       "kind": "content",
-      "commit": "8f4e1ef",
-      "commit_full": "8f4e1efb8e3da60d182c4baaed0d3395e6697f02",
-      "message": "fix(tiling): warn when shapes extend past the page (#336)"
+      "commit": "14c19f6",
+      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
+      "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 9.4,
-    "active_days_7d": 5,
-    "changes_7d": 56,
-    "changes_14d": 80,
+    "score": 13.7,
+    "active_days_7d": 6,
+    "changes_7d": 74,
+    "changes_14d": 98,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-23T21:21:19Z",
-      "commit": "11e4018",
-      "commit_full": "11e40181ab2faeaa18e273d09d1e03c352664a2e",
-      "subject": "chore(release): bump StencilCraft to 0.1.1 (#362)"
+      "ts": "2026-12-25T06:51:48Z",
+      "commit": "14c19f6",
+      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
+      "subject": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
     },
-    "last_commit_ts": "2026-12-23T21:21:19Z",
+    "last_commit_ts": "2026-12-25T06:51:48Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       3,
@@ -254,7 +254,7 @@
       23,
       11,
       0,
-      0
+      18
     ],
     "days": [
       {
@@ -887,6 +887,25 @@
           {
             "commit": "a211239",
             "subject": "feat(view): wire View > Presentation Mode with Escape exit"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-25",
+        "code": 18,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "14c19f6",
+            "subject": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+          },
+          {
+            "commit": "b9468c4",
+            "subject": "build: update craft-libs for barcode and QR generation (#338) (#386)"
+          },
+          {
+            "commit": "2436440",
+            "subject": "fix(engine): keep every shape in its operations when another one changes (#375) (#377)"
           }
         ]
       }
@@ -1695,8 +1714,78 @@
       "commit": "8f4e1ef",
       "commit_full": "8f4e1efb8e3da60d182c4baaed0d3395e6697f02",
       "message": "fix(tiling): warn when shapes extend past the page (#336)"
+    },
+    {
+      "ts": "2026-12-25T03:10:20Z",
+      "kind": "content",
+      "commit": "faf0912",
+      "commit_full": "faf09122d6303fa4195eae0a21964bf3840a5273",
+      "message": "feat(import): open and import PLT / HP-GL plot files (#382)"
+    },
+    {
+      "ts": "2026-12-25T03:15:10Z",
+      "kind": "content",
+      "commit": "32dd147",
+      "commit_full": "32dd147866799a45d6483731b3f739f2fa709e08",
+      "message": "Print & Cut: move registration marks in to a small design, and print the bleed (#385)"
+    },
+    {
+      "ts": "2026-12-25T03:22:36Z",
+      "kind": "content",
+      "commit": "387e222",
+      "commit_full": "387e22295507fda5c10b4f977799b695384d39c0",
+      "message": "feat(send): send cut jobs to a network plotter from the Send tab (#383)"
+    },
+    {
+      "ts": "2026-12-25T03:31:29Z",
+      "kind": "content",
+      "commit": "7936d06",
+      "commit_full": "7936d0604caf2192190fe3ad841447aafdfaed87",
+      "message": "feat(import): open and import .cdr and .cmx drawings (#384)"
+    },
+    {
+      "ts": "2026-12-25T04:11:50Z",
+      "kind": "content",
+      "commit": "b4a56ed",
+      "commit_full": "b4a56edf187b6e775054ad46dcaa2265f3514d9f",
+      "message": "test(ui): run the app tests as Linux on every machine (#371) (#372)"
+    },
+    {
+      "ts": "2026-12-25T04:27:34Z",
+      "kind": "content",
+      "commit": "4afd6d5",
+      "commit_full": "4afd6d57e5bb1350b64115859ad6cd6b95c83684",
+      "message": "fix(layout): keep pieces the right way up on the mat (#365) (#370)"
+    },
+    {
+      "ts": "2026-12-25T04:43:24Z",
+      "kind": "content",
+      "commit": "11bcdf9",
+      "commit_full": "11bcdf94fe4bd247e7bd04d3974b97bd319477e3",
+      "message": "fix(tiling): show the sheets upright and in page order in the preview (#373) (#374)"
+    },
+    {
+      "ts": "2026-12-25T05:00:20Z",
+      "kind": "content",
+      "commit": "b3eea84",
+      "commit_full": "b3eea8404485474d0425b80387fb42f8d601ae99",
+      "message": "fix(engine): keep the holes in a Pathfinder result (#376) (#378)"
+    },
+    {
+      "ts": "2026-12-25T05:16:14Z",
+      "kind": "content",
+      "commit": "2436440",
+      "commit_full": "243644047736f2d41eb2095c02cd2b59761e2171",
+      "message": "fix(engine): keep every shape in its operations when another one changes (#375) (#377)"
+    },
+    {
+      "ts": "2026-12-25T06:51:48Z",
+      "kind": "content",
+      "commit": "14c19f6",
+      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
+      "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-25T02:03:22+00:00"
+  "updated_at": "2026-12-25T08:32:57+00:00"
 }
