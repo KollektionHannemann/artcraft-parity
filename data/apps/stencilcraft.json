@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/stencilcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/stencilcraft/commits/main/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "14c19f6",
-  "latest_commit_date": "2026-12-25T01:51:48-05:00",
-  "latest_message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)",
+  "latest_commit": "887f7c0",
+  "latest_commit_date": "2026-12-25T15:09:39-05:00",
+  "latest_message": "feat(send): save plot data to a file from the Send tab (#352)",
   "parsed": {
     "stage": "m",
     "next_stage": null,
@@ -70,6 +70,18 @@
       {
         "date": "2026-12-24",
         "text": "— Tools › Barcode and QR code places Code 128 or QR artwork in one undo step"
+      },
+      {
+        "date": "2026-12-22",
+        "text": "— Send › Save plot data… (#344) writes the encoded job to a file for a"
+      },
+      {
+        "date": "2026-12-22",
+        "text": "— Mail merge (#339): the document is a template whose live text holds"
+      },
+      {
+        "date": "2026-12-22",
+        "text": "— Page Setup keeps named media sizes (#340): My sizes saves the page's size"
       },
       {
         "date": "2026-12-22",
@@ -178,18 +190,6 @@
       {
         "date": "2026-11-30",
         "text": "— UI structure: the Geometry, Operations and Profiles UI code moved out of"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "— Help: added a read-only design-file compatibility reference naming vendor"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "— native macOS menu bar uses the existing StencilCraft menu actions through shared craft-menu; state and shortcuts sync with editor focus, with the integrated window bar kept as fallback. Hosted validation pending."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "— Agent surface: JSON-RPC envelopes and bounded line reads use craft-jsonrpc;"
       }
     ]
   },
@@ -206,39 +206,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 97,
-    "revisions_7d": 16,
+    "revisions": 100,
+    "revisions_7d": 19,
     "last_revision": {
-      "ts": "2026-12-25T06:51:48Z",
+      "ts": "2026-12-25T20:09:39Z",
       "kind": "content",
-      "commit": "14c19f6",
-      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
-      "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+      "commit": "887f7c0",
+      "commit_full": "887f7c05bb05f88d4c3cf3dfb5f5efd46241ec75",
+      "message": "feat(send): save plot data to a file from the Send tab (#352)"
     },
     "last_update": {
-      "ts": "2026-12-25T06:51:48Z",
+      "ts": "2026-12-25T20:09:39Z",
       "kind": "content",
-      "commit": "14c19f6",
-      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
-      "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+      "commit": "887f7c0",
+      "commit_full": "887f7c05bb05f88d4c3cf3dfb5f5efd46241ec75",
+      "message": "feat(send): save plot data to a file from the Send tab (#352)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.7,
+    "score": 14.4,
     "active_days_7d": 6,
-    "changes_7d": 74,
-    "changes_14d": 98,
+    "changes_7d": 86,
+    "changes_14d": 110,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-25T06:51:48Z",
-      "commit": "14c19f6",
-      "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
-      "subject": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+      "ts": "2026-12-25T20:09:39Z",
+      "commit": "887f7c0",
+      "commit_full": "887f7c05bb05f88d4c3cf3dfb5f5efd46241ec75",
+      "subject": "feat(send): save plot data to a file from the Send tab (#352)"
     },
-    "last_commit_ts": "2026-12-25T06:51:48Z",
+    "last_commit_ts": "2026-12-25T20:09:39Z",
     "repo_since": "2026-10-29T14:30:36Z",
     "window": [
       3,
@@ -254,7 +254,7 @@
       23,
       11,
       0,
-      18
+      30
     ],
     "days": [
       {
@@ -892,20 +892,20 @@
       },
       {
         "d": "2026-12-25",
-        "code": 18,
+        "code": 30,
         "other": 0,
         "samples": [
           {
-            "commit": "14c19f6",
-            "subject": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+            "commit": "887f7c0",
+            "subject": "feat(send): save plot data to a file from the Send tab (#352)"
           },
           {
-            "commit": "b9468c4",
-            "subject": "build: update craft-libs for barcode and QR generation (#338) (#386)"
+            "commit": "5399cb7",
+            "subject": "Confine the agent MCP session to --automation-read-root and --automation-write-root (#332)"
           },
           {
-            "commit": "2436440",
-            "subject": "fix(engine): keep every shape in its operations when another one changes (#375) (#377)"
+            "commit": "a3335fe",
+            "subject": "Require a per-launch token on the desktop control socket (#331)"
           }
         ]
       }
@@ -1784,8 +1784,29 @@
       "commit": "14c19f6",
       "commit_full": "14c19f6f9130fd2c1fd5d46ff1b11d7eb0155481",
       "message": "feat: add Code 128 and QR codes to Tools and automation (#338) (#387)"
+    },
+    {
+      "ts": "2026-12-25T18:03:02Z",
+      "kind": "content",
+      "commit": "11d7dbc",
+      "commit_full": "11d7dbc09d525affb3088ea86759ca44bb0da896",
+      "message": "feat(page-setup): named custom media size presets with import and export (#340) (#354)"
+    },
+    {
+      "ts": "2026-12-25T19:49:18Z",
+      "kind": "content",
+      "commit": "04c00f2",
+      "commit_full": "04c00f223c59da82bb3fd0bb15c171942861b239",
+      "message": "feat(mail-merge): fill a template from a CSV file (#339) (#355)"
+    },
+    {
+      "ts": "2026-12-25T20:09:39Z",
+      "kind": "content",
+      "commit": "887f7c0",
+      "commit_full": "887f7c05bb05f88d4c3cf3dfb5f5efd46241ec75",
+      "message": "feat(send): save plot data to a file from the Send tab (#352)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-25T15:58:07+00:00"
+  "updated_at": "2026-12-25T21:01:35+00:00"
 }
