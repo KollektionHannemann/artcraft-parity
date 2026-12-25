@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "666aec2",
-  "latest_commit_date": "2026-12-23T22:05:21Z",
-  "latest_message": "Merge pull request #2446",
+  "latest_commit": "df29e5d",
+  "latest_commit_date": "2026-12-25T14:10:43Z",
+  "latest_message": "Merge #1203 into main",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -307,6 +307,10 @@
         "text": "A take too long for one file is recorded into several (Vox01.wav, Vox01-2.wav, …), each small enough to be read back, and all of it lands on the track as clips butted end to end; loop recording and punch-in cut their passes across the files, and crash recovery places every file of an unfinished take. Before, a take past about 1 G samples (46 min of stereo at 192 kHz) stayed on disk but never reached the session (#888). No readiness percentage change."
       },
       {
+        "date": "2026-10-30",
+        "text": "On macOS the system menu bar shows each command's keyboard shortcut next to its item, the same shortcut the in-window menus show, for every shortcut with Command or Control (#706). The keys behave as before: a shortcut chosen from the keyboard runs through the same shortcut handling as without the menu bar, so text fields keep Cut, Copy, Paste and Undo, and a click on an item still runs it like an in-window menu click. Shortcuts without Command or Control type text, so the menu bar does not show them. No readiness percentage change."
+      },
+      {
         "date": "2026-10-27",
         "text": "(plugin editors on Linux): VST3 editors and embedded CLAP editors open in a SoundCraft X11 host window on Linux and the BSDs (XWayland on Wayland desktops), resized on request and closed from its title bar; the host run loop (VST3 Linux::IRunLoop, CLAP timer-support and posix-fd-support) lets X11 editors read their display connection and repaint. Verified with Graillon 3 and Surge XT Effects (JUCE) in both formats (#527). No readiness percentage change."
       },
@@ -421,10 +425,6 @@
       {
         "date": "2026-10-13",
         "text": "(VST3 host messages): The VST3 host creates IMessage and IAttributeList objects for plugins (IHostApplication::createInstance), so plugins whose controller and processor talk through IConnectionPoint::notify work: Line 6 Helix Stadium Native now loads its content database (it reported \"Failed to get content database recovery info (Out of memory condition)\") and exposes its parameters. No readiness percentage change."
-      },
-      {
-        "date": "2026-10-13",
-        "text": "mix.instrument takes the built-in instrument's parameters in params (validated, clamped) and refuses any other field, so a synth setting written beside plugin is an error instead of being accepted and ignored (#265)"
       }
     ]
   },
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 42,
+    "revisions_since": 43,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 43,
-    "revisions_7d": 5,
+    "revisions": 44,
+    "revisions_7d": 6,
     "last_revision": {
-      "ts": "2026-12-23T22:05:21Z",
+      "ts": "2026-12-25T14:10:43Z",
       "kind": "content",
-      "commit": "666aec2",
-      "commit_full": "666aec2530e1d54ceebfcee4a58ed899acae1901",
-      "message": "Merge pull request #2446"
+      "commit": "df29e5d",
+      "commit_full": "df29e5dca5238e1776f55112eee9537551046a9d",
+      "message": "Merge #1203 into main"
     },
     "last_update": {
-      "ts": "2026-12-23T22:05:21Z",
+      "ts": "2026-12-25T14:10:43Z",
       "kind": "content",
-      "commit": "666aec2",
-      "commit_full": "666aec2530e1d54ceebfcee4a58ed899acae1901",
-      "message": "Merge pull request #2446"
+      "commit": "df29e5d",
+      "commit_full": "df29e5dca5238e1776f55112eee9537551046a9d",
+      "message": "Merge #1203 into main"
     },
     "self_reported": "2026-12-12"
   },
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 27.4,
+    "score": 28.1,
     "active_days_7d": 7,
-    "changes_7d": 459,
-    "changes_14d": 532,
-    "housekeeping_7d": 6,
+    "changes_7d": 506,
+    "changes_14d": 579,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-25T06:50:59Z",
-      "commit": "ee52c59",
-      "commit_full": "ee52c591cc76034df0b109071b4de4b7c60a63de",
-      "subject": "Merge pull request #3503"
+      "ts": "2026-12-25T15:44:01Z",
+      "commit": "788881a",
+      "commit_full": "788881a62a6c74ebb6eb508c290d6e858c5bec16",
+      "subject": "Merge #3915 into main"
     },
-    "last_commit_ts": "2026-12-25T06:50:59Z",
+    "last_commit_ts": "2026-12-25T15:44:01Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       0,
@@ -489,7 +489,7 @@
       59,
       167,
       124,
-      69
+      116
     ],
     "days": [
       {
@@ -1660,20 +1660,20 @@
       },
       {
         "d": "2026-12-25",
-        "code": 69,
-        "other": 2,
+        "code": 116,
+        "other": 3,
         "samples": [
           {
-            "commit": "ee52c59",
-            "subject": "Merge pull request #3503"
+            "commit": "788881a",
+            "subject": "Merge #3915 into main"
           },
           {
-            "commit": "b930837",
-            "subject": "Merge pull request #3681"
+            "commit": "81d25e5",
+            "subject": "Merge #3922 into main"
           },
           {
-            "commit": "8f15803",
-            "subject": "Merge pull request #3855"
+            "commit": "a1549bf",
+            "subject": "Merge #2240 into main"
           }
         ]
       }
@@ -2863,7 +2863,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "df29e5d",
+      "commit_full": "df29e5dca5238e1776f55112eee9537551046a9d",
+      "commit_date": "2026-12-25T14:10:43Z",
+      "ts": "2026-12-25T14:10:43Z",
+      "message": "Merge #1203 into main",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-12",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-25T08:29:59+00:00"
+  "updated_at": "2026-12-25T15:55:30+00:00"
 }
