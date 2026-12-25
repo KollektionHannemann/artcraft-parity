@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ca9a010",
-  "latest_commit_date": "2026-12-22T11:36:10+07:00",
-  "latest_message": "feat: Accent picker, accent profile circle and tool foreground (#3905)",
+  "latest_commit": "05e649d",
+  "latest_commit_date": "2026-12-25T08:07:23+07:00",
+  "latest_message": "feat: Keep a page's own document in the browser (#3980)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-22",
+        "text": "· Browser documents (M9): a page of the browser build can be for one document that the browser keeps (data-document-key), opened on load and saved as it changes."
+      },
+      {
         "date": "2026-12-18",
         "text": "· Preferences groups related controls under labelled section headings that screen readers can navigate (#3727)."
       },
@@ -494,10 +498,6 @@
       {
         "date": "2026-10-17",
         "text": "· Control channel while the window is minimised (M8, #720): a minimised or covered window answers every request that acts on the app's state (edits, ui.inspect, ui.pointer, ui.key, ui.type, ui.set, app.quit…) without drawing, and what needs a drawn frame (ui.screenshot, ui.input, window.new) is an error at once; before, those waited up to 60 s and held up every later request on the connection (an attached agent's inspectui or window screenshot stalled until the window came back). Measured on Windows 11, minimised: requests ~100 ms each (eframe wakes a minimised window at most ten times a second; ~2 ms on screen), a window screenshot fails in ~100 ms instead of 60 s, idle CPU 0. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-17",
-        "text": "· Number variables on text content (M3, #629): the Typography section's variable picker also lists number variables for a text layer's content, as the engine already accepted (the text shows the number, e.g. 42.5, and follows the variable). Other text fields keep their own types. Numbers unchanged."
       }
     ]
   },
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 301,
+    "revisions_since": 302,
     "hours_since": {
       "from": [
         273,
@@ -561,42 +561,41 @@
     }
   },
   "roadmap": {
-    "revisions": 353,
-    "revisions_7d": 3,
+    "revisions": 354,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-22T04:36:10Z",
+      "ts": "2026-12-25T01:07:23Z",
       "kind": "content",
-      "commit": "ca9a010",
-      "commit_full": "ca9a0103338c7bc733ebbf73200d720481909443",
-      "message": "feat: Accent picker, accent profile circle and tool foreground (#3905)"
+      "commit": "05e649d",
+      "commit_full": "05e649de681c5553d7a87f8f7417d8e858ef094d",
+      "message": "feat: Keep a page's own document in the browser (#3980)"
     },
     "last_update": {
-      "ts": "2026-12-22T04:36:10Z",
+      "ts": "2026-12-25T01:07:23Z",
       "kind": "content",
-      "commit": "ca9a010",
-      "commit_full": "ca9a0103338c7bc733ebbf73200d720481909443",
-      "message": "feat: Accent picker, accent profile circle and tool foreground (#3905)"
+      "commit": "05e649d",
+      "commit_full": "05e649de681c5553d7a87f8f7417d8e858ef094d",
+      "message": "feat: Keep a page's own document in the browser (#3980)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
-    "level": "buzzing",
-    "score": 20.2,
+    "level": "active",
+    "score": 19.3,
     "active_days_7d": 7,
-    "changes_7d": 122,
-    "changes_14d": 258,
-    "housekeeping_7d": 1,
+    "changes_7d": 102,
+    "changes_14d": 220,
+    "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-24T19:15:45Z",
-      "commit": "cfd7c5c",
-      "commit_full": "cfd7c5cc920a0f8304ec4e747b1c5d0033cdf5d9",
-      "subject": "Clear Rust 1.101 Clippy warnings in layout and editing (#3994)"
+      "ts": "2026-12-25T01:18:37Z",
+      "commit": "d638eaf",
+      "commit_full": "d638eafe56339d7a38279635afb3f3821a433608",
+      "subject": "M6: Relink changed library components inside local instances (#4004)"
     },
-    "last_commit_ts": "2026-12-24T19:15:45Z",
+    "last_commit_ts": "2026-12-25T01:18:37Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
-      45,
       12,
       9,
       26,
@@ -609,7 +608,8 @@
       22,
       33,
       5,
-      19
+      19,
+      7
     ],
     "days": [
       {
@@ -1982,6 +1982,25 @@
           {
             "commit": "8ed6793",
             "subject": "fix: Merge main into board table multi-cell picking (#3239)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-25",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d638eaf",
+            "subject": "M6: Relink changed library components inside local instances (#4004)"
+          },
+          {
+            "commit": "1b4bb0d",
+            "subject": "M6: Keep renamed text and icon swaps when relinking REST instances (#4003)"
+          },
+          {
+            "commit": "13eacfa",
+            "subject": "M9: Keep MCP resource discovery from launching FigCraft (#4001)"
           }
         ]
       }
@@ -10576,7 +10595,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "05e649d",
+      "commit_full": "05e649de681c5553d7a87f8f7417d8e858ef094d",
+      "commit_date": "2026-12-25T08:07:23+07:00",
+      "ts": "2026-12-25T01:07:23Z",
+      "message": "feat: Keep a page's own document in the browser (#3980)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-24T21:44:07+00:00"
+  "updated_at": "2026-12-25T01:59:45+00:00"
 }
