@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5cbf589",
-  "latest_commit_date": "2026-12-26T13:44:16Z",
-  "latest_message": "Merge #12148, #12012 into main",
+  "latest_commit": "d466895",
+  "latest_commit_date": "2026-12-26T15:21:42Z",
+  "latest_message": "Merge #11971, #12032 into main",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -336,6 +336,18 @@
     "progress": [
       {
         "date": "2026-12-25",
+        "text": "· AutoFit replaces the grid by one of two paths (#9142). When the table's own point width differs from the grid total by more than 0.5 pt, complete point-width rows whose boundaries agree within 0.01 pt and add up to the table width within 0.5 pt replace it. When that does not apply (a difference of 0.5 pt or less, or a row total more than 0.5 pt from the table width), rows with consistent boundaries (agreeing within 0.01 pt) replace it only when their total also equals the grid total within 0.01 pt; otherwise the grid is kept, as it is when the rows' boundaries disagree."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "The refused comment resolution test now checks an unposted reply in the Comments pane (#9754)."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "CREATEDATE and SAVEDATE without a picture now show the date and time with seconds in US English (#11983)."
+      },
+      {
+        "date": "2026-12-25",
         "text": "Failed edits leave Repeat on the last successful command and add no steps to the macro recording (#11778)."
       },
       {
@@ -357,6 +369,10 @@
       {
         "date": "2026-12-24",
         "text": "Text from File keeps the source pictures behind table cells when the destination already uses their media keys (#11861, #11862)."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "A failed macro reports the step that stopped it and how many commands completed (#11777)."
       },
       {
         "date": "2026-12-21",
@@ -477,22 +493,6 @@
       {
         "date": "2026-11-22",
         "text": "References: a new table of contents gives a numbered entry a left tab stop 11 pt past its heading number when neither the entry's style nor the cached entries give that tab a stop before the page number, as in a Word-written TOC, so the title follows the number and the page number stays at the right margin instead of the title going to the page-number stop and the number wrapping. (#4185)"
-      },
-      {
-        "date": "2026-11-21",
-        "text": "Applying a linked style to part of one paragraph uses its character style on the selected text (#7259)."
-      },
-      {
-        "date": "2026-11-21",
-        "text": "Page text on the shared page view is sharp again. After the port, pages were rasterised at the view's own scale and rounded up to whole pixels, which left a picture a pixel or two larger than its place on screen (2017 × 2852 for 2016 × 2851); the shared painter fits a picture into its place, so it was squeezed by a twentieth of a percent and the text slid off the pixel grid and back down the page: a reporter's screenshot showed baselines spread over three pixel rows. Pictures are now made exactly as many pixels each way as the place the view last rested at, which the painter draws one pixel for one. A headless test through the real page view and picture store holds this at three zooms and two screen densities. Not yet seen in the running app. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-21",
-        "text": "Layout: strict column balancing measures a kept paragraph again in each candidate column, so a float in one column does not make the paragraph skip another where it fits (#6821). Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-20",
-        "text": "The sharper page text, subpixel (LCD) text and the Screen text smoothing option are ported onto the shared page view and Options that the UI port (#7101) brought. Two things changed on the way. The page view asks for page pictures rounded up to a multiple of 16 pixels and scales them into place, which resamples every glyph (A4 at 100 % on a 2x screen: 2256 pixels for 2245), so pages are now rasterised at the view's own scale wherever it accounts for the side asked for, and subpixel text is drawn only on such pictures. And the app no longer reads the system's text settings itself: system access moved to craft-libs' platform::appearance, which has none, so pages are drawn each platform's fixed way plus the user's own Screen text smoothing choice until craft-libs reports them (the 2026-11-19 entry on following the system no longer holds). Two shared-API gaps are recorded in docs/ui-parity.md: the text settings reader, and drawing a screen-scale page picture at its own pixel size. Run on macOS only; not seen in the running app since the port. Readiness estimates unchanged."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 10,
+    "revisions_since": 13,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 387,
-    "revisions_7d": 10,
+    "revisions": 390,
+    "revisions_7d": 13,
     "last_revision": {
-      "ts": "2026-12-26T13:44:16Z",
+      "ts": "2026-12-26T15:21:42Z",
       "kind": "content",
-      "commit": "5cbf589",
-      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
-      "message": "Merge #12148, #12012 into main"
+      "commit": "d466895",
+      "commit_full": "d466895f3cd5c9c3b55d30a9f97a0a540d546f8b",
+      "message": "Merge #11971, #12032 into main"
     },
     "last_update": {
-      "ts": "2026-12-26T13:44:16Z",
+      "ts": "2026-12-26T15:21:42Z",
       "kind": "content",
-      "commit": "5cbf589",
-      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
-      "message": "Merge #12148, #12012 into main"
+      "commit": "d466895",
+      "commit_full": "d466895f3cd5c9c3b55d30a9f97a0a540d546f8b",
+      "message": "Merge #11971, #12032 into main"
     },
     "self_reported": "2026-12-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.4,
+    "score": 16.0,
     "active_days_7d": 6,
-    "changes_7d": 115,
-    "changes_14d": 122,
+    "changes_7d": 130,
+    "changes_14d": 137,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-26T13:44:16Z",
-      "commit": "5cbf589",
-      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
-      "subject": "Merge #12148, #12012 into main"
+      "ts": "2026-12-26T17:31:15Z",
+      "commit": "f65eaba",
+      "commit_full": "f65eabada1fa0a6fc4cb310b48d4bdddc8b838e1",
+      "subject": "Compare: restore whitespace-only matches on Reject All (#12189)"
     },
-    "last_commit_ts": "2026-12-26T13:44:16Z",
+    "last_commit_ts": "2026-12-26T17:31:15Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -566,7 +566,7 @@
       17,
       27,
       0,
-      26
+      41
     ],
     "days": [
       {
@@ -961,20 +961,20 @@
       },
       {
         "d": "2026-12-26",
-        "code": 26,
+        "code": 41,
         "other": 0,
         "samples": [
           {
-            "commit": "5cbf589",
-            "subject": "Merge #12148, #12012 into main"
+            "commit": "f65eaba",
+            "subject": "Compare: restore whitespace-only matches on Reject All (#12189)"
           },
           {
-            "commit": "d578277",
-            "subject": "Merge #12128 into main"
+            "commit": "1495ca5",
+            "subject": "Merge #12171 into main"
           },
           {
-            "commit": "444304e",
-            "subject": "Land 12 approved PRs (2026-12-26) (#12143)"
+            "commit": "daac318",
+            "subject": "Merge pull request #12184"
           }
         ]
       }
@@ -10164,7 +10164,76 @@
       "breadth_pct": 85.0,
       "full_prev": 63.0,
       "kind": "content"
+    },
+    {
+      "commit": "ab17fd0",
+      "commit_full": "ab17fd02b860ee29e44770f94955c39764758c47",
+      "commit_date": "2026-12-26T14:23:37Z",
+      "ts": "2026-12-26T14:23:37Z",
+      "message": "Merge #11993 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ec4b11e",
+      "commit_full": "ec4b11e6bdd07e851cddfa8ab32861103da8043f",
+      "commit_date": "2026-12-26T14:52:42Z",
+      "ts": "2026-12-26T14:52:42Z",
+      "message": "Merge #12018, #11849, #12088, #12004 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d466895",
+      "commit_full": "d466895f3cd5c9c3b55d30a9f97a0a540d546f8b",
+      "commit_date": "2026-12-26T15:21:42Z",
+      "ts": "2026-12-26T15:21:42Z",
+      "message": "Merge #11971, #12032 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T13:52:22+00:00"
+  "updated_at": "2026-12-26T18:32:02+00:00"
 }
