@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "0ddfa50",
-  "latest_commit_date": "2026-12-25T12:50:09Z",
-  "latest_message": "Merge origin/main into pr2541-local",
+  "latest_commit": "6f9c5f2",
+  "latest_commit_date": "2026-12-26T06:58:22+08:00",
+  "latest_message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 1,
     "releases_since_capped": true,
-    "revisions_since": 73,
+    "revisions_since": 102,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,46 +476,46 @@
     }
   },
   "roadmap": {
-    "revisions": 161,
+    "revisions": 191,
     "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-25T12:50:09Z",
+      "ts": "2026-12-25T22:58:22Z",
       "kind": "content",
-      "commit": "0ddfa50",
-      "commit_full": "0ddfa5049f00e58d149359c174bf86a692f7665e",
-      "message": "Merge origin/main into pr2541-local"
+      "commit": "6f9c5f2",
+      "commit_full": "6f9c5f2edbd9212e6584d6f8b7750084faa6b996",
+      "message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions"
     },
     "last_update": {
-      "ts": "2026-12-25T12:50:09Z",
+      "ts": "2026-12-25T22:58:22Z",
       "kind": "content",
-      "commit": "0ddfa50",
-      "commit_full": "0ddfa5049f00e58d149359c174bf86a692f7665e",
-      "message": "Merge origin/main into pr2541-local"
+      "commit": "6f9c5f2",
+      "commit_full": "6f9c5f2edbd9212e6584d6f8b7750084faa6b996",
+      "message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 2.6,
-    "active_days_7d": 1,
-    "changes_7d": 6,
-    "changes_14d": 8,
+    "score": 3.3,
+    "active_days_7d": 2,
+    "changes_7d": 4,
+    "changes_14d": 7,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-25T20:19:46Z",
-      "commit": "3901956",
-      "commit_full": "3901956f65947cbbf6b8a44903014fa370c53ded",
-      "subject": "Merge #11066 into main"
+      "ts": "2026-12-26T04:13:21Z",
+      "commit": "95d0004",
+      "commit_full": "95d000417f2ddc589e0fa171b80a43abb5f37c2f",
+      "subject": "Part 21: what a link or bookmark action keeps is now charged to the 16 M"
     },
-    "last_commit_ts": "2026-12-25T20:19:46Z",
+    "last_commit_ts": "2026-12-26T04:13:21Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
       0,
       0,
+      2,
       1,
-      1,
       0,
       0,
       0,
@@ -523,8 +523,8 @@
       0,
       0,
       0,
-      6,
-      0
+      2,
+      2
     ],
     "days": [
       {
@@ -814,162 +814,330 @@
       },
       {
         "d": "2026-10-15",
-        "code": 194,
-        "other": 2,
+        "code": 200,
+        "other": 3,
         "samples": [
           {
-            "commit": "135205e",
-            "subject": "Merge upstream main 99941daa into pr/combine-right-click"
+            "commit": "f65f733",
+            "subject": "fix(render): faster sampled functions, image decodes across zoom levels and patch meshes (vendored hayro-interpret patches 31–33) (#2436)"
           },
           {
-            "commit": "5f699b1",
-            "subject": "Merge main (13e3154a) into pr/combine-right-click"
+            "commit": "50cbf5f",
+            "subject": "feat(oracle): score reading order, which word F1 cannot see"
           },
           {
-            "commit": "8f9f265",
-            "subject": "feat(desktop): \"Combine files in PdfCraft\" from the file manager (#585)"
+            "commit": "13e3154",
+            "subject": "fix(fonts): read the Annex D.2 alias codes as the ink they draw"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-16",
+        "code": 3,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "924c4da",
+            "subject": "M8: the redaction audit finds a cover over one word of a long line (#2662) (#2698)"
+          },
+          {
+            "commit": "9e5b70d",
+            "subject": "test: retain open regressions and deterministic fixtures (#2067)"
+          },
+          {
+            "commit": "5fdd820",
+            "subject": "fix(ui): validated signature display, snapshot tab reuse (#1895)"
           }
         ]
       },
       {
         "d": "2026-10-17",
-        "code": 2,
+        "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "c34e1cb",
-            "subject": "Merge upstream main bc7a12b9 into pr/combine-right-click: the launch's files made absolute once (upstream) and handed over as Open or Combine (this branch); cat"
+            "commit": "4f6d163",
+            "subject": "fix(filters): preserve output-limit errors in raw Flate fallback (#2267)"
           },
           {
-            "commit": "864037f",
-            "subject": "docs(desktop): --combine joins a running PdfCraft's list on Windows and Linux only"
+            "commit": "0ac9b84",
+            "subject": "M6: preserve whitespace in XML and XFDF attributes (#1917)"
+          },
+          {
+            "commit": "be0254d",
+            "subject": "deny: acknowledge the new zbus unmaintained advisories (#3091)"
           }
         ]
       },
       {
         "d": "2026-10-18",
-        "code": 1,
-        "other": 0,
+        "code": 56,
+        "other": 5,
         "samples": [
           {
-            "commit": "d0b926c",
-            "subject": "Merge upstream main dab31491 into pr/combine-right-click: translation catalogs and notes kept from both sides, ATTRIBUTION hashes recomputed (conflicted: nothin"
+            "commit": "4db6ac4",
+            "subject": "M3: Accelerate coarse wheel scrolling (#1094)"
+          },
+          {
+            "commit": "dab3149",
+            "subject": "M2: a fax image with fewer /Rows than its /Height is decoded to its height (#3308) (#3316)"
+          },
+          {
+            "commit": "6fd49d6",
+            "subject": "M1: a saved file keeps its creation date (#2658) (#3291)"
           }
         ]
       },
       {
         "d": "2026-10-19",
-        "code": 1,
-        "other": 0,
+        "code": 25,
+        "other": 1,
         "samples": [
           {
-            "commit": "e02f6bd",
-            "subject": "Merge upstream main ec0a9650 into pr/combine-right-click: translation catalogs and notes kept from both sides, ATTRIBUTION hashes recomputed (conflicted: nothin"
+            "commit": "ec0a965",
+            "subject": "M5.6: preserve nested annotation values in FDF exports (#1971)"
+          },
+          {
+            "commit": "459379e",
+            "subject": "Edit text: refuse a rewrite of text that is a clipping path (#3447)"
+          },
+          {
+            "commit": "e503324",
+            "subject": "Add fills and border widths to text boxes and callouts (#3366)"
           }
         ]
       },
       {
         "d": "2026-10-20",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "963f0d4",
-            "subject": "Apply rustfmt"
-          },
-          {
-            "commit": "92b77aa",
-            "subject": "Add a KDE service menu for Combine files and correct the Linux claims"
-          }
-        ]
+        "code": 0,
+        "other": 4,
+        "samples": []
       },
       {
         "d": "2026-10-21",
-        "code": 4,
-        "other": 0,
+        "code": 13,
+        "other": 2,
         "samples": [
           {
-            "commit": "bf63305",
-            "subject": "Say which Linux packages install the Combine service menu"
+            "commit": "e451934",
+            "subject": "M6: calculation order: read, check, fix and set the order fields calculate in (#3708)"
           },
           {
-            "commit": "40b81dc",
-            "subject": "Merge commit '6898094e773b41249cd20ac76754fb83c9f46986' into HEAD"
+            "commit": "606c560",
+            "subject": "Use chrono instead of hand-rolled UTC conversion (#3824)"
           },
           {
-            "commit": "9a1f2e7",
-            "subject": "Merge commit '6dec57bf809a386df2d8fad89830749786e8414f' into HEAD"
+            "commit": "6898094",
+            "subject": "M6: renaming a field renames it in the calculations that read it (#3550)"
           }
         ]
       },
       {
         "d": "2026-10-22",
-        "code": 5,
-        "other": 0,
+        "code": 59,
+        "other": 5,
         "samples": [
           {
-            "commit": "16a2bf5",
-            "subject": "Merge upstream main adea2c90 into pr/combine-right-click"
+            "commit": "adea2c9",
+            "subject": "M14: recover existing macOS PDF associations after open and save (#3558)"
           },
           {
-            "commit": "8ee8e0b",
-            "subject": "Merge upstream main 88dad98d into pr/combine-right-click"
+            "commit": "8555d6f",
+            "subject": "fix(parity): cite the renamed renderer-check test and drop fixed redaction gaps"
           },
           {
-            "commit": "8cad958",
-            "subject": "Merge upstream main d676fd44 into pr/combine-right-click"
+            "commit": "b720788",
+            "subject": "fix(content): end inline images where the renderer ends them"
           }
         ]
       },
       {
         "d": "2026-10-23",
-        "code": 2,
-        "other": 0,
+        "code": 44,
+        "other": 8,
         "samples": [
           {
-            "commit": "a82d7e0",
-            "subject": "Merge upstream main a2ec27b4 into pr/combine-right-click: translation catalogs and notes kept from both sides, ATTRIBUTION hashes recomputed (conflicted: nothin"
+            "commit": "c4a6dd6",
+            "subject": "Assets: don't hash translation catalogs in ATTRIBUTION.toml (#4284)"
           },
           {
-            "commit": "3d67fea",
-            "subject": "Merge upstream main 57e531cc into pr/combine-right-click"
+            "commit": "8d99a5c",
+            "subject": "Translations: a missing string never fails a test; xtask ci prints the gaps (#4302)"
+          },
+          {
+            "commit": "c9ac28a",
+            "subject": "test(automation): give sign_document a real digital ID and document in the hostile-arguments sweep (#4277)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-24",
+        "code": 33,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "a7801dc",
+            "subject": "fix(ui): text typed into a new text box counts as unsaved work (#4441)"
+          },
+          {
+            "commit": "d445410",
+            "subject": "Order the render integration-test modules (cargo fmt) (#4486)"
+          },
+          {
+            "commit": "cc5fd54",
+            "subject": "M6: an editable combo box takes a typed value (ISO 32000-2 Table 233 Edit) (#4451)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-25",
+        "code": 36,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "13bfbd0",
+            "subject": "chore(deps): bump 11 safe dependency updates (#4737)"
+          },
+          {
+            "commit": "cda2d01",
+            "subject": "build: pin craft-update to craft-libs main (495e597) (#4721)"
+          },
+          {
+            "commit": "833cd63",
+            "subject": "proposal(redact): prevent retention of confidential vector paths behind clipping (F-008) (#4577)"
           }
         ]
       },
       {
         "d": "2026-10-26",
-        "code": 1,
-        "other": 0,
+        "code": 5,
+        "other": 1,
         "samples": [
           {
-            "commit": "6ae3afe",
-            "subject": "Merge upstream main 64e0868b into pr/combine-right-click"
+            "commit": "f94668f",
+            "subject": "fix(sonar): clear css:S9441 and S3776 in forms actions"
+          },
+          {
+            "commit": "32a9af4",
+            "subject": "proposal(redact): unlink unused Type 3 glyph programs and fonts on redaction (F-011)"
+          },
+          {
+            "commit": "d28d047",
+            "subject": "refactor(engine): split lib.rs into modules (#4730)"
           }
         ]
       },
       {
         "d": "2026-10-27",
-        "code": 2,
+        "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "b432dbc",
-            "subject": "Merge upstream main 5af10276 into pr/combine-right-click"
+            "commit": "5af1027",
+            "subject": "Windows installation policy: PdfCraft (#4892)"
           },
           {
-            "commit": "06cb004",
-            "subject": "Merge upstream main 1dd2737b4 into pr/combine-right-click"
+            "commit": "9e90b2a",
+            "subject": "refactor(ui): use craft-ui's ComboBox for every dropdown (#4988)"
+          },
+          {
+            "commit": "1889690",
+            "subject": "Packaging: fetch OCR models from the ONNX URLs (legacy RTEN URLs return 403) (#5039)"
           }
         ]
       },
       {
-        "d": "2026-11-01",
-        "code": 1,
+        "d": "2026-10-28",
+        "code": 16,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "dc943ee",
+            "subject": "fix(ui): Update previews the page without the marks it replaces (#4718)"
+          },
+          {
+            "commit": "7cde655",
+            "subject": "fix(ui): the page sets its cursor once, from the top claim the tool reaches (#4709)"
+          },
+          {
+            "commit": "f824475",
+            "subject": "M6: Delete removes one selected radio button, not its whole group (#4609) (#4631)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-29",
+        "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "063ea0d",
-            "subject": "Merge upstream/main"
+            "commit": "726ecf2",
+            "subject": "packaging: Flatpak finds and prints to CUPS printers (#5346)"
+          },
+          {
+            "commit": "c735fb7",
+            "subject": "Make PdfCraft's app color red (#5245)"
+          },
+          {
+            "commit": "3109bb2",
+            "subject": "Integrate 13 KenM76 fixes for forms, text and rendering (#5236)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-30",
+        "code": 4,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "fa5f9f8",
+            "subject": "Integrate 27 reviewed PDF editing, forms and optimizer PRs (#5426)"
+          },
+          {
+            "commit": "1d1cbc4",
+            "subject": "UPD.1: honor app pretend versions in update checks (#5397)"
+          },
+          {
+            "commit": "3517d05",
+            "subject": "Update prompt shows the app icon and accent color instead of a letter (#5388)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-31",
+        "code": 8,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "fe941e6",
+            "subject": "M3: a Hide link naming more fields than one action reads is not run"
+          },
+          {
+            "commit": "8068822",
+            "subject": "M3: links run Named, Hide and ResetForm actions and their /Next chains"
+          },
+          {
+            "commit": "f137a28",
+            "subject": "docs: tidy agent, contributor and asset docs (#5522)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-02",
+        "code": 4,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "cb682d9",
+            "subject": "M3: the link action tests dock the hotbar clear of the links they click"
+          },
+          {
+            "commit": "b47c885",
+            "subject": "Merge storytold/pdfcraft main into fix/link-named-hide-reset-actions"
+          },
+          {
+            "commit": "3ac3ade",
+            "subject": "M3: a field's typing a link click commits is applied on its own before the link's actions"
           }
         ]
       },
@@ -979,139 +1147,142 @@
         "other": 0,
         "samples": [
           {
-            "commit": "dfecc29",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
+            "commit": "04088d0",
+            "subject": "Merge remote-tracking branch 'upstream/main' into HEAD"
           }
         ]
       },
       {
-        "d": "2026-11-08",
+        "d": "2026-11-05",
         "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "caf1084",
-            "subject": "Merge upstream/main into pr/combine-right-click"
+            "commit": "abc831b",
+            "subject": "Merge upstream/main into fix/link-named-hide-reset-actions"
           }
         ]
       },
       {
         "d": "2026-11-09",
-        "code": 5,
-        "other": 0,
+        "code": 6,
+        "other": 1,
         "samples": [
           {
-            "commit": "1363b64",
-            "subject": "Say the --combine hand-off to a running PdfCraft is Windows and Linux only"
+            "commit": "b75b7d0",
+            "subject": "Merge upstream/main into fix/link-named-hide-reset-actions"
           },
           {
-            "commit": "873a4e1",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
+            "commit": "3de4463",
+            "subject": "Merge remote-tracking branch 'upstream/main' into lane9-4525b"
           },
           {
-            "commit": "3408afc",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
+            "commit": "bda9930",
+            "subject": "Merge remote-tracking branch 'upstream/main' into lane4-4525b"
           }
         ]
       },
       {
         "d": "2026-11-10",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "cba94f1",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
-          },
-          {
-            "commit": "0073f02",
-            "subject": "Parity note wording"
-          },
-          {
-            "commit": "eb42a1e",
-            "subject": "Combine files: file-manager entries for Nemo, PCManFM and GNOME Files beside the KDE one; say Explorer's selection order is not guaranteed"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-12",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "adffb41",
-            "subject": "Combine from the file manager keeps arrival order over a chosen sort (CodeRabbit)"
-          },
-          {
-            "commit": "2def01c",
-            "subject": "Merge upstream main"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-18",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "d15993e",
-            "subject": "Combine test: the file manager list test gets a folder of its own"
-          },
-          {
-            "commit": "4adf5dd",
-            "subject": "Combine: every argument after --combine is a file"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-24",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "b60c69c",
-            "subject": "Combine: a running PdfCraft takes a --combine list a file at a time, so the intake's sorted batches keep the order given"
-          },
-          {
-            "commit": "58c9836",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-28",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "82788bf",
-            "subject": "Parity: the Linux service-menu tests' evidence names their file where it is"
-          },
-          {
-            "commit": "a5fea9d",
-            "subject": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-04",
         "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "2f1c9a5",
-            "subject": "Merge branch 'main' into pr/combine-right-click"
+            "commit": "7fe1cd1",
+            "subject": "Merge remote-tracking branch 'upstream/main' into mx4/link-named-hide-reset-actions"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-11",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "8d95438",
+            "subject": "Merge remote-tracking branch 'upstream/main' into mx-fix/link-named-hide-reset-actions"
+          },
+          {
+            "commit": "5a7b7f6",
+            "subject": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions"
+          },
+          {
+            "commit": "4e940ab",
+            "subject": "M3: link actions pass no widget identity to the push-button runner after main's change to it (view.follow-links)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-13",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "dd5caf0",
+            "subject": "Merge upstream/main into fix/link-named-hide-reset-actions"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-15",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ba53b0d",
+            "subject": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-25",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "9ccaf83",
+            "subject": "Merge remote-tracking branch 'upstream/main' into HEAD"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-27",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "e73074f",
+            "subject": "Merge remote-tracking branch 'upstream/main' into HEAD"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-02",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ec105dc",
+            "subject": "Merge remote-tracking branch 'upstream/main' into HEAD"
+          },
+          {
+            "commit": "ba6b28d",
+            "subject": "Merge branch 'main' into fix/link-named-hide-reset-actions"
           }
         ]
       },
       {
         "d": "2026-12-16",
-        "code": 1,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "610d2d1",
-            "subject": "Fixed both refusals; parts 8 and 9 were not made as asked. 9) Not made:"
+            "commit": "20bfbd5",
+            "subject": "Part 9: a JavaScript link's script starts before its chained actions. Ad"
+          },
+          {
+            "commit": "dda6aee",
+            "subject": "I put back the original test name `an_unknown_named_action_does_nothing`"
           }
         ]
       },
@@ -1121,27 +1292,38 @@
         "other": 0,
         "samples": [
           {
-            "commit": "83093c9",
-            "subject": "Part 10: Nightly packages no longer carry the Combine quicklist action."
+            "commit": "02baa75",
+            "subject": "Part 9: a JavaScript link whose chain holds a Hide or ResetForm, or that"
           }
         ]
       },
       {
         "d": "2026-12-25",
-        "code": 6,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "3901956",
-            "subject": "Merge #11066 into main"
+            "commit": "6f9c5f2",
+            "subject": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions"
           },
           {
-            "commit": "0b865d4",
-            "subject": "Merge #3729 into main"
+            "commit": "fc9d73c",
+            "subject": "Part 9: a JavaScript link's own script now starts first and its /Next ch"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-26",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "95d0004",
+            "subject": "Part 21: what a link or bookmark action keeps is now charged to the 16 M"
           },
           {
-            "commit": "029d606",
-            "subject": "Merge pull request #7309"
+            "commit": "f39dadc",
+            "subject": "Part 9, three gaps in `follow_actions` (`crates/ui-egui/src/canvas.rs`)."
           }
         ]
       }
@@ -4335,34 +4517,11 @@
       "kind": "content"
     },
     {
-      "commit": "8f9f265",
-      "commit_full": "8f9f2653db07c92e53e7ca44d811520650d32d93",
-      "commit_date": "2026-10-15T08:58:28-04:00",
-      "ts": "2026-10-15T12:58:28Z",
-      "message": "feat(desktop): \"Combine files in PdfCraft\" from the file manager (#585)",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-10-14",
-      "full_pct": 50.0,
-      "full_range": null,
-      "full_hours": [
-        780,
-        1400
-      ],
-      "full_label": "Full Acrobat Pro (ready for real work)",
-      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
-      "mainstream_pct": 55.0,
-      "essentials_pct": 66.0,
-      "breadth_pct": 67.0,
-      "full_prev": 50.0,
-      "kind": "content"
-    },
-    {
-      "commit": "135205e",
-      "commit_full": "135205e0e5f7101d2183f354a5ae0f5d0d94047f",
-      "commit_date": "2026-10-15T18:11:44-04:00",
-      "ts": "2026-10-15T22:11:44Z",
-      "message": "Merge upstream main 99941daa into pr/combine-right-click",
+      "commit": "99941da",
+      "commit_full": "99941daa5af17155becd2aec66d072ca0f4b8a14",
+      "commit_date": "2026-10-15T13:34:38-07:00",
+      "ts": "2026-10-15T20:34:38Z",
+      "message": "docs(roadmap): record the day's two changes",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-15",
@@ -4381,11 +4540,11 @@
       "kind": "content"
     },
     {
-      "commit": "c34e1cb",
-      "commit_full": "c34e1cb72308ee00131ea14842ba6f6a993ff9a0",
-      "commit_date": "2026-10-17T15:42:16-04:00",
-      "ts": "2026-10-17T19:42:16Z",
-      "message": "Merge upstream main bc7a12b9 into pr/combine-right-click: the launch's files made absolute once (upstream) and handed over as Open or Combine (this branch); cat",
+      "commit": "f65f733",
+      "commit_full": "f65f7330418e8121ebe59c01003da899340ceee9",
+      "commit_date": "2026-10-15T17:50:29-06:00",
+      "ts": "2026-10-15T23:50:29Z",
+      "message": "fix(render): faster sampled functions, image decodes across zoom levels and patch meshes (vendored hayro-interpret patches 31–33) (#2436)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-15",
@@ -4404,11 +4563,103 @@
       "kind": "content"
     },
     {
-      "commit": "d0b926c",
-      "commit_full": "d0b926cb6dc1d8d9589c7e6fbefbc0cab8b257cf",
-      "commit_date": "2026-10-18T17:26:00-04:00",
-      "ts": "2026-10-18T21:26:00Z",
-      "message": "Merge upstream main dab31491 into pr/combine-right-click: translation catalogs and notes kept from both sides, ATTRIBUTION hashes recomputed (conflicted: nothin",
+      "commit": "5fdd820",
+      "commit_full": "5fdd820bdb1ab9705bd2c5d956d32d195140c7d8",
+      "commit_date": "2026-10-15T19:16:48-06:00",
+      "ts": "2026-10-16T01:16:48Z",
+      "message": "fix(ui): validated signature display, snapshot tab reuse (#1895)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "54a4542",
+      "commit_full": "54a45422c93e749a77ddcdf54c6283df7c664820",
+      "commit_date": "2026-10-17T14:19:05-06:00",
+      "ts": "2026-10-17T20:19:05Z",
+      "message": "M6: preserve complete plain XML form values (#2686)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0ac9b84",
+      "commit_full": "0ac9b8403b35f4f2b5bfa7d468484c4dce131b3b",
+      "commit_date": "2026-10-17T15:45:36-06:00",
+      "ts": "2026-10-17T21:45:36Z",
+      "message": "M6: preserve whitespace in XML and XFDF attributes (#1917)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "4f6d163",
+      "commit_full": "4f6d16380a13e6d584bba369d7118ba6e60b608a",
+      "commit_date": "2026-10-17T17:11:26-06:00",
+      "ts": "2026-10-17T23:11:26Z",
+      "message": "fix(filters): preserve output-limit errors in raw Flate fallback (#2267)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d8b2705",
+      "commit_full": "d8b27058252da24a08df8ff06c23418ac4fb97a1",
+      "commit_date": "2026-10-17T22:10:22-06:00",
+      "ts": "2026-10-18T04:10:22Z",
+      "message": "Clear replacement text (#1350)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4427,11 +4678,11 @@
       "kind": "content"
     },
     {
-      "commit": "e02f6bd",
-      "commit_full": "e02f6bdb33426d1f604a7affef2f98da9e25fdd8",
-      "commit_date": "2026-10-19T18:01:02-04:00",
-      "ts": "2026-10-19T22:01:02Z",
-      "message": "Merge upstream main ec0a9650 into pr/combine-right-click: translation catalogs and notes kept from both sides, ATTRIBUTION hashes recomputed (conflicted: nothin",
+      "commit": "f8d7eb1",
+      "commit_full": "f8d7eb13523372e87fad13d7a1743da11fb44d61",
+      "commit_date": "2026-10-18T03:11:54-04:00",
+      "ts": "2026-10-18T07:11:54Z",
+      "message": "M3: prevent oversized page textures after replacement (#3149) (#3182)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4450,11 +4701,11 @@
       "kind": "content"
     },
     {
-      "commit": "92b77aa",
-      "commit_full": "92b77aa7b9e95a3ce5fde383fa50def07237a671",
-      "commit_date": "2026-10-19T21:00:11-04:00",
-      "ts": "2026-10-20T01:00:11Z",
-      "message": "Add a KDE service menu for Combine files and correct the Linux claims",
+      "commit": "6ce3bc1",
+      "commit_full": "6ce3bc198bda36ef8246d875b97b72c495473c81",
+      "commit_date": "2026-10-18T09:50:42-04:00",
+      "ts": "2026-10-18T13:50:42Z",
+      "message": "fix(gpu): request adapter-supported device limits (#2383) (#2433)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4473,11 +4724,11 @@
       "kind": "content"
     },
     {
-      "commit": "3fa9bf8",
-      "commit_full": "3fa9bf870013eb84819c73774d526ae2c6c4a154",
-      "commit_date": "2026-10-21T18:01:42-04:00",
-      "ts": "2026-10-21T22:01:42Z",
-      "message": "Merge commit '583c1ec68c75024d77066983a79c05f27141f820' into HEAD",
+      "commit": "2c49894",
+      "commit_full": "2c4989413fc100b4110f828e1b27d9ec0c2869de",
+      "commit_date": "2026-10-18T09:51:52-04:00",
+      "ts": "2026-10-18T13:51:52Z",
+      "message": "M7: the Edit text caret is as tall as the row it is on (#2462)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4496,11 +4747,11 @@
       "kind": "content"
     },
     {
-      "commit": "9a1f2e7",
-      "commit_full": "9a1f2e75546326934e22ec1844f0153cb5c3e8fe",
-      "commit_date": "2026-10-21T19:02:39-04:00",
-      "ts": "2026-10-21T23:02:39Z",
-      "message": "Merge commit '6dec57bf809a386df2d8fad89830749786e8414f' into HEAD",
+      "commit": "b68b3c1",
+      "commit_full": "b68b3c111967049afc357652bb34fbcae91841ad",
+      "commit_date": "2026-10-18T09:52:40-04:00",
+      "ts": "2026-10-18T13:52:40Z",
+      "message": "M3: the Pages panel follows the current page (#2785)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4519,11 +4770,11 @@
       "kind": "content"
     },
     {
-      "commit": "40b81dc",
-      "commit_full": "40b81dc17153eb67755528912dc08fc0f029c3ff",
-      "commit_date": "2026-10-21T19:32:06-04:00",
-      "ts": "2026-10-21T23:32:06Z",
-      "message": "Merge commit '6898094e773b41249cd20ac76754fb83c9f46986' into HEAD",
+      "commit": "6525140",
+      "commit_full": "652514095535d91f59ff4f8e4cbce5f6c5f2c2d7",
+      "commit_date": "2026-10-18T09:53:24-04:00",
+      "ts": "2026-10-18T13:53:24Z",
+      "message": "M3: type an exact zoom into the rail's zoom field (#1755)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4542,11 +4793,11 @@
       "kind": "content"
     },
     {
-      "commit": "798aa65",
-      "commit_full": "798aa6525226664db9f9e9af1604fa4050ba8519",
-      "commit_date": "2026-10-21T21:07:21-04:00",
-      "ts": "2026-10-22T01:07:21Z",
-      "message": "Merge the live pr/combine-right-click head into the round-2 fixes",
+      "commit": "1952a88",
+      "commit_full": "1952a88801252fe4d9ff106a780d9e86930b9088",
+      "commit_date": "2026-10-18T09:54:00-04:00",
+      "ts": "2026-10-18T13:54:00Z",
+      "message": "fix(cli): use laid-out pages for dynamic XFA forms (#2813)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4565,11 +4816,11 @@
       "kind": "content"
     },
     {
-      "commit": "80c8e9a",
-      "commit_full": "80c8e9af1266e93c9215be70ca5faf900e028345",
-      "commit_date": "2026-10-21T21:07:23-04:00",
-      "ts": "2026-10-22T01:07:23Z",
-      "message": "Merge upstream main ffaf3123 into pr/combine-right-click",
+      "commit": "b0e5c6e",
+      "commit_full": "b0e5c6eba2f749555c06995bf49d383c94afe10d",
+      "commit_date": "2026-10-18T11:25:56-04:00",
+      "ts": "2026-10-18T15:25:56Z",
+      "message": "Integration batch: 38 PRs on main (#3041)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4588,11 +4839,11 @@
       "kind": "content"
     },
     {
-      "commit": "8cad958",
-      "commit_full": "8cad958f083dff621fb9ca4d81347238fcbbd4c9",
-      "commit_date": "2026-10-22T01:32:05Z",
-      "ts": "2026-10-22T01:32:05Z",
-      "message": "Merge upstream main d676fd44 into pr/combine-right-click",
+      "commit": "932bf9c",
+      "commit_full": "932bf9c6bfdd63e2a21bb831696a3447b9def9cf",
+      "commit_date": "2026-10-18T11:13:22-06:00",
+      "ts": "2026-10-18T17:13:22Z",
+      "message": "M4: Ctrl-drag copies pages in the Organize grid (#2997) (#3092)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4611,11 +4862,11 @@
       "kind": "content"
     },
     {
-      "commit": "8ee8e0b",
-      "commit_full": "8ee8e0b95b2ea2a3c5468eec48e05948d88ad2d7",
-      "commit_date": "2026-10-22T03:48:42Z",
-      "ts": "2026-10-22T03:48:42Z",
-      "message": "Merge upstream main 88dad98d into pr/combine-right-click",
+      "commit": "6fc1744",
+      "commit_full": "6fc17441ac6e4a074032488e01f1fea895070ebd",
+      "commit_date": "2026-10-18T17:04:49-04:00",
+      "ts": "2026-10-18T21:04:49Z",
+      "message": "fix(forms): edit button labels in field properties (#3064)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-18",
@@ -4634,11 +4885,379 @@
       "kind": "content"
     },
     {
-      "commit": "16a2bf5",
-      "commit_full": "16a2bf589ee34af9d6ab6e2a5d7f15f743379872",
-      "commit_date": "2026-10-22T19:26:05-04:00",
-      "ts": "2026-10-22T23:26:05Z",
-      "message": "Merge upstream main adea2c90 into pr/combine-right-click",
+      "commit": "38999b3",
+      "commit_full": "38999b3e906a2379a37cd4a939be3c5cb3573646",
+      "commit_date": "2026-10-18T17:05:44-04:00",
+      "ts": "2026-10-18T21:05:44Z",
+      "message": "fix(edit): isolate added marks from unfinished marked content (#3279)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "66f1085",
+      "commit_full": "66f10856883b9c25bc53aa02a0b708bdac2f603a",
+      "commit_date": "2026-10-19T02:48:18-04:00",
+      "ts": "2026-10-19T06:48:18Z",
+      "message": "Keep document scroll position across viewer modes (#3362)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "6733e07",
+      "commit_full": "6733e073ef499558850ee46add0dc1663b716eaa",
+      "commit_date": "2026-10-19T02:49:34-04:00",
+      "ts": "2026-10-19T06:49:34Z",
+      "message": "Keep long menus usable in short windows (#3374)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "32abf71",
+      "commit_full": "32abf71049bc6559da8032ef5e312ad32a306dce",
+      "commit_date": "2026-10-19T12:57:52-04:00",
+      "ts": "2026-10-19T16:57:52Z",
+      "message": "Text: tracked glyphs retain their word boundaries (#3477)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "84bd488",
+      "commit_full": "84bd488db377425aa73265d474f301f28f0b8325",
+      "commit_date": "2026-10-19T13:01:58-04:00",
+      "ts": "2026-10-19T17:01:58Z",
+      "message": "M3: keep save shortcuts behind other dialogs (#3387)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5602fbb",
+      "commit_full": "5602fbba12d74bc28bbfa101e4061d5d0e3a6f3c",
+      "commit_date": "2026-10-19T13:02:44-04:00",
+      "ts": "2026-10-19T17:02:44Z",
+      "message": "M10: Office export follows forms 50 deep and up to 50 000 a page and says where it stops (#3120) (#3426)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "aebb333",
+      "commit_full": "aebb3335826b8403f5cbefd6e2c214b4ac22ec4d",
+      "commit_date": "2026-10-19T13:02:58-04:00",
+      "ts": "2026-10-19T17:02:58Z",
+      "message": "docs: base the XFA page area Acrobat observations on a synthetic form (#2574) (#3431)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ec0a965",
+      "commit_full": "ec0a965074f376a5bf610435948e4e5184bf3299",
+      "commit_date": "2026-10-19T12:21:37-06:00",
+      "ts": "2026-10-19T18:21:37Z",
+      "message": "M5.6: preserve nested annotation values in FDF exports (#1971)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8f3456f",
+      "commit_full": "8f3456f29c9fbcb94a46e91fd9cdf58588a323a0",
+      "commit_date": "2026-10-21T17:34:11-04:00",
+      "ts": "2026-10-21T21:34:11Z",
+      "message": "fix(engine): PNG export writes opaque pages as RGB at deflate level 3 (3–5× faster, same size) (#2425)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d90cee4",
+      "commit_full": "d90cee4669433df2288cabbd4ac7b0894643c3ea",
+      "commit_date": "2026-10-21T18:01:35-04:00",
+      "ts": "2026-10-21T22:01:35Z",
+      "message": "fix(render): read each object stream's index once (vendored hayro-syntax patch 22) (#2427)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "6898094",
+      "commit_full": "6898094e773b41249cd20ac76754fb83c9f46986",
+      "commit_date": "2026-10-21T19:25:43-04:00",
+      "ts": "2026-10-21T23:25:43Z",
+      "message": "M6: renaming a field renames it in the calculations that read it (#3550)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e451934",
+      "commit_full": "e451934f7217f09d4ea6942a1d9d36f80d5a7ac2",
+      "commit_date": "2026-10-21T19:56:27-04:00",
+      "ts": "2026-10-21T23:56:27Z",
+      "message": "M6: calculation order: read, check, fix and set the order fields calculate in (#3708)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "ffaf312",
+      "commit_full": "ffaf312358e4f059e9c746004308e87583407a02",
+      "commit_date": "2026-10-21T20:30:58-04:00",
+      "ts": "2026-10-22T00:30:58Z",
+      "message": "M6: Prepare a form ▸ Calculation order: a page to reorder, check and fix the order fields calculate in (#3733)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "d676fd4",
+      "commit_full": "d676fd44ea99b277d508455a7e107e4aa1346323",
+      "commit_date": "2026-10-21T21:27:31-04:00",
+      "ts": "2026-10-22T01:27:31Z",
+      "message": "M6: Prepare a form ▸ Text field table: rows and columns of text fields as one edit (#3479)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "88dad98",
+      "commit_full": "88dad98dd478d255399b1405b33765f4da542704",
+      "commit_date": "2026-10-21T22:05:23-04:00",
+      "ts": "2026-10-22T02:05:23Z",
+      "message": "M14: add Norwegian Bokmål interface and date language (#1836)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-18",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9a0ec64",
+      "commit_full": "9a0ec64568088fe7e74ef540817b66b7c1a50553",
+      "commit_date": "2026-10-22T03:01:16-04:00",
+      "ts": "2026-10-22T07:01:16Z",
+      "message": "Integration batch: 218 PRs on main (#3983)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-21",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "adea2c9",
+      "commit_full": "adea2c908a95093876c787258edbc6c4480fb87d",
+      "commit_date": "2026-10-22T15:49:13-06:00",
+      "ts": "2026-10-22T21:49:13Z",
+      "message": "M14: recover existing macOS PDF associations after open and save (#3558)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-22",
@@ -4657,11 +5276,11 @@
       "kind": "content"
     },
     {
-      "commit": "3d67fea",
-      "commit_full": "3d67fea62c7a6332240d8e290fdb9b6c272ba6b7",
-      "commit_date": "2026-10-23T11:32:18-04:00",
-      "ts": "2026-10-23T15:32:18Z",
-      "message": "Merge upstream main 57e531cc into pr/combine-right-click",
+      "commit": "ba01244",
+      "commit_full": "ba0124498733b3e829bf289174d83c8b74c37964",
+      "commit_date": "2026-10-23T10:42:48-04:00",
+      "ts": "2026-10-23T14:42:48Z",
+      "message": "M6: calculations read their notation only from a comment, and a regex after a condition as a regex (#3993)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-22",
@@ -4680,11 +5299,195 @@
       "kind": "content"
     },
     {
-      "commit": "6ae3afe",
-      "commit_full": "6ae3afe036b2909b7f0954aa3d8cd723989d52e6",
-      "commit_date": "2026-10-26T09:03:52-04:00",
-      "ts": "2026-10-26T13:03:52Z",
-      "message": "Merge upstream main 64e0868b into pr/combine-right-click",
+      "commit": "44e8eeb",
+      "commit_full": "44e8eeb28921690fcc80a16fe1dda19b041da350",
+      "commit_date": "2026-10-23T10:43:05-04:00",
+      "ts": "2026-10-23T14:43:05Z",
+      "message": "Cancel stale Organize page drags after document changes (#4039)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-22",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0b51b20",
+      "commit_full": "0b51b204923db6195aa9816f5b30454668f08663",
+      "commit_date": "2026-10-24T08:37:51-04:00",
+      "ts": "2026-10-24T12:37:51Z",
+      "message": "Integration batch 3: 47 contributor PRs (editing, forms, XFA, rendering) (#4390)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "885ae3f",
+      "commit_full": "885ae3faf18327136b4d67d8dee3c91209ea84ab",
+      "commit_date": "2026-10-24T08:39:00-04:00",
+      "ts": "2026-10-24T12:39:00Z",
+      "message": "Integration batch 4: 26 contributor PRs (comments, viewer, pages, printing), after #4390 (#4391)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b75cbd9",
+      "commit_full": "b75cbd92c5b21972b814d451fb89ddf94e6a12d9",
+      "commit_date": "2026-10-24T08:40:40-04:00",
+      "ts": "2026-10-24T12:40:40Z",
+      "message": "Integration batch 5: 9 contributor PRs (OCR, attachments, documents, selection), after #4391 (#4394)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "94a1271",
+      "commit_full": "94a12715cebd5fe24ae723ef4ec877553d3e76eb",
+      "commit_date": "2026-10-24T10:44:33-04:00",
+      "ts": "2026-10-24T14:44:33Z",
+      "message": "Remember the annotation tool pin across restarts (#4253) (#4276)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c28d1c8",
+      "commit_full": "c28d1c8e225c474678b7d5ef37fc96dabd684fb2",
+      "commit_date": "2026-10-24T20:24:05-04:00",
+      "ts": "2026-10-25T00:24:05Z",
+      "message": "Integration batch 6: 6 contributor PRs (All tools view, page pointer, comments, redaction, Properties, Home) (#4566)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "f0eccde",
+      "commit_full": "f0eccde407c572d86521d6cbf7c78f45fdd6aa55",
+      "commit_date": "2026-10-25T10:01:56-04:00",
+      "ts": "2026-10-25T14:01:56Z",
+      "message": "M3: give the kept button release back before the pointer leaves (Wayland) (#4500)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "58d368f",
+      "commit_full": "58d368f1f07877ba99fa7296b4ab381f8a5599b5",
+      "commit_date": "2026-10-25T10:11:00-04:00",
+      "ts": "2026-10-25T14:11:00Z",
+      "message": "M10: Word export keeps an italic run inside its sentence's paragraph (#4158) (#4411)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-23",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "e90f788",
+      "commit_full": "e90f7882f19c4c2d8ac8037bc4fcb43c70478386",
+      "commit_date": "2026-10-25T14:30:31-04:00",
+      "ts": "2026-10-25T18:30:31Z",
+      "message": "Migrate PdfCraft to egui 0.37 (#4591)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-25",
@@ -4703,11 +5506,11 @@
       "kind": "content"
     },
     {
-      "commit": "b432dbc",
-      "commit_full": "b432dbcc791f6372fac6bb0ba903a004121910fb",
-      "commit_date": "2026-10-27T18:55:54-04:00",
-      "ts": "2026-10-27T22:55:54Z",
-      "message": "Merge upstream main 5af10276 into pr/combine-right-click",
+      "commit": "1889690",
+      "commit_full": "1889690bfa65c908654cf3fe9a1e5f2f37dcbe02",
+      "commit_date": "2026-10-27T15:57:22-04:00",
+      "ts": "2026-10-27T19:57:22Z",
+      "message": "Packaging: fetch OCR models from the ONNX URLs (legacy RTEN URLs return 403) (#5039)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-27",
@@ -4726,11 +5529,34 @@
       "kind": "content"
     },
     {
-      "commit": "063ea0d",
-      "commit_full": "063ea0ddb503cd1caac36c26c2888183f27b156d",
-      "commit_date": "2026-10-31T21:06:22-04:00",
-      "ts": "2026-11-01T01:06:22Z",
-      "message": "Merge upstream/main",
+      "commit": "fa5f9f8",
+      "commit_full": "fa5f9f8c3b3add965f7ec82c743cf02207c55c93",
+      "commit_date": "2026-10-30T09:24:25-06:00",
+      "ts": "2026-10-30T15:24:25Z",
+      "message": "Integrate 27 reviewed PDF editing, forms and optimizer PRs (#5426)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-29",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "65ff3a0",
+      "commit_full": "65ff3a00c04ad5189f4a0abedcdf7104f14e2aed",
+      "commit_date": "2026-10-30T18:45:08-06:00",
+      "ts": "2026-10-31T00:45:08Z",
+      "message": "M2: continue CJK viewer fallback for Windows GBK PDFs (#4172)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-31",
@@ -4749,11 +5575,57 @@
       "kind": "content"
     },
     {
-      "commit": "dfecc29",
-      "commit_full": "dfecc2907159e1874cebb4eb8e607408700829ea",
-      "commit_date": "2026-11-04T06:03:50-05:00",
-      "ts": "2026-11-04T11:03:50Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click",
+      "commit": "f137a28",
+      "commit_full": "f137a289baadefbd29e0e46930899896068cc41d",
+      "commit_date": "2026-10-31T01:06:25-04:00",
+      "ts": "2026-10-31T05:06:25Z",
+      "message": "docs: tidy agent, contributor and asset docs (#5522)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-31",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b47c885",
+      "commit_full": "b47c885819e5d4a82621966404c1baefe421ed7f",
+      "commit_date": "2026-11-02T12:19:42+08:00",
+      "ts": "2026-11-02T04:19:42Z",
+      "message": "Merge storytold/pdfcraft main into fix/link-named-hide-reset-actions",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-01",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": "Adobe Acrobat Pro (Acrobat DC, continuous track 26.002.21931, macOS)",
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "04088d0",
+      "commit_full": "04088d060d0bcdf4850d8df92bb2fdf032b8cd53",
+      "commit_date": "2026-11-05T00:09:26+08:00",
+      "ts": "2026-11-04T16:09:26Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into HEAD",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-03",
@@ -4772,11 +5644,34 @@
       "kind": "content"
     },
     {
-      "commit": "caf1084",
-      "commit_full": "caf1084cc6b1d3581d85ff0d44a1152f5adaf23a",
-      "commit_date": "2026-11-08T16:12:30-05:00",
-      "ts": "2026-11-08T21:12:30Z",
-      "message": "Merge upstream/main into pr/combine-right-click",
+      "commit": "abc831b",
+      "commit_full": "abc831b5f47f256714db41ce0a12a00110e51732",
+      "commit_date": "2026-11-06T01:47:45+08:00",
+      "ts": "2026-11-05T17:47:45Z",
+      "message": "Merge upstream/main into fix/link-named-hide-reset-actions",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-11-03",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b07bdc4",
+      "commit_full": "b07bdc420531dfdd2ca1772d54aedf8038b2abe1",
+      "commit_date": "2026-11-09T11:41:56+08:00",
+      "ts": "2026-11-09T03:41:56Z",
+      "message": "Merge upstream/main into fix/link-named-hide-reset-actions",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-08",
@@ -4795,11 +5690,11 @@
       "kind": "content"
     },
     {
-      "commit": "5f2cc93",
-      "commit_full": "5f2cc93f167138e607e18aaf27d50c50199e182c",
-      "commit_date": "2026-11-08T21:54:54-05:00",
-      "ts": "2026-11-09T02:54:54Z",
-      "message": "Merge upstream/main into pr/combine-right-click",
+      "commit": "264e751",
+      "commit_full": "264e7514447fd3461c2cce4f44dad51da8563c9d",
+      "commit_date": "2026-11-09T19:08:53+08:00",
+      "ts": "2026-11-09T11:08:53Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into lane4-4525b",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-08",
@@ -4818,11 +5713,11 @@
       "kind": "content"
     },
     {
-      "commit": "774b08b",
-      "commit_full": "774b08bcbfea894f75ef20929a774cdab214e34c",
-      "commit_date": "2026-11-09T06:28:43-05:00",
-      "ts": "2026-11-09T11:28:43Z",
-      "message": "Merge upstream/main into pr/combine-right-click",
+      "commit": "b75b7d0",
+      "commit_full": "b75b7d0158b019e06e85d620c9e75147da73176e",
+      "commit_date": "2026-11-09T23:51:51+08:00",
+      "ts": "2026-11-09T15:51:51Z",
+      "message": "Merge upstream/main into fix/link-named-hide-reset-actions",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-08",
@@ -4841,57 +5736,11 @@
       "kind": "content"
     },
     {
-      "commit": "3408afc",
-      "commit_full": "3408afc5db13e2d584574d2b970cd5e9f98be43e",
-      "commit_date": "2026-11-09T06:37:40-05:00",
-      "ts": "2026-11-09T11:37:40Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-08",
-      "full_pct": 50.0,
-      "full_range": null,
-      "full_hours": [
-        780,
-        1400
-      ],
-      "full_label": "Full Acrobat Pro (ready for real work)",
-      "target": null,
-      "mainstream_pct": 55.0,
-      "essentials_pct": 66.0,
-      "breadth_pct": 67.0,
-      "full_prev": 50.0,
-      "kind": "content"
-    },
-    {
-      "commit": "eb42a1e",
-      "commit_full": "eb42a1e7287fe940158e871a4e0c1a08d48643a5",
-      "commit_date": "2026-11-09T20:25:35-05:00",
-      "ts": "2026-11-10T01:25:35Z",
-      "message": "Combine files: file-manager entries for Nemo, PCManFM and GNOME Files beside the KDE one; say Explorer's selection order is not guaranteed",
-      "stage": "alpha",
-      "next_stage": "beta",
-      "last_updated": "2026-11-08",
-      "full_pct": 50.0,
-      "full_range": null,
-      "full_hours": [
-        780,
-        1400
-      ],
-      "full_label": "Full Acrobat Pro (ready for real work)",
-      "target": null,
-      "mainstream_pct": 55.0,
-      "essentials_pct": 66.0,
-      "breadth_pct": 67.0,
-      "full_prev": 50.0,
-      "kind": "content"
-    },
-    {
-      "commit": "cba94f1",
-      "commit_full": "cba94f1a7cbb20832488dad100f13e02c6972189",
-      "commit_date": "2026-11-10T05:48:25-05:00",
-      "ts": "2026-11-10T10:48:25Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click",
+      "commit": "7fe1cd1",
+      "commit_full": "7fe1cd12e2a92276e4856df1ead57d01d60c1edb",
+      "commit_date": "2026-11-10T16:27:44+08:00",
+      "ts": "2026-11-10T08:27:44Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into mx4/link-named-hide-reset-actions",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-11-09",
@@ -4910,11 +5759,11 @@
       "kind": "content"
     },
     {
-      "commit": "2def01c",
-      "commit_full": "2def01cac67a87f2dccf181b3efd4e4e08355a62",
-      "commit_date": "2026-11-12T04:46:26-05:00",
-      "ts": "2026-11-12T09:46:26Z",
-      "message": "Merge upstream main",
+      "commit": "534e4cf",
+      "commit_full": "534e4cf80292d110ce66da81eaaa6ae15599693f",
+      "commit_date": "2026-11-11T18:32:15+08:00",
+      "ts": "2026-11-11T10:32:15Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-09",
@@ -4933,11 +5782,57 @@
       "kind": "estimates"
     },
     {
-      "commit": "58c9836",
-      "commit_full": "58c9836371f1e00023f90bc2e184cd1548957b95",
-      "commit_date": "2026-11-23T20:32:15-05:00",
-      "ts": "2026-11-24T01:32:15Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click",
+      "commit": "dd5caf0",
+      "commit_full": "dd5caf0dc6ac77cc6ba19aeefa3b5fd0c65cbbc1",
+      "commit_date": "2026-11-14T06:29:51+08:00",
+      "ts": "2026-11-13T22:29:51Z",
+      "message": "Merge upstream/main into fix/link-named-hide-reset-actions",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "editorial"
+    },
+    {
+      "commit": "ba53b0d",
+      "commit_full": "ba53b0df0d07174c2b80c6cb2eb9afc9f77cb937",
+      "commit_date": "2026-11-16T07:29:02+08:00",
+      "ts": "2026-11-15T23:29:02Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-09",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "9ccaf83",
+      "commit_full": "9ccaf83700e8cdd0fb16dcac63ae794030fbee37",
+      "commit_date": "2026-11-25T13:17:26+08:00",
+      "ts": "2026-11-25T05:17:26Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into HEAD",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-16",
@@ -4956,11 +5851,11 @@
       "kind": "content"
     },
     {
-      "commit": "a5fea9d",
-      "commit_full": "a5fea9d7af9964d3493531aa7b77c31c0a36db6a",
-      "commit_date": "2026-11-28T09:14:19-04:00",
-      "ts": "2026-11-28T13:14:19Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into pr-fix/combine-right-click",
+      "commit": "e73074f",
+      "commit_full": "e73074f45fcdb88d9e1d347790dcc4152efda48c",
+      "commit_date": "2026-11-28T02:17:04+08:00",
+      "ts": "2026-11-27T18:17:04Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into HEAD",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-16",
@@ -4979,11 +5874,11 @@
       "kind": "content"
     },
     {
-      "commit": "2f1c9a5",
-      "commit_full": "2f1c9a58e7b96b32e8b552afbc971e5c108d0e97",
-      "commit_date": "2026-12-04T17:36:46+01:00",
-      "ts": "2026-12-04T16:36:46Z",
-      "message": "Merge branch 'main' into pr/combine-right-click",
+      "commit": "ec105dc",
+      "commit_full": "ec105dc2c7e65ed7ee53553496d3437ab771d112",
+      "commit_date": "2026-12-02T21:27:32+08:00",
+      "ts": "2026-12-02T13:27:32Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into HEAD",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-16",
@@ -5002,34 +5897,11 @@
       "kind": "content"
     },
     {
-      "commit": "610d2d1",
-      "commit_full": "610d2d1e0845e40e096f8034df069a33ec703f89",
-      "commit_date": "2026-12-16T21:32:38Z",
-      "ts": "2026-12-16T21:32:38Z",
-      "message": "Fixed both refusals; parts 8 and 9 were not made as asked. 9) Not made:",
-      "stage": null,
-      "next_stage": null,
-      "last_updated": "2026-11-16",
-      "full_pct": 50.0,
-      "full_range": null,
-      "full_hours": [
-        780,
-        1400
-      ],
-      "full_label": "Full Acrobat Pro (ready for real work)",
-      "target": null,
-      "mainstream_pct": 55.0,
-      "essentials_pct": 66.0,
-      "breadth_pct": 67.0,
-      "full_prev": 50.0,
-      "kind": "content"
-    },
-    {
-      "commit": "0ddfa50",
-      "commit_full": "0ddfa5049f00e58d149359c174bf86a692f7665e",
-      "commit_date": "2026-12-25T12:50:09Z",
-      "ts": "2026-12-25T12:50:09Z",
-      "message": "Merge origin/main into pr2541-local",
+      "commit": "6f9c5f2",
+      "commit_full": "6f9c5f2edbd9212e6584d6f8b7750084faa6b996",
+      "commit_date": "2026-12-26T06:58:22+08:00",
+      "ts": "2026-12-25T22:58:22Z",
+      "message": "Merge remote-tracking branch 'upstream/main' into fix/link-named-hide-reset-actions",
       "stage": null,
       "next_stage": null,
       "last_updated": "2026-11-25",
@@ -5048,5 +5920,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T00:52:19+00:00"
+  "updated_at": "2026-12-26T06:51:26+00:00"
 }

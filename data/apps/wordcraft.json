@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "85d3143",
-  "latest_commit_date": "2026-12-22T01:56:00Z",
-  "latest_message": "Merge #11697 into main",
+  "latest_commit": "698d70a",
+  "latest_commit_date": "2026-12-26T04:36:45Z",
+  "latest_message": "Merge #11969 into main",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-24",
     "metrics": {
       "full": {
         "label": "Ready for real work (full target)",
@@ -335,6 +335,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-24",
+        "text": "Text from File keeps the source pictures behind table cells when the destination already uses their media keys (#11861, #11862)."
+      },
+      {
         "date": "2026-12-21",
         "text": "Layout: text in Apple's Helvetica takes 1.2 em lines, as in Word for Mac, instead of its own one em: a form whose empty paragraphs are set in Helvetica no longer starts its pages higher than Word does (#9320)."
       },
@@ -489,10 +493,6 @@
       {
         "date": "2026-11-19",
         "text": "Page drawing can take the system's text settings (darkening strength, hinting, subpixel order), but nothing reads them from the system yet, so pages are drawn each platform's fixed way and \"Use system setting\" is greyscale. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-19",
-        "text": "Page text on macOS and Windows is no longer soft. Baselines sit on whole device pixels, so the feet of the letters fill one pixel row instead of greying two; and the macOS font smoothing we imitate thickens letters sideways only, by widening each outline and filling it once, where a stroke all round added a third of a pixel of grey above and below every letter. Found by comparing 144 dpi screenshots of the same paragraph in WordCraft, Preview and OpenOffice: none of the three used subpixel antialiasing; WordCraft alone had its serifs spread over two rows. Linux and BSD text was already hinted onto the grid; exports are unchanged. Readiness estimates unchanged."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 4,
+    "revisions_since": 5,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 381,
-    "revisions_7d": 4,
+    "revisions": 382,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-22T01:56:00Z",
+      "ts": "2026-12-26T04:36:45Z",
       "kind": "content",
-      "commit": "85d3143",
-      "commit_full": "85d3143345b324bf5c1a12d9b99873ca3fe910c9",
-      "message": "Merge #11697 into main"
+      "commit": "698d70a",
+      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
+      "message": "Merge #11969 into main"
     },
     "last_update": {
-      "ts": "2026-12-22T01:56:00Z",
+      "ts": "2026-12-26T04:36:45Z",
       "kind": "content",
-      "commit": "85d3143",
-      "commit_full": "85d3143345b324bf5c1a12d9b99873ca3fe910c9",
-      "message": "Merge #11697 into main"
+      "commit": "698d70a",
+      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
+      "message": "Merge #11969 into main"
     },
-    "self_reported": "2026-12-21"
+    "self_reported": "2026-12-24"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.6,
+    "score": 13.0,
     "active_days_7d": 6,
-    "changes_7d": 90,
-    "changes_14d": 97,
+    "changes_7d": 93,
+    "changes_14d": 100,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-26T00:04:56Z",
-      "commit": "03aa92e",
-      "commit_full": "03aa92e062aef3b340476a6aca43a7f24d775e37",
-      "subject": "Land 1 approved PR (2026-12-25) (#12072)"
+      "ts": "2026-12-26T04:36:45Z",
+      "commit": "698d70a",
+      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
+      "subject": "Merge #11969 into main"
     },
-    "last_commit_ts": "2026-12-26T00:04:56Z",
+    "last_commit_ts": "2026-12-26T04:36:45Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -566,7 +566,7 @@
       17,
       27,
       0,
-      1
+      4
     ],
     "days": [
       {
@@ -961,12 +961,20 @@
       },
       {
         "d": "2026-12-26",
-        "code": 1,
+        "code": 4,
         "other": 0,
         "samples": [
           {
-            "commit": "03aa92e",
-            "subject": "Land 1 approved PR (2026-12-25) (#12072)"
+            "commit": "698d70a",
+            "subject": "Merge #11969 into main"
+          },
+          {
+            "commit": "d1c4c6d",
+            "subject": "Merge #11967 into main"
+          },
+          {
+            "commit": "791e834",
+            "subject": "Merge #11968 into main"
           }
         ]
       }
@@ -10018,7 +10026,30 @@
       "breadth_pct": 85.0,
       "full_prev": 63.0,
       "kind": "content"
+    },
+    {
+      "commit": "698d70a",
+      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
+      "commit_date": "2026-12-26T04:36:45Z",
+      "ts": "2026-12-26T04:36:45Z",
+      "message": "Merge #11969 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-24",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T00:52:31+00:00"
+  "updated_at": "2026-12-26T06:51:50+00:00"
 }
