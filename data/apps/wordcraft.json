@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "698d70a",
-  "latest_commit_date": "2026-12-26T04:36:45Z",
-  "latest_message": "Merge #11969 into main",
+  "latest_commit": "5cbf589",
+  "latest_commit_date": "2026-12-26T13:44:16Z",
+  "latest_message": "Merge #12148, #12012 into main",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
     "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "metrics": {
       "full": {
         "label": "Ready for real work (full target)",
@@ -335,6 +335,26 @@
     ],
     "progress": [
       {
+        "date": "2026-12-25",
+        "text": "Failed edits leave Repeat on the last successful command and add no steps to the macro recording (#11778)."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Joined paragraphs keep the full height of a shared line through consecutive hidden marks (#7834)."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "PDF and plain-text exports preserve the active document’s last save time and revision (#12013)."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Updating a contents table or page cross-reference uses page numbers with hidden text and field codes out of view (#9899)."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Track Changes records inserted inline fields, including page numbers at the caret and updating dates (#11824)."
+      },
+      {
         "date": "2026-12-24",
         "text": "Text from File keeps the source pictures behind table cells when the destination already uses their media keys (#11861, #11862)."
       },
@@ -473,26 +493,6 @@
       {
         "date": "2026-11-20",
         "text": "The sharper page text, subpixel (LCD) text and the Screen text smoothing option are ported onto the shared page view and Options that the UI port (#7101) brought. Two things changed on the way. The page view asks for page pictures rounded up to a multiple of 16 pixels and scales them into place, which resamples every glyph (A4 at 100 % on a 2x screen: 2256 pixels for 2245), so pages are now rasterised at the view's own scale wherever it accounts for the side asked for, and subpixel text is drawn only on such pictures. And the app no longer reads the system's text settings itself: system access moved to craft-libs' platform::appearance, which has none, so pages are drawn each platform's fixed way plus the user's own Screen text smoothing choice until craft-libs reports them (the 2026-11-19 entry on following the system no longer holds). Two shared-API gaps are recorded in docs/ui-parity.md: the text settings reader, and drawing a screen-scale page picture at its own pixel size. Run on macOS only; not seen in the running app since the port. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-20",
-        "text": ".doc import: Word 6.0 and Word 95 files open instead of being refused (#6307), read by craft-doc-binary (storytold/craft-libs#1351): text, paragraphs, fields, tables, paragraph styles, and character and paragraph formatting, each run's 8-bit text in the code page Word uses. Character styles, sections, headers and footers, notes and pictures are not read yet; files with East Asian text are refused. Readiness unchanged."
-      },
-      {
-        "date": "2026-11-20",
-        "text": "wordcraft-cli mcp starts only with both --automation-read-root and --automation-write-root (shared rule 18, #7124); without them it stops with an error naming the two flags, where it used to serve with access to every file the user can reach. mcp --connect is refused until the desktop app confines its control channel to the same roots (#3695, #5819). The help, docs/mcp.md, the README and AGENTS.md pass both roots in every example."
-      },
-      {
-        "date": "2026-11-20",
-        "text": "trivial · Progress log: wordcraft-cli mcp needs both automation roots; --connect refused (#7124)"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "Page text can be drawn with subpixel (LCD) antialiasing: File › Options › General › Screen text smoothing offers Use system setting, Grayscale and Subpixel (LCD); view.textSmoothing reaches the same setting headlessly. A page is rasterised three times with only its text a third of a pixel apart and each colour channel is taken from the pass that matches its stripe, so drawing order, coloured text, dark pages and rotated text need no special cases and nothing but text gets coloured edges. Once the system settings are read (nothing reads them yet), \"Use system setting\" will turn it on where the system asks for it (ClearType, or rgba antialiasing on a Linux desktop) on screens below 2x; macOS never asks, so there it is the user's choice. Exports are unchanged. Run on macOS only, on headless rasters: not yet seen on a 1x LCD, on Windows or on Linux, and not timed. Readiness estimates unchanged."
-      },
-      {
-        "date": "2026-11-19",
-        "text": "Page drawing can take the system's text settings (darkening strength, hinting, subpixel order), but nothing reads them from the system yet, so pages are drawn each platform's fixed way and \"Use system setting\" is greyscale. Readiness estimates unchanged."
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 5,
+    "revisions_since": 10,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 382,
-    "revisions_7d": 5,
+    "revisions": 387,
+    "revisions_7d": 10,
     "last_revision": {
-      "ts": "2026-12-26T04:36:45Z",
+      "ts": "2026-12-26T13:44:16Z",
       "kind": "content",
-      "commit": "698d70a",
-      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
-      "message": "Merge #11969 into main"
+      "commit": "5cbf589",
+      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
+      "message": "Merge #12148, #12012 into main"
     },
     "last_update": {
-      "ts": "2026-12-26T04:36:45Z",
+      "ts": "2026-12-26T13:44:16Z",
       "kind": "content",
-      "commit": "698d70a",
-      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
-      "message": "Merge #11969 into main"
+      "commit": "5cbf589",
+      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
+      "message": "Merge #12148, #12012 into main"
     },
-    "self_reported": "2026-12-24"
+    "self_reported": "2026-12-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.0,
+    "score": 15.4,
     "active_days_7d": 6,
-    "changes_7d": 93,
-    "changes_14d": 100,
+    "changes_7d": 115,
+    "changes_14d": 122,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-26T04:36:45Z",
-      "commit": "698d70a",
-      "commit_full": "698d70a6034dd4791d217601b8c4fa402cc90cb7",
-      "subject": "Merge #11969 into main"
+      "ts": "2026-12-26T13:44:16Z",
+      "commit": "5cbf589",
+      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
+      "subject": "Merge #12148, #12012 into main"
     },
-    "last_commit_ts": "2026-12-26T04:36:45Z",
+    "last_commit_ts": "2026-12-26T13:44:16Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -566,7 +566,7 @@
       17,
       27,
       0,
-      4
+      26
     ],
     "days": [
       {
@@ -961,20 +961,20 @@
       },
       {
         "d": "2026-12-26",
-        "code": 4,
+        "code": 26,
         "other": 0,
         "samples": [
           {
-            "commit": "698d70a",
-            "subject": "Merge #11969 into main"
+            "commit": "5cbf589",
+            "subject": "Merge #12148, #12012 into main"
           },
           {
-            "commit": "d1c4c6d",
-            "subject": "Merge #11967 into main"
+            "commit": "d578277",
+            "subject": "Merge #12128 into main"
           },
           {
-            "commit": "791e834",
-            "subject": "Merge #11968 into main"
+            "commit": "444304e",
+            "subject": "Land 12 approved PRs (2026-12-26) (#12143)"
           }
         ]
       }
@@ -10049,7 +10049,122 @@
       "breadth_pct": 85.0,
       "full_prev": 63.0,
       "kind": "content"
+    },
+    {
+      "commit": "8458d53",
+      "commit_full": "8458d5322df894c214d08bf89657aca73f7a1a22",
+      "commit_date": "2026-12-26T07:15:30Z",
+      "ts": "2026-12-26T07:15:30Z",
+      "message": "Merge pull request #12016",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "25b5857",
+      "commit_full": "25b58579196fcec5808f98483f3f329b2fccaa1c",
+      "commit_date": "2026-12-26T09:03:24Z",
+      "ts": "2026-12-26T09:03:24Z",
+      "message": "Merge pull request #11985",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "b800bec",
+      "commit_full": "b800bec7a37a864c26daa294482931fb5ce380de",
+      "commit_date": "2026-12-26T09:03:24Z",
+      "ts": "2026-12-26T09:03:24Z",
+      "message": "Merge pull request #12019",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "921afb8",
+      "commit_full": "921afb86fc334743b2c3676694ebf4b2940489e9",
+      "commit_date": "2026-12-26T09:21:58Z",
+      "ts": "2026-12-26T09:21:58Z",
+      "message": "Merge pull request #11999",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
+    },
+    {
+      "commit": "5cbf589",
+      "commit_full": "5cbf5891e2305e94107aac97b2ffcea8920deb3a",
+      "commit_date": "2026-12-26T13:44:16Z",
+      "ts": "2026-12-26T13:44:16Z",
+      "message": "Merge #12148, #12012 into main",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T06:51:50+00:00"
+  "updated_at": "2026-12-26T13:52:22+00:00"
 }
