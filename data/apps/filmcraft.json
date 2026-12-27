@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5791b2f",
-  "latest_commit_date": "2026-12-17T19:54:18Z",
-  "latest_message": "Merge branch 'upstream-main' into agy/5001",
+  "latest_commit": "977c10d",
+  "latest_commit_date": "2026-12-27T11:28:16Z",
+  "latest_message": "Merge main into fix/trim-media-end-frames-4704",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -424,54 +424,54 @@
   },
   "roadmap": {
     "revisions": 17,
-    "revisions_7d": 0,
+    "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-17T19:54:18Z",
+      "ts": "2026-12-27T11:28:16Z",
       "kind": "content",
-      "commit": "5791b2f",
-      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
-      "message": "Merge branch 'upstream-main' into agy/5001"
+      "commit": "977c10d",
+      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
+      "message": "Merge main into fix/trim-media-end-frames-4704"
     },
     "last_update": {
-      "ts": "2026-12-17T19:54:18Z",
+      "ts": "2026-12-27T11:28:16Z",
       "kind": "content",
-      "commit": "5791b2f",
-      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
-      "message": "Merge branch 'upstream-main' into agy/5001"
+      "commit": "977c10d",
+      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
+      "message": "Merge main into fix/trim-media-end-frames-4704"
     },
     "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.2,
+    "score": 3.0,
     "active_days_7d": 3,
-    "changes_7d": 8,
-    "changes_14d": 25,
+    "changes_7d": 5,
+    "changes_14d": 6,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-25T23:17:53Z",
-      "commit": "4ef95a7",
-      "commit_full": "4ef95a732e822f78ff1aef9b28add26af7b1e263",
-      "subject": "Merge #5391 into main"
+      "ts": "2026-12-27T13:16:39Z",
+      "commit": "5c21a0b",
+      "commit_full": "5c21a0b680fa8bdd79be6da6d00629a96a2901d8",
+      "subject": "timeline: the waveform trim test drags only as far as the media allows"
     },
-    "last_commit_ts": "2026-12-25T23:17:53Z",
+    "last_commit_ts": "2026-12-27T13:16:39Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
       0,
       0,
       0,
-      4,
-      5,
-      8,
+      0,
+      1,
       0,
       0,
-      4,
       0,
-      2,
-      2,
+      1,
+      1,
       0,
-      0
+      0,
+      0,
+      3
     ],
     "days": [
       {
@@ -1285,148 +1285,102 @@
       },
       {
         "d": "2026-11-15",
-        "code": 5,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "6451f54",
-            "subject": "engine: ⌘D on many clips undoes in one step with a full history (#4825)"
-          },
-          {
-            "commit": "01a36c1",
-            "subject": "bs: Add Bosnian (bs) to the interface languages (#3714)"
-          },
-          {
-            "commit": "e63e1d7",
-            "subject": "cfb: use shared craft-cfb without changing AAF mapping (#4815)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-09",
         "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "be744b5",
-            "subject": "engine: commit bulk selection transitions in one edit (#4825)"
+            "commit": "9f05257",
+            "subject": "edit: a trim to the media end stops on a frame at any speed (#4704)"
           }
         ]
       },
       {
-        "d": "2026-12-13",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "b6c4692",
-            "subject": "Part 1: reworded the apply_at_edges comment in crates/engine/src/sequenc"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-17",
+        "d": "2026-11-19",
         "code": 4,
         "other": 0,
         "samples": [
           {
-            "commit": "55d8ad6",
-            "subject": "Merge pull request #4144"
+            "commit": "faee4c6",
+            "subject": "edit: keep a trim inside the media when the source Out rounds past it (#4812)"
           },
           {
-            "commit": "d98f1db",
-            "subject": "Merge pull request #4079"
+            "commit": "13c7640",
+            "subject": "Merge remote-tracking branch 'upstream/main' into fix/trim-media-end-frames-4704"
           },
           {
-            "commit": "cc68f98",
-            "subject": "engine: remove unused collapse_history helper (#4825)"
+            "commit": "5f12d70",
+            "subject": "edit: keep a frame the media exactly reaches at any speed (#4812)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-10",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "893721a",
+            "subject": "edit: bound Ripple In media limits from the moving clip end (#4812)"
+          },
+          {
+            "commit": "75ed295",
+            "subject": "edit: align linked group trim limits onto video frames independent of delta (#4812)"
+          },
+          {
+            "commit": "e444104",
+            "subject": "edit: keep exact-tick media limits for standalone audio trims (#4812)"
           }
         ]
       },
       {
         "d": "2026-12-18",
-        "code": 5,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "911d7d6",
-            "subject": "Consume the caller’s file delimiter once in the Linux Nightly tar launcher"
-          },
-          {
-            "commit": "a4524f2",
-            "subject": "Honor pointer grabs and cursor repositioning in caption scrub tests"
-          },
-          {
-            "commit": "8677c2d",
-            "subject": "Honor the launcher file separator when parsing Nightly arguments"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-19",
-        "code": 8,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "c4e987c",
-            "subject": "Decode uncompressed QuickTime ARGB with its original alpha"
-          },
-          {
-            "commit": "47496e5",
-            "subject": "Part 6 is fixed. In `wrapper_options_stay_options_and_launcher_option_li"
-          },
-          {
-            "commit": "5b174ab",
-            "subject": "Part 2 is made as the maintainer chose, and I fixed the two things the c"
+            "commit": "8e1911b",
+            "subject": "engine: Ripple Delete Head moves markers by the applied trim (#4812)"
           }
         ]
       },
       {
         "d": "2026-12-22",
-        "code": 4,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "5a1dcee",
-            "subject": "Merge pull request #5018"
-          },
-          {
-            "commit": "323d345",
-            "subject": "Merge pull request #4830"
-          },
-          {
-            "commit": "58a5f23",
-            "subject": "Merge pull request #4821"
+            "commit": "427b7ba",
+            "subject": "Part 1 was already fixed at this head, so I changed nothing for it. edit"
           }
         ]
       },
       {
-        "d": "2026-12-24",
-        "code": 2,
+        "d": "2026-12-23",
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "f34bf13",
-            "subject": "Use the platform command key in number-field UI tests (#6728)"
-          },
-          {
-            "commit": "d8e9623",
-            "subject": "Clear Rust 1.101 Clippy warnings in audio, codecs and DNG (#7144)"
+            "commit": "33b0b99",
+            "subject": "Part 11: extend_edit in crates/engine/src/keyboard.rs now groups the pla"
           }
         ]
       },
       {
-        "d": "2026-12-25",
-        "code": 2,
+        "d": "2026-12-27",
+        "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "4ef95a7",
-            "subject": "Merge #5391 into main"
+            "commit": "5c21a0b",
+            "subject": "timeline: the waveform trim test drags only as far as the media allows"
           },
           {
-            "commit": "614a4c1",
-            "subject": "Keep Appearance and Effect Controls menu spacing consistent"
+            "commit": "621225b",
+            "subject": "timeline: a trim drag stops where the trim on release does (#4812)"
+          },
+          {
+            "commit": "977c10d",
+            "subject": "Merge main into fix/trim-media-end-frames-4704"
           }
         ]
       }
@@ -1997,11 +1951,11 @@
       "kind": "content"
     },
     {
-      "commit": "5791b2f",
-      "commit_full": "5791b2f417dfdc2da99e46446bf0f261f0ab2402",
-      "commit_date": "2026-12-17T19:54:18Z",
-      "ts": "2026-12-17T19:54:18Z",
-      "message": "Merge branch 'upstream-main' into agy/5001",
+      "commit": "977c10d",
+      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
+      "commit_date": "2026-12-27T11:28:16Z",
+      "ts": "2026-12-27T11:28:16Z",
+      "message": "Merge main into fix/trim-media-end-frames-4704",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-09",
@@ -2020,5 +1974,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-27T02:04:40+00:00"
+  "updated_at": "2026-12-27T16:24:55+00:00"
 }
