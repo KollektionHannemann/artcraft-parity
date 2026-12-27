@@ -376,21 +376,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 27.0,
-    "active_days_7d": 7,
-    "changes_7d": 335,
-    "changes_14d": 436,
-    "housekeeping_7d": 8,
+    "score": 22.0,
+    "active_days_7d": 6,
+    "changes_7d": 313,
+    "changes_14d": 433,
+    "housekeeping_7d": 7,
     "last_code_change": {
-      "ts": "2026-12-26T11:56:50Z",
-      "commit": "3ba0dc3",
-      "commit_full": "3ba0dc3bdfd20155e9ac45078e792dbd3005c431",
-      "subject": "Merge #5009 into main"
+      "ts": "2026-12-26T22:42:57Z",
+      "commit": "9b81d8a",
+      "commit_full": "9b81d8a606f2b1555c02d650e04963181b0935e5",
+      "subject": "fix(windows): a window that can't start says why instead of the app exiting silently (#2758)"
     },
-    "last_commit_ts": "2026-12-26T11:56:50Z",
+    "last_commit_ts": "2026-12-26T22:42:57Z",
     "repo_since": "2026-10-06T00:15:47Z",
     "window": [
-      4,
       4,
       4,
       6,
@@ -403,7 +402,8 @@
       71,
       82,
       22,
-      65
+      66,
+      0
     ],
     "days": [
       {
@@ -1713,9 +1713,13 @@
       },
       {
         "d": "2026-12-26",
-        "code": 65,
+        "code": 66,
         "other": 0,
         "samples": [
+          {
+            "commit": "9b81d8a",
+            "subject": "fix(windows): a window that can't start says why instead of the app exiting silently (#2758)"
+          },
           {
             "commit": "3ba0dc3",
             "subject": "Merge #5009 into main"
@@ -1723,16 +1727,28 @@
           {
             "commit": "35efa90",
             "subject": "Merge #4796 into main"
-          },
-          {
-            "commit": "4006ba4",
-            "subject": "-ATTEDIT for visible attributes takes only those that are drawn (#5059)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2",
+      "name": "cadcraft Nightly v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2",
+      "ts": "2026-12-27T02:05:10Z",
+      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.22.1-nightly.20261226.51872485957.1.gb6737ed9b8bd",
       "name": "cadcraft Nightly v0.22.1-nightly.20261226.51872485957.1.gb6737ed9b8bd",
@@ -1899,22 +1915,6 @@
       "name": "cadcraft Nightly v0.21.0-nightly.20261215.49433105014.1.g878e47f17826",
       "ts": "2026-12-15T02:07:54Z",
       "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261215.49433105014.1.g878e47f17826",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.21.0-nightly.20261214.49188467741.1.g0b538efbb47e",
-      "name": "cadcraft Nightly v0.21.0-nightly.20261214.49188467741.1.g0b538efbb47e",
-      "ts": "2026-12-14T02:15:00Z",
-      "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261214.49188467741.1.g0b538efbb47e",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -2390,5 +2390,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T13:52:31+00:00"
+  "updated_at": "2026-12-27T02:05:38+00:00"
 }

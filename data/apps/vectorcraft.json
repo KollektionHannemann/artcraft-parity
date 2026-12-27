@@ -546,21 +546,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 38.2,
+    "score": 33.5,
     "active_days_7d": 7,
-    "changes_7d": 1539,
-    "changes_14d": 2192,
+    "changes_7d": 1393,
+    "changes_14d": 2063,
     "housekeeping_7d": 35,
     "last_code_change": {
-      "ts": "2026-12-26T21:22:16Z",
-      "commit": "54db10a",
-      "commit_full": "54db10ac0dd2e3fa36dc8cb704eaa585337c504f",
-      "subject": "craft-libs: pin d0efba625d, where an app can snap the ruler origin (#15628)"
+      "ts": "2026-12-27T01:58:18Z",
+      "commit": "827e894",
+      "commit_full": "827e8943d348fa6cc9a46ca6c87630d5daceb8a9",
+      "subject": "Engine: flattening transparency builds in a crate of its own (#15676)"
     },
-    "last_commit_ts": "2026-12-26T21:22:16Z",
+    "last_commit_ts": "2026-12-27T01:58:18Z",
     "repo_since": "2026-09-30T09:12:46Z",
     "window": [
-      135,
       110,
       75,
       68,
@@ -573,7 +572,8 @@
       157,
       142,
       303,
-      106
+      107,
+      5
     ],
     "days": [
       {
@@ -2218,9 +2218,13 @@
       },
       {
         "d": "2026-12-26",
-        "code": 106,
+        "code": 107,
         "other": 2,
         "samples": [
+          {
+            "commit": "3011bf6",
+            "subject": "Merge 45 contributors' pull requests: import and export fixes, swatches, panels and plug-ins (#15660)"
+          },
           {
             "commit": "54db10a",
             "subject": "craft-libs: pin d0efba625d, where an app can snap the ruler origin (#15628)"
@@ -2228,16 +2232,47 @@
           {
             "commit": "3b55215",
             "subject": "Declare FreeBSD runtime package dependencies (#12227)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-27",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "827e894",
+            "subject": "Engine: flattening transparency builds in a crate of its own (#15676)"
           },
           {
-            "commit": "c9222df",
-            "subject": "Main: patterns squeezed far below a pixel draw without a panic (#15579)"
+            "commit": "05a50eb",
+            "subject": "Engine: the parts of scripting that need no document build in a crate of their own (#15678)"
+          },
+          {
+            "commit": "ab3e92b",
+            "subject": "craft-libs: pin 26dc437df7, where apps can draw their own pointers (#15668)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.27.0-nightly.20261226.51996635963.1.g3b552152b099",
+      "name": "vectorcraft Nightly v0.27.0-nightly.20261226.51996635963.1.g3b552152b099",
+      "ts": "2026-12-26T23:19:13Z",
+      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.27.0-nightly.20261226.51996635963.1.g3b552152b099",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.27.0-nightly.20261223.51386875022.1.g4fb9c3339196",
       "name": "vectorcraft Nightly v0.27.0-nightly.20261223.51386875022.1.g4fb9c3339196",
@@ -2411,23 +2446,6 @@
       "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.0",
       "changes": 218,
       "new_contributors": 5,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
-        "Web"
-      ],
-      "prerelease": false,
-      "source": "release",
-      "kind": "minor"
-    },
-    {
-      "tag": "v0.23.0",
-      "name": "VectorCraft v0.23.0",
-      "ts": "2026-11-09T12:10:57Z",
-      "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.23.0",
-      "changes": 331,
-      "new_contributors": 10,
       "platforms": [
         "macOS",
         "Windows",
@@ -10709,5 +10727,5 @@
       "kind": "parity"
     }
   ],
-  "updated_at": "2026-12-26T22:31:40+00:00"
+  "updated_at": "2026-12-27T02:04:34+00:00"
 }

@@ -46,7 +46,7 @@
   },
   "roadmap": {
     "revisions": 10,
-    "revisions_7d": 6,
+    "revisions_7d": 4,
     "last_revision": {
       "ts": "2026-12-24T00:44:41Z",
       "kind": "content",
@@ -66,21 +66,20 @@
   "milestone": null,
   "activity": {
     "level": "buzzing",
-    "score": 22.6,
+    "score": 22.7,
     "active_days_7d": 7,
-    "changes_7d": 461,
-    "changes_14d": 477,
-    "housekeeping_7d": 25,
+    "changes_7d": 355,
+    "changes_14d": 509,
+    "housekeeping_7d": 19,
     "last_code_change": {
-      "ts": "2026-12-26T21:49:53Z",
-      "commit": "da8614b",
-      "commit_full": "da8614b4413f5668bb231ef29c2e48f256b0c0a1",
-      "subject": "Leave the guest agent channel out of Windows 3.11, NT Server and Server 2003 machines (#504)"
+      "ts": "2026-12-27T00:19:04Z",
+      "commit": "36dec00",
+      "commit_full": "36dec0049acf462c621d2390573b09e5c7781112",
+      "subject": "Add host-model, named QEMU CPU models, mitigation flags, and machine type (#662)"
     },
-    "last_commit_ts": "2026-12-26T21:49:53Z",
+    "last_commit_ts": "2026-12-27T00:19:04Z",
     "repo_since": "2026-12-19T03:37:00Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -93,7 +92,8 @@
       28,
       49,
       104,
-      5
+      34,
+      3
     ],
     "days": [
       {
@@ -231,20 +231,39 @@
       },
       {
         "d": "2026-12-26",
-        "code": 5,
+        "code": 34,
         "other": 0,
         "samples": [
           {
-            "commit": "da8614b",
-            "subject": "Leave the guest agent channel out of Windows 3.11, NT Server and Server 2003 machines (#504)"
+            "commit": "4516a94",
+            "subject": "ui: replace remaining raw egui with craft-ui and reach zero design-lint findings (#700)"
           },
           {
-            "commit": "c2d1eb1",
-            "subject": "chore(deps): bump the cargo-dependencies group across 1 directory with 4 updates (#699)"
+            "commit": "1c5c896",
+            "subject": "Allow one-time PXE boot for bridged QEMU disk guests (#690)"
           },
           {
-            "commit": "b08d15f",
-            "subject": "Move craft-libs pin to fc7b8915 (#698)"
+            "commit": "5dfc7bf",
+            "subject": "Erase before the cursor, not after it, when a serial guest asks for that (#684)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-27",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "36dec00",
+            "subject": "Add host-model, named QEMU CPU models, mitigation flags, and machine type (#662)"
+          },
+          {
+            "commit": "4e0d5ff",
+            "subject": "Add saved USB passthrough and live QMP attach/detach for disk guests (#661)"
+          },
+          {
+            "commit": "d796d5a",
+            "subject": "Show a small CPU history in running machine rows (#691)"
           }
         ]
       }
@@ -373,5 +392,5 @@
     }
   ],
   "history": [],
-  "updated_at": "2026-12-26T22:33:48+00:00"
+  "updated_at": "2026-12-27T02:08:36+00:00"
 }

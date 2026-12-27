@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "d466895",
-  "latest_commit_date": "2026-12-26T15:21:42Z",
-  "latest_message": "Merge #11971, #12032 into main",
+  "latest_commit": "378c2e7",
+  "latest_commit_date": "2026-12-27T05:28:19+05:30",
+  "latest_message": "Land 7 approved PRs (2026-12-26) (#12266)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -501,7 +501,7 @@
     "value_since": "2026-12-19T12:01:06Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 13,
+    "revisions_since": 14,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,42 +518,41 @@
     }
   },
   "roadmap": {
-    "revisions": 390,
-    "revisions_7d": 13,
+    "revisions": 391,
+    "revisions_7d": 12,
     "last_revision": {
-      "ts": "2026-12-26T15:21:42Z",
+      "ts": "2026-12-26T23:58:19Z",
       "kind": "content",
-      "commit": "d466895",
-      "commit_full": "d466895f3cd5c9c3b55d30a9f97a0a540d546f8b",
-      "message": "Merge #11971, #12032 into main"
+      "commit": "378c2e7",
+      "commit_full": "378c2e70e0e3fb482eb238029e91490b21be56fa",
+      "message": "Land 7 approved PRs (2026-12-26) (#12266)"
     },
     "last_update": {
-      "ts": "2026-12-26T15:21:42Z",
+      "ts": "2026-12-26T23:58:19Z",
       "kind": "content",
-      "commit": "d466895",
-      "commit_full": "d466895f3cd5c9c3b55d30a9f97a0a540d546f8b",
-      "message": "Merge #11971, #12032 into main"
+      "commit": "378c2e7",
+      "commit_full": "378c2e70e0e3fb482eb238029e91490b21be56fa",
+      "message": "Land 7 approved PRs (2026-12-26) (#12266)"
     },
     "self_reported": "2026-12-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.4,
+    "score": 14.5,
     "active_days_7d": 6,
-    "changes_7d": 141,
-    "changes_14d": 148,
+    "changes_7d": 126,
+    "changes_14d": 152,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-26T22:14:45Z",
-      "commit": "9156c6b",
-      "commit_full": "9156c6b1a7261a384bbc5ba41c45e57ad8410c6d",
-      "subject": "fix(windows): a window that can't start says why instead of the app exiting silently (#5529)"
+      "ts": "2026-12-27T00:31:43Z",
+      "commit": "b7252ea",
+      "commit_full": "b7252ea969027055ec357c0830c8fba2eb28cda4",
+      "subject": "CI: a pull request compiles only the crates it reaches, so the gate takes 18% to 53% less time (#12089)"
     },
-    "last_commit_ts": "2026-12-26T22:14:45Z",
+    "last_commit_ts": "2026-12-27T00:31:43Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
-      0,
       0,
       0,
       0,
@@ -566,7 +565,8 @@
       17,
       27,
       0,
-      52
+      55,
+      1
     ],
     "days": [
       {
@@ -961,20 +961,31 @@
       },
       {
         "d": "2026-12-26",
-        "code": 52,
+        "code": 55,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "378c2e7",
+            "subject": "Land 7 approved PRs (2026-12-26) (#12266)"
+          },
+          {
+            "commit": "9372b3a",
+            "subject": "Merge #12259 into main"
+          },
+          {
+            "commit": "9c34405",
+            "subject": "Merge #12252 into main"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-27",
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "9156c6b",
-            "subject": "fix(windows): a window that can't start says why instead of the app exiting silently (#5529)"
-          },
-          {
-            "commit": "50089df",
-            "subject": "Merge #12235 into main"
-          },
-          {
-            "commit": "5fc9abb",
-            "subject": "Merge #12239 into main"
+            "commit": "b7252ea",
+            "subject": "CI: a pull request compiles only the crates it reaches, so the gate takes 18% to 53% less time (#12089)"
           }
         ]
       }
@@ -10233,7 +10244,30 @@
       "breadth_pct": 85.0,
       "full_prev": 63.0,
       "kind": "content"
+    },
+    {
+      "commit": "378c2e7",
+      "commit_full": "378c2e70e0e3fb482eb238029e91490b21be56fa",
+      "commit_date": "2026-12-27T05:28:19+05:30",
+      "ts": "2026-12-26T23:58:19Z",
+      "message": "Land 7 approved PRs (2026-12-26) (#12266)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-26T22:32:11+00:00"
+  "updated_at": "2026-12-27T02:05:25+00:00"
 }
