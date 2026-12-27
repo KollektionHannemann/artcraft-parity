@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/pdfcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "145f559",
-  "latest_commit_date": "2026-12-26T09:10:44Z",
-  "latest_message": "Merge pull request #7036",
+  "latest_commit": "8778116",
+  "latest_commit_date": "2026-12-27T16:27:47Z",
+  "latest_message": "Merge #6194 into main",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -374,6 +374,10 @@
       },
       {
         "date": "2026-11-05",
+        "text": "(M7, edit text): An ff, ffi or ffl ligature that a font names in its /Differences, as TeX's Type 1 subsets do without a /ToUnicode, reads as U+FB00, U+FB03 or U+FB04 in Edit text, and an edit keeps it. The names were missing from pdfcraftfonts' glyph-name table (Annex D has fi and fl only), so \"diﬀerent\" listed as \"dierent\", and any edit of the paragraph wrote \"dierent\" to the page. The renderer's text layer already read them."
+      },
+      {
+        "date": "2026-11-05",
         "text": "(M7, letter-spaced small caps): Edit text reads the word space between letter-spaced small caps. TeX sets \\textsc under a wide Tc that TJ adjustments take back between letters, so the only gap between two words of one string is the Tc after the first: \"1. A section\" listed as \"1. Asection\", and editing that heading wrote \"Asubsection\". Tc now counts as the gap it opens, and Tc that spaces every letter alike stays tracking. Of 987 corpus files, Edit text's page 1 listing changes in two: this heading, and a formula whose letters sit an em apart."
       },
       {
@@ -387,6 +391,10 @@
       {
         "date": "2026-11-04",
         "text": "(M7, #6145): Form artwork whose /BBox gives its top first ([0 842 595 0], the same rectangle under ISO 32000-2 §7.9.5) is listed and picked in Edit text & images, so a logo, rules and text drawn through such a Form can be selected, moved and deleted. It used to be skipped as an empty box."
+      },
+      {
+        "date": "2026-11-04",
+        "text": "(M12, 3D saved views): A 3D annotation's default view (/3DV, else the 3D stream's /DV, else its first view; ISO 32000-2 §13.6.2 and §13.6.4) is read with the page's annotations: its camera-to-world matrix, centre of orbit, perspective or orthographic projection and background (DocInfo::annots3d). modelrender draws a model as that view shows it by default (view: \"saved\"), checked against Acrobat on a SOLIDWORKS export for angle and size, or framed from a direction as before (view: \"fit\", or any direction), through prcrender::Camera::fromview. The pages outline each 3D annotation, since SOLIDWORKS writes a blank poster, and say what it holds only while the pointer is over its visible part."
       },
       {
         "date": "2026-11-04",
@@ -443,14 +451,6 @@
       {
         "date": "2026-11-01",
         "text": "(M7, #5657): Header/footer, watermark and background additions and replacements stage the complete call before committing. Synthetic later-page failures preserve exact incremental bytes, object count, dirty state and allocation cursor; success controls retain other marks and shared/inherited resources. Estimates unchanged."
-      },
-      {
-        "date": "2026-11-01",
-        "text": "(M14, #5572): Preferences ▸ Documents and view sets how many recent files to keep, from 0 to 50 with 12 by default. At 0 Home has no Recent section and File ▸ Open Recent is disabled. The list is cut when Preferences closes, so the number can pass through 0 on its way to another."
-      },
-      {
-        "date": "2026-11-01",
-        "text": "(M5/M14, customizable hotbar, freehand highlight, and moveable navigation rail): Added Freehand-Highlight (/Subtype /Ink, /IT /FreehandHighlight, Multiply blending, 100 pt max line width) inside the standard Highlight flyout and headless commentadd; added a customizable floating or side-docked hotbar with a full-side chrome strip mode, settings gear icon anchored at the bar end, and 24–64 px sizing; and added Left/Right docking for the navigation rail (railside). Focused unit and integration tests pass across annot, automation, and ui-egui. Estimates unchanged."
       }
     ]
   },
@@ -459,7 +459,7 @@
     "value_since": "2026-10-15T06:21:11Z",
     "releases_since": 1,
     "releases_since_capped": true,
-    "revisions_since": 103,
+    "revisions_since": 105,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -476,39 +476,39 @@
     }
   },
   "roadmap": {
-    "revisions": 192,
-    "revisions_7d": 2,
+    "revisions": 194,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-26T09:10:44Z",
+      "ts": "2026-12-27T16:27:47Z",
       "kind": "content",
-      "commit": "145f559",
-      "commit_full": "145f55940ee25dbef099d4165331574a5bab9592",
-      "message": "Merge pull request #7036"
+      "commit": "8778116",
+      "commit_full": "8778116e1c3861c8e5f0a4448ae739941ef7b6c8",
+      "message": "Merge #6194 into main"
     },
     "last_update": {
-      "ts": "2026-12-26T09:10:44Z",
+      "ts": "2026-12-27T16:27:47Z",
       "kind": "content",
-      "commit": "145f559",
-      "commit_full": "145f55940ee25dbef099d4165331574a5bab9592",
-      "message": "Merge pull request #7036"
+      "commit": "8778116",
+      "commit_full": "8778116e1c3861c8e5f0a4448ae739941ef7b6c8",
+      "message": "Merge #6194 into main"
     },
     "self_reported": "2026-11-25"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 10.2,
+    "score": 10.5,
     "active_days_7d": 3,
-    "changes_7d": 68,
-    "changes_14d": 71,
+    "changes_7d": 72,
+    "changes_14d": 75,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-27T14:29:41Z",
-      "commit": "be42a55",
-      "commit_full": "be42a556423cb7a923e4f2c108e9367b4f91ca6e",
-      "subject": "Merge #11328 into main"
+      "ts": "2026-12-27T16:27:47Z",
+      "commit": "8778116",
+      "commit_full": "8778116e1c3861c8e5f0a4448ae739941ef7b6c8",
+      "subject": "Merge #6194 into main"
     },
-    "last_commit_ts": "2026-12-27T14:29:41Z",
+    "last_commit_ts": "2026-12-27T16:27:47Z",
     "repo_since": "2026-09-30T09:17:08Z",
     "window": [
       0,
@@ -524,7 +524,7 @@
       0,
       2,
       49,
-      17
+      21
     ],
     "days": [
       {
@@ -1333,20 +1333,20 @@
       },
       {
         "d": "2026-12-27",
-        "code": 17,
+        "code": 21,
         "other": 0,
         "samples": [
           {
-            "commit": "be42a55",
-            "subject": "Merge #11328 into main"
+            "commit": "8778116",
+            "subject": "Merge #6194 into main"
           },
           {
-            "commit": "4829558",
-            "subject": "Merge #11119 into main"
+            "commit": "ff34010",
+            "subject": "Merge #6256 into main"
           },
           {
-            "commit": "331917e",
-            "subject": "Merge #9667 into main"
+            "commit": "5c9d437",
+            "subject": "Merge #7306, #7302, #7321, #8851 into main"
           }
         ]
       }
@@ -5964,7 +5964,53 @@
       "breadth_pct": 67.0,
       "full_prev": 50.0,
       "kind": "content"
+    },
+    {
+      "commit": "ff34010",
+      "commit_full": "ff340109fc714cb962b9040601e679ad80132646",
+      "commit_date": "2026-12-27T16:27:47Z",
+      "ts": "2026-12-27T16:27:47Z",
+      "message": "Merge #6256 into main",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8778116",
+      "commit_full": "8778116e1c3861c8e5f0a4448ae739941ef7b6c8",
+      "commit_date": "2026-12-27T16:27:47Z",
+      "ts": "2026-12-27T16:27:47Z",
+      "message": "Merge #6194 into main",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": "2026-11-25",
+      "full_pct": 50.0,
+      "full_range": null,
+      "full_hours": [
+        780,
+        1400
+      ],
+      "full_label": "Full Acrobat Pro (ready for real work)",
+      "target": null,
+      "mainstream_pct": 55.0,
+      "essentials_pct": 66.0,
+      "breadth_pct": 67.0,
+      "full_prev": 50.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-27T16:25:06+00:00"
+  "updated_at": "2026-12-27T20:50:57+00:00"
 }

@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "5ca2bce",
-  "latest_commit_date": "2026-12-22T23:27:48-05:00",
-  "latest_message": "Foundations: 15 parity packages, merged together (#4696)",
+  "latest_commit": "266fe06",
+  "latest_commit_date": "2026-12-27T17:47:05Z",
+  "latest_message": "Merge pull request #3154",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -414,6 +414,10 @@
         "text": "· File ▸ Open and File ▸ Place suggest the active document's folder in native file pickers when it exists (#3166). No readiness percentage change."
       },
       {
+        "date": "2026-11-22",
+        "text": "· A line no longer ends after a dash that is a sign or a join in a short token (#3153), as in InDesign: (-4), x-4, ab-cd, abc-d, x–4 and 3/4 stay whole, while well-known, 1,000-2,000, ab–cdef and abc/def still break. A hyphen breaks only after three or more characters of its word and not before a single letter; an en dash needs something before it and two letters or digits after it; a slash needs two after it and is no break between digits. A table cell holding 79% (-4) came out as 79% (- and 4). Of 86 texts swept in InDesign 2026 the break points now agree on 80 instead of 49; digit-only hyphenated numbers such as 12-3456 are not matched. No readiness percentage change."
+      },
+      {
         "date": "2026-11-21",
         "text": "· Hyphenation (#3128): -ing, and -ed after t or d, are syllables of their own and break off the stem, as in InDesign: \"staff-ing\", \"stiff-ing\", \"scoff-ing\", \"af-flict-ed\", \"ro-tat-ed\", \"field-ed\". The patterns found none of the -ing breaks after a doubled f, and -ed only inherited the stem's breaks. Of 1,892 words set alone in InDesign 2026 (English: USA), the break points now agree on 1,551 instead of 1,498, with none changed for the worse. No readiness percentage change."
       },
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-16",
         "text": "· Fitting a bottom-aligned text frame from its top handle keeps its bottom edge and text in place (#2880): double-clicking any selection handle passes the opposite local reference point (ref 0..=8) to object.fit, menu/panel/scripting fits without ref anchor to vertical justification (Bottom/Center/Top/Justify), and transform.resize keeps unchanged edges pinned across its 1e-3 scale clamp and flips. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-15",
-        "text": "· Equations can be edited from the menus (#2559): Type ▸ Insert Math Expression… with one equation selected opens with its LaTeX and size, and OK replaces that equation in place instead of placing a second one. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 255,
+    "revisions_since": 256,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 256,
-    "revisions_7d": 6,
+    "revisions": 257,
+    "revisions_7d": 7,
     "last_revision": {
-      "ts": "2026-12-23T04:27:48Z",
+      "ts": "2026-12-27T17:47:05Z",
       "kind": "content",
-      "commit": "5ca2bce",
-      "commit_full": "5ca2bce965dbd2ef04a15b845c7e0a4e7279075f",
-      "message": "Foundations: 15 parity packages, merged together (#4696)"
+      "commit": "266fe06",
+      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
+      "message": "Merge pull request #3154"
     },
     "last_update": {
-      "ts": "2026-12-23T04:27:48Z",
+      "ts": "2026-12-27T17:47:05Z",
       "kind": "content",
-      "commit": "5ca2bce",
-      "commit_full": "5ca2bce965dbd2ef04a15b845c7e0a4e7279075f",
-      "message": "Foundations: 15 parity packages, merged together (#4696)"
+      "commit": "266fe06",
+      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
+      "message": "Merge pull request #3154"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 17.3,
+    "score": 17.4,
     "active_days_7d": 7,
-    "changes_7d": 81,
-    "changes_14d": 207,
+    "changes_7d": 82,
+    "changes_14d": 208,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-27T16:04:54Z",
-      "commit": "c12c01b",
-      "commit_full": "c12c01b3e44817e988b225107cbc5fd75f062ee2",
-      "subject": "Merge main (82cfc114) into the pull request"
+      "ts": "2026-12-27T17:47:05Z",
+      "commit": "266fe06",
+      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
+      "subject": "Merge pull request #3154"
     },
-    "last_commit_ts": "2026-12-27T16:04:54Z",
+    "last_commit_ts": "2026-12-27T17:47:05Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       2,
@@ -532,7 +532,7 @@
       7,
       2,
       9,
-      8
+      9
     ],
     "days": [
       {
@@ -1470,9 +1470,13 @@
       },
       {
         "d": "2026-12-27",
-        "code": 8,
+        "code": 9,
         "other": 0,
         "samples": [
+          {
+            "commit": "266fe06",
+            "subject": "Merge pull request #3154"
+          },
           {
             "commit": "c12c01b",
             "subject": "Merge main (82cfc114) into the pull request"
@@ -1480,10 +1484,6 @@
           {
             "commit": "f7c877e",
             "subject": "Merge main (70b3d249) into the pull request"
-          },
-          {
-            "commit": "ede6c57",
-            "subject": "Compose: paragraph rules move with their lines under vertical justification (#5081)"
           }
         ]
       }
@@ -7573,7 +7573,30 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "266fe06",
+      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
+      "commit_date": "2026-12-27T17:47:05Z",
+      "ts": "2026-12-27T17:47:05Z",
+      "message": "Merge pull request #3154",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-27T16:25:15+00:00"
+  "updated_at": "2026-12-27T20:51:09+00:00"
 }

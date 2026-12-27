@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/lightcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/lightcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "8c8f87e",
-  "latest_commit_date": "2026-12-25T18:06:48+05:30",
-  "latest_message": "Merge upstream/main into feat/immich-import",
+  "latest_commit": "a807208",
+  "latest_commit_date": "2026-12-27T21:48:15+05:30",
+  "latest_message": "Merge main into feature/album-folder-source",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -399,8 +399,8 @@
     ]
   },
   "parity": {
-    "tracked_since": "2026-10-10T21:49:05Z",
-    "value_since": "2026-11-08T16:44:14Z",
+    "tracked_since": "2026-10-10T18:25:15Z",
+    "value_since": "2026-12-06T18:02:22Z",
     "releases_since": 2,
     "releases_since_capped": false,
     "revisions_since": 2,
@@ -409,54 +409,58 @@
     "changes": 1,
     "truncated": false,
     "last_change": {
-      "ts": "2026-11-08T16:44:14Z",
+      "ts": "2026-12-06T18:02:22Z",
       "from": 61.0,
       "to": 62.0,
       "delta": 1.0,
-      "commit": "9a49a74",
-      "commit_full": "9a49a740c18196c279da5185898009faad83ae86",
-      "message": "Merge remote-tracking branch 'origin/main' into feat/immich-import",
+      "commit": "de377af",
+      "commit_full": "de377afd33039c6818cabe5112aae818aa761bf0",
+      "message": "Merge main (20910b6c) into the pull request",
       "label_changed": false
     }
   },
   "roadmap": {
-    "revisions": 7,
+    "revisions": 18,
     "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-25T12:36:48Z",
+      "ts": "2026-12-27T16:18:15Z",
       "kind": "content",
-      "commit": "8c8f87e",
-      "commit_full": "8c8f87ef9501f29ec50784c164d69089e88be77e",
-      "message": "Merge upstream/main into feat/immich-import"
+      "commit": "a807208",
+      "commit_full": "a8072088c3e336072edbabfbb2a986b7d29d4dc5",
+      "message": "Merge main into feature/album-folder-source"
     },
     "last_update": {
-      "ts": "2026-12-25T12:36:48Z",
+      "ts": "2026-12-27T16:18:15Z",
       "kind": "content",
-      "commit": "8c8f87e",
-      "commit_full": "8c8f87ef9501f29ec50784c164d69089e88be77e",
-      "message": "Merge upstream/main into feat/immich-import"
+      "commit": "a807208",
+      "commit_full": "a8072088c3e336072edbabfbb2a986b7d29d4dc5",
+      "message": "Merge main into feature/album-folder-source"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 9.5,
-    "active_days_7d": 3,
-    "changes_7d": 38,
-    "changes_14d": 45,
+    "level": "quiet",
+    "score": 3.3,
+    "active_days_7d": 1,
+    "changes_7d": 7,
+    "changes_14d": 9,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-27T15:46:46Z",
-      "commit": "d646a0d",
-      "commit_full": "d646a0da8f672cd97b7deb21e74e4579ed895307",
-      "subject": "Quarantine a flaky denoise test (#5543) (#7154)"
+      "ts": "2026-12-27T19:04:09Z",
+      "commit": "d7516bd",
+      "commit_full": "d7516bd5c3d72d240f73ebc5d1cfef6f51dd5758",
+      "subject": "Merge #7012 into main"
     },
-    "last_commit_ts": "2026-12-27T15:46:46Z",
+    "last_commit_ts": "2026-12-27T19:04:09Z",
     "repo_since": "2026-09-30T14:04:12Z",
     "window": [
+      0,
+      0,
+      0,
+      0,
+      0,
       2,
-      5,
       0,
       0,
       0,
@@ -464,11 +468,7 @@
       0,
       0,
       0,
-      0,
-      0,
-      4,
-      18,
-      16
+      7
     ],
     "days": [
       {
@@ -645,272 +645,474 @@
       {
         "d": "2026-10-09",
         "code": 12,
-        "other": 1,
+        "other": 0,
         "samples": [
           {
-            "commit": "fb1324f",
-            "subject": "LR-IMP-IMMICH: drop the dead client_for helper, clippy/fmt follow-ups in the engine commands"
+            "commit": "88ea1a8",
+            "subject": "Integrate #464, #273 (#553)"
           },
           {
-            "commit": "d7e5e3f",
-            "subject": "LR-IMP-IMMICH: File > Import from Immich dialog (browse, thumbnails, selection, batched library.import)"
+            "commit": "03b3d60",
+            "subject": "Integrate #474, #448, #447, #499, #459 (#546)"
           },
           {
-            "commit": "f6e36b9",
-            "subject": "LR-IMP-IMMICH: engine commands immich.servers/test/albums/browse/import (import rides library.import)"
+            "commit": "da6cbcf",
+            "subject": "Integrate #478, #368, #460, #449, #451, #468 (#545)"
           }
         ]
       },
       {
         "d": "2026-10-10",
-        "code": 13,
+        "code": 6,
         "other": 1,
         "samples": [
           {
-            "commit": "c0649ca",
-            "subject": "LR-IMP-IMMICH: keep the Immich API key out of the library"
+            "commit": "9e6c4c6",
+            "subject": "Release prep: 0.6.0 and Linux riscv64 release build (#844)"
           },
           {
-            "commit": "e1f4b69",
-            "subject": "LR-IMP-IMMICH: use lightcraft-fetch's HTTP client instead of a copy"
+            "commit": "964d933",
+            "subject": "Progress docs: target-app parity, RAW coverage vs Adobe, gaps, alpha gate, readiness by audience (#788)"
           },
           {
-            "commit": "bb42bee",
-            "subject": "LR-IMP-IMMICH: release each thumbnail slot exactly once, in its worker"
+            "commit": "b70ae17",
+            "subject": "Integrate #573, #498, #602, #601, #560, #555, #480, #590 (#692)"
           }
         ]
       },
       {
         "d": "2026-10-11",
-        "code": 5,
-        "other": 1,
+        "code": 4,
+        "other": 0,
         "samples": [
           {
-            "commit": "3ac0d5f",
-            "subject": "Merge origin/main into the Immich import branch"
+            "commit": "76b5377",
+            "subject": "Integration batch 31: translations, raw header previews, XMP import warnings, Apple Photos, HDR histogram, JPEG XL, Edit In for many photos (#998)"
           },
           {
-            "commit": "06429c5",
-            "subject": "Merge origin/main into the Immich import branch"
+            "commit": "995d5ea",
+            "subject": "Merge pull request #981: integration batches 27–30 (80 reviewed contributor PRs)"
           },
           {
-            "commit": "d6f01fd",
-            "subject": "LR-IMP-IMMICH: harden the client, route the import through the activity stack"
+            "commit": "0dd6593",
+            "subject": "Merge pull request #975: integration batch 26 (31 reviewed contributor PRs)"
           }
         ]
       },
       {
         "d": "2026-10-12",
-        "code": 3,
+        "code": 1,
         "other": 1,
         "samples": [
           {
-            "commit": "89726a8",
-            "subject": "Merge origin/main (0.7.0/0.7.1 release) into the Immich import branch"
+            "commit": "701f78e",
+            "subject": "Release 0.7.1: fix the macOS build"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-13",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "b3d392b",
+            "subject": "Integration batch 32-2: 7 reviewed contributor PRs (#1438)"
           },
           {
-            "commit": "b9303c5",
-            "subject": "LR-IMP-IMMICH: make the settings-dialog headless test scroll deterministically"
+            "commit": "68c9240",
+            "subject": "Merge pull request #1431: integration batch 33 (85 reviewed contributor PRs)"
           },
           {
-            "commit": "90f1364",
-            "subject": "LR-IMP-IMMICH: warn in the Immich settings tab when this build has no HEIF decoder"
+            "commit": "b709180",
+            "subject": "Merge pull request from storytold/claude/integrate-batch-32 (batch 32a)"
           }
         ]
       },
       {
         "d": "2026-10-14",
-        "code": 2,
+        "code": 3,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "3b4279f",
+            "subject": "FreeBSD CI: three more flaky tests made deterministic"
+          },
+          {
+            "commit": "73c61aa",
+            "subject": "FreeBSD CI: two flaky ui-egui tests made deterministic"
+          },
+          {
+            "commit": "a4b53b2",
+            "subject": "Integration batch 35: 61 reviewed community PRs (never-crash, raw decode, imports, UI fixes) (#1682)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-15",
+        "code": 6,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "0da998f",
+            "subject": "Integration batch 40: 3 rebased community PRs (GPU face detection, soft-proof zoom windows, faster folder sync) and restored tracker rows (#1867)"
+          },
+          {
+            "commit": "132b0e3",
+            "subject": "Integration batch 39: 4 rebased community PRs (Georgian, slider scrub and reset hints, straight brush lines) and the Windows ARM64 font pin (#1865)"
+          },
+          {
+            "commit": "a82a001",
+            "subject": "Integration batch 38: 6 rebased community PRs (Nikon camera profiles, lens-corrected colour, HDR frame order, focus points) (#1857)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-16",
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "82364bd",
-            "subject": "Merge remote-tracking branch 'origin/main' into feat/immich-import"
-          },
-          {
-            "commit": "3c29247",
-            "subject": "LR-IMP-IMMICH: pt-BR translations for the import dialog (review #587)"
+            "commit": "f34c7a8",
+            "subject": "ci: refactor workflows to use storytold/craft-common-actions (#967)"
           }
         ]
       },
       {
         "d": "2026-10-17",
-        "code": 3,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "1cf2ba4",
-            "subject": "Immich import: bind the background run to its library, forward its album, ready the files off the session thread"
+            "commit": "2218d97",
+            "subject": "Open Original: only file types LightCraft reads reach the system opener (#2199)"
           },
           {
-            "commit": "d5d0d07",
-            "subject": "LR-IMP-IMMICH: add the Immich format strings to the new cs/it/ka/pl format catalogs"
-          },
-          {
-            "commit": "1296cbf",
-            "subject": "Merge remote-tracking branch 'origin/main' into feat/immich-import"
+            "commit": "f9b0c8c",
+            "subject": "Follow catalog paths only on this computer or the catalog's share (#2175)"
           }
         ]
       },
       {
-        "d": "2026-11-08",
+        "d": "2026-10-18",
+        "code": 8,
+        "other": 3,
+        "samples": [
+          {
+            "commit": "d999e38",
+            "subject": "#1949: pt-BR for Include selected photos and the mask overlay modes (#2033)"
+          },
+          {
+            "commit": "a945533",
+            "subject": "Integration batch 42: 31 community PRs (#2236)"
+          },
+          {
+            "commit": "4f0b110",
+            "subject": "Release 0.9.1: the release web build installs the wasm-bindgen CLI"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-20",
+        "code": 0,
+        "other": 3,
+        "samples": []
+      },
+      {
+        "d": "2026-10-21",
+        "code": 5,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "bfb23db",
+            "subject": "Use chrono instead of hand-rolled UTC conversion (#2457)"
+          },
+          {
+            "commit": "d79b1f3",
+            "subject": "security: enforce HTTPS on curl downloads (SonarCloud S6506) (#2493)"
+          },
+          {
+            "commit": "3dc3b95",
+            "subject": "ci: add sonar-project.properties for CI-based analysis"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-22",
+        "code": 2,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "beb044b",
+            "subject": "security: validate CLI paths/args in dev tools (SonarCloud S2083/S8707/S8705) (#2494)"
+          },
+          {
+            "commit": "31ee264",
+            "subject": "Merge PR #2515: integration of 85 reviewed PRs (round 2)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-23",
+        "code": 7,
+        "other": 4,
+        "samples": [
+          {
+            "commit": "98702b5",
+            "subject": "Merge PR #2744: integration batch 43 (21 community PRs)"
+          },
+          {
+            "commit": "b264557",
+            "subject": "i18n: missing translations are reported, never a failure (#2729)"
+          },
+          {
+            "commit": "d71b83b",
+            "subject": "Catalog import: resolve catalog paths with craft-docpath's resolve_absolute (#2412)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-24",
         "code": 5,
         "other": 0,
         "samples": [
           {
-            "commit": "5f70858",
-            "subject": "LR-IMP-IMMICH: name the staged file in failures on Windows too"
+            "commit": "38f8d25",
+            "subject": "Merge PR: integration batch 44 (11 community PRs)"
           },
           {
-            "commit": "76e64e8",
-            "subject": "LR-IMP-IMMICH: UI review fixes"
+            "commit": "c414ef0",
+            "subject": "Round 3a integration: 42 PRs of #2580, built and tested locally (#2689)"
           },
           {
-            "commit": "131257a",
-            "subject": "LR-IMP-IMMICH: engine review fixes"
+            "commit": "23f5480",
+            "subject": "fix(tools): keep install-sam3.sh POSIX sh (no arrays for curl auth options) (#2760)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-25",
+        "code": 8,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "387bed1",
+            "subject": "chore(deps): refresh safe dependency bumps (#2994)"
+          },
+          {
+            "commit": "522beb0",
+            "subject": "build: pin craft-update to craft-libs main (495e597) (#2990)"
+          },
+          {
+            "commit": "2833d8f",
+            "subject": "security/raw: bound hostile-memory paths in the raw decoders (#2780)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-26",
+        "code": 3,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "bb08a69",
+            "subject": "Docking: side panels in dock columns, on craft-ui's shared docking (#2839)"
+          },
+          {
+            "commit": "67f11a5",
+            "subject": "Top bar: the title-bar drag uses craft-window's title_bar; a panel over the bar keeps the window still (#2930)"
+          },
+          {
+            "commit": "c7961df",
+            "subject": "Camera profile: Sony ILCE-7RM5 (α7R V) (#3022)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-27",
+        "code": 7,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "37b2e52",
+            "subject": "Windows installation policy: LightCraft (#3104)"
+          },
+          {
+            "commit": "07bc200",
+            "subject": "Local: skip offscreen folder widgets and show browsed hidden paths (#3045)"
+          },
+          {
+            "commit": "94ea495",
+            "subject": "Originals: on Windows a hard link to an original counts as that original (#3020)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-28",
+        "code": 5,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "77c0a6a",
+            "subject": "Honor CARGO_BUILD_TARGET in FreeBSD packaging for aarch64 release builds (#3275)"
+          },
+          {
+            "commit": "e2d18b5",
+            "subject": "Grant network access so update checks can reach GitHub (#3269)"
+          },
+          {
+            "commit": "aaf532c",
+            "subject": "macOS packaging: retry stapler when Apple's CloudKit drops the connection"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-30",
+        "code": 3,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "8aabf61",
+            "subject": "Merge PR: integration batch 45 (17 community PRs)"
+          },
+          {
+            "commit": "5194cc2",
+            "subject": "UPD.1: honor pretend versions and track the updater icon in CI (#3365)"
+          },
+          {
+            "commit": "445dd31",
+            "subject": "Update prompt shows the app icon and accent color instead of a letter (#3362)"
+          }
+        ]
+      },
+      {
+        "d": "2026-10-31",
+        "code": 6,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "c50b74d",
+            "subject": "packaging(flatpak): add OCI image build and GHCR publishing helper (#3498)"
+          },
+          {
+            "commit": "2987aee",
+            "subject": "LR-BEHAV-ACCESS: the Flatpak may talk to the accessibility bus, so Orca can read LightCraft (#3390)"
+          },
+          {
+            "commit": "c4fd54e",
+            "subject": "Integration r3: 178 reviewed PRs (#3430)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-01",
+        "code": 0,
+        "other": 3,
+        "samples": []
+      },
+      {
+        "d": "2026-11-02",
+        "code": 2,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ebe2477",
+            "subject": "Merge PR #3443: keep unequal margins when merging full settings with linkMargins on"
+          },
+          {
+            "commit": "0fad22a",
+            "subject": "Merge PR: integration batch 46 (6 community PRs)"
+          }
+        ]
+      },
+      {
+        "d": "2026-11-03",
+        "code": 5,
+        "other": 1,
+        "samples": [
+          {
+            "commit": "3c87689",
+            "subject": "security(fetch): a TLS close without close_notify is not a clean end; no spaces or line breaks in the request line or host"
+          },
+          {
+            "commit": "4d2fa12",
+            "subject": "lightcraft-cli: calibrate walks folders with the engine's bounded walk (#3643)"
+          },
+          {
+            "commit": "389ab17",
+            "subject": "Merge PR #3604: the Square Grid's badge band sits on the photo itself (#3601)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-06",
+        "code": 5,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "2212a6d",
+            "subject": "Library: the empty-folder hint names Include subfolders only while it is off (#4887)"
+          },
+          {
+            "commit": "8f74e82",
+            "subject": "Reject invalid background preparation settings before reset (#3816)"
+          },
+          {
+            "commit": "2ca57b2",
+            "subject": "Merge pull request #4157"
           }
         ]
       },
       {
         "d": "2026-12-07",
-        "code": 1,
-        "other": 0,
+        "code": 50,
+        "other": 3,
         "samples": [
           {
-            "commit": "2f8a53d",
-            "subject": "Merge remote-tracking branch 'upstream/main' into feat/immich-import"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-08",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "68d34ec",
-            "subject": "Merge upstream/main into feat/immich-import"
+            "commit": "ad7a457",
+            "subject": "LR-LIB-FOLDER: the drop test's scenario states only what it checks"
           },
           {
-            "commit": "c72e1da",
-            "subject": "Make finished-import repaint test deterministic on Windows"
+            "commit": "5953799",
+            "subject": "LR-LIB-FOLDER: an album keeps its own order while the folder around it lists by id"
           },
           {
-            "commit": "9d15443",
-            "subject": "Fix Immich import review findings"
+            "commit": "7460cfb",
+            "subject": "LR-LIB-FOLDER: Move to finds the folders a move would loop in with one search"
           }
         ]
       },
       {
-        "d": "2026-12-10",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "a5c72af",
-            "subject": "Complete Photo Server import review fixes"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-11",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "bc9badf",
-            "subject": "Merge upstream/main into feat/immich-import"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-14",
+        "d": "2026-12-19",
         "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "6afe6ae",
-            "subject": "Merge upstream/main into feat/immich-import"
+            "commit": "539e6cc",
+            "subject": "Part 1: albums.list no longer does one whole-library pass per folder. Ad"
           },
           {
-            "commit": "4131fe4",
-            "subject": "Merge upstream/main into feat/immich-import"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-15",
-        "code": 5,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "73114a8",
-            "subject": "Merge upstream/main into feat/immich-import"
-          },
-          {
-            "commit": "f941507",
-            "subject": "Merge upstream/main into feat/immich-import"
-          },
-          {
-            "commit": "faa24bc",
-            "subject": "menus: name the custom export row Export Custom…, matching upstream"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-25",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "ec96ac1",
-            "subject": "Split the dialog requests out of the control handler"
-          },
-          {
-            "commit": "df4d1e7",
-            "subject": "Split the restore checks out of prepare_files and fix the TLS test's SHA-256 feature"
-          },
-          {
-            "commit": "5856963",
-            "subject": "Redact the key in decode errors and follow a cancel from the activity row"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-26",
-        "code": 18,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "65f4048",
-            "subject": "Merge main (1abf8c58) into the pull request"
-          },
-          {
-            "commit": "02dee05",
-            "subject": "Part 32: the Undo/Redo shortcut handler (crates/ui-egui/src/shortcuts.rs"
-          },
-          {
-            "commit": "cd8d1dc",
-            "subject": "Part 30: open_session in apps/lightcraft/src/session.rs now calls load_i"
+            "commit": "84f8715",
+            "subject": "Merge remote-tracking branch 'origin/main' into resolve/pr-768"
           }
         ]
       },
       {
         "d": "2026-12-27",
-        "code": 16,
+        "code": 7,
         "other": 0,
         "samples": [
           {
-            "commit": "d646a0d",
-            "subject": "Quarantine a flaky denoise test (#5543) (#7154)"
+            "commit": "d7516bd",
+            "subject": "Merge #7012 into main"
           },
           {
-            "commit": "79f3251",
-            "subject": "Opening a library leaves online-only originals in the cloud (#7148) (#7150)"
+            "commit": "ee17284",
+            "subject": "Merge #3889 into main"
           },
           {
-            "commit": "a53a561",
-            "subject": "Tests: hold every check of a file, not only the next one (#7142) (#7151)"
+            "commit": "09ab22b",
+            "subject": "Merge #1735 into main"
           }
         ]
       }
@@ -1115,11 +1317,11 @@
   "roadmap_history": [],
   "history": [
     {
-      "commit": "624cf1d",
-      "commit_full": "624cf1d65e18f8000986975859e95c2bdddad2b3",
-      "commit_date": "2026-10-10T17:49:05-04:00",
-      "ts": "2026-10-10T21:49:05Z",
-      "message": "LR-IMP-IMMICH: merge origin/main into the Immich import branch",
+      "commit": "964d933",
+      "commit_full": "964d9338bafac524146ecf24a1fab54bd22b052e",
+      "commit_date": "2026-10-10T14:25:15-04:00",
+      "ts": "2026-10-10T18:25:15Z",
+      "message": "Progress docs: target-app parity, RAW coverage vs Adobe, gaps, alpha gate, readiness by audience (#788)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-10",
@@ -1138,11 +1340,34 @@
       "kind": "first"
     },
     {
-      "commit": "06429c5",
-      "commit_full": "06429c5971c94ab834d52eea33b106e04b42613e",
-      "commit_date": "2026-10-11T16:14:23-04:00",
-      "ts": "2026-10-11T20:14:23Z",
-      "message": "Merge origin/main into the Immich import branch",
+      "commit": "0ba118d",
+      "commit_full": "0ba118de92a81f7463ca0e6d79e1323137b1adae",
+      "commit_date": "2026-10-10T19:57:59-06:00",
+      "ts": "2026-10-11T01:57:59Z",
+      "message": "Add shared docking while preserving photo tools and catalog drops (#869)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-10",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 49.0,
+      "essentials_pct": 64.0,
+      "breadth_pct": 81.1,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "995d5ea",
+      "commit_full": "995d5ea49b12b1b0adb6d08e177ac32a8e7b3a7f",
+      "commit_date": "2026-10-11T21:00:14+07:00",
+      "ts": "2026-10-11T14:00:14Z",
+      "message": "Merge pull request #981: integration batches 27–30 (80 reviewed contributor PRs)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-11",
@@ -1168,11 +1393,11 @@
       "kind": "estimates"
     },
     {
-      "commit": "82364bd",
-      "commit_full": "82364bde115fc5484d314bf9c7088bcb5a16b7ef",
-      "commit_date": "2026-10-14T17:46:16-04:00",
-      "ts": "2026-10-14T21:46:16Z",
-      "message": "Merge remote-tracking branch 'origin/main' into feat/immich-import",
+      "commit": "68c9240",
+      "commit_full": "68c924047d5e139d2a003234fa75a30de1ceb89f",
+      "commit_date": "2026-10-13T12:16:54+07:00",
+      "ts": "2026-10-13T05:16:54Z",
+      "message": "Merge pull request #1431: integration batch 33 (85 reviewed contributor PRs)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-11",
@@ -1191,11 +1416,34 @@
       "kind": "content"
     },
     {
-      "commit": "1296cbf",
-      "commit_full": "1296cbf87cf8815329a0033f1125680af4060f36",
-      "commit_date": "2026-10-17T17:28:13-04:00",
-      "ts": "2026-10-17T21:28:13Z",
-      "message": "Merge remote-tracking branch 'origin/main' into feat/immich-import",
+      "commit": "7af7b31",
+      "commit_full": "7af7b31af61a39eae40cf74dbe9971a457eff07e",
+      "commit_date": "2026-10-15T00:16:05-04:00",
+      "ts": "2026-10-15T04:16:05Z",
+      "message": "Integration batch 36: 110 reviewed community PRs (slideshow, camera verification, translations, never-crash, UI) (#1843)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-14",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.1,
+      "full_prev": 61.0,
+      "kind": "estimates"
+    },
+    {
+      "commit": "3d003e8",
+      "commit_full": "3d003e8c64904f3d836f0ea15a2c8929f2804125",
+      "commit_date": "2026-10-15T01:37:33-04:00",
+      "ts": "2026-10-15T05:37:33Z",
+      "message": "Integration batch 37: 20 rebased community PRs (print module, decode speed-ups, camera coverage, Italian) (#1852)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-10-15",
@@ -1214,11 +1462,218 @@
       "kind": "estimates"
     },
     {
-      "commit": "9a49a74",
-      "commit_full": "9a49a740c18196c279da5185898009faad83ae86",
-      "commit_date": "2026-11-08T11:44:14-05:00",
-      "ts": "2026-11-08T16:44:14Z",
-      "message": "Merge remote-tracking branch 'origin/main' into feat/immich-import",
+      "commit": "132b0e3",
+      "commit_full": "132b0e3ac887fce6178ad2d5248b8c810ba6c076",
+      "commit_date": "2026-10-15T03:08:47-04:00",
+      "ts": "2026-10-15T07:08:47Z",
+      "message": "Integration batch 39: 4 rebased community PRs (Georgian, slider scrub and reset hints, straight brush lines) and the Windows ARM64 font pin (#1865)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "0da998f",
+      "commit_full": "0da998f24dfc03069d49867f8877af2bf7c51f94",
+      "commit_date": "2026-10-15T04:00:13-04:00",
+      "ts": "2026-10-15T08:00:13Z",
+      "message": "Integration batch 40: 3 rebased community PRs (GPU face detection, soft-proof zoom windows, faster folder sync) and restored tracker rows (#1867)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-15",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "31ee264",
+      "commit_full": "31ee2643cf208a18cf780b8a63c677e87ab256f7",
+      "commit_date": "2026-10-22T00:25:29-04:00",
+      "ts": "2026-10-22T04:25:29Z",
+      "message": "Merge PR #2515: integration of 85 reviewed PRs (round 2)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-16",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "estimates"
+    },
+    {
+      "commit": "f3bb7a9",
+      "commit_full": "f3bb7a9f3068e6b3e6136a1e864f7a3ae5dfc796",
+      "commit_date": "2026-10-23T13:34:30-04:00",
+      "ts": "2026-10-23T17:34:30Z",
+      "message": "CI: one test binary per crate, line tables only, one WASM check (#2710)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-16",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c414ef0",
+      "commit_full": "c414ef06ecfc4fbf383dc4ff644a4fb93ad96876",
+      "commit_date": "2026-10-24T09:39:25-04:00",
+      "ts": "2026-10-24T13:39:25Z",
+      "message": "Round 3a integration: 42 PRs of #2580, built and tested locally (#2689)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-22",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8aabf61",
+      "commit_full": "8aabf61449bc736d10f1d753b5497b54a55e9365",
+      "commit_date": "2026-10-30T15:57:58-04:00",
+      "ts": "2026-10-30T19:57:58Z",
+      "message": "Merge PR: integration batch 45 (17 community PRs)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-24",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "8aedfce",
+      "commit_full": "8aedfce0dc428c40d37c6b257f4c2c625220dc7f",
+      "commit_date": "2026-10-31T01:06:30-04:00",
+      "ts": "2026-10-31T05:06:30Z",
+      "message": "docs: tidy agent, contributor and asset docs (#3436)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-24",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "c4fd54e",
+      "commit_full": "c4fd54e0a62539976e1729073b4da0681de790bb",
+      "commit_date": "2026-10-31T01:59:18-04:00",
+      "ts": "2026-10-31T05:59:18Z",
+      "message": "Integration r3: 178 reviewed PRs (#3430)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-24",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "06c1b9a",
+      "commit_full": "06c1b9ae0775464ce83ef0a9588be770337600f1",
+      "commit_date": "2026-11-02T20:41:34-05:00",
+      "ts": "2026-11-03T01:41:34Z",
+      "message": "Use crw craftlib (#3503)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-10-24",
+      "full_pct": 61.0,
+      "full_range": null,
+      "full_hours": [
+        1000,
+        1800
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
+      "mainstream_pct": 51.0,
+      "essentials_pct": 65.0,
+      "breadth_pct": 81.6,
+      "full_prev": 61.0,
+      "kind": "content"
+    },
+    {
+      "commit": "de377af",
+      "commit_full": "de377afd33039c6818cabe5112aae818aa761bf0",
+      "commit_date": "2026-12-06T18:02:22Z",
+      "ts": "2026-12-06T18:02:22Z",
+      "message": "Merge main (20910b6c) into the pull request",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": null,
@@ -1232,16 +1687,16 @@
       "target": "Adobe Lightroom Classic 15.5 / Lightroom 9.6",
       "mainstream_pct": 51.0,
       "essentials_pct": 65.0,
-      "breadth_pct": 81.6,
+      "breadth_pct": 83.2,
       "full_prev": 61.0,
       "kind": "parity"
     },
     {
-      "commit": "2f8a53d",
-      "commit_full": "2f8a53d61f26b3009645213ab0eb70b57e748305",
-      "commit_date": "2026-12-07T12:01:17-05:00",
-      "ts": "2026-12-07T17:01:17Z",
-      "message": "Merge remote-tracking branch 'upstream/main' into feat/immich-import",
+      "commit": "bed4601",
+      "commit_full": "bed46011db57c2614621a64d6fa42114bc4f3311",
+      "commit_date": "2026-12-07T09:36:54+05:30",
+      "ts": "2026-12-07T04:06:54Z",
+      "message": "Catalog: refuse a library with an unknown layout before anything overwrites it (#5130)",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": null,
@@ -1257,14 +1712,14 @@
       "essentials_pct": 65.0,
       "breadth_pct": 83.2,
       "full_prev": 62.0,
-      "kind": "estimates"
+      "kind": "content"
     },
     {
-      "commit": "8c8f87e",
-      "commit_full": "8c8f87ef9501f29ec50784c164d69089e88be77e",
-      "commit_date": "2026-12-25T18:06:48+05:30",
-      "ts": "2026-12-25T12:36:48Z",
-      "message": "Merge upstream/main into feat/immich-import",
+      "commit": "a807208",
+      "commit_full": "a8072088c3e336072edbabfbb2a986b7d29d4dc5",
+      "commit_date": "2026-12-27T21:48:15+05:30",
+      "ts": "2026-12-27T16:18:15Z",
+      "message": "Merge main into feature/album-folder-source",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": null,
@@ -1283,5 +1738,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-27T16:25:00+00:00"
+  "updated_at": "2026-12-27T20:50:47+00:00"
 }
