@@ -11,14 +11,14 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a04b49f",
-  "latest_commit_date": "2026-12-28T04:41:57Z",
-  "latest_message": "Merge main (54dd8591) into the pull request",
+  "latest_commit": "9c13ded",
+  "latest_commit_date": "2026-12-28T14:12:53Z",
+  "latest_message": "Merge pull request #4101",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
     "target": "Avid Pro Tools Ultimate 2026.4.1",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-28",
     "metrics": {
       "full": {
         "label": "Full target (ready for real work)",
@@ -257,7 +257,7 @@
       }
     ],
     "upcoming": [
-      "Alpha blocker: audio interfaces: device and buffer-size choice, duplex stream, ASIO (G-01). 35–55 h.",
+      "Alpha blocker: audio interfaces: duplex stream on one clock, hardware input mapping, ASIO in official builds (G-01); device, rate and buffer choice is in. 35–55 h.",
       "Alpha blocker: MIDI devices: input and recording are in (see verification); tracks play to external MIDI ports (checked on macOS with a hardware synth, and on Windows with virtual ports and a TASCAM Model 12 over USB); current physical checks, Windows record-and-playback verification, thru to gear, clock and loop/merge recording remain (G-02). 8–15 h.",
       "Alpha blocker: complete AAF/OMF interchange (G-03): strict external-WAV AAF import works; AAF export and OMF import/export remain. 50–90 h.",
       "macOS plugin entitlement (#153), then embedded CLAP editors on macOS (G-05). 1 h for the entitlement (needed for the mix row), then 5–10 h; AU editors are hosted (#501).",
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 35,
+    "revisions_since": 36,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 36,
-    "revisions_7d": 1,
+    "revisions": 37,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-28T04:41:57Z",
+      "ts": "2026-12-28T14:12:53Z",
       "kind": "content",
-      "commit": "a04b49f",
-      "commit_full": "a04b49fdee76d4236d0e95428ad03a116671707b",
-      "message": "Merge main (54dd8591) into the pull request"
+      "commit": "9c13ded",
+      "commit_full": "9c13dedbaf1a12c37ab7c763695cc903a0ef04b3",
+      "message": "Merge pull request #4101"
     },
     "last_update": {
-      "ts": "2026-12-28T04:41:57Z",
+      "ts": "2026-12-28T14:12:53Z",
       "kind": "content",
-      "commit": "a04b49f",
-      "commit_full": "a04b49fdee76d4236d0e95428ad03a116671707b",
-      "message": "Merge main (54dd8591) into the pull request"
+      "commit": "9c13ded",
+      "commit_full": "9c13dedbaf1a12c37ab7c763695cc903a0ef04b3",
+      "message": "Merge pull request #4101"
     },
-    "self_reported": "2026-12-12"
+    "self_reported": "2026-12-28"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 4.1,
+    "score": 5.8,
     "active_days_7d": 1,
-    "changes_7d": 16,
-    "changes_14d": 16,
-    "housekeeping_7d": 0,
+    "changes_7d": 55,
+    "changes_14d": 55,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-28T06:31:01Z",
-      "commit": "c055a36",
-      "commit_full": "c055a363285bf980fdd1bdd743d887bb83ce39b3",
-      "subject": "Merge #1761 into main"
+      "ts": "2026-12-28T17:55:49Z",
+      "commit": "76aa63b",
+      "commit_full": "76aa63b665d36f3c2492113a15d0c73a325962c9",
+      "subject": "Merge #1613 into main"
     },
-    "last_commit_ts": "2026-12-28T06:31:01Z",
+    "last_commit_ts": "2026-12-28T17:55:49Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       0,
@@ -489,7 +489,7 @@
       0,
       0,
       0,
-      16
+      55
     ],
     "days": [
       {
@@ -1375,20 +1375,20 @@
       },
       {
         "d": "2026-12-28",
-        "code": 16,
-        "other": 0,
+        "code": 55,
+        "other": 2,
         "samples": [
           {
-            "commit": "c055a36",
-            "subject": "Merge #1761 into main"
+            "commit": "76aa63b",
+            "subject": "Merge #1613 into main"
           },
           {
-            "commit": "2422f96",
-            "subject": "Merge #4197 into main"
+            "commit": "5d9108c",
+            "subject": "Merge #4063, #1720 into main"
           },
           {
-            "commit": "3dd681b",
-            "subject": "Merge #4193 into main"
+            "commit": "ba9fd54",
+            "subject": "Merge #4089 into main"
           }
         ]
       }
@@ -2417,7 +2417,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "9c13ded",
+      "commit_full": "9c13dedbaf1a12c37ab7c763695cc903a0ef04b3",
+      "commit_date": "2026-12-28T14:12:53Z",
+      "ts": "2026-12-28T14:12:53Z",
+      "message": "Merge pull request #4101",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-28",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-28T07:06:04+00:00"
+  "updated_at": "2026-12-28T17:59:34+00:00"
 }

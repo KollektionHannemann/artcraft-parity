@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a2ea009",
-  "latest_commit_date": "2026-12-28T02:14:58+07:00",
-  "latest_message": "feat(collab): Host private sessions on the local network (#4262)",
+  "latest_commit": "1c1e95d",
+  "latest_commit_date": "2026-12-28T23:47:40+07:00",
+  "latest_message": "feat(prototype): support navigation between frames across pages (#4291)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-28",
+        "text": "· In the Prototype tab, search for destinations across pages and reveal them from the interaction editor. A flow keeps its device and background as it crosses pages."
+      },
+      {
         "date": "2026-12-22",
         "text": "· Browser documents (M9): a page of the browser build can be for one document that the browser keeps (data-document-key), opened on load and saved as it changes."
       },
@@ -494,10 +498,6 @@
       {
         "date": "2026-10-20",
         "text": "· CLI option terminator (M0.9): -- ends option parsing, so dash-prefixed"
-      },
-      {
-        "date": "2026-10-17",
-        "text": "· Control channel while the window is minimised (M8, #720): a minimised or covered window answers every request that acts on the app's state (edits, ui.inspect, ui.pointer, ui.key, ui.type, ui.set, app.quit…) without drawing, and what needs a drawn frame (ui.screenshot, ui.input, window.new) is an error at once; before, those waited up to 60 s and held up every later request on the connection (an attached agent's inspectui or window screenshot stalled until the window came back). Measured on Windows 11, minimised: requests ~100 ms each (eframe wakes a minimised window at most ten times a second; ~2 ms on screen), a window screenshot fails in ~100 ms instead of 60 s, idle CPU 0. Numbers unchanged."
       }
     ]
   },
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 3,
     "releases_since_capped": false,
-    "revisions_since": 303,
+    "revisions_since": 305,
     "hours_since": {
       "from": [
         273,
@@ -561,39 +561,39 @@
     }
   },
   "roadmap": {
-    "revisions": 355,
-    "revisions_7d": 3,
+    "revisions": 357,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-27T19:14:58Z",
+      "ts": "2026-12-28T16:47:40Z",
       "kind": "content",
-      "commit": "a2ea009",
-      "commit_full": "a2ea0099eb140ad354f0ca467391e2e6e8017491",
-      "message": "feat(collab): Host private sessions on the local network (#4262)"
+      "commit": "1c1e95d",
+      "commit_full": "1c1e95dd880aa07a547e53320f03e6436ad54cf4",
+      "message": "feat(prototype): support navigation between frames across pages (#4291)"
     },
     "last_update": {
-      "ts": "2026-12-27T19:14:58Z",
+      "ts": "2026-12-28T16:47:40Z",
       "kind": "content",
-      "commit": "a2ea009",
-      "commit_full": "a2ea0099eb140ad354f0ca467391e2e6e8017491",
-      "message": "feat(collab): Host private sessions on the local network (#4262)"
+      "commit": "1c1e95d",
+      "commit_full": "1c1e95dd880aa07a547e53320f03e6436ad54cf4",
+      "message": "feat(prototype): support navigation between frames across pages (#4291)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 16.8,
+    "score": 18.0,
     "active_days_7d": 7,
-    "changes_7d": 88,
-    "changes_14d": 197,
+    "changes_7d": 96,
+    "changes_14d": 205,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-28T07:01:40Z",
-      "commit": "902b031",
-      "commit_full": "902b031b7557d52a40d21b32cfd861a42679917e",
-      "subject": "fix(render): apply a mask's own effects before it masks (#4275)"
+      "ts": "2026-12-28T17:55:17Z",
+      "commit": "16f7723",
+      "commit_full": "16f772376ff9853f0daa0b737e56c57dc8d778ad",
+      "subject": "fix: Imported Sketch and XD pages take the theme's canvas colour (#4268)"
     },
-    "last_commit_ts": "2026-12-28T07:01:40Z",
+    "last_commit_ts": "2026-12-28T17:55:17Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       22,
@@ -609,7 +609,7 @@
       8,
       1,
       17,
-      5
+      13
     ],
     "days": [
       {
@@ -2036,26 +2036,42 @@
       },
       {
         "d": "2026-12-28",
-        "code": 5,
+        "code": 13,
         "other": 0,
         "samples": [
           {
-            "commit": "902b031",
-            "subject": "fix(render): apply a mask's own effects before it masks (#4275)"
+            "commit": "16f7723",
+            "subject": "fix: Imported Sketch and XD pages take the theme's canvas colour (#4268)"
           },
           {
-            "commit": "23d433d",
-            "subject": "ja: complete the Japanese catalog (#4272)"
+            "commit": "1c1e95d",
+            "subject": "feat(prototype): support navigation between frames across pages (#4291)"
           },
           {
-            "commit": "2e7a502",
-            "subject": "perf(ui-egui): skip laying out again when a prototype changes screens (#4273)"
+            "commit": "bd39dea",
+            "subject": "i18n(tr): translate twelve preferences and GIF UI strings (#4295)"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261228.52226430303.1.g2e7a502f1287",
+      "name": "figcraft Nightly v0.21.0-nightly.20261228.52226430303.1.g2e7a502f1287",
+      "ts": "2026-12-28T07:08:09Z",
+      "url": "https://github.com/storytold/figcraft/releases/tag/v0.21.0-nightly.20261228.52226430303.1.g2e7a502f1287",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57",
       "name": "figcraft Nightly v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57",
@@ -2224,22 +2240,6 @@
       "name": "figcraft Nightly v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
       "ts": "2026-11-30T03:20:14Z",
       "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.18.1-nightly.20261129.46221598680.1.g1a7c79e73651",
-      "name": "figcraft Nightly v0.18.1-nightly.20261129.46221598680.1.g1a7c79e73651",
-      "ts": "2026-11-29T04:23:53Z",
-      "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261129.46221598680.1.g1a7c79e73651",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -10690,7 +10690,53 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "97a4ddd",
+      "commit_full": "97a4ddda3eb2f40aff8f7044caf3c97b94198a91",
+      "commit_date": "2026-12-28T15:52:34+07:00",
+      "ts": "2026-12-28T08:52:34Z",
+      "message": "feat(collab): Allow optional outside access to private sessions (#4264)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
+    },
+    {
+      "commit": "1c1e95d",
+      "commit_full": "1c1e95dd880aa07a547e53320f03e6436ad54cf4",
+      "commit_date": "2026-12-28T23:47:40+07:00",
+      "ts": "2026-12-28T16:47:40Z",
+      "message": "feat(prototype): support navigation between frames across pages (#4291)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-28T07:05:56+00:00"
+  "updated_at": "2026-12-28T17:59:26+00:00"
 }
