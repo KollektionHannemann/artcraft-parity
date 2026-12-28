@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "977c10d",
-  "latest_commit_date": "2026-12-27T11:28:16Z",
-  "latest_message": "Merge main into fix/trim-media-end-frames-4704",
+  "latest_commit": "b5e7f75",
+  "latest_commit_date": "2026-12-27T18:36:35Z",
+  "latest_message": "Merge main into fix/scope-grade-4567",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -426,52 +426,52 @@
     "revisions": 17,
     "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-27T11:28:16Z",
+      "ts": "2026-12-27T18:36:35Z",
       "kind": "content",
-      "commit": "977c10d",
-      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
-      "message": "Merge main into fix/trim-media-end-frames-4704"
+      "commit": "b5e7f75",
+      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
+      "message": "Merge main into fix/scope-grade-4567"
     },
     "last_update": {
-      "ts": "2026-12-27T11:28:16Z",
+      "ts": "2026-12-27T18:36:35Z",
       "kind": "content",
-      "commit": "977c10d",
-      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
-      "message": "Merge main into fix/trim-media-end-frames-4704"
+      "commit": "b5e7f75",
+      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
+      "message": "Merge main into fix/scope-grade-4567"
     },
     "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 3.0,
-    "active_days_7d": 3,
-    "changes_7d": 5,
-    "changes_14d": 6,
+    "score": 1.9,
+    "active_days_7d": 1,
+    "changes_7d": 3,
+    "changes_14d": 5,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-27T13:16:39Z",
-      "commit": "5c21a0b",
-      "commit_full": "5c21a0b680fa8bdd79be6da6d00629a96a2901d8",
-      "subject": "timeline: the waveform trim test drags only as far as the media allows"
+      "ts": "2026-12-27T20:18:24Z",
+      "commit": "ad4a6dd",
+      "commit_full": "ad4a6dd8d1e85028bfce7d57a0257573e0efcfa9",
+      "subject": "I fixed finding 13 in `crates/ui-egui/src/panels/scopes.rs` (`frame_sign"
     },
-    "last_commit_ts": "2026-12-27T13:16:39Z",
+    "last_commit_ts": "2026-12-27T20:18:24Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
       0,
       0,
       0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      1,
-      1,
+      2,
       0,
       0,
       0,
-      3
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
     ],
     "days": [
       {
@@ -1285,83 +1285,61 @@
       },
       {
         "d": "2026-11-15",
-        "code": 1,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "9f05257",
-            "subject": "edit: a trim to the media end stops on a frame at any speed (#4704)"
+            "commit": "a700c33",
+            "subject": "scopes: follow a dragged colour wheel instead of the pre-drag frame (#4567)"
+          },
+          {
+            "commit": "e6df318",
+            "subject": "interchange: retry FCPXML media truncated by layout depth (#4799)"
           }
         ]
       },
       {
         "d": "2026-11-19",
-        "code": 4,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "faee4c6",
-            "subject": "edit: keep a trim inside the media when the source Out rounds past it (#4812)"
-          },
-          {
-            "commit": "13c7640",
-            "subject": "Merge remote-tracking branch 'upstream/main' into fix/trim-media-end-frames-4704"
-          },
-          {
-            "commit": "5f12d70",
-            "subject": "edit: keep a frame the media exactly reaches at any speed (#4812)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-10",
         "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "893721a",
-            "subject": "edit: bound Ripple In media limits from the moving clip end (#4812)"
+            "commit": "2d87cf1",
+            "subject": "color_ui: keep the wheel drag until the scopes test's edit threshold (#4567)"
           },
           {
-            "commit": "75ed295",
-            "subject": "edit: align linked group trim limits onto video frames independent of delta (#4812)"
+            "commit": "e8122f0",
+            "subject": "scopes: measure only a cached stand-in and key the signal by render (#4567)"
           },
           {
-            "commit": "e444104",
-            "subject": "edit: keep exact-tick media limits for standalone audio trims (#4812)"
+            "commit": "05579c3",
+            "subject": "Merge remote-tracking branch 'upstream/main' into fix/scope-grade-4567"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-09",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "0e55454",
+            "subject": "scopes: keep newer measured signal when its image is evicted (#4567)"
           }
         ]
       },
       {
         "d": "2026-12-18",
-        "code": 1,
+        "code": 2,
         "other": 0,
         "samples": [
           {
-            "commit": "8e1911b",
-            "subject": "engine: Ripple Delete Head moves markers by the applied trim (#4812)"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-22",
-        "code": 1,
-        "other": 0,
-        "samples": [
+            "commit": "ec6ef70",
+            "subject": "color_ui: wait for the scopes to measure the pre-drag revision (#4567)"
+          },
           {
-            "commit": "427b7ba",
-            "subject": "Part 1 was already fixed at this head, so I changed nothing for it. edit"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-23",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "33b0b99",
-            "subject": "Part 11: extend_edit in crates/engine/src/keyboard.rs now groups the pla"
+            "commit": "6c8da50",
+            "subject": "frames: drop queued renders of a frame superseded by a newer revision (#4567)"
           }
         ]
       },
@@ -1371,16 +1349,16 @@
         "other": 0,
         "samples": [
           {
-            "commit": "5c21a0b",
-            "subject": "timeline: the waveform trim test drags only as far as the media allows"
+            "commit": "ad4a6dd",
+            "subject": "I fixed finding 13 in `crates/ui-egui/src/panels/scopes.rs` (`frame_sign"
           },
           {
-            "commit": "621225b",
-            "subject": "timeline: a trim drag stops where the trim on release does (#4812)"
+            "commit": "5b580cc",
+            "subject": "I fixed both findings in `crates/ui-egui/src/panels/scopes.rs` (`frame_s"
           },
           {
-            "commit": "977c10d",
-            "subject": "Merge main into fix/trim-media-end-frames-4704"
+            "commit": "b5e7f75",
+            "subject": "Merge main into fix/scope-grade-4567"
           }
         ]
       }
@@ -1951,11 +1929,11 @@
       "kind": "content"
     },
     {
-      "commit": "977c10d",
-      "commit_full": "977c10d0b3158823856fff65bb088a05d6ba0523",
-      "commit_date": "2026-12-27T11:28:16Z",
-      "ts": "2026-12-27T11:28:16Z",
-      "message": "Merge main into fix/trim-media-end-frames-4704",
+      "commit": "b5e7f75",
+      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
+      "commit_date": "2026-12-27T18:36:35Z",
+      "ts": "2026-12-27T18:36:35Z",
+      "message": "Merge main into fix/scope-grade-4567",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-09",
@@ -1974,5 +1952,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-27T16:24:55+00:00"
+  "updated_at": "2026-12-28T00:23:36+00:00"
 }
