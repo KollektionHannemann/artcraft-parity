@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/deckcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/deckcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "85c8079",
-  "latest_commit_date": "2026-12-24T20:03:28+05:30",
-  "latest_message": "i18n: status bar messages follow the interface language (stacked on #2015) (#2111)",
+  "latest_commit": "f9e2910",
+  "latest_commit_date": "2026-12-28T09:28:29+07:00",
+  "latest_message": "Transitions: automatically preview transition on selection and effect options (#1655) (#1735)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -336,6 +336,10 @@
       },
       {
         "date": "2026-11-30",
+        "text": "Transition preview review: retained the existing completion repaint, selection preservation and animation-independent exit; added a Reading View frame/output regression. No behavior change (#1735)"
+      },
+      {
+        "date": "2026-11-30",
         "text": "Nonblocking dialogs (#2120 / #2040): transition sounds, Diagram pictures, Browse for Themes and Compare accept hosts with opendialog alone. Reuse Slides restores the target presentation's complete selection and viewed slide by identity even after switching to another document. A cancelled dialog stays cancelled, without elapsed-time retries. Regressions cover async-only and browser-only hosts, deferred UI theme selection, immediate cancellation and cross-document reuse; native X11/zenity smoke exercised picture insertion, Escape and reuse after switching documents; CLI save/render smoke completed"
       },
       {
@@ -393,6 +397,10 @@
       {
         "date": "2026-11-10",
         "text": "Interface languages (#2014): labels built from a number or a name (Slide {n} of {total}, {n} Columns) are looked up before the value goes in, with plural forms, and dialog choice lists (Zoom, Bullets and Numbering, Export, Photo Album, Language, Date and Time, Font spacing, File › Save As and About) show in the interface language; the format! labels in Find, Replace Fonts, Opening, the document window, timing bars, the Accessibility Checker, theme fonts and the ribbon menus follow too"
+      },
+      {
+        "date": "2026-11-09",
+        "text": "Transitions: picking a transition in the gallery or an Effect Options entry plays it once on the current slide; Preferences › Slide Show can turn this off. The preview closes when its transition ends, even with pending On Click or playing slide animations, and leaves a multi-slide selection intact (#1655)"
       },
       {
         "date": "2026-11-09",
@@ -469,14 +477,6 @@
       {
         "date": "2026-11-01",
         "text": "Copy, Cut, Paste, Duplicate and Alt+drag of a title, body or other placeholder on a slide keep its look: the copy is a regular shape that takes the size, font, bullets, indents, autofit and box its layout and master gave it, instead of 18 pt unbulleted text"
-      },
-      {
-        "date": "2026-11-01",
-        "text": "Clipboard: Ctrl+C, Ctrl+X and Ctrl+V use the system clipboard again, so text and pictures paste from other apps and in-app copies paste back. Since the egui 0.37 migration (#1350) the desktop build had a clipboard that only worked inside the app. On native Wayland, text goes through egui's Wayland clipboard; HTML stays on X11, macOS and Windows"
-      },
-      {
-        "date": "2026-10-31",
-        "text": "No Fill shape interiors allow selection and editing of underlying objects, even when a quick style remains; hit-testing uses the renderer’s fill resolution. Outlines, rotation, text targets and actual fills keep their hit behaviour (#1621)"
       }
     ]
   },
@@ -485,7 +485,7 @@
     "value_since": "2026-10-10T18:09:21Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 112,
+    "revisions_since": 113,
     "hours_since": null,
     "areas_since": {
       "up": 1,
@@ -504,39 +504,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 115,
-    "revisions_7d": 2,
+    "revisions": 116,
+    "revisions_7d": 3,
     "last_revision": {
-      "ts": "2026-12-24T14:33:28Z",
+      "ts": "2026-12-28T02:28:29Z",
       "kind": "content",
-      "commit": "85c8079",
-      "commit_full": "85c8079c0fb9f55f1ffabcf75ac81277f27653c0",
-      "message": "i18n: status bar messages follow the interface language (stacked on #2015) (#2111)"
+      "commit": "f9e2910",
+      "commit_full": "f9e2910cbd49a2efd53023046842648573fddf03",
+      "message": "Transitions: automatically preview transition on selection and effect options (#1655) (#1735)"
     },
     "last_update": {
-      "ts": "2026-12-24T14:33:28Z",
+      "ts": "2026-12-28T02:28:29Z",
       "kind": "content",
-      "commit": "85c8079",
-      "commit_full": "85c8079c0fb9f55f1ffabcf75ac81277f27653c0",
-      "message": "i18n: status bar messages follow the interface language (stacked on #2015) (#2111)"
+      "commit": "f9e2910",
+      "commit_full": "f9e2910cbd49a2efd53023046842648573fddf03",
+      "message": "Transitions: automatically preview transition on selection and effect options (#1655) (#1735)"
     },
     "self_reported": "2026-12-06"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 11.5,
-    "active_days_7d": 6,
-    "changes_7d": 42,
-    "changes_14d": 83,
+    "score": 13.5,
+    "active_days_7d": 7,
+    "changes_7d": 45,
+    "changes_14d": 86,
     "housekeeping_7d": 1,
     "last_code_change": {
-      "ts": "2026-12-27T19:54:08Z",
-      "commit": "4a677da",
-      "commit_full": "4a677dae1687c80a374ce81c0688d859426a2162",
-      "subject": "Merge pull request #3325"
+      "ts": "2026-12-28T03:37:41Z",
+      "commit": "d65eca6",
+      "commit_full": "d65eca6538e956bf0a0ef92cb60ff084379e7271",
+      "subject": "fix(ui): let Tab move focus out of Diagram Text Pane (#3272) (#3292)"
     },
-    "last_commit_ts": "2026-12-27T19:54:08Z",
+    "last_commit_ts": "2026-12-28T03:37:41Z",
     "repo_since": "2026-10-06T02:13:02Z",
     "window": [
       8,
@@ -552,7 +552,7 @@
       2,
       11,
       11,
-      0
+      3
     ],
     "days": [
       {
@@ -1218,10 +1218,45 @@
             "subject": "Merge #3316 into main"
           }
         ]
+      },
+      {
+        "d": "2026-12-28",
+        "code": 3,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "d65eca6",
+            "subject": "fix(ui): let Tab move focus out of Diagram Text Pane (#3272) (#3292)"
+          },
+          {
+            "commit": "689277e",
+            "subject": "fix(ui): highlight selected Language row and expose listbox state (#3277) (#3297)"
+          },
+          {
+            "commit": "f9e2910",
+            "subject": "Transitions: automatically preview transition on selection and effect options (#1655) (#1735)"
+          }
+        ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.0-nightly.20261228.52199333586.1.g4a677dae1687",
+      "name": "deckcraft Nightly v0.21.0-nightly.20261228.52199333586.1.g4a677dae1687",
+      "ts": "2026-12-28T03:01:40Z",
+      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0-nightly.20261228.52199333586.1.g4a677dae1687",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": "patch"
+    },
     {
       "tag": "v0.21.0-nightly.20261227.52035347061.1.g5231addccf8a",
       "name": "deckcraft Nightly v0.21.0-nightly.20261227.52035347061.1.g5231addccf8a",
@@ -1388,22 +1423,6 @@
       "name": "deckcraft Nightly v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
       "ts": "2026-12-18T02:29:45Z",
       "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
-      "name": "deckcraft Nightly v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
-      "ts": "2026-12-17T02:37:35Z",
-      "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -4069,7 +4088,30 @@
       "breadth_pct": 62.0,
       "full_prev": 55.0,
       "kind": "content"
+    },
+    {
+      "commit": "f9e2910",
+      "commit_full": "f9e2910cbd49a2efd53023046842648573fddf03",
+      "commit_date": "2026-12-28T09:28:29+07:00",
+      "ts": "2026-12-28T02:28:29Z",
+      "message": "Transitions: automatically preview transition on selection and effect options (#1655) (#1735)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-06",
+      "full_pct": 55.0,
+      "full_range": null,
+      "full_hours": [
+        340,
+        600
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Microsoft PowerPoint for Mac 16.113 (Microsoft 365)",
+      "mainstream_pct": 53.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 62.0,
+      "full_prev": 55.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-28T00:24:11+00:00"
+  "updated_at": "2026-12-28T07:06:08+00:00"
 }

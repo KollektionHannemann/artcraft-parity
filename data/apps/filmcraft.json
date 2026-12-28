@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/filmcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/filmcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "b5e7f75",
-  "latest_commit_date": "2026-12-27T18:36:35Z",
-  "latest_message": "Merge main into fix/scope-grade-4567",
+  "latest_commit": "ac0624e",
+  "latest_commit_date": "2026-12-28T05:46:48Z",
+  "latest_message": "Merge main into fix/color-wheel-params-4623",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -426,52 +426,52 @@
     "revisions": 17,
     "revisions_7d": 1,
     "last_revision": {
-      "ts": "2026-12-27T18:36:35Z",
+      "ts": "2026-12-28T05:46:48Z",
       "kind": "content",
-      "commit": "b5e7f75",
-      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
-      "message": "Merge main into fix/scope-grade-4567"
+      "commit": "ac0624e",
+      "commit_full": "ac0624ea55d7bb2b5992c8e3d0504b272f6c3985",
+      "message": "Merge main into fix/color-wheel-params-4623"
     },
     "last_update": {
-      "ts": "2026-12-27T18:36:35Z",
+      "ts": "2026-12-28T05:46:48Z",
       "kind": "content",
-      "commit": "b5e7f75",
-      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
-      "message": "Merge main into fix/scope-grade-4567"
+      "commit": "ac0624e",
+      "commit_full": "ac0624ea55d7bb2b5992c8e3d0504b272f6c3985",
+      "message": "Merge main into fix/color-wheel-params-4623"
     },
     "self_reported": "2026-12-09"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 1.9,
-    "active_days_7d": 1,
-    "changes_7d": 3,
-    "changes_14d": 5,
+    "score": 3.0,
+    "active_days_7d": 4,
+    "changes_7d": 6,
+    "changes_14d": 7,
     "housekeeping_7d": 0,
     "last_code_change": {
-      "ts": "2026-12-27T20:18:24Z",
-      "commit": "ad4a6dd",
-      "commit_full": "ad4a6dd8d1e85028bfce7d57a0257573e0efcfa9",
-      "subject": "I fixed finding 13 in `crates/ui-egui/src/panels/scopes.rs` (`frame_sign"
+      "ts": "2026-12-28T05:46:48Z",
+      "commit": "ac0624e",
+      "commit_full": "ac0624ea55d7bb2b5992c8e3d0504b272f6c3985",
+      "subject": "Merge main into fix/color-wheel-params-4623"
     },
-    "last_commit_ts": "2026-12-27T20:18:24Z",
+    "last_commit_ts": "2026-12-28T05:46:48Z",
     "repo_since": "2026-09-30T09:22:00Z",
     "window": [
       0,
       0,
       0,
-      2,
+      1,
       0,
       0,
       0,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      1,
       3,
-      0
+      0,
+      0,
+      1
     ],
     "days": [
       {
@@ -1228,9 +1228,13 @@
       },
       {
         "d": "2026-11-12",
-        "code": 13,
+        "code": 14,
         "other": 0,
         "samples": [
+          {
+            "commit": "84de107",
+            "subject": "effect controls: Color Grading wheels edit as X and Y, not Vec2 debug text (#4623)"
+          },
           {
             "commit": "cb9783b",
             "subject": "CI (Windows): clippy and tests of the crates with Windows-only code (#4649)"
@@ -1238,133 +1242,91 @@
           {
             "commit": "0ed546f",
             "subject": "codecs: resampled audio does not depend on where a read starts (#4710)"
-          },
-          {
-            "commit": "a02bec6",
-            "subject": "export: APV 4:4:4 profiles carry full-resolution chroma (#4656) (#4661)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-13",
-        "code": 11,
-        "other": 2,
-        "samples": [
-          {
-            "commit": "d1e64ec",
-            "subject": "Use shared ProRes codec in FilmCraft (#4763)"
-          },
-          {
-            "commit": "f7ee663",
-            "subject": "test: bound coverage-slowed performance checks (#4777)"
-          },
-          {
-            "commit": "221f042",
-            "subject": "refactor(codecs): route MJPEG through craft-jpeg (#4773)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-14",
-        "code": 6,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "7ac54e9",
-            "subject": "#2960: target narrow gaps in context menus (#4578)"
-          },
-          {
-            "commit": "1709a32",
-            "subject": "engine: cap project files at 256 MiB on every read (#4796)"
-          },
-          {
-            "commit": "161b8f5",
-            "subject": "Interchange: bound XML nesting and node counts (#4795)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-15",
-        "code": 2,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "a700c33",
-            "subject": "scopes: follow a dragged colour wheel instead of the pre-drag frame (#4567)"
-          },
-          {
-            "commit": "e6df318",
-            "subject": "interchange: retry FCPXML media truncated by layout depth (#4799)"
-          }
-        ]
-      },
-      {
-        "d": "2026-11-19",
-        "code": 3,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "2d87cf1",
-            "subject": "color_ui: keep the wheel drag until the scopes test's edit threshold (#4567)"
-          },
-          {
-            "commit": "e8122f0",
-            "subject": "scopes: measure only a cached stand-in and key the signal by render (#4567)"
-          },
-          {
-            "commit": "05579c3",
-            "subject": "Merge remote-tracking branch 'upstream/main' into fix/scope-grade-4567"
-          }
-        ]
-      },
-      {
-        "d": "2026-12-09",
-        "code": 1,
-        "other": 0,
-        "samples": [
-          {
-            "commit": "0e55454",
-            "subject": "scopes: keep newer measured signal when its image is evicted (#4567)"
           }
         ]
       },
       {
         "d": "2026-12-18",
-        "code": 2,
+        "code": 1,
         "other": 0,
         "samples": [
           {
-            "commit": "ec6ef70",
-            "subject": "color_ui: wait for the scopes to measure the pre-drag revision (#4567)"
-          },
-          {
-            "commit": "6c8da50",
-            "subject": "frames: drop queued renders of a frame superseded by a newer revision (#4567)"
+            "commit": "d0c7008",
+            "subject": "effect controls: typed Color Grading wheel offsets stay inside the unit disc (#4623)"
           }
         ]
       },
       {
-        "d": "2026-12-27",
+        "d": "2026-12-22",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "53c4ea2",
+            "subject": "Part 1 needed no change: the code at this head already limits the wheel"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "56322a6",
+            "subject": "Hot numbers: record a stepped value as applied before the field is drawn"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-25",
         "code": 3,
         "other": 0,
         "samples": [
           {
-            "commit": "ad4a6dd",
-            "subject": "I fixed finding 13 in `crates/ui-egui/src/panels/scopes.rs` (`frame_sign"
+            "commit": "8a14287",
+            "subject": "Part 10 is fixed: arrow-stepping a wheel axis no longer moves the stored"
           },
           {
-            "commit": "5b580cc",
-            "subject": "I fixed both findings in `crates/ui-egui/src/panels/scopes.rs` (`frame_s"
+            "commit": "95b500a",
+            "subject": "Fixed 9 and 11. For 8, the same-frame step/typing hazard is not-changed,"
           },
           {
-            "commit": "b5e7f75",
-            "subject": "Merge main into fix/scope-grade-4567"
+            "commit": "2ed199b",
+            "subject": "Hot numbers: apply text typed by hand even when it reads as shown"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-28",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "ac0624e",
+            "subject": "Merge main into fix/color-wheel-params-4623"
           }
         ]
       }
     ]
   },
   "releases": [
+    {
+      "tag": "v0.21.1-nightly.20261228.52214306584.1.gaaa70ec8a1fd",
+      "name": "filmcraft Nightly v0.21.1-nightly.20261228.52214306584.1.gaaa70ec8a1fd",
+      "ts": "2026-12-28T05:18:18Z",
+      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261228.52214306584.1.gaaa70ec8a1fd",
+      "changes": null,
+      "new_contributors": null,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "prerelease": true,
+      "source": "release",
+      "kind": null
+    },
     {
       "tag": "v0.21.1-nightly.20261226.51887914597.1.g4ef95a732e82",
       "name": "filmcraft Nightly v0.21.1-nightly.20261226.51887914597.1.g4ef95a732e82",
@@ -1530,22 +1492,6 @@
       "name": "filmcraft Nightly v0.21.1-nightly.20261211.48703525065.1.g7d0359e78bc7",
       "ts": "2026-12-11T04:56:47Z",
       "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261211.48703525065.1.g7d0359e78bc7",
-      "changes": null,
-      "new_contributors": null,
-      "platforms": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "prerelease": true,
-      "source": "release",
-      "kind": null
-    },
-    {
-      "tag": "v0.21.1-nightly.20261210.48461911810.1.g8ed2ef3a330a",
-      "name": "filmcraft Nightly v0.21.1-nightly.20261210.48461911810.1.g8ed2ef3a330a",
-      "ts": "2026-12-10T05:08:42Z",
-      "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261210.48461911810.1.g8ed2ef3a330a",
       "changes": null,
       "new_contributors": null,
       "platforms": [
@@ -1929,11 +1875,11 @@
       "kind": "content"
     },
     {
-      "commit": "b5e7f75",
-      "commit_full": "b5e7f752e68d275ed4607a27f3b4dd96e7ac5802",
-      "commit_date": "2026-12-27T18:36:35Z",
-      "ts": "2026-12-27T18:36:35Z",
-      "message": "Merge main into fix/scope-grade-4567",
+      "commit": "ac0624e",
+      "commit_full": "ac0624ea55d7bb2b5992c8e3d0504b272f6c3985",
+      "commit_date": "2026-12-28T05:46:48Z",
+      "ts": "2026-12-28T05:46:48Z",
+      "message": "Merge main into fix/color-wheel-params-4623",
       "stage": "alpha",
       "next_stage": "beta",
       "last_updated": "2026-12-09",
@@ -1952,5 +1898,5 @@
       "kind": "content"
     }
   ],
-  "updated_at": "2026-12-28T00:23:36+00:00"
+  "updated_at": "2026-12-28T07:05:23+00:00"
 }
