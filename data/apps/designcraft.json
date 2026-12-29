@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "266fe06",
-  "latest_commit_date": "2026-12-27T17:47:05Z",
-  "latest_message": "Merge pull request #3154",
+  "latest_commit": "a7202d5",
+  "latest_commit_date": "2026-12-29T02:02:48-05:00",
+  "latest_message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -423,6 +423,10 @@
       },
       {
         "date": "2026-11-20",
+        "text": "· The standard ligatures (ff, fi, fl, ffi, ffl) are set from a font's presentation-form glyphs (U+FB00 to U+FB04) in left-to-right Latin text when the font's own liga has not made them, as InDesign does with Ligatures on: Georgia and Verdana have no liga, and the liga of Times New Roman and Arial is not Latin, so their \"fi\" and \"fl\" were set as two letters (2 pt wider over five ligature sites at 10 pt in Georgia and Times). The longest form the font has wins (Times has fi and fl only, so \"ffi\" is f and fi), the letter before a ligature is kerned against the ligature and the ligature against what follows, as the substituted glyphs would be, and liga off turns it off. Monospaced fonts are left alone, so each letter keeps its column, and text in Turkish, Azerbaijani and other languages that tell \"i\" from \"ı\" gets no \"fi\" or \"ffi\" from these glyphs, which can take the dot. Measured on four fonts: Georgia, Arial, Verdana and Times New Roman match InDesign to 0.05 pt. Known limit: a hyphenation point inside a ligature (\"af-flicted\", \"of-fice\", \"ef-fect\") is dropped, because a line can break only at the end of a glyph, so in these fonts such words lose those break opportunities and hyphenated paragraphs can reflow (InDesign breaks inside the ligature and sets the pieces again; this already held for fonts that ligate through liga); it needs a break in the breaker that keeps the ligature unless it is broken inside. No readiness percentage change."
+      },
+      {
+        "date": "2026-11-20",
         "text": "· A tab leader of more than one glyph (. , .-,  ) is set glyph by glyph on the grid of whole repeats, as InDesign does: a repeat cut by either end of the gap keeps the glyphs that fit (a glyph may overshoot the gap end by 0.1 pt), where only whole repeats were set before, leaving up to one repeat's width of the gap empty. Measured on 448 gaps (Georgia 10 pt, right and left tabs, moved in quarter-point steps): single-glyph leaders already matched, and all multi-glyph ones now do. No readiness percentage change."
       },
       {
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-17",
         "text": "· A Directional Feather is measured from the edges of what the object paints, as in InDesign, not from the frame's path: an image smaller than or offset in its frame fades at its own edge instead of keeping a hard edge with the fade in the empty part of the frame, on screen and in PDF export (#2916). No readiness percentage change."
-      },
-      {
-        "date": "2026-11-16",
-        "text": "· Fitting a bottom-aligned text frame from its top handle keeps its bottom edge and text in place (#2880): double-clicking any selection handle passes the opposite local reference point (ref 0..=8) to object.fit, menu/panel/scripting fits without ref anchor to vertical justification (Bottom/Center/Top/Justify), and transform.resize keeps unchanged edges pinned across its 1e-3 scale clamp and flips. No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 256,
+    "revisions_since": 258,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 257,
-    "revisions_7d": 2,
+    "revisions": 259,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-27T17:47:05Z",
+      "ts": "2026-12-29T07:02:48Z",
       "kind": "content",
-      "commit": "266fe06",
-      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
-      "message": "Merge pull request #3154"
+      "commit": "a7202d5",
+      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
+      "message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
     },
     "last_update": {
-      "ts": "2026-12-27T17:47:05Z",
+      "ts": "2026-12-29T07:02:48Z",
       "kind": "content",
-      "commit": "266fe06",
-      "commit_full": "266fe06be6a958ced1354fe66b3c4175eb4093e9",
-      "message": "Merge pull request #3154"
+      "commit": "a7202d5",
+      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
+      "message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.7,
-    "active_days_7d": 6,
-    "changes_7d": 48,
-    "changes_14d": 186,
-    "housekeeping_7d": 1,
+    "score": 16.2,
+    "active_days_7d": 7,
+    "changes_7d": 53,
+    "changes_14d": 191,
+    "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-28T17:59:58Z",
-      "commit": "ca8bb4e",
-      "commit_full": "ca8bb4eed242c8cc62a8bc15caa682a5705edcc1",
-      "subject": "Merge pull request #2333"
+      "ts": "2026-12-29T07:02:48Z",
+      "commit": "a7202d5",
+      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
+      "subject": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
     },
-    "last_commit_ts": "2026-12-29T01:18:50Z",
+    "last_commit_ts": "2026-12-29T07:02:48Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       18,
@@ -532,7 +532,7 @@
       9,
       9,
       6,
-      0
+      5
     ],
     "days": [
       {
@@ -1508,9 +1508,22 @@
       },
       {
         "d": "2026-12-29",
-        "code": 0,
-        "other": 1,
-        "samples": []
+        "code": 5,
+        "other": 2,
+        "samples": [
+          {
+            "commit": "a7202d5",
+            "subject": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
+          },
+          {
+            "commit": "505b633",
+            "subject": "Set up the ArtCraft package repository from the .deb and .rpm (#4823)"
+          },
+          {
+            "commit": "0f47b27",
+            "subject": "ci: lock workflow actions through an actions.lock lockfile (#2693)"
+          }
+        ]
       }
     ]
   },
@@ -7621,7 +7634,53 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "3b2419b",
+      "commit_full": "3b2419b30c129d085b81b241bb7c705d389f1c55",
+      "commit_date": "2026-12-29T01:18:50Z",
+      "ts": "2026-12-29T01:18:50Z",
+      "message": "Merge pull request #3077",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
+    },
+    {
+      "commit": "a7202d5",
+      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
+      "commit_date": "2026-12-29T02:02:48-05:00",
+      "ts": "2026-12-29T07:02:48Z",
+      "message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-29T01:28:46+00:00"
+  "updated_at": "2026-12-29T08:39:40+00:00"
 }
