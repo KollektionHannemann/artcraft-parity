@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/wordcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "ecac50f",
-  "latest_commit_date": "2026-12-28T19:36:49+09:00",
-  "latest_message": "Merge main into codex/japanese-ui-reviewed-20261014",
+  "latest_commit": "b39b4cf",
+  "latest_commit_date": "2026-12-29T20:13:30+07:00",
+  "latest_message": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -336,6 +336,10 @@
     "progress": [
       {
         "date": "2026-12-25",
+        "text": "Gujarati interface language (gu): File › Options › Interface language offers ગુજરાતી, and gu, gu-IN and guIN.UTF-8 system locales pick it. The catalog is craft-i18n's locales/gu/wordcraft.tsv (craft-i18n.rev at 78b1108e); interface text is drawn by the embedded Noto Sans Gujarati face. The Gujarati interface doesn't set the language of new documents. The web build embeds no Gujarati, Devanagari, Arabic or Korean face, so there a Gujarati, Hindi, Arabic or Korean browser language doesn't pick the interface by itself; each stays a choice in Options. Readiness estimates unchanged."
+      },
+      {
+        "date": "2026-12-25",
         "text": "· AutoFit replaces the grid by one of two paths (#9142). When the table's own point width differs from the grid total by more than 0.5 pt, complete point-width rows whose boundaries agree within 0.01 pt and add up to the table width within 0.5 pt replace it. When that does not apply (a difference of 0.5 pt or less, or a row total more than 0.5 pt from the table width), rows with consistent boundaries (agreeing within 0.01 pt) replace it only when their total also equals the grid total within 0.01 pt; otherwise the grid is kept, as it is when the rows' boundaries disagree."
       },
       {
@@ -365,6 +369,10 @@
       {
         "date": "2026-12-25",
         "text": "Track Changes records inserted inline fields, including page numbers at the caret and updating dates (#11824)."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Five Indian interface languages: File › Options › Interface language offers বাংলা, मराठी, తెలుగు, മലയാളം and ଓଡ଼ିଆ, and their system locales pick them. The catalogs are in craft-i18n. No proofing, so none sets the language of new documents. The web build has no font for these scripts and doesn't start in them (or in Hindi, Arabic or Korean) by itself. Readiness estimates unchanged."
       },
       {
         "date": "2026-12-24",
@@ -485,14 +493,6 @@
       {
         "date": "2026-11-23",
         "text": "Vertical text: symbols that Unicode stands upright in vertical text (vertical orientation U or Tu, UAX #50, Unicode 18.0), such as ▲ ★ ※ ① Ⅳ ℃ and emoji, stand upright in a top-to-bottom section instead of lying with the line like Latin letters (#6059). Which characters stand is now taken from VerticalOrientation.txt rather than a hand list of East Asian blocks; the Latin-1 signs (§ © × ÷) and private-use characters keep turning with the line."
-      },
-      {
-        "date": "2026-11-22",
-        "text": "On desktop, Ctrl/⌘+click on a hyperlink opens only web links with a host and email links that parse as URLs, and hands the parsed URL to the system, with any | percent-encoded. A link such as https://example.com:99999/ used to pass the scheme check, and the desktop opener then read it as a local file path. The web build checks only the scheme; the browser's window.open never opens a local file. (#3732)"
-      },
-      {
-        "date": "2026-11-22",
-        "text": "References: a new table of contents gives a numbered entry a left tab stop 11 pt past its heading number when neither the entry's style nor the cached entries give that tab a stop before the page number, as in a Word-written TOC, so the title follows the number and the page number stays at the right margin instead of the title going to the page-number stop and the number wrapping. (#4185)"
       }
     ]
   },
@@ -501,7 +501,7 @@
     "value_since": "2026-12-28T10:36:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 0,
+    "revisions_since": 1,
     "hours_since": null,
     "areas_since": null,
     "changes": 1,
@@ -518,39 +518,39 @@
     }
   },
   "roadmap": {
-    "revisions": 172,
-    "revisions_7d": 1,
+    "revisions": 173,
+    "revisions_7d": 2,
     "last_revision": {
-      "ts": "2026-12-28T10:36:49Z",
-      "kind": "parity",
-      "commit": "ecac50f",
-      "commit_full": "ecac50fb82e15f0bcf7c8432a2b25815ef913a2e",
-      "message": "Merge main into codex/japanese-ui-reviewed-20261014"
+      "ts": "2026-12-29T13:13:30Z",
+      "kind": "content",
+      "commit": "b39b4cf",
+      "commit_full": "b39b4cf4f8344b4b16b5c75272ca4d81ff0704e4",
+      "message": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)"
     },
     "last_update": {
-      "ts": "2026-12-28T10:36:49Z",
-      "kind": "parity",
-      "commit": "ecac50f",
-      "commit_full": "ecac50fb82e15f0bcf7c8432a2b25815ef913a2e",
-      "message": "Merge main into codex/japanese-ui-reviewed-20261014"
+      "ts": "2026-12-29T13:13:30Z",
+      "kind": "content",
+      "commit": "b39b4cf",
+      "commit_full": "b39b4cf4f8344b4b16b5c75272ca4d81ff0704e4",
+      "message": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)"
     },
     "self_reported": "2026-12-25"
   },
   "milestone": null,
   "activity": {
     "level": "quiet",
-    "score": 5.1,
+    "score": 5.4,
     "active_days_7d": 2,
-    "changes_7d": 16,
-    "changes_14d": 16,
+    "changes_7d": 17,
+    "changes_14d": 17,
     "housekeeping_7d": 6,
     "last_code_change": {
-      "ts": "2026-12-29T06:20:50Z",
-      "commit": "75ba7c4",
-      "commit_full": "75ba7c4a0e5c6a1499807adcad954b45805ac1d3",
-      "subject": "Merge #4636 into main"
+      "ts": "2026-12-29T13:13:30Z",
+      "commit": "b39b4cf",
+      "commit_full": "b39b4cf4f8344b4b16b5c75272ca4d81ff0704e4",
+      "subject": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)"
     },
-    "last_commit_ts": "2026-12-29T07:28:21Z",
+    "last_commit_ts": "2026-12-29T13:13:30Z",
     "repo_since": "2026-10-06T00:23:39Z",
     "window": [
       0,
@@ -566,7 +566,7 @@
       0,
       0,
       13,
-      3
+      4
     ],
     "days": [
       {
@@ -849,9 +849,13 @@
       },
       {
         "d": "2026-12-29",
-        "code": 3,
+        "code": 4,
         "other": 3,
         "samples": [
+          {
+            "commit": "b39b4cf",
+            "subject": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)"
+          },
           {
             "commit": "75ba7c4",
             "subject": "Merge #4636 into main"
@@ -859,10 +863,6 @@
           {
             "commit": "7dcbe88",
             "subject": "Set up the ArtCraft package repository from the .deb and .rpm (#11717)"
-          },
-          {
-            "commit": "1d07b75",
-            "subject": "ci: lock workflow actions through an actions.lock lockfile (#6417)"
           }
         ]
       }
@@ -5109,7 +5109,30 @@
       "full_prev": 60.0,
       "kind": "parity",
       "label_changed": true
+    },
+    {
+      "commit": "b39b4cf",
+      "commit_full": "b39b4cf4f8344b4b16b5c75272ca4d81ff0704e4",
+      "commit_date": "2026-12-29T20:13:30+07:00",
+      "ts": "2026-12-29T13:13:30Z",
+      "message": "Offer Gujarati, Bengali, Marathi, Telugu, Malayalam and Odia in the interface (#12062)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-25",
+      "full_pct": 63.0,
+      "full_range": null,
+      "full_hours": [
+        2026,
+        11
+      ],
+      "full_label": "Ready for real work (full target)",
+      "target": "Microsoft Word (Microsoft 365) for Mac 16.113.4",
+      "mainstream_pct": 56.0,
+      "essentials_pct": 62.0,
+      "breadth_pct": 85.0,
+      "full_prev": 63.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-29T08:39:50+00:00"
+  "updated_at": "2026-12-29T16:53:14+00:00"
 }
