@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "a3a2014",
-  "latest_commit_date": "2026-12-30T19:24:22+07:00",
-  "latest_message": "Enforce automation filesystem roots in the MCP server (#833) (#3395)",
+  "latest_commit": "2311716",
+  "latest_commit_date": "2026-12-30T20:08:16-07:00",
+  "latest_message": "Add the virtualised conversation to R2.15 (#3469)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 31,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-30T12:24:22Z",
+      "ts": "2026-12-31T03:08:16Z",
       "kind": "content",
-      "commit": "a3a2014",
-      "commit_full": "a3a2014a5043c83f866d5edd5d4c8a127655c2b7",
-      "message": "Enforce automation filesystem roots in the MCP server (#833) (#3395)"
+      "commit": "2311716",
+      "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
+      "message": "Add the virtualised conversation to R2.15 (#3469)"
     },
     "last_update": {
-      "ts": "2026-12-30T12:24:22Z",
+      "ts": "2026-12-31T03:08:16Z",
       "kind": "content",
-      "commit": "a3a2014",
-      "commit_full": "a3a2014a5043c83f866d5edd5d4c8a127655c2b7",
-      "message": "Enforce automation filesystem roots in the MCP server (#833) (#3395)"
+      "commit": "2311716",
+      "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
+      "message": "Add the virtualised conversation to R2.15 (#3469)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 14.2,
+    "score": 12.5,
     "active_days_7d": 7,
-    "changes_7d": 70,
-    "changes_14d": 142,
-    "housekeeping_7d": 3,
+    "changes_7d": 33,
+    "changes_14d": 130,
+    "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-30T18:33:33Z",
-      "commit": "f7488e9",
-      "commit_full": "f7488e916c591b4690dae2a38a4ed59793e72077",
-      "subject": "Let a self-test step not apply to a non-game original (#3455) (#3457)"
+      "ts": "2026-12-31T02:10:20Z",
+      "commit": "e3820c5",
+      "commit_full": "e3820c5e3255be31a9011a53732a039f083bd2f8",
+      "subject": "Say whether Auto mode or the project's approvals refused a builder's action (#3466)"
     },
-    "last_commit_ts": "2026-12-30T18:33:33Z",
+    "last_commit_ts": "2026-12-31T03:08:16Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      14,
       1,
       1,
       0,
@@ -93,7 +92,8 @@
       5,
       2,
       2,
-      15
+      16,
+      1
     ],
     "days": [
       {
@@ -1017,9 +1017,13 @@
       },
       {
         "d": "2026-12-30",
-        "code": 15,
-        "other": 0,
+        "code": 16,
+        "other": 1,
         "samples": [
+          {
+            "commit": "a1ec1e0",
+            "subject": "Stop refusing harmless Windows commands, and close the delete-guard gaps (#3449) (#3458)"
+          },
           {
             "commit": "f7488e9",
             "subject": "Let a self-test step not apply to a non-game original (#3455) (#3457)"
@@ -1027,10 +1031,17 @@
           {
             "commit": "68a6c02",
             "subject": "Stop refusing a builder's harmless PowerShell and $? commands in Auto mode (#3449) (#3453)"
-          },
+          }
+        ]
+      },
+      {
+        "d": "2026-12-31",
+        "code": 1,
+        "other": 1,
+        "samples": [
           {
-            "commit": "3cbfb64",
-            "subject": "Name Ghidra's unpacking step instead of showing 0 of ? MB (#3450) (#3454)"
+            "commit": "e3820c5",
+            "subject": "Say whether Auto mode or the project's approvals refused a builder's action (#3466)"
           }
         ]
       }
@@ -1038,11 +1049,11 @@
   },
   "releases": [
     {
-      "tag": "untagged-7ddeadd0ff57821aa60d",
+      "tag": "v0.8.0",
       "name": "Craft Anything v0.8.0",
-      "ts": "2026-12-30T14:47:22Z",
-      "url": "https://github.com/storytold/craft-anything/releases/tag/untagged-7ddeadd0ff57821aa60d",
-      "changes": 223,
+      "ts": "2026-12-31T00:41:12Z",
+      "url": "https://github.com/storytold/craft-anything/releases/tag/v0.8.0",
+      "changes": 231,
       "new_contributors": 22,
       "platforms": [
         "macOS",
@@ -1232,20 +1243,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-04T02:55:48Z",
-      "kind": "content",
-      "commit": "42f459c",
-      "commit_full": "42f459ccf91875e868254dca6a73e609c10dab8b",
-      "message": "Check a person's own project by its own build and tests, in any language (#760)"
-    },
-    {
-      "ts": "2026-11-04T03:05:52Z",
-      "kind": "content",
-      "commit": "686f342",
-      "commit_full": "686f3429e1b50a6969a85c6e2a2828a1f38540cd",
-      "message": "Keep builder availability fixtures independent of live discovery (#773)"
-    },
     {
       "ts": "2026-11-04T03:06:02Z",
       "kind": "content",
@@ -8231,8 +8228,22 @@
       "commit": "a3a2014",
       "commit_full": "a3a2014a5043c83f866d5edd5d4c8a127655c2b7",
       "message": "Enforce automation filesystem roots in the MCP server (#833) (#3395)"
+    },
+    {
+      "ts": "2026-12-30T23:20:38Z",
+      "kind": "content",
+      "commit": "eaf8bff",
+      "commit_full": "eaf8bff7b8e2fba4adb902d9e0bcdd065a73a35d",
+      "message": "Add R2.15: the app's controls come from Craft UI (#3464)"
+    },
+    {
+      "ts": "2026-12-31T03:08:16Z",
+      "kind": "content",
+      "commit": "2311716",
+      "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
+      "message": "Add the virtualised conversation to R2.15 (#3469)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-30T23:03:57+00:00"
+  "updated_at": "2026-12-31T03:48:36+00:00"
 }
