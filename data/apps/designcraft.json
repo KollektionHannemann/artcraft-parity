@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/designcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/designcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "a7202d5",
-  "latest_commit_date": "2026-12-29T02:02:48-05:00",
-  "latest_message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)",
+  "latest_commit": "77ff1b4",
+  "latest_commit_date": "2026-12-31T00:32:50-05:00",
+  "latest_message": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -310,6 +310,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-22",
+        "text": "· Print and Export PDF share one Marks and Bleed section: All Printer's Marks, registration marks, color bars, a mark type (Default or Japanese), a bleed of the job's own per side and the slug area (marks, bleed and slug of file.print and file.exportPdf). Marks are laid out by craft-prepress; the sheet around them is 6 pt smaller on each side than before. The page information starts 18 pt inside the left page edge, in the middle of the band of marks, at 7 pt instead of 6 (6 where it needs the room), and stays between the crop marks, or left of a mark in the middle of the side: a long title is shortened, the page and the date stay. Booklet PDFs with marks or bleed have trim and bleed boxes. No readiness percentage change."
+      },
+      {
         "date": "2026-12-18",
         "text": "· Each document spread and parent spread now has its own pasteboard bounded by a visible border line (hidden in Preview) (#4071): objects, frame edges, badges, guides and marquee selection stay clipped to their own spread's pasteboard without bleeding onto neighbouring spreads, interactive moves keep dragged objects partly inside their spread's pasteboard without pulling back axes that started outside, and pasteboards enlarge around distant objects on view or document switches (keeping saved pane views anchored) and shrink back when those objects move back or are deleted. No readiness percentage change."
       },
@@ -464,10 +468,6 @@
       {
         "date": "2026-11-17",
         "text": "· Composing a story checks once whether any run has a character style or a language other than English, instead of again for each English paragraph. Placing 20,000 paragraphs with one italic run each takes 9.7 s instead of 14.4 s; a story with a character style in every paragraph still walks its runs once per paragraph. No readiness percentage change."
-      },
-      {
-        "date": "2026-11-17",
-        "text": "· A Directional Feather is measured from the edges of what the object paints, as in InDesign, not from the frame's path: an image smaller than or offset in its frame fades at its own edge instead of keeping a hard edge with the fade in the empty part of the frame, on screen and in PDF export (#2916). No readiness percentage change."
       }
     ]
   },
@@ -476,7 +476,7 @@
     "value_since": "2026-10-10T18:09:17Z",
     "releases_since": 1,
     "releases_since_capped": false,
-    "revisions_since": 258,
+    "revisions_since": 259,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -484,39 +484,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 259,
-    "revisions_7d": 3,
+    "revisions": 260,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-29T07:02:48Z",
+      "ts": "2026-12-31T05:32:50Z",
       "kind": "content",
-      "commit": "a7202d5",
-      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
-      "message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
+      "commit": "77ff1b4",
+      "commit_full": "77ff1b41fcff237f47420636bced2293f908e481",
+      "message": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)"
     },
     "last_update": {
-      "ts": "2026-12-29T07:02:48Z",
+      "ts": "2026-12-31T05:32:50Z",
       "kind": "content",
-      "commit": "a7202d5",
-      "commit_full": "a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c",
-      "message": "Pages: color labels, page icons, typed page navigation, shuffle control, hidden spreads and a fuller Adjust Layout (#5113)"
+      "commit": "77ff1b4",
+      "commit_full": "77ff1b41fcff237f47420636bced2293f908e481",
+      "message": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 12.1,
-    "active_days_7d": 6,
-    "changes_7d": 34,
-    "changes_14d": 158,
+    "score": 13.1,
+    "active_days_7d": 7,
+    "changes_7d": 35,
+    "changes_14d": 159,
     "housekeeping_7d": 2,
     "last_code_change": {
-      "ts": "2026-12-30T16:44:13Z",
-      "commit": "bb273c7",
-      "commit_full": "bb273c782b41e3806b95b277573b7a960f277e95",
-      "subject": "Sync packaging/linux/postinst.sh with craft-common-actions#591 (#5161)"
+      "ts": "2026-12-31T05:32:50Z",
+      "commit": "77ff1b4",
+      "commit_full": "77ff1b41fcff237f47420636bced2293f908e481",
+      "subject": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)"
     },
-    "last_commit_ts": "2026-12-30T16:44:13Z",
+    "last_commit_ts": "2026-12-31T05:32:50Z",
     "repo_since": "2026-10-01T13:00:02Z",
     "window": [
       45,
@@ -532,7 +532,7 @@
       6,
       5,
       3,
-      0
+      1
     ],
     "days": [
       {
@@ -1541,6 +1541,17 @@
           {
             "commit": "d5e2de8",
             "subject": "Table of contents: find each heading's line without restarting the search (#4877)"
+          }
+        ]
+      },
+      {
+        "d": "2026-12-31",
+        "code": 1,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "77ff1b4",
+            "subject": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)"
           }
         ]
       }
@@ -7699,7 +7710,30 @@
       "breadth_pct": 80.0,
       "full_prev": 47.0,
       "kind": "content"
+    },
+    {
+      "commit": "77ff1b4",
+      "commit_full": "77ff1b41fcff237f47420636bced2293f908e481",
+      "commit_date": "2026-12-31T00:32:50-05:00",
+      "ts": "2026-12-31T05:32:50Z",
+      "message": "craft-libs update, shared Layers panel, Preflight and the complete Print dialog, merged together (#5173)",
+      "stage": null,
+      "next_stage": null,
+      "last_updated": null,
+      "full_pct": 47.0,
+      "full_range": null,
+      "full_hours": [
+        1150,
+        1950
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": null,
+      "mainstream_pct": 42.0,
+      "essentials_pct": 54.0,
+      "breadth_pct": 80.0,
+      "full_prev": 47.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-31T03:47:46+00:00"
+  "updated_at": "2026-12-31T11:44:20+00:00"
 }

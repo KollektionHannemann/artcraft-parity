@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/figcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/figcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "1c1e95d",
-  "latest_commit_date": "2026-12-28T23:47:40+07:00",
-  "latest_message": "feat(prototype): support navigation between frames across pages (#4291)",
+  "latest_commit": "971b65c",
+  "latest_commit_date": "2026-12-31T18:32:50+07:00",
+  "latest_message": "Split vector: take a shape with holes apart too (#4289) (#4338)",
   "parsed": {
     "stage": "alpha",
     "next_stage": "beta",
@@ -340,6 +340,10 @@
     ],
     "progress": [
       {
+        "date": "2026-12-29",
+        "text": "· Split vector takes a shape with holes apart: the solid shape, with each hole as a filled shape on top (#4289)."
+      },
+      {
         "date": "2026-12-28",
         "text": "· In the Prototype tab, search for destinations across pages and reveal them from the interaction editor. A flow keeps its device and background as it crosses pages."
       },
@@ -494,10 +498,6 @@
       {
         "date": "2026-10-22",
         "text": "· fill and stroke props accept \"none\" and null (M1, #1036): node.create, node.set and the other prop appliers map them to an empty fills/strokes list, as fills: [] already did, so an outline-only shape is one call (agents write \"none\" for no paint; the empty-list form was undocumented). The parameter docs (KEYS, shown by listcommands and the CLI) and docs/mcp.md say so, and the error message names the accepted forms. fillnonetests covers create, set, undo, text and the error. Numbers unchanged."
-      },
-      {
-        "date": "2026-10-20",
-        "text": "· CLI option terminator (M0.9): -- ends option parsing, so dash-prefixed"
       }
     ]
   },
@@ -506,7 +506,7 @@
     "value_since": "2026-10-11T21:41:28Z",
     "releases_since": 3,
     "releases_since_capped": true,
-    "revisions_since": 305,
+    "revisions_since": 306,
     "hours_since": {
       "from": [
         273,
@@ -561,39 +561,39 @@
     }
   },
   "roadmap": {
-    "revisions": 357,
-    "revisions_7d": 4,
+    "revisions": 358,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-28T16:47:40Z",
+      "ts": "2026-12-31T11:32:50Z",
       "kind": "content",
-      "commit": "1c1e95d",
-      "commit_full": "1c1e95dd880aa07a547e53320f03e6436ad54cf4",
-      "message": "feat(prototype): support navigation between frames across pages (#4291)"
+      "commit": "971b65c",
+      "commit_full": "971b65c77e2d55b76b649ae6a3843515ac5e3ede",
+      "message": "Split vector: take a shape with holes apart too (#4289) (#4338)"
     },
     "last_update": {
-      "ts": "2026-12-28T16:47:40Z",
+      "ts": "2026-12-31T11:32:50Z",
       "kind": "content",
-      "commit": "1c1e95d",
-      "commit_full": "1c1e95dd880aa07a547e53320f03e6436ad54cf4",
-      "message": "feat(prototype): support navigation between frames across pages (#4291)"
+      "commit": "971b65c",
+      "commit_full": "971b65c77e2d55b76b649ae6a3843515ac5e3ede",
+      "message": "Split vector: take a shape with holes apart too (#4289) (#4338)"
     },
     "self_reported": "2026-12-11"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.8,
+    "score": 18.2,
     "active_days_7d": 7,
-    "changes_7d": 64,
-    "changes_14d": 186,
+    "changes_7d": 73,
+    "changes_14d": 195,
     "housekeeping_7d": 3,
     "last_code_change": {
-      "ts": "2026-12-31T03:28:30Z",
-      "commit": "50375d7",
-      "commit_full": "50375d7a177cb8217ac79331c84d71af11e81b9e",
-      "subject": "fix(ui,i18n): restore green main CI gate (#4329 fmt/layout tests, #4323 fa.toml) (#4361)"
+      "ts": "2026-12-31T11:32:50Z",
+      "commit": "971b65c",
+      "commit_full": "971b65c77e2d55b76b649ae6a3843515ac5e3ede",
+      "subject": "Split vector: take a shape with holes apart too (#4289) (#4338)"
     },
-    "last_commit_ts": "2026-12-31T03:28:30Z",
+    "last_commit_ts": "2026-12-31T11:32:50Z",
     "repo_since": "2026-10-09T15:38:50Z",
     "window": [
       27,
@@ -609,7 +609,7 @@
       14,
       14,
       9,
-      1
+      10
     ],
     "days": [
       {
@@ -2093,12 +2093,20 @@
       },
       {
         "d": "2026-12-31",
-        "code": 1,
+        "code": 10,
         "other": 0,
         "samples": [
           {
-            "commit": "50375d7",
-            "subject": "fix(ui,i18n): restore green main CI gate (#4329 fmt/layout tests, #4323 fa.toml) (#4361)"
+            "commit": "971b65c",
+            "subject": "Split vector: take a shape with holes apart too (#4289) (#4338)"
+          },
+          {
+            "commit": "6434693",
+            "subject": "fix: Word deletion and merged parts in the text-range opacity field (#4367)"
+          },
+          {
+            "commit": "50c2b5d",
+            "subject": "Add a copy beside: fill a wide gap instead of pushing the row (#4326) (#4335)"
           }
         ]
       }
@@ -10785,7 +10793,30 @@
       "breadth_pct": 85.0,
       "full_prev": 53.0,
       "kind": "content"
+    },
+    {
+      "commit": "971b65c",
+      "commit_full": "971b65c77e2d55b76b649ae6a3843515ac5e3ede",
+      "commit_date": "2026-12-31T18:32:50+07:00",
+      "ts": "2026-12-31T11:32:50Z",
+      "message": "Split vector: take a shape with holes apart too (#4289) (#4338)",
+      "stage": "alpha",
+      "next_stage": "beta",
+      "last_updated": "2026-12-11",
+      "full_pct": 53.0,
+      "full_range": null,
+      "full_hours": [
+        266,
+        518
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Figma Design (desktop app 126.10.7)",
+      "mainstream_pct": 50.0,
+      "essentials_pct": 59.0,
+      "breadth_pct": 85.0,
+      "full_prev": 53.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2026-12-31T03:47:50+00:00"
+  "updated_at": "2026-12-31T11:44:25+00:00"
 }
