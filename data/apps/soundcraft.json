@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "b15960a",
-  "latest_commit_date": "2027-01-01T03:27:26Z",
-  "latest_message": "Merge pull request #4400",
+  "latest_commit": "be48ea9",
+  "latest_commit_date": "2027-01-01T09:30:03-06:00",
+  "latest_message": "Import linked AIFF audio with its AAF edits (#4554)",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -259,7 +259,7 @@
     "upcoming": [
       "Alpha blocker: audio interfaces: duplex stream on one clock, hardware input mapping, ASIO in official builds (G-01); device, rate and buffer choice is in. 35–55 h.",
       "Alpha blocker: MIDI devices: input and recording are in (see verification); tracks play to external MIDI ports (checked on macOS with a hardware synth, and on Windows with virtual ports and a TASCAM Model 12 over USB); current physical checks, Windows record-and-playback verification, thru to gear, clock and loop/merge recording remain (G-02). 8–15 h.",
-      "Alpha blocker: complete AAF/OMF interchange (G-03): strict external-WAV AAF import and a first AAF export work; trying that export in other programs and OMF import/export remain. 50–90 h.",
+      "Alpha blocker: complete AAF/OMF interchange (G-03). AAF import can mix linked WAV and AIFF files with mono OP-Atom MXF and embedded PCM. Remaining work includes testing AAF export in other programs and supporting linked OMF media and OMF export. 50–90 h.",
       "Embedded CLAP editors on macOS (G-05). 4–9 h; the signed build loads third-party plugins (#153) and AU editors are hosted (#501).",
       "Land the open bug-fix PRs and clear the correctness backlog (G-04). 15–25 h.",
       "PR CI running cargo xtask ci on three OSes (G-14). 5–10 h.",
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 38,
+    "revisions_since": 39,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 39,
-    "revisions_7d": 4,
+    "revisions": 40,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2027-01-01T03:27:26Z",
+      "ts": "2027-01-01T15:30:03Z",
       "kind": "content",
-      "commit": "b15960a",
-      "commit_full": "b15960a04575a33b9d6c2e019ecc56ee7691d5cb",
-      "message": "Merge pull request #4400"
+      "commit": "be48ea9",
+      "commit_full": "be48ea903a631cac1e1a289495b22f9324511031",
+      "message": "Import linked AIFF audio with its AAF edits (#4554)"
     },
     "last_update": {
-      "ts": "2027-01-01T03:27:26Z",
+      "ts": "2027-01-01T15:30:03Z",
       "kind": "content",
-      "commit": "b15960a",
-      "commit_full": "b15960a04575a33b9d6c2e019ecc56ee7691d5cb",
-      "message": "Merge pull request #4400"
+      "commit": "be48ea9",
+      "commit_full": "be48ea903a631cac1e1a289495b22f9324511031",
+      "message": "Import linked AIFF audio with its AAF edits (#4554)"
     },
     "self_reported": "2026-12-28"
   },
   "milestone": null,
   "activity": {
-    "level": "active",
-    "score": 19.6,
+    "level": "buzzing",
+    "score": 20.8,
     "active_days_7d": 5,
-    "changes_7d": 310,
-    "changes_14d": 310,
+    "changes_7d": 334,
+    "changes_14d": 334,
     "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2027-01-01T07:33:19Z",
-      "commit": "8e2b493",
-      "commit_full": "8e2b493470da8bf367f0ebeb494c70a15f8fed72",
-      "subject": "Default branch is red: `test export::tests::a_recovery_copy_tells_echoes_from_edits_as_the_session_does` (#4694)"
+      "ts": "2027-01-01T15:37:29Z",
+      "commit": "3eb897b",
+      "commit_full": "3eb897bd9be01622869ae6c94516c7c64f64b287",
+      "subject": "Search only monitored tracks and auxes for the way to the main mix (#4391)"
     },
-    "last_commit_ts": "2027-01-01T07:33:19Z",
+    "last_commit_ts": "2027-01-01T15:37:29Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       0,
@@ -489,7 +489,7 @@
       60,
       42,
       103,
-      18
+      42
     ],
     "days": [
       {
@@ -1451,20 +1451,20 @@
       },
       {
         "d": "2027-01-01",
-        "code": 18,
+        "code": 42,
         "other": 0,
         "samples": [
           {
-            "commit": "8e2b493",
-            "subject": "Default branch is red: `test export::tests::a_recovery_copy_tells_echoes_from_edits_as_the_session_does` (#4694)"
+            "commit": "3eb897b",
+            "subject": "Search only monitored tracks and auxes for the way to the main mix (#4391)"
           },
           {
-            "commit": "03803a2",
-            "subject": "VST3 startup scan cache, loading overlay, Mix scroll fix, Alt-drag co… (#4336)"
+            "commit": "684c36c",
+            "subject": "Make the Edit track volume fader momentary (#4399)"
           },
           {
-            "commit": "2aae5d7",
-            "subject": "Create Fades again keeps a crossfade's two fades on one span (#4078)"
+            "commit": "1638c2f",
+            "subject": "Windows MIDI input: a re-plugged port is heard again, also when replugged faster than a scan or while an output is open (#4238)"
           }
         ]
       }
@@ -2562,7 +2562,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "be48ea9",
+      "commit_full": "be48ea903a631cac1e1a289495b22f9324511031",
+      "commit_date": "2027-01-01T09:30:03-06:00",
+      "ts": "2027-01-01T15:30:03Z",
+      "message": "Import linked AIFF audio with its AAF edits (#4554)",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-28",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2027-01-01T07:46:19+00:00"
+  "updated_at": "2027-01-01T16:12:41+00:00"
 }
