@@ -13,6 +13,28 @@
   ],
   "latest_events": [
     {
+      "id": "solidcraft",
+      "name": "SolidCraft",
+      "type": "release",
+      "ts": "2027-01-01T19:53:05Z",
+      "tag": "v0.80.0",
+      "kind": "minor",
+      "changes": null,
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.80.0",
+      "prerelease": false
+    },
+    {
+      "id": "notecraft",
+      "name": "NoteCraft",
+      "type": "release",
+      "ts": "2027-01-01T16:38:26Z",
+      "tag": "v0.0.47",
+      "kind": "patch",
+      "changes": 12,
+      "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.47",
+      "prerelease": false
+    },
+    {
       "id": "boxcraft",
       "name": "BoxCraft",
       "type": "release",
@@ -255,17 +277,6 @@
       "prerelease": true
     },
     {
-      "id": "solidcraft",
-      "name": "SolidCraft",
-      "type": "release",
-      "ts": "2026-12-31T06:36:31Z",
-      "tag": "v0.78.0-nightly.20261231.257.1",
-      "kind": "patch",
-      "changes": 297,
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.78.0-nightly.20261231.257.1",
-      "prerelease": true
-    },
-    {
       "id": "materialcraft",
       "name": "MaterialCraft",
       "type": "release",
@@ -440,20 +451,20 @@
       "changes": null,
       "url": "https://github.com/storytold/texturecraft/releases/tag/v0.7.4-nightly.20261229.52461621062.1.gd81788b0e8e4",
       "prerelease": true
-    },
-    {
-      "id": "loopcraft",
-      "name": "LoopCraft",
-      "type": "release",
-      "ts": "2026-12-29T09:13:27Z",
-      "tag": "v0.1.1-nightly.20261229.52464321107.1.g091f12543ccf",
-      "kind": null,
-      "changes": null,
-      "url": "https://github.com/storytold/loopcraft/releases/tag/v0.1.1-nightly.20261229.52464321107.1.g091f12543ccf",
-      "prerelease": true
     }
   ],
   "release_waves": [
+    {
+      "day": "2027-01-01",
+      "apps": 2,
+      "changes": 12,
+      "largest": {
+        "id": "notecraft",
+        "name": "NoteCraft",
+        "tag": "v0.0.47",
+        "changes": 12
+      }
+    },
     {
       "day": "2026-12-31",
       "apps": 3,
@@ -540,18 +551,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 33.1,
+        "score": 33.2,
         "active_days_7d": 7,
-        "changes_7d": 593,
-        "changes_14d": 2169,
-        "housekeeping_7d": 15,
+        "changes_7d": 599,
+        "changes_14d": 2175,
+        "housekeeping_7d": 16,
         "last_code_change": {
-          "ts": "2027-01-01T15:59:15Z",
-          "commit": "86157ff",
-          "commit_full": "86157ff0072cfc6a199a491a6a50275ade632849",
-          "subject": "Fixes for files, brushes, PDF and dialog colors (#17241)"
+          "ts": "2027-01-01T20:51:55Z",
+          "commit": "743af10",
+          "commit_full": "743af1074618a4401eb76bd57ae2373a729f6ce9",
+          "subject": "Export: dense art is drawn without a long wait, and EMF, WMF and PICT keep mixed colors (#17320)"
         },
-        "last_commit_ts": "2027-01-01T15:59:15Z",
+        "last_commit_ts": "2027-01-01T20:51:55Z",
         "repo_since": "2026-09-30T09:12:46Z",
         "window": [
           143,
@@ -567,7 +578,7 @@
           172,
           16,
           176,
-          68
+          74
         ]
       },
       "release": {
@@ -910,8 +921,8 @@
       "essentials_pct": 65.0,
       "breadth_pct": 83.2,
       "parity": {
-        "tracked_since": "2026-10-10T21:49:05Z",
-        "value_since": "2026-11-08T16:44:14Z",
+        "tracked_since": "2026-10-10T18:25:15Z",
+        "value_since": "2026-12-06T18:02:22Z",
         "releases_since": 2,
         "releases_since_capped": false,
         "revisions_since": 2,
@@ -920,66 +931,66 @@
         "changes": 1,
         "truncated": false,
         "last_change": {
-          "ts": "2026-11-08T16:44:14Z",
+          "ts": "2026-12-06T18:02:22Z",
           "from": 61.0,
           "to": 62.0,
           "delta": 1.0,
-          "commit": "9a49a74",
-          "commit_full": "9a49a740c18196c279da5185898009faad83ae86",
-          "message": "Merge remote-tracking branch 'origin/main' into feat/immich-import",
+          "commit": "de377af",
+          "commit_full": "de377afd33039c6818cabe5112aae818aa761bf0",
+          "message": "Merge main (20910b6c) into the pull request",
           "label_changed": false
         }
       },
       "roadmap": {
-        "revisions": 7,
-        "revisions_7d": 0,
+        "revisions": 18,
+        "revisions_7d": 1,
         "last_revision": {
-          "ts": "2026-12-25T12:36:48Z",
+          "ts": "2026-12-27T16:18:15Z",
           "kind": "content",
-          "commit": "8c8f87e",
-          "commit_full": "8c8f87ef9501f29ec50784c164d69089e88be77e",
-          "message": "Merge upstream/main into feat/immich-import"
+          "commit": "a807208",
+          "commit_full": "a8072088c3e336072edbabfbb2a986b7d29d4dc5",
+          "message": "Merge main into feature/album-folder-source"
         },
         "last_update": {
-          "ts": "2026-12-25T12:36:48Z",
+          "ts": "2026-12-27T16:18:15Z",
           "kind": "content",
-          "commit": "8c8f87e",
-          "commit_full": "8c8f87ef9501f29ec50784c164d69089e88be77e",
-          "message": "Merge upstream/main into feat/immich-import"
+          "commit": "a807208",
+          "commit_full": "a8072088c3e336072edbabfbb2a986b7d29d4dc5",
+          "message": "Merge main into feature/album-folder-source"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
-        "level": "buzzing",
-        "score": 20.1,
-        "active_days_7d": 7,
-        "changes_7d": 185,
-        "changes_14d": 189,
-        "housekeeping_7d": 7,
+        "level": "quiet",
+        "score": 7.5,
+        "active_days_7d": 4,
+        "changes_7d": 26,
+        "changes_14d": 28,
+        "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2027-01-01T15:57:16Z",
-          "commit": "742d488",
-          "commit_full": "742d488afeac20eae2399fb67473cf1c918e49f7",
-          "subject": "Merge #7262 into main"
+          "ts": "2027-01-01T19:26:34Z",
+          "commit": "eb92da5",
+          "commit_full": "eb92da583bf7b0f2dbe4e08f2b8722e7948339f8",
+          "subject": "Merge pull request #6787"
         },
-        "last_commit_ts": "2027-01-01T15:57:16Z",
+        "last_commit_ts": "2027-01-01T19:26:34Z",
         "repo_since": "2026-09-30T14:04:12Z",
         "window": [
+          2,
           0,
           0,
           0,
           0,
           0,
           0,
-          4,
-          18,
-          23,
-          45,
-          13,
-          34,
-          33,
-          19
+          0,
+          8,
+          3,
+          0,
+          0,
+          3,
+          12
         ]
       },
       "release": {
@@ -1001,19 +1012,19 @@
       },
       "series": [
         {
-          "t": "2026-10-10T21:49:05Z",
+          "t": "2026-10-10T18:25:15Z",
           "v": 61.0
         },
         {
-          "t": "2026-11-08T16:44:14Z",
+          "t": "2026-12-06T18:02:22Z",
           "v": 62.0
         },
         {
-          "t": "2026-12-25T12:36:48Z",
+          "t": "2026-12-27T16:18:15Z",
           "v": 62.0
         }
       ],
-      "history_len": 7
+      "history_len": 18
     },
     {
       "repo_url": "https://github.com/storytold/filmcraft",
@@ -1076,18 +1087,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 8.8,
+        "score": 9.2,
         "active_days_7d": 5,
-        "changes_7d": 24,
-        "changes_14d": 29,
+        "changes_7d": 29,
+        "changes_14d": 34,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2027-01-01T15:16:22Z",
-          "commit": "a679cd4",
-          "commit_full": "a679cd4301f569bfd7425b9442a7018f860cc06a",
-          "subject": "Merge #6087 into main"
+          "ts": "2027-01-01T19:01:26Z",
+          "commit": "0a8134c",
+          "commit_full": "0a8134c229372de1ef1cb58a8e6c77592e68e5bf",
+          "subject": "Merge #7573 into main"
         },
-        "last_commit_ts": "2027-01-01T15:16:22Z",
+        "last_commit_ts": "2027-01-01T19:01:26Z",
         "repo_since": "2026-09-30T09:22:00Z",
         "window": [
           0,
@@ -1103,7 +1114,7 @@
           2,
           6,
           1,
-          14
+          19
         ]
       },
       "release": {
@@ -1373,18 +1384,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 17.8,
+        "score": 18.2,
         "active_days_7d": 7,
-        "changes_7d": 77,
-        "changes_14d": 180,
+        "changes_7d": 79,
+        "changes_14d": 182,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2027-01-01T12:38:19Z",
-          "commit": "b16d2ca",
-          "commit_full": "b16d2cabfa15f59c15c44d15471cf7a7a33a2d36",
-          "subject": "Scale tool: a flattened shape with a tiled image and a pattern scales both (#4362)"
+          "ts": "2027-01-01T20:01:50Z",
+          "commit": "422d748",
+          "commit_full": "422d748f70ef535cccb60c4ed7d01fc4d5f4fe40",
+          "subject": "Import: centre images and SVGs on the drop point, and keep large ones inside the view (#4401)"
         },
-        "last_commit_ts": "2027-01-01T12:38:19Z",
+        "last_commit_ts": "2027-01-01T20:01:50Z",
         "repo_since": "2026-10-09T15:38:50Z",
         "window": [
           2,
@@ -1400,7 +1411,7 @@
           14,
           9,
           17,
-          5
+          7
         ]
       },
       "release": {
@@ -1731,7 +1742,7 @@
         "value_since": "2026-10-10T18:09:17Z",
         "releases_since": 1,
         "releases_since_capped": false,
-        "revisions_since": 260,
+        "revisions_since": 261,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -1739,39 +1750,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 262,
-        "revisions_7d": 5,
+        "revisions": 263,
+        "revisions_7d": 6,
         "last_revision": {
-          "ts": "2027-01-01T00:47:10Z",
+          "ts": "2027-01-01T08:26:04Z",
           "kind": "content",
-          "commit": "f141dd4",
-          "commit_full": "f141dd470e12bce6ed2dedabb52c4a8de4efa071",
-          "message": "Merge main (e9a40c53) into the pull request"
+          "commit": "1ce3dd9",
+          "commit_full": "1ce3dd9740c8eb7249ae2aa066a3247d17e69a15",
+          "message": "Merge pull request #2824"
         },
         "last_update": {
-          "ts": "2027-01-01T00:47:10Z",
+          "ts": "2027-01-01T08:26:04Z",
           "kind": "content",
-          "commit": "f141dd4",
-          "commit_full": "f141dd470e12bce6ed2dedabb52c4a8de4efa071",
-          "message": "Merge main (e9a40c53) into the pull request"
+          "commit": "1ce3dd9",
+          "commit_full": "1ce3dd9740c8eb7249ae2aa066a3247d17e69a15",
+          "message": "Merge pull request #2824"
         },
         "self_reported": null
       },
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 11.0,
+        "score": 11.6,
         "active_days_7d": 6,
-        "changes_7d": 35,
-        "changes_14d": 116,
+        "changes_7d": 36,
+        "changes_14d": 117,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2027-01-01T00:47:10Z",
-          "commit": "f141dd4",
-          "commit_full": "f141dd470e12bce6ed2dedabb52c4a8de4efa071",
-          "subject": "Merge main (e9a40c53) into the pull request"
+          "ts": "2027-01-01T08:26:04Z",
+          "commit": "1ce3dd9",
+          "commit_full": "1ce3dd9740c8eb7249ae2aa066a3247d17e69a15",
+          "subject": "Merge pull request #2824"
         },
-        "last_commit_ts": "2027-01-01T00:47:10Z",
+        "last_commit_ts": "2027-01-01T08:26:04Z",
         "repo_since": "2026-10-01T13:00:02Z",
         "window": [
           12,
@@ -1787,7 +1798,7 @@
           5,
           5,
           0,
-          1
+          2
         ]
       },
       "release": {
@@ -1813,11 +1824,11 @@
           "v": 47.0
         },
         {
-          "t": "2027-01-01T00:47:10Z",
+          "t": "2027-01-01T08:26:04Z",
           "v": 47.0
         }
       ],
-      "history_len": 262
+      "history_len": 263
     },
     {
       "repo_url": "https://github.com/storytold/photocraft",
@@ -1880,18 +1891,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 22.2,
+        "score": 22.6,
         "active_days_7d": 7,
-        "changes_7d": 116,
-        "changes_14d": 728,
+        "changes_7d": 120,
+        "changes_14d": 732,
         "housekeeping_7d": 1,
         "last_code_change": {
-          "ts": "2027-01-01T08:27:26Z",
-          "commit": "8b1f131",
-          "commit_full": "8b1f1312a2b53541a1de5a3fa513bd37de49ec39",
-          "subject": "Merge train: 6 pull requests (#36168)"
+          "ts": "2027-01-01T20:49:55Z",
+          "commit": "12ba5ff",
+          "commit_full": "12ba5ffc9fb9484bd4c0efefba53773937a9f630",
+          "subject": "Merge train: 25 pull requests (#36259)"
         },
-        "last_commit_ts": "2027-01-01T08:27:26Z",
+        "last_commit_ts": "2027-01-01T20:49:55Z",
         "repo_since": "2026-09-30T06:12:04Z",
         "window": [
           207,
@@ -1907,7 +1918,7 @@
           12,
           21,
           11,
-          10
+          14
         ]
       },
       "release": {
@@ -2091,7 +2102,7 @@
         "value_since": "2026-10-10T18:08:49Z",
         "releases_since": 0,
         "releases_since_capped": false,
-        "revisions_since": 39,
+        "revisions_since": 40,
         "hours_since": null,
         "areas_since": null,
         "changes": 0,
@@ -2099,39 +2110,39 @@
         "last_change": null
       },
       "roadmap": {
-        "revisions": 40,
-        "revisions_7d": 5,
+        "revisions": 41,
+        "revisions_7d": 6,
         "last_revision": {
-          "ts": "2027-01-01T15:30:03Z",
+          "ts": "2027-01-01T20:04:54Z",
           "kind": "content",
-          "commit": "be48ea9",
-          "commit_full": "be48ea903a631cac1e1a289495b22f9324511031",
-          "message": "Import linked AIFF audio with its AAF edits (#4554)"
+          "commit": "5a7beae",
+          "commit_full": "5a7beae93bc7a7656b447a5428d8af9ceedec4c5",
+          "message": "Merge #4422 into main"
         },
         "last_update": {
-          "ts": "2027-01-01T15:30:03Z",
+          "ts": "2027-01-01T20:04:54Z",
           "kind": "content",
-          "commit": "be48ea9",
-          "commit_full": "be48ea903a631cac1e1a289495b22f9324511031",
-          "message": "Import linked AIFF audio with its AAF edits (#4554)"
+          "commit": "5a7beae",
+          "commit_full": "5a7beae93bc7a7656b447a5428d8af9ceedec4c5",
+          "message": "Merge #4422 into main"
         },
         "self_reported": "2026-12-28"
       },
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 20.8,
+        "score": 21.3,
         "active_days_7d": 5,
-        "changes_7d": 334,
-        "changes_14d": 334,
+        "changes_7d": 352,
+        "changes_14d": 352,
         "housekeeping_7d": 8,
         "last_code_change": {
-          "ts": "2027-01-01T15:37:29Z",
-          "commit": "3eb897b",
-          "commit_full": "3eb897bd9be01622869ae6c94516c7c64f64b287",
-          "subject": "Search only monitored tracks and auxes for the way to the main mix (#4391)"
+          "ts": "2027-01-01T21:52:31Z",
+          "commit": "b66649f",
+          "commit_full": "b66649fb666b5a4d6ca45722dd04e54946551d43",
+          "subject": "Plug-in windows: drop the line under lit buttons (#4755)"
         },
-        "last_commit_ts": "2027-01-01T15:37:29Z",
+        "last_commit_ts": "2027-01-01T21:52:31Z",
         "repo_since": "2026-10-06T00:08:04Z",
         "window": [
           0,
@@ -2147,7 +2158,7 @@
           60,
           42,
           103,
-          42
+          60
         ]
       },
       "release": {
@@ -2172,11 +2183,11 @@
           "v": 40.0
         },
         {
-          "t": "2027-01-01T15:30:03Z",
+          "t": "2027-01-01T20:04:54Z",
           "v": 40.0
         }
       ],
-      "history_len": 40
+      "history_len": 41
     },
     {
       "repo_url": "https://github.com/storytold/cadcraft",
@@ -2221,36 +2232,36 @@
         "revisions": 21,
         "revisions_7d": 1,
         "last_revision": {
-          "ts": "2026-12-27T05:33:15Z",
+          "ts": "2026-12-28T11:28:01Z",
           "kind": "content",
-          "commit": "0dfc2dd",
-          "commit_full": "0dfc2dd0e2eb0162c1a17b3c2e1a604b313dd170",
-          "message": "zh-TW: accept a Traditional-only font, and name the language in English when no font can draw it (#4183)"
+          "commit": "a29be0d",
+          "commit_full": "a29be0ddd4a19008d7b9ec41ba12308a845ded8d",
+          "message": "Merge origin/main and keep the block editor guard before resolving attribute heights"
         },
         "last_update": {
-          "ts": "2026-12-27T05:33:15Z",
+          "ts": "2026-12-28T11:28:01Z",
           "kind": "content",
-          "commit": "0dfc2dd",
-          "commit_full": "0dfc2dd0e2eb0162c1a17b3c2e1a604b313dd170",
-          "message": "zh-TW: accept a Traditional-only font, and name the language in English when no font can draw it (#4183)"
+          "commit": "a29be0d",
+          "commit_full": "a29be0ddd4a19008d7b9ec41ba12308a845ded8d",
+          "message": "Merge origin/main and keep the block editor guard before resolving attribute heights"
         },
         "self_reported": "2026-12-11"
       },
       "milestone": null,
       "activity": {
-        "level": "buzzing",
-        "score": 27.2,
+        "level": "active",
+        "score": 14.3,
         "active_days_7d": 7,
-        "changes_7d": 336,
-        "changes_14d": 651,
-        "housekeeping_7d": 3,
+        "changes_7d": 85,
+        "changes_14d": 400,
+        "housekeeping_7d": 0,
         "last_code_change": {
-          "ts": "2027-01-01T15:48:29Z",
-          "commit": "da18410",
-          "commit_full": "da184105bca03eb2b2b684b364dbc5df9bb27217",
-          "subject": "Merge #5369 into main"
+          "ts": "2027-01-01T17:40:14Z",
+          "commit": "27d80bb",
+          "commit_full": "27d80bbc6c4bd15300405e6f85b9f53356112c8a",
+          "subject": "Merge pull request #5345"
         },
-        "last_commit_ts": "2027-01-01T15:48:29Z",
+        "last_commit_ts": "2027-01-01T17:40:14Z",
         "repo_since": "2026-10-06T00:15:47Z",
         "window": [
           45,
@@ -2260,13 +2271,13 @@
           71,
           82,
           22,
-          66,
-          72,
-          72,
-          27,
-          30,
-          55,
-          14
+          70,
+          1,
+          1,
+          2,
+          2,
+          1,
+          8
         ]
       },
       "release": {
@@ -2292,7 +2303,7 @@
           "v": 38.0
         },
         {
-          "t": "2026-12-27T05:33:15Z",
+          "t": "2026-12-28T11:28:01Z",
           "v": 38.0
         }
       ],
@@ -2359,18 +2370,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 15.7,
+        "score": 16.1,
         "active_days_7d": 7,
-        "changes_7d": 72,
-        "changes_14d": 189,
+        "changes_7d": 74,
+        "changes_14d": 191,
         "housekeeping_7d": 3,
         "last_code_change": {
-          "ts": "2027-01-01T12:23:25Z",
-          "commit": "7ce3d79",
-          "commit_full": "7ce3d79b143e6606e1d3e2c582a68055a8f4ec1e",
-          "subject": "Android: Archive and Delete at the bottom of an open message (#3730)"
+          "ts": "2027-01-01T19:30:41Z",
+          "commit": "e268e0a",
+          "commit_full": "e268e0af8615518a739801811f8975d3bd00145c",
+          "subject": "Android: a message in the list swipes only for a clearly sideways drag (#3741)"
         },
-        "last_commit_ts": "2027-01-01T12:23:25Z",
+        "last_commit_ts": "2027-01-01T19:30:41Z",
         "repo_since": "2026-10-12T18:17:00Z",
         "window": [
           14,
@@ -2386,7 +2397,7 @@
           8,
           4,
           3,
-          5
+          7
         ]
       },
       "release": {
@@ -2476,18 +2487,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 8.5,
+        "score": 8.8,
         "active_days_7d": 5,
-        "changes_7d": 17,
-        "changes_14d": 33,
+        "changes_7d": 18,
+        "changes_14d": 34,
         "housekeeping_7d": 5,
         "last_code_change": {
-          "ts": "2027-01-01T06:38:19Z",
-          "commit": "7b035df",
-          "commit_full": "7b035dfdfab5e7fec19ddb35bba6e393ebd6296e",
-          "subject": "Show the view badge hints with the shared pointer tooltip (#608)"
+          "ts": "2027-01-01T22:20:33Z",
+          "commit": "f326685",
+          "commit_full": "f3266852e5404b059b03005bf18b0dbb7c41a088",
+          "subject": "Reduce repeated layout and preview work in the blank workspace (#611)"
         },
-        "last_commit_ts": "2027-01-01T06:38:19Z",
+        "last_commit_ts": "2027-01-01T22:20:33Z",
         "repo_since": "2026-11-01T19:58:46Z",
         "window": [
           9,
@@ -2503,7 +2514,7 @@
           2,
           2,
           5,
-          5
+          6
         ]
       },
       "release": {
@@ -2692,18 +2703,18 @@
       "milestone": null,
       "activity": {
         "level": "buzzing",
-        "score": 44.3,
+        "score": 44.6,
         "active_days_7d": 7,
-        "changes_7d": 2761,
-        "changes_14d": 5004,
+        "changes_7d": 2825,
+        "changes_14d": 5068,
         "housekeeping_7d": 33,
         "last_code_change": {
-          "ts": "2027-01-01T14:47:38Z",
-          "commit": "2e2820a",
-          "commit_full": "2e2820af152451a6d947117ed81123acc457e9c3",
-          "subject": "Merge #46293: Release 0.80.0: version bump and format fold"
+          "ts": "2027-01-01T21:14:18Z",
+          "commit": "b58cebc",
+          "commit_full": "b58cebc39b168708b5750b0f2e1566af6e7475df",
+          "subject": "Merge #45166: Construction: moving a plane onto geometry built on it says why it can't"
         },
-        "last_commit_ts": "2027-01-01T14:47:38Z",
+        "last_commit_ts": "2027-01-01T21:14:18Z",
         "repo_since": "2026-10-07T17:01:29Z",
         "window": [
           125,
@@ -2719,14 +2730,14 @@
           428,
           485,
           408,
-          240
+          304
         ]
       },
       "release": {
-        "tag": "v0.79.0",
-        "name": "SolidCraft v0.79.0",
-        "ts": "2026-12-31T15:26:39Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.79.0",
+        "tag": "v0.80.0",
+        "name": "SolidCraft v0.80.0",
+        "ts": "2027-01-01T19:53:05Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.80.0",
         "changes": null,
         "new_contributors": null,
         "platforms": [
@@ -3163,18 +3174,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 16.3,
+        "score": 16.5,
         "active_days_7d": 7,
-        "changes_7d": 56,
-        "changes_14d": 213,
+        "changes_7d": 57,
+        "changes_14d": 214,
         "housekeeping_7d": 5,
         "last_code_change": {
-          "ts": "2027-01-01T12:23:26Z",
-          "commit": "a936308",
-          "commit_full": "a9363089d0f355fb4e4ddf3fed2a64a19516c1a9",
-          "subject": "fix: Keep pattern selection through undo and redo (#727)"
+          "ts": "2027-01-01T18:44:36Z",
+          "commit": "39f42ec",
+          "commit_full": "39f42ec7a7b4795b1e1ad5d8114336ab919916ae",
+          "subject": "fix(engine): Keep a take's region in a sampler preset, and drop it when a preset brings another file (#730) (#732)"
         },
-        "last_commit_ts": "2027-01-01T12:23:26Z",
+        "last_commit_ts": "2027-01-01T18:44:36Z",
         "repo_since": "2026-10-13T08:33:11Z",
         "window": [
           3,
@@ -3190,7 +3201,7 @@
           4,
           3,
           11,
-          8
+          9
         ]
       },
       "release": {
@@ -3270,18 +3281,18 @@
       "milestone": null,
       "activity": {
         "level": "active",
-        "score": 18.6,
+        "score": 18.8,
         "active_days_7d": 7,
-        "changes_7d": 80,
-        "changes_14d": 156,
+        "changes_7d": 81,
+        "changes_14d": 157,
         "housekeeping_7d": 5,
         "last_code_change": {
-          "ts": "2027-01-01T15:52:37Z",
-          "commit": "c31e080",
-          "commit_full": "c31e08061c5b093635cc96c693873ff119652ecc",
-          "subject": "release: v0.0.47 (#1367)"
+          "ts": "2027-01-01T19:44:12Z",
+          "commit": "b8773a9",
+          "commit_full": "b8773a93189111a39c302e6168099f6fba7952ad",
+          "subject": "feat(ui): offer the table actions in the right-click menu (#1371)"
         },
-        "last_commit_ts": "2027-01-01T15:52:37Z",
+        "last_commit_ts": "2027-01-01T19:44:12Z",
         "repo_since": "2026-10-18T05:33:02Z",
         "window": [
           7,
@@ -3297,16 +3308,16 @@
           19,
           12,
           10,
-          9
+          10
         ]
       },
       "release": {
-        "tag": "v0.0.46",
-        "name": "NoteCraft v0.0.46",
-        "ts": "2026-12-31T14:41:00Z",
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.46",
-        "changes": 24,
-        "new_contributors": 2,
+        "tag": "v0.0.47",
+        "name": "NoteCraft v0.0.47",
+        "ts": "2027-01-01T16:38:26Z",
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.47",
+        "changes": 12,
+        "new_contributors": null,
         "platforms": [
           "macOS",
           "Windows",
@@ -3535,12 +3546,15 @@
       "history_len": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    "lightcraft: 7 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events",
+    "cadcraft: 1 stored revisions are no longer on main (history rewritten); they were dropped and this run sends no roadmap events"
+  ],
   "discovery": {
     "catalog_count": 23,
     "tracked_from_catalog": 23,
     "missing": [],
     "candidates": []
   },
-  "generated_at": "2027-01-01T16:15:36+00:00"
+  "generated_at": "2027-01-01T22:28:27+00:00"
 }
