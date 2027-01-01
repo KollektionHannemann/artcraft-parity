@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/craft-anything/blob/main/docs/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/craft-anything/commits/main/docs/ROADMAP.md",
   "metric_status": "not_reported",
-  "latest_commit": "2311716",
-  "latest_commit_date": "2026-12-30T20:08:16-07:00",
-  "latest_message": "Add the virtualised conversation to R2.15 (#3469)",
+  "latest_commit": "496d42c",
+  "latest_commit_date": "2027-01-01T05:04:12+07:00",
+  "latest_message": "Prefer a local server that answers when no builder is named (#2256)",
   "parsed": {
     "stage": null,
     "next_stage": null,
@@ -46,41 +46,40 @@
   },
   "roadmap": {
     "revisions": 1000,
-    "revisions_7d": 4,
+    "revisions_7d": 5,
     "last_revision": {
-      "ts": "2026-12-31T03:08:16Z",
+      "ts": "2026-12-31T22:04:12Z",
       "kind": "content",
-      "commit": "2311716",
-      "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
-      "message": "Add the virtualised conversation to R2.15 (#3469)"
+      "commit": "496d42c",
+      "commit_full": "496d42c751dc5fa2bd26b7fd57d23c02a8ad9c02",
+      "message": "Prefer a local server that answers when no builder is named (#2256)"
     },
     "last_update": {
-      "ts": "2026-12-31T03:08:16Z",
+      "ts": "2026-12-31T22:04:12Z",
       "kind": "content",
-      "commit": "2311716",
-      "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
-      "message": "Add the virtualised conversation to R2.15 (#3469)"
+      "commit": "496d42c",
+      "commit_full": "496d42c751dc5fa2bd26b7fd57d23c02a8ad9c02",
+      "message": "Prefer a local server that answers when no builder is named (#2256)"
     },
     "self_reported": null
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 13.5,
-    "active_days_7d": 7,
+    "score": 11.3,
+    "active_days_7d": 6,
     "changes_7d": 35,
     "changes_14d": 132,
     "housekeeping_7d": 4,
     "last_code_change": {
-      "ts": "2026-12-31T17:34:39Z",
-      "commit": "4c13faa",
-      "commit_full": "4c13faa1b5211d32136878d10cb5b07fdf159c1d",
-      "subject": "Let UI tests without craft-fonts draw missing glyphs as boxes (#3483)"
+      "ts": "2026-12-31T22:04:12Z",
+      "commit": "496d42c",
+      "commit_full": "496d42c751dc5fa2bd26b7fd57d23c02a8ad9c02",
+      "subject": "Prefer a local server that answers when no builder is named (#2256)"
     },
-    "last_commit_ts": "2026-12-31T17:34:39Z",
+    "last_commit_ts": "2026-12-31T22:04:12Z",
     "repo_since": "2026-10-31T14:52:14Z",
     "window": [
-      1,
       1,
       0,
       13,
@@ -93,7 +92,8 @@
       2,
       2,
       16,
-      3
+      4,
+      0
     ],
     "days": [
       {
@@ -1036,9 +1036,13 @@
       },
       {
         "d": "2026-12-31",
-        "code": 3,
+        "code": 4,
         "other": 1,
         "samples": [
+          {
+            "commit": "496d42c",
+            "subject": "Prefer a local server that answers when no builder is named (#2256)"
+          },
           {
             "commit": "4c13faa",
             "subject": "Let UI tests without craft-fonts draw missing glyphs as boxes (#3483)"
@@ -1046,10 +1050,6 @@
           {
             "commit": "b4d2105",
             "subject": "Keep a hidden macOS window running when Accessibility closes it (#3482)"
-          },
-          {
-            "commit": "e3820c5",
-            "subject": "Say whether Auto mode or the project's approvals refused a builder's action (#3466)"
           }
         ]
       }
@@ -1069,7 +1069,7 @@
         "Linux",
         "Web"
       ],
-      "prerelease": true,
+      "prerelease": false,
       "source": "release",
       "kind": null
     },
@@ -1251,13 +1251,6 @@
     }
   ],
   "roadmap_history": [
-    {
-      "ts": "2026-11-04T03:06:02Z",
-      "kind": "content",
-      "commit": "0fc381c",
-      "commit_full": "0fc381c20676317f4ec137145cf6729cf5ad8f7a",
-      "message": "Count Antigravity's second folder in the Windows search path test (#770)"
-    },
     {
       "ts": "2026-11-04T03:06:07Z",
       "kind": "content",
@@ -8250,8 +8243,15 @@
       "commit": "2311716",
       "commit_full": "2311716fb2e098c46672172d2c00be723284b57d",
       "message": "Add the virtualised conversation to R2.15 (#3469)"
+    },
+    {
+      "ts": "2026-12-31T22:04:12Z",
+      "kind": "content",
+      "commit": "496d42c",
+      "commit_full": "496d42c751dc5fa2bd26b7fd57d23c02a8ad9c02",
+      "message": "Prefer a local server that answers when no builder is named (#2256)"
     }
   ],
   "history": [],
-  "updated_at": "2026-12-31T19:12:46+00:00"
+  "updated_at": "2027-01-01T00:52:54+00:00"
 }
