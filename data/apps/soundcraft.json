@@ -11,9 +11,9 @@
   "roadmap_url": "https://github.com/storytold/soundcraft/blob/main/ROADMAP.md",
   "roadmap_history_url": "https://github.com/storytold/soundcraft/commits/main/ROADMAP.md",
   "metric_status": "available",
-  "latest_commit": "584a91d",
-  "latest_commit_date": "2026-12-31T03:15:54-06:00",
-  "latest_message": "Export audio tracks to AAF, including disk-backed recordings (takeover of #2501) (#2597)",
+  "latest_commit": "b15960a",
+  "latest_commit_date": "2027-01-01T03:27:26Z",
+  "latest_message": "Merge pull request #4400",
   "parsed": {
     "stage": "pre-alpha",
     "next_stage": "alpha",
@@ -260,7 +260,7 @@
       "Alpha blocker: audio interfaces: duplex stream on one clock, hardware input mapping, ASIO in official builds (G-01); device, rate and buffer choice is in. 35–55 h.",
       "Alpha blocker: MIDI devices: input and recording are in (see verification); tracks play to external MIDI ports (checked on macOS with a hardware synth, and on Windows with virtual ports and a TASCAM Model 12 over USB); current physical checks, Windows record-and-playback verification, thru to gear, clock and loop/merge recording remain (G-02). 8–15 h.",
       "Alpha blocker: complete AAF/OMF interchange (G-03): strict external-WAV AAF import and a first AAF export work; trying that export in other programs and OMF import/export remain. 50–90 h.",
-      "macOS plugin entitlement (#153), then embedded CLAP editors on macOS (G-05). 1 h for the entitlement (needed for the mix row), then 5–10 h; AU editors are hosted (#501).",
+      "Embedded CLAP editors on macOS (G-05). 4–9 h; the signed build loads third-party plugins (#153) and AU editors are hosted (#501).",
       "Land the open bug-fix PRs and clear the correctness backlog (G-04). 15–25 h.",
       "PR CI running cargo xtask ci on three OSes (G-14). 5–10 h.",
       "Pro Tools reference and wider fidelity cases (G-07). 15–25 h; the phase-1 verification harness is in."
@@ -433,7 +433,7 @@
     "value_since": "2026-10-10T18:08:49Z",
     "releases_since": 0,
     "releases_since_capped": false,
-    "revisions_since": 37,
+    "revisions_since": 38,
     "hours_since": null,
     "areas_since": null,
     "changes": 0,
@@ -441,39 +441,39 @@
     "last_change": null
   },
   "roadmap": {
-    "revisions": 38,
-    "revisions_7d": 3,
+    "revisions": 39,
+    "revisions_7d": 4,
     "last_revision": {
-      "ts": "2026-12-31T09:15:54Z",
+      "ts": "2027-01-01T03:27:26Z",
       "kind": "content",
-      "commit": "584a91d",
-      "commit_full": "584a91dd4c40510ba3b1e1d488e3ac64f7bb921f",
-      "message": "Export audio tracks to AAF, including disk-backed recordings (takeover of #2501) (#2597)"
+      "commit": "b15960a",
+      "commit_full": "b15960a04575a33b9d6c2e019ecc56ee7691d5cb",
+      "message": "Merge pull request #4400"
     },
     "last_update": {
-      "ts": "2026-12-31T09:15:54Z",
+      "ts": "2027-01-01T03:27:26Z",
       "kind": "content",
-      "commit": "584a91d",
-      "commit_full": "584a91dd4c40510ba3b1e1d488e3ac64f7bb921f",
-      "message": "Export audio tracks to AAF, including disk-backed recordings (takeover of #2501) (#2597)"
+      "commit": "b15960a",
+      "commit_full": "b15960a04575a33b9d6c2e019ecc56ee7691d5cb",
+      "message": "Merge pull request #4400"
     },
     "self_reported": "2026-12-28"
   },
   "milestone": null,
   "activity": {
     "level": "active",
-    "score": 15.3,
-    "active_days_7d": 4,
-    "changes_7d": 292,
-    "changes_14d": 292,
+    "score": 19.6,
+    "active_days_7d": 5,
+    "changes_7d": 310,
+    "changes_14d": 310,
     "housekeeping_7d": 8,
     "last_code_change": {
-      "ts": "2026-12-31T21:28:33Z",
-      "commit": "9d2f095",
-      "commit_full": "9d2f095881549dfa375d4a0d7fec36dab8c63a44",
-      "subject": "Keep a take in time with the song when the input is another device (#4619)"
+      "ts": "2027-01-01T07:33:19Z",
+      "commit": "8e2b493",
+      "commit_full": "8e2b493470da8bf367f0ebeb494c70a15f8fed72",
+      "subject": "Default branch is red: `test export::tests::a_recovery_copy_tells_echoes_from_edits_as_the_session_does` (#4694)"
     },
-    "last_commit_ts": "2026-12-31T21:28:33Z",
+    "last_commit_ts": "2027-01-01T07:33:19Z",
     "repo_since": "2026-10-06T00:08:04Z",
     "window": [
       0,
@@ -489,7 +489,7 @@
       60,
       42,
       103,
-      0
+      18
     ],
     "days": [
       {
@@ -1446,6 +1446,25 @@
           {
             "commit": "5c24efd",
             "subject": "Merge #556 into main"
+          }
+        ]
+      },
+      {
+        "d": "2027-01-01",
+        "code": 18,
+        "other": 0,
+        "samples": [
+          {
+            "commit": "8e2b493",
+            "subject": "Default branch is red: `test export::tests::a_recovery_copy_tells_echoes_from_edits_as_the_session_does` (#4694)"
+          },
+          {
+            "commit": "03803a2",
+            "subject": "VST3 startup scan cache, loading overlay, Mix scroll fix, Alt-drag co… (#4336)"
+          },
+          {
+            "commit": "2aae5d7",
+            "subject": "Create Fades again keeps a crossfade's two fades on one span (#4078)"
           }
         ]
       }
@@ -2520,7 +2539,30 @@
       "breadth_pct": 70.0,
       "full_prev": 40.0,
       "kind": "content"
+    },
+    {
+      "commit": "b15960a",
+      "commit_full": "b15960a04575a33b9d6c2e019ecc56ee7691d5cb",
+      "commit_date": "2027-01-01T03:27:26Z",
+      "ts": "2027-01-01T03:27:26Z",
+      "message": "Merge pull request #4400",
+      "stage": "pre-alpha",
+      "next_stage": "alpha",
+      "last_updated": "2026-12-28",
+      "full_pct": 40.0,
+      "full_range": null,
+      "full_hours": [
+        950,
+        1450
+      ],
+      "full_label": "Full target (ready for real work)",
+      "target": "Avid Pro Tools Ultimate 2026.4.1",
+      "mainstream_pct": 36.0,
+      "essentials_pct": 57.0,
+      "breadth_pct": 70.0,
+      "full_prev": 40.0,
+      "kind": "content"
     }
   ],
-  "updated_at": "2027-01-01T00:52:18+00:00"
+  "updated_at": "2027-01-01T07:46:19+00:00"
 }
